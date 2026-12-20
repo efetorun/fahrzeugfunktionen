@@ -1,0 +1,2440 @@
+{
+ "bereiche": [
+  "E/E – Architektur & Software",
+  "E/E – Fahrerassistenz",
+  "E/E – Bedienung & Anzeige",
+  "E/E – Multimedia & Konnektivität",
+  "E/E – Lichttechnik",
+  "E/E – Sicherheitssysteme",
+  "Antrieb",
+  "Fahrwerk",
+  "Karosserie",
+  "Mobilität der Zukunft"
+ ],
+ "funktionen": [
+  {
+   "id": "ARCH-01",
+   "name": "E3-Elektronikarchitektur (E3 1.2): Domänenrechner, Zonen-SG, Gesamtvernetzung",
+   "bereich": "E/E – Architektur & Software",
+   "reihenfolge": 1,
+   "artikel": [
+    {
+     "title": "Audi A5 Avant – E3 1.2 electronic architecture",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/multimedia_en/audi-a5-avant-e3-1.2-electronic-architecture-en"
+    },
+    {
+     "title": "New electronics platform",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/multimedia_en/new-electronics-platform"
+    }
+   ]
+  },
+  {
+   "id": "ARCH-02",
+   "name": "Zentraler Fahrerassistenzrechner (zFAS / ADAS-Domäne) – Integration",
+   "bereich": "E/E – Architektur & Software",
+   "reihenfolge": 2,
+   "artikel": [
+    {
+     "title": "Audi A8 – Central driver assistance controller (zFAS)",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-a8-central-driver-assistance-controller-zfas"
+    }
+   ]
+  },
+  {
+   "id": "ARCH-03",
+   "name": "Vernetzung & Bussysteme (CAN/CAN-FD, FlexRay, Automotive Ethernet, LIN)",
+   "bereich": "E/E – Architektur & Software",
+   "reihenfolge": 3,
+   "artikel": [
+    {
+     "title": "Networking",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/networking"
+    }
+   ]
+  },
+  {
+   "id": "SW-01",
+   "name": "Software-Update & Over-the-Air-Update (Hard-/Software-Update E3, Freischaltung von Funktionen)",
+   "bereich": "E/E – Architektur & Software",
+   "reihenfolge": 4,
+   "artikel": [
+    {
+     "title": "PPE and PPC models, E3 electronics architecture – Hardware and software update",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/multimedia_en/ppe-und-ppc-modelle-elektronikarchitektur-e3-hard-und-software-update-en"
+    },
+    {
+     "title": "Audi Q6 e-tron – E3 1.2 electronic architecture and over-the-air updates",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/multimedia_en/audi-q6-e-tron-e3-1.2-electronic-architecture-and-over-the-air-updates-en"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-01",
+   "name": "Adaptiver Fahrassistent / ACC mit Stop&Go inkl. Spurführung, Stauassistent",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 5,
+   "artikel": [
+    {
+     "title": "Audi Q6 e-tron – Driver assistance systems",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q6-e-tron-driver-assistance-systems-en"
+    },
+    {
+     "title": "Audi Q2 – Adaptive cruise assist",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q2-adaptive-cruise-assist"
+    },
+    {
+     "title": "Audi A3 Sportback – Assistance functions",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-a3-sportback-assistance-functions"
+    },
+    {
+     "title": "Audi Q3 Sportback – Driver Assistance Systems",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q3-sportback-driver-assistance-systems"
+    },
+    {
+     "title": "Audi Q3 – Driver Assistance Systems",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q3-driver-assistance-systems"
+    },
+    {
+     "title": "Audi A1 Sportback – Driver Assistance Systems",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-a1-sportback-driver-assistance-systems"
+    },
+    {
+     "title": "Audi A6 Sedan – Adaptive Cruise Assist",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-a6-sedan-adaptive-cruise-assist"
+    },
+    {
+     "title": "Audi Q2 traffic jam assist",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q2-traffic-jam-assist"
+    },
+    {
+     "title": "Audi A4 traffic jam assist",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-a4-traffic-jam-assist-en"
+    },
+    {
+     "title": "Audi Q7 traffic jam assist",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q7-traffic-jam-assist"
+    },
+    {
+     "title": "adaptive cruise control with stop & go function",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/adaptive-cruise-control-with-stop-go-function"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-06",
+   "name": "Ausstiegswarnung (Exit Warning)",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 6,
+   "artikel": [
+    {
+     "title": "Audi A4 exit warning",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-a4-exit-warning-en"
+    },
+    {
+     "title": "Audi Q7 exit warning",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q7-exit-warning"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-10",
+   "name": "Notbremsassistent (pre sense front / city)",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 7,
+   "artikel": [
+    {
+     "title": "Audi Q2 pre sense front",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q2-pre-sense-front_en"
+    },
+    {
+     "title": "Audi A4 pre sense city",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-a4-pe-sense-city-en"
+    },
+    {
+     "title": "Audi Q7 pre sense city",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q7-pre-sense-city-en"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-12",
+   "name": "Audi pre sense 360 / basic / rear (Insassenschutz-Vorkonditionierung)",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 8,
+   "artikel": [
+    {
+     "title": "Audi A7 Sportback – Audi Pre Sense 360",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-a7-sportback-pre-sense-3601"
+    },
+    {
+     "title": "Audi pre sense",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/safety-systems_en/audi-pre-sense_en"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-13",
+   "name": "Notfallassistent (Emergency Assist)",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 9,
+   "artikel": [
+    {
+     "title": "Audi Q2 emergency assist",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q2-emergency-assist"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-14",
+   "name": "Verkehrszeichenerkennung, Tempolimit-Anzeige und -Begrenzer, Geschwindigkeitsanpassung an Schilder",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 10,
+   "artikel": [
+    {
+     "title": "Speed limit display",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/speed-limit-display"
+    }
+   ]
+  },
+  {
+   "id": "CTRL-01",
+   "name": "MMI-Bedien- und Displaykonzept (MMI touch, Beifahrerdisplay, Infotainment-Grundfunktionen)",
+   "bereich": "E/E – Bedienung & Anzeige",
+   "reihenfolge": 11,
+   "artikel": [
+    {
+     "title": "Audi S5 Sedan – Operation and infotainment",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/audi-s5-sedan-operation-and-infotainment-en"
+    },
+    {
+     "title": "Audi Q6 e-tron – New display operating concept",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/audi-q6-e-tron-new-display-operating-concept-en"
+    },
+    {
+     "title": "Audi RS e-tron GT – Infotainment and operating concept",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/audi-rs-e-tron-gt-infotainment-and-operating-concept"
+    },
+    {
+     "title": "Audi A3 Sportback – Operating experience",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/audi-a3-sportback-operating-experience"
+    },
+    {
+     "title": "Audi A1 Sportback – Infotainment/Connectivity and LED headlights",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/audi-a1-sportback-infotainment-connectivity-and-led-headlights"
+    },
+    {
+     "title": "New control and display concepts",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/new-control-and-display-concepts"
+    },
+    {
+     "title": "MMI touch",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/mmi-touch_en"
+    },
+    {
+     "title": "MMI",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/mmi_en"
+    },
+    {
+     "title": "Audi Q3 SUV – Interior and operating concept",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-q3-suv-interior-and-operating-concept-en"
+    }
+   ]
+  },
+  {
+   "id": "CTRL-02",
+   "name": "Kombiinstrument / Virtual Cockpit, Fahrerinformationssystem, Multifunktionslenkrad",
+   "bereich": "E/E – Bedienung & Anzeige",
+   "reihenfolge": 12,
+   "artikel": [
+    {
+     "title": "Audi R8 – Interior and Controls",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/audi-r8-interior-and-controls-en"
+    },
+    {
+     "title": "Controls and displays",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/controls-and-displays"
+    },
+    {
+     "title": "Driver information system / multifunction steering wheel",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/driver-information-system-multifunction-steering-wheel"
+    }
+   ]
+  },
+  {
+   "id": "MM-02",
+   "name": "Prädiktive Streckendaten (Horizont an Antrieb, Licht, Assistenz)",
+   "bereich": "E/E – Multimedia & Konnektivität",
+   "reihenfolge": 13,
+   "artikel": [
+    {
+     "title": "Predictive route data",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/multimedia_en/predictive-route-data"
+    }
+   ]
+  },
+  {
+   "id": "LIGHT-01",
+   "name": "Matrix-LED-Scheinwerfer (blendfreies Fernlicht, Fernlichtassistent)",
+   "bereich": "E/E – Lichttechnik",
+   "reihenfolge": 14,
+   "artikel": [
+    {
+     "title": "Audi SQ9 – Lighting technology",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-sq9-lighting-technology-en"
+    },
+    {
+     "title": "Audi Q7 – Lighting technology",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-q7-lighting-technology-vne"
+    },
+    {
+     "title": "Audi A6 Sedan – Lighting technology",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-a6-limousine-lichttechnologie-en"
+    },
+    {
+     "title": "Audi Q3 SUV – Lighting technology",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-q3-suv-lighting-technology-en"
+    },
+    {
+     "title": "Audi Q5 - Lighting Technology",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-q5-lighting-technology-en"
+    },
+    {
+     "title": "Audi S5 Avant – Matrix LED headlights with digital daytime running lights",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-s5-avant-matrix-led-headlights-with-digital-daytime-running-lights-en"
+    },
+    {
+     "title": "Audi Q6 e-tron – LED headlights plus / matrix LED headlights",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-q6-e-tron-led-headlights-plus-matrix-led-headlights-en"
+    },
+    {
+     "title": "Audi A3 Sportback – Lighting technology",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-a3-sportback-lighting-technology"
+    },
+    {
+     "title": "Audi A6 Allroad – Lighting Technology",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-a6-allroad-lighting-technology"
+    },
+    {
+     "title": "Matrix LED headlights",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/matrix-led-headlights"
+    }
+   ]
+  },
+  {
+   "id": "LIGHT-07",
+   "name": "Lichtsteuerung Grundfunktionen (LED-/Xenon-Scheinwerfer, Tagfahrlicht, Rückleuchten, Blinker, Lichtautomatik)",
+   "bereich": "E/E – Lichttechnik",
+   "reihenfolge": 15,
+   "artikel": [
+    {
+     "title": "Lighting technologies and functional principles",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/lichttechnologien-und-funktionsprinzipien-en"
+    },
+    {
+     "title": "Audi Q2 – Lighting technology",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-q2-lichttechnologie-en"
+    },
+    {
+     "title": "LED rear lights",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/led-rear-lights"
+    },
+    {
+     "title": "LED headlights",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/led-headlights"
+    },
+    {
+     "title": "LED daytime running lights",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/led-daytime-running-lights"
+    },
+    {
+     "title": "Xenon plus headlights",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/xenon-plus-headlights"
+    },
+    {
+     "title": "Audi Q2 – Lighting technology (2)",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-q2-lighting-technology"
+    }
+   ]
+  },
+  {
+   "id": "SAFE-01",
+   "name": "Crash-Reaktionskette (Crashsignal → HV-Abschaltung, Entriegelung, Warnblinker, Innenlicht, Notruf)",
+   "bereich": "E/E – Sicherheitssysteme",
+   "reihenfolge": 16,
+   "artikel": []
+  },
+  {
+   "id": "SAFE-03",
+   "name": "Notruf (eCall) & Pannenruf",
+   "bereich": "E/E – Sicherheitssysteme",
+   "reihenfolge": 17,
+   "artikel": []
+  },
+  {
+   "id": "DT-01",
+   "name": "HV-Batteriesystem: Batteriemanagement & Sicherheit (Isolationsüberwachung, Schütze)",
+   "bereich": "Antrieb",
+   "reihenfolge": 18,
+   "artikel": [
+    {
+     "title": "Audi e-tron – Battery and Safety",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/battery-and-charging/audi-e-tron-battery-and-safety"
+    },
+    {
+     "title": "Battery",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/battery-and-charging/battery"
+    },
+    {
+     "title": "Safety (HV battery)",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/battery-and-charging/safety"
+    }
+   ]
+  },
+  {
+   "id": "DT-02",
+   "name": "Lademanagement & Ladekommunikation (AC/DC, Ladetimer, Ladeziel, Ladeklappe, Steckerverriegelung, Plug & Charge, Vorkonditionierung)",
+   "bereich": "Antrieb",
+   "reihenfolge": 19,
+   "artikel": [
+    {
+     "title": "Audi Q8 e-tron – Battery and charging technology",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/battery-and-charging/audi-q8-e-tron-battery-and-charging-technology"
+    },
+    {
+     "title": "Audi Q4 e-tron – Charging management",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/battery-and-charging/audi-q4-e-tron-charging-management"
+    },
+    {
+     "title": "Audi e-tron Sportback – Private Charging and Public Charging",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/battery-and-charging/audi-e-tron-sportback-private-charging-and-public-charging"
+    },
+    {
+     "title": "Audi e-tron – Charging and thermal management",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/battery-and-charging/audi-e-tron-charging-and-thermal-management"
+    }
+   ]
+  },
+  {
+   "id": "DT-07",
+   "name": "Elektrischer Antrieb: E-Maschine & Leistungselektronik",
+   "bereich": "Antrieb",
+   "reihenfolge": 20,
+   "artikel": [
+    {
+     "title": "Audi A2 e-tron – Drive technology",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/electric-drives/audi-a2-e-tron-drive-technology-en"
+    },
+    {
+     "title": "Audi RS 5 – Electrified powertrain with electric motor",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-rs-5-electrified-powertrain-with-electric-motor-en"
+    },
+    {
+     "title": "Audi Q4 e-tron – Permanent magnet synchronous motor",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/electric-drives/audi-q4-e-tron-permanent-magnet-synchronous-motor-psm-en"
+    },
+    {
+     "title": "Audi Q8 e-tron – Drive and efficiency",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/electric-drives/audi-q8-e-tron-drive-and-efficiency"
+    },
+    {
+     "title": "Audi Q4 e-tron – Modular electric platform",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/electric-drives/audi-q4-e-tron-modular-electric-platform"
+    },
+    {
+     "title": "Audi RS e-tron GT – Drive concept",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/electric-drives/rs-e-tron-gt-antriebskonzept-en"
+    },
+    {
+     "title": "Electric motors",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/electric-drives/electric-motors"
+    },
+    {
+     "title": "Power electronics",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/electric-drives/power-electronics"
+    }
+   ]
+  },
+  {
+   "id": "DT-08",
+   "name": "Rekuperation & Brake-Blending",
+   "bereich": "Antrieb",
+   "reihenfolge": 21,
+   "artikel": [
+    {
+     "title": "Audi Q6 e-tron – Recuperation and brake blending",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/electric-drives/audi-q6-e-tron-recuperation-and-brake-blending-en"
+    },
+    {
+     "title": "Audi Q8 Sportback e-tron – Recuperation",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/electric-drives/audi-q8-sportback-e-tron-rekuperation-en"
+    },
+    {
+     "title": "Audi e-tron – Recuperation",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/electric-drives/audi-e-tron-recuperation"
+    }
+   ]
+  },
+  {
+   "id": "DT-10",
+   "name": "Plug-in-Hybrid: Betriebsstrategie & Fahrmodi (EV/Auto/Hold/Charge, prädiktiv)",
+   "bereich": "Antrieb",
+   "reihenfolge": 22,
+   "artikel": [
+    {
+     "title": "Audi RS 5 – Drive concept",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-rs-5-drive-concept-en"
+    },
+    {
+     "title": "Audi RS 5 – Operating strategy and battery management",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-rs-5-operating-strategy-and-battery-management-en"
+    },
+    {
+     "title": "Audi Q3 SUV e-hybrid 200 kW – Plug-in hybrid powertrain",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-q3-suv-e-hybrid-200-kw-plug-in-hybrid-powertrain-en"
+    },
+    {
+     "title": "Audi Q5 e-hybrid – Plug-in hybrid powertrain",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-q5-e-hybrid-plug-in-hybrid-powertrain-en"
+    },
+    {
+     "title": "Audi A6 e-hybrid quattro – Plug-in hybrid powertrain",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-a6-e-hybrid-quattro-plug-in-hybrid-powertrain-en"
+    },
+    {
+     "title": "Audi A5 e-hybrid quattro – Plug-in hybrid powertrain",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-a5-e-hybrid-quattro-plug-in-hybrid-powertrain-en"
+    },
+    {
+     "title": "Audi A3 Sportback 45 TFSI e – Plug-in hybrid with DC charging technology",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-a3-sportback-45-tfsi-e-plug-in-hybrid-with-dc-charging-technology-en"
+    },
+    {
+     "title": "Audi A8 TFSI e quattro – Plug-in hybrid technology",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-a8-tfsi-e-quattro-phev-en"
+    },
+    {
+     "title": "Audi Q5 55 TFSI e quattro – PHEV with predictive operating strategy",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-q5-55-tfsi-e-quattro-phev-with-predictive-operating-strategy"
+    },
+    {
+     "title": "Audi Q3 Sportback 45 TFSI e – System layout",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-q3-sportback-45-tfsi-e-system-layout"
+    },
+    {
+     "title": "Audi A3 Sportback 40 TFSI e – Drive",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-a3-sportback-40-tfsi-e-drive"
+    },
+    {
+     "title": "Audi Q8 TFSI e quattro – System layout, driving modes and operating strategy",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/q8-tfsi-e-quattro-systemaufbau-fahrmodi-betriebsstrategie-en"
+    },
+    {
+     "title": "Audi A3 e-tron",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-a3-e-tron_en"
+    },
+    {
+     "title": "Audi Q7 e-tron 3.0 TDI quattro",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-q7-e-tron-3.0-tdi-quattro-en"
+    },
+    {
+     "title": "Audi A8 hybrid",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/hybrid-vehicles/audi-a8-hybrid_en"
+    },
+    {
+     "title": "Audi Q5 hybrid quattro",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/hybrid-vehicles/audi-q5-hybrid-quattro_en"
+    },
+    {
+     "title": "Hybrid technology",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-mobility_en/hybrid-technology"
+    }
+   ]
+  },
+  {
+   "id": "CH-07",
+   "name": "ESC/ABS, elektronische Quersperre, integriertes Bremsregelsystem (iBCS, Brake-by-Wire)",
+   "bereich": "Fahrwerk",
+   "reihenfolge": 23,
+   "artikel": [
+    {
+     "title": "Audi RS 5 – Integrated brake control system with ABS 2.0",
+     "url": "https://www.audi-technology-portal.de/en/chassis/brakes-wheels/audi-rs-5-integrated-brake-control-system-with-abs-2.0-en"
+    },
+    {
+     "title": "Audi A5 e-hybrid quattro – Integrated brake control system iBCS",
+     "url": "https://www.audi-technology-portal.de/en/chassis/brakes-wheels/audi-a5-e-hybrid-quattro-integrated-brake-control-system-ibcs-en"
+    },
+    {
+     "title": "Audi Q8 e-tron – Brake-by-Wire",
+     "url": "https://www.audi-technology-portal.de/en/chassis/brakes-wheels/audi-q8-e-tron-brake-by-wire-eng"
+    },
+    {
+     "title": "Audi Q8 e-tron – Integrated Brake Control System",
+     "url": "https://www.audi-technology-portal.de/en/chassis/brakes-wheels/audi-q8-e-tron-brake-by-wire-en"
+    },
+    {
+     "title": "ESC with electronic limited slip differential",
+     "url": "https://www.audi-technology-portal.de/en/chassis/brakes-wheels/esc-with-electronic-limited-slip-differential"
+    }
+   ]
+  },
+  {
+   "id": "CH-10",
+   "name": "Audi drive select & drive select Assistent",
+   "bereich": "Fahrwerk",
+   "reihenfolge": 24,
+   "artikel": [
+    {
+     "title": "Audi RS 3 Sedan – Performance and RS drive select modes",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-rs-3-limousine-performance-und-audi-drive-select-modi-en"
+    },
+    {
+     "title": "Audi drive select",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-drive-select_en"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-02",
+   "name": "Hands-free-Fahren (Adaptive cruise assist plus)",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 25,
+   "artikel": [
+    {
+     "title": "Audi SQ9 – Adaptive cruise assist plus with hands-free driving",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-sq9-adaptive-cruise-assist-plus-with-hands-free-driving-ven"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-03",
+   "name": "Spurhalteassistent (Active Lane Assist)",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 26,
+   "artikel": [
+    {
+     "title": "Audi active lane assist",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-active-lane-assist_en"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-04",
+   "name": "Assistierter Spurwechsel (fahrerinitiiert)",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 27,
+   "artikel": [
+    {
+     "title": "PPE- und PPC-Modelle, Elektronikarchitektur E3: Safety and driving dynamics",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/safety-systems_en/ppe-und-ppc-modelle-elektronikarchitektur-e3-safty-and-driving-dynamics-en"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-05",
+   "name": "Spurwechselwarnung (Side Assist)",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 28,
+   "artikel": [
+    {
+     "title": "Audi Q2 side assist",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q2-side-assist_en"
+    },
+    {
+     "title": "Audi side assist",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-side-assist_en"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-07",
+   "name": "Querverkehrassistent hinten",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 29,
+   "artikel": [
+    {
+     "title": "Audi Q2 rear cross traffic assist",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q2-rear-cross-traffic-assist"
+    },
+    {
+     "title": "Audi A4 rear cross traffic assist",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-a4-rear-cross-traffic-assist-en"
+    },
+    {
+     "title": "Audi Q7 rear cross traffic assist",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q7-rear-cross-traffic-assist"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-08",
+   "name": "Kreuzungsassistent / Querverkehrassistent vorne",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 30,
+   "artikel": [
+    {
+     "title": "Audi A7 Sportback – Crossing and Turn Assist",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-a7-sportback-crossing-turn-assist"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-09",
+   "name": "Abbiegeassistent (vorne/hinten)",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 31,
+   "artikel": [
+    {
+     "title": "Audi A4 turn assist",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-a4-turn-assist-en"
+    },
+    {
+     "title": "Audi Q7 turn assist",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q7-turn-assist"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-15",
+   "name": "Prädiktiver Effizienzassistent (PEA / prädiktiver ACC)",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 32,
+   "artikel": [
+    {
+     "title": "Audi A7 Sportback – Predictive Efficiency Assistant with pACA",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-a7-sportback-predictive-control-and-efficiency-assist"
+    },
+    {
+     "title": "Audi A4 predictive efficiency assistant",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-a4-predictive-efficiency-assistant-en"
+    },
+    {
+     "title": "Audi Q7 predictive efficiency assistant",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q7-predictive-efficiency-assistant"
+    },
+    {
+     "title": "Audi Q7 Animation predictive efficiency assistant with ACC",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q7-animation-predictive-efficiency-assistant-with-acc"
+    },
+    {
+     "title": "Predictive efficiency assistant",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-mobility_en/predictive-efficiency-assistant"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-16",
+   "name": "Einparkhilfe / Parklenkassistent (Ultraschall)",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 33,
+   "artikel": [
+    {
+     "title": "Audi Q2 park assist",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q2-park-assist"
+    },
+    {
+     "title": "Audi A4 park assistant",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-a4-park-assistant-en"
+    },
+    {
+     "title": "Audi Q7 park assist",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q7-park-assist"
+    },
+    {
+     "title": "Park assist",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/park-assist"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-17",
+   "name": "Parkassistent plus (Längs- und Querführung, Ein-/Ausparken)",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 34,
+   "artikel": [
+    {
+     "title": "Audi Q8 – Assist package Park plus and adaptive cruise control",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q8-assistenzpaket-parken-plus-und-adaptiver-geschwindigkeitsassistent-en"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-18",
+   "name": "Remote Park Assist / Garagenparken per Smartphone",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 35,
+   "artikel": [
+    {
+     "title": "Audi A8 – Remote park assist plus",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-a8-remote-park-assist-plus"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-21",
+   "name": "Umgebungs- und Rückfahrkameras (Top View)",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 36,
+   "artikel": []
+  },
+  {
+   "id": "CTRL-03",
+   "name": "Head-up-Display inkl. Augmented-Reality-HUD",
+   "bereich": "E/E – Bedienung & Anzeige",
+   "reihenfolge": 37,
+   "artikel": [
+    {
+     "title": "Audi Q4 Sportback e-tron – AR head-up display",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q4-e-tron-ar-hud-en"
+    },
+    {
+     "title": "Audi Q6 Sportback e-tron – Operation, infotainment, Augmented Reality Head-up-Display",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/audi-q6-sportback-e-tron-operation-infotainment-augmented-reality-head-up-display-en"
+    },
+    {
+     "title": "Head-up display",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/head-up-display_en"
+    }
+   ]
+  },
+  {
+   "id": "MM-01",
+   "name": "Navigation (inkl. Online-Verkehrsinfo HD Traffic)",
+   "bereich": "E/E – Multimedia & Konnektivität",
+   "reihenfolge": 38,
+   "artikel": [
+    {
+     "title": "Audi A3 Sedan – Navigation with HD Traffic",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/multimedia_en/audi-a3-sedan-navigation-with-hd-traffic"
+    },
+    {
+     "title": "Navigation system",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/multimedia_en/navigation-system"
+    }
+   ]
+  },
+  {
+   "id": "MM-03",
+   "name": "Audi connect / myAudi-Remote-Dienste (Ver-/Entriegeln, Klimatisierung, Fahrzeugstatus)",
+   "bereich": "E/E – Multimedia & Konnektivität",
+   "reihenfolge": 39,
+   "artikel": [
+    {
+     "title": "Audi connect",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/multimedia_en/audi-connect_en"
+    }
+   ]
+  },
+  {
+   "id": "MM-06",
+   "name": "Reichweitenprognose (e-tron)",
+   "bereich": "E/E – Multimedia & Konnektivität",
+   "reihenfolge": 40,
+   "artikel": [
+    {
+     "title": "Audi Q8 Sportback e-tron – Prediction of electric range",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/multimedia_en/audi-q8-sportback-e-tron-praediktion-elektrischer-reichweite-en"
+    },
+    {
+     "title": "Audi e-tron – Prediction of remaining electric range",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/electric-drives/e-tron-praediktion-elektrischer-reichweite-en"
+    }
+   ]
+  },
+  {
+   "id": "LIGHT-02",
+   "name": "Digital Matrix LED / Micro-LED (Spurlicht, Orientierungslicht, Projektionen)",
+   "bereich": "E/E – Lichttechnik",
+   "reihenfolge": 41,
+   "artikel": [
+    {
+     "title": "Audi Q3 SUV – Digital matrix LED functions with micro LED technology",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-q3-suv-digital-matrix-led-functions-with-micro-led-technology-en"
+    },
+    {
+     "title": "Audi Q8 e-tron – Digital matrix LED technology",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-q8-e-tron-digital-matrix-led-technology"
+    },
+    {
+     "title": "Audi A8 – Digital Matrix LED and digital OLED technology",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-a8-digital-matrix-led-and-digital-oled-technology"
+    },
+    {
+     "title": "Audi e-tron Sportback – Digital Matrix LED functions",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-e-tron-sportback-digital-matrix-led-functions"
+    }
+   ]
+  },
+  {
+   "id": "LIGHT-03",
+   "name": "Adaptive Light: dynamisches Kurvenlicht, Abbiegelicht, Leuchtweitenregelung, Allwetterlicht",
+   "bereich": "E/E – Lichttechnik",
+   "reihenfolge": 42,
+   "artikel": [
+    {
+     "title": "adaptive light",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/adaptive-light_en"
+    }
+   ]
+  },
+  {
+   "id": "LIGHT-05",
+   "name": "Digitale OLED-Heckleuchten & Lichtsignaturen (Front/Heck), Coming/Leaving Home",
+   "bereich": "E/E – Lichttechnik",
+   "reihenfolge": 43,
+   "artikel": [
+    {
+     "title": "Audi A6 e-tron – Design and Lighting technology",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-a6-e-tron-design-and-lighting-technology-en"
+    },
+    {
+     "title": "Audi Q4 Sportback e-tron – Daytime running lights technology",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-q4-sportback-daytime-running-lights-technology"
+    },
+    {
+     "title": "OLED Lighting technology",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/oled-lighting-technology"
+    },
+    {
+     "title": "Audi A6 Sedan – Lighting Design",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-a6-sedan-lightning-design"
+    },
+    {
+     "title": "Audi A7 Sportback – Lighting Design",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-a7-sportback-lighting-design"
+    },
+    {
+     "title": "Audi TT RS Coupé and Roadster – Matrix OLED technology",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-tt-rs-coupe-and-roadster-matrix-oled-technology"
+    }
+   ]
+  },
+  {
+   "id": "LIGHT-06",
+   "name": "Annäherungserkennung & Warnsymbole in der Heckleuchte (Kommunikationslicht)",
+   "bereich": "E/E – Lichttechnik",
+   "reihenfolge": 44,
+   "artikel": [
+    {
+     "title": "Audi S5 Avant – Second-generation digital OLED rear lights",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-s5-avant-second-generation-digital-oled-rear-lights-en"
+    },
+    {
+     "title": "Audi Q6 e-tron – Digital OLED rear lights",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-q6-e-tron-digital-oled-rear-lights-en"
+    },
+    {
+     "title": "Audi Q5 – Digital OLED lighting technology",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-q5-digital-oled-lighting-technology"
+    }
+   ]
+  },
+  {
+   "id": "SAFE-02",
+   "name": "Adaptives Rückhaltesystem (Airbags, Gurtstraffer, Sitzbelegung)",
+   "bereich": "E/E – Sicherheitssysteme",
+   "reihenfolge": 45,
+   "artikel": [
+    {
+     "title": "Adaptive restraint system",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/safety-systems_en/adaptive-restraint-system"
+    }
+   ]
+  },
+  {
+   "id": "DT-03",
+   "name": "DC-Schnellladen (800 V, Ladeleistung, Ladekurve)",
+   "bereich": "Antrieb",
+   "reihenfolge": 46,
+   "artikel": [
+    {
+     "title": "Audi Q3 Sportback e-hybrid 200kW – Battery and DC charging technology",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/battery-and-charging/audi-q3-sportback-e-hybrid-200kw-battery-an-dc-charging-technology-en"
+    },
+    {
+     "title": "Audi Q6 e-tron – Battery and charging technology",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/battery-and-charging/audi-q6-e-tron-battery-and-charging-technology-en"
+    }
+   ]
+  },
+  {
+   "id": "DT-06",
+   "name": "Thermomanagement (Batterie, E-Maschine, Motor, Innenraum, Wärmepumpe)",
+   "bereich": "Antrieb",
+   "reihenfolge": 47,
+   "artikel": [
+    {
+     "title": "Audi Q3 Sportback e-hybrid 200kW – Thermomanagement",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/battery-and-charging/audi-q3-sportback-e-hybrid-200kw-thermomanagement-en"
+    },
+    {
+     "title": "Audi Q6 e-tron – Drive system and thermal management",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/electric-drives/audi-q6-e-tron-drive-system-and-thermal-management-en"
+    },
+    {
+     "title": "Audi RS e-tron GT – Thermal management",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/battery-and-charging/audi-rs-e-tron-gt-thermomanagement-en"
+    },
+    {
+     "title": "Thermal management",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/thermal-mangement"
+    },
+    {
+     "title": "Innovative thermal management",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/innovative-thermal-management"
+    }
+   ]
+  },
+  {
+   "id": "DT-09",
+   "name": "Elektrischer quattro / elektrisches Torque Vectoring",
+   "bereich": "Antrieb",
+   "reihenfolge": 48,
+   "artikel": [
+    {
+     "title": "Audi Q8 Sportback e-tron – Electric quattro",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/audi-q8-sportback-e-tron-electric-quattro-en"
+    },
+    {
+     "title": "Audi Q4 Sportback e-tron – Electric quattro",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/audi-q4-sportback-e-tron-electric-quattro"
+    },
+    {
+     "title": "Audi RS e-tron GT – Electric quattro and recuperation",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/rs-e-tron-gt-elektrischer-quattro-und-rekuperation-en"
+    },
+    {
+     "title": "Audi e-tron S Sportback – Twin motor and electric Torque Vectoring",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/electric-drives/audi-e-tron-s-sportback-twin-motor-and-electric-torque-vectoring"
+    },
+    {
+     "title": "Audi e-tron – e-quattro",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/audi-e-tron-e-quattro"
+    }
+   ]
+  },
+  {
+   "id": "DT-11",
+   "name": "Mild-Hybrid MHEV / MHEV plus (48 V, Start-Stopp, Segeln, elektrisches Fahren)",
+   "bereich": "Antrieb",
+   "reihenfolge": 49,
+   "artikel": [
+    {
+     "title": "Audi Q9 SUV – 3.0 V6 TDI with MHEV plus",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-q9-suv-3.0-v6-tdi-with-mhev-plus-en"
+    },
+    {
+     "title": "Audi A6 allroad – 3.0 V6 TDI with MHEV plus technology and plug-in hybrid",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-a6-allroad-3.0-v6-tdi-with-mhev-plus-technology-and-plug-in-hybrid"
+    },
+    {
+     "title": "Audi Q7 SUV – 3.0 V6 TDI with MHEV plus",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-q7-suv-3.0-v6-tdi-with-mhev-plus-en"
+    },
+    {
+     "title": "Audi SQ5 – 3.0 TFSI with MHEV plus technology",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-sq5-3.0-tfsi-with-mhev-plus-technology-en"
+    },
+    {
+     "title": "Audi A6 Avant – 3.0 V6 TFSI with MHEV plus technology",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-a6-avant-3.0-v6-tfsi-with-mhev-plus-technology-en"
+    },
+    {
+     "title": "Audi Q5 – 2.0 TFSI with MHEV plus technology",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-q5-2.0-tfsi-with-mhev-plus-technology-en"
+    },
+    {
+     "title": "Audi A5 Avant – 2.0 TDI with MHEV plus technology",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-a5-avant-2.0-tdi-with-mhev-plus-technology-en"
+    },
+    {
+     "title": "Audi S5 Avant – 3.0 V6 TFSI with MHEV plus technology",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-s5-avant-3.0-v6-tfsi-with-mhev-plus-technology-en"
+    },
+    {
+     "title": "Audi A3 Sportback – the 1.5 TFSI as a mild hybrid",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-a3-sportback-48-v-mild-hybrid-system"
+    },
+    {
+     "title": "Audi Q8 – Mild Hybrid Technology (MHEV)",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-q8-mild-hybrid-technology-mhev"
+    },
+    {
+     "title": "Audi A8 – Mild Hybrid Electric Vehicle (MHEV) components",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-a8-mild-hybrid-electric-vehicle-mhev-components"
+    },
+    {
+     "title": "Audi Q3 Sportback with 48 Volt Mild-Hybrid-System",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-q3-sportback-with-48v-mhev"
+    },
+    {
+     "title": "Audi S4 TDI with 48 Volt Mild-Hybrid-System",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-s4-tdi-with-48v-mhev"
+    }
+   ]
+  },
+  {
+   "id": "DT-13",
+   "name": "Verbrennungsmotor-Steuerung & Abgasnachbehandlung (TFSI/TDI, Twin Dosing/SCR, DPF, AGR)",
+   "bereich": "Antrieb",
+   "reihenfolge": 50,
+   "artikel": [
+    {
+     "title": "Audi SQ9 – 4.0 TFSI V8 Biturbo Engine",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-sq9-4.0-tfsi-v8-biturbo-engine-en"
+    },
+    {
+     "title": "Audi Q3 Sportback e-hybrid 200 kW – 1.5 TFSI evo2 combustion technology",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-q3-sportback-e-hybrid-200-kw-1.5-tfsi-evo2-combustion-technology-en"
+    },
+    {
+     "title": "Audi RS Q8 performance – Drive technologies and driving dynamics",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-rs-q8-performance-drive-technologies-and-driving-dynamics-en"
+    },
+    {
+     "title": "Audi RS 3 Sedan – Drivetrain",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-rs-3-sedan-antrieb-en"
+    },
+    {
+     "title": "Audi SQ5 Sportback – Twin dosing technology",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-sq5-sportback-twindosing-technology-en"
+    },
+    {
+     "title": "Audi SQ5 Sportback – V6 3.0 TDI",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-sq5-sportback-v6-3.0-tdi-en"
+    },
+    {
+     "title": "Audi S3 Sedan – 2.0 TFSI",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-s3-sedan-2.0-tfsi"
+    },
+    {
+     "title": "Audi A3 Sportback – Twin dosing",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-a3-sportback-twin-dosing"
+    },
+    {
+     "title": "Audi RS 5 Sportback – 2.9 TFSI V6 twin turbo",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-rs-5-sportback-2.9-tfsi-v6-twin-turbo"
+    },
+    {
+     "title": "Audi A4 – 2.0 TFSI ultra",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-a4-2.0-tfsi-ultra-en"
+    },
+    {
+     "title": "Audi RS 3 Sedan",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-rs-3-sedan-en"
+    },
+    {
+     "title": "Audi R8 Spyder V10 – Drivetrain",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-r8-spyder-v10-drivetrain"
+    },
+    {
+     "title": "Audi TT RS Coupé and Roadster – 2.5 TFSI powertrain",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-tt-rs-coupe-and-roadster-2.5-tfsi-powertrain"
+    },
+    {
+     "title": "Audi S5 Coupé – 3.0 TFSI",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-s5-coupe-3.0-tfsi-en"
+    },
+    {
+     "title": "Audi A1 Sportback",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-a1-sportback-en"
+    },
+    {
+     "title": "2.5 TFSI",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/2.5-tfsi-en"
+    },
+    {
+     "title": "1.8 TFSI",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/1.8-tfsi_en"
+    },
+    {
+     "title": "Audi valvelift system",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-valvelift-system_en"
+    },
+    {
+     "title": "W12",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/w12_en"
+    },
+    {
+     "title": "Demand-controlled oil pump",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/demand-controlled-oil-pump"
+    },
+    {
+     "title": "1.4 TDI 2014",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/1.4-tdi-2014-en"
+    },
+    {
+     "title": "V8 4.2 TDI 2014",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/v8-4.2-tdi-2014-en"
+    },
+    {
+     "title": "3.0 TDI Biturbo",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/3.0-tdi-biturbo_en"
+    },
+    {
+     "title": "Emissions controls",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/emissions-controls"
+    },
+    {
+     "title": "Exhaust gas recirculation",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/exhaust-gas-recirculation"
+    },
+    {
+     "title": "Diesel particulate filter",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/diesel-particulate-filter"
+    },
+    {
+     "title": "Drive management",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-mobility_en/drive-management"
+    }
+   ]
+  },
+  {
+   "id": "DT-16",
+   "name": "Automatikgetriebe-Steuerung (S tronic, tiptronic, multitronic; Wählhebel/Shift-by-Wire)",
+   "bereich": "Antrieb",
+   "reihenfolge": 51,
+   "artikel": [
+    {
+     "title": "multitronic",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/transmission-technologies/multitronic_en"
+    },
+    {
+     "title": "S tronic",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/transmission-technologies/s-tronic_en"
+    },
+    {
+     "title": "tiptronic",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/transmission-technologies/tiptronic_en"
+    }
+   ]
+  },
+  {
+   "id": "CH-01",
+   "name": "Adaptive Luftfederung / Niveauregulierung",
+   "bereich": "Fahrwerk",
+   "reihenfolge": 52,
+   "artikel": [
+    {
+     "title": "Audi A6 Avant – Chassis technology with air suspension and all-wheel steering",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-a6-avant-chassis-technology-with-air-suspension-and-all-wheel-steering-en"
+    },
+    {
+     "title": "Audi S6 Sportback e-tron – Chassis technology",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-s6-sportback-e-tron-fahrwerkstechnologie-en"
+    },
+    {
+     "title": "Audi RS e-tron GT – Three-chamber air suspension",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-rs-e-tron-gt-three-chamber-air-suspension"
+    },
+    {
+     "title": "Audi A6 allroad quattro – Suspension",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-a6-allroad-quattro-suspension"
+    },
+    {
+     "title": "Audi Q8 – Suspension",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-q8-suspension"
+    },
+    {
+     "title": "Audi Q5 – Adaptive air suspension with damper control",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-q5-adaptive-air-suspensiopn-with-damper-control"
+    },
+    {
+     "title": "Adaptive air suspension",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/adaptive-air-suspension_en"
+    }
+   ]
+  },
+  {
+   "id": "CH-06",
+   "name": "Elektromechanische Servolenkung / Progressiv- und Dynamiklenkung",
+   "bereich": "Fahrwerk",
+   "reihenfolge": 53,
+   "artikel": [
+    {
+     "title": "Power steering",
+     "url": "https://www.audi-technology-portal.de/en/chassis/wheel-suspension-steering/power-steering"
+    },
+    {
+     "title": "Dynamic steering",
+     "url": "https://www.audi-technology-portal.de/en/chassis/wheel-suspension-steering/dynamic-steering"
+    }
+   ]
+  },
+  {
+   "id": "CH-08",
+   "name": "Reifendruckkontrolle",
+   "bereich": "Fahrwerk",
+   "reihenfolge": 54,
+   "artikel": [
+    {
+     "title": "Tire pressure monitoring system",
+     "url": "https://www.audi-technology-portal.de/en/chassis/brakes-wheels/tire-pressure-monitoring-system"
+    }
+   ]
+  },
+  {
+   "id": "CH-09",
+   "name": "Zentraler Fahrdynamikregler / Fahrdynamik-Koordination",
+   "bereich": "Fahrwerk",
+   "reihenfolge": 55,
+   "artikel": [
+    {
+     "title": "Audi S3 Sedan – Vehicle dynamics",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-s3-sedan-vehicle-dynamics-en"
+    },
+    {
+     "title": "Audi Q8 e-tron – Driving characteristics",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-q8-e-tron-fahreigenschaften-en"
+    },
+    {
+     "title": "Central vehicle dynamics computer – Vision",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/central-vehicle-dynamics-computer"
+    }
+   ]
+  },
+  {
+   "id": "FUT-02",
+   "name": "Premium Platform Electric (PPE) – Plattform",
+   "bereich": "Mobilität der Zukunft",
+   "reihenfolge": 56,
+   "artikel": [
+    {
+     "title": "Audi urbansphere concept – Premium Platform Electric",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/electric-drives/audi-urban-sphere-premium-platform-electric-en"
+    },
+    {
+     "title": "Audi A6 Avant e-tron concept – Premium Platform Electric",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/electric-drives/audi-a6-avant-e-tron-concept-premium-platform-electric-en"
+    },
+    {
+     "title": "The J1 performance platform – the first e-tron GT concept",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-tron-experience_en/the-j1-performance-platform-the-first-e-tron-gt-concept"
+    },
+    {
+     "title": "The new basis for luxury: the Premium Platform Electric (PPE)",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-tron-experience_en/the-new-basis-for-luxury-the-premium-platform-electric-ppe"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-11",
+   "name": "Ausweichassistent",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 57,
+   "artikel": []
+  },
+  {
+   "id": "ADAS-19",
+   "name": "Trainiertes Parken, Rückfahrassistent, Rangierassistent (E3-Komfort-/Parkfunktionen)",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 58,
+   "artikel": [
+    {
+     "title": "PPE- und PPC-Modelle, Elektronikarchitektur E3: Comfort and parking functions",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/ppe-und-ppc-modelle-elektronikarchitektur-e3-komfort-und-parken-en"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-20",
+   "name": "AI Parking Pilot / Garage Pilot (pilotiertes Parken)",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 59,
+   "artikel": [
+    {
+     "title": "Audi A7 Sportback – Audi AI Parking and Garage Pilot",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-a7-sportback-parking-pilot-and-garage-pilot"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-22",
+   "name": "Anhängerassistent / Rangierassistent mit Anhänger",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 60,
+   "artikel": [
+    {
+     "title": "Audi Q8 – Trailer Maneuver Assist",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q8-trailer-maneuver-assist"
+    },
+    {
+     "title": "Audi A6 Avant – Trailer Maneuver Assist",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-a6-avant-trailer-maneuver-assist"
+    },
+    {
+     "title": "Audi A4 allroad quattro trailer assistant",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-a4-allroad-quattro-trailer-assistant"
+    },
+    {
+     "title": "Audi Q7 trailer assistant",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q7-trailer-assistant"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-23",
+   "name": "Bergabfahrassistent (Hill Descent Control)",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 61,
+   "artikel": [
+    {
+     "title": "Audi A6 allroad quattro – Hill Descent Control",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-a6-allroad-quattro-hill-descent-control"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-24",
+   "name": "Nachtsichtassistent",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 62,
+   "artikel": [
+    {
+     "title": "Night vision assistant",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/night-vision-assistant"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-25",
+   "name": "Virtuelle Außenspiegel",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 63,
+   "artikel": [
+    {
+     "title": "Audi e-tron – Virtual Exterior Mirror",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-e-tron-virtual-exterior-mirror"
+    }
+   ]
+  },
+  {
+   "id": "ADAS-26",
+   "name": "Pilotiertes Fahren (Forschungs-/Konzeptfahrzeug)",
+   "bereich": "E/E – Fahrerassistenz",
+   "reihenfolge": 64,
+   "artikel": [
+    {
+     "title": "Audi prologue piloted driving",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/safety-systems_en/audi-prologue-piloted-driving_en"
+    }
+   ]
+  },
+  {
+   "id": "CTRL-04",
+   "name": "Sprachbedienung / Amazon Alexa",
+   "bereich": "E/E – Bedienung & Anzeige",
+   "reihenfolge": 65,
+   "artikel": [
+    {
+     "title": "Audi A1 citycarver – Amazon Alexa and driver assistance systems",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-a1-citycarver-amazon-alexa-und-fahrerassistentzsysteme-en"
+    }
+   ]
+  },
+  {
+   "id": "CTRL-05",
+   "name": "Luftqualitätspaket (Ionisator, Feinstaubfilter, Beduftung)",
+   "bereich": "E/E – Bedienung & Anzeige",
+   "reihenfolge": 66,
+   "artikel": [
+    {
+     "title": "Audi A8 Interior – Air quality package",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/audi-a8-interior-air-quality-package"
+    }
+   ]
+  },
+  {
+   "id": "CTRL-06",
+   "name": "Komfortsitze: Relaxationssitz, Massage, Sitzverstellung/Memory",
+   "bereich": "E/E – Bedienung & Anzeige",
+   "reihenfolge": 67,
+   "artikel": [
+    {
+     "title": "Audi A8 L – Relaxation seat and massage function",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/audi-a8-l-relaxation-seat-and-massage-function"
+    }
+   ]
+  },
+  {
+   "id": "CTRL-07",
+   "name": "Innenlicht & Leseleuchte (Matrix LED)",
+   "bereich": "E/E – Bedienung & Anzeige",
+   "reihenfolge": 68,
+   "artikel": [
+    {
+     "title": "Audi A8 – Matrix LED reading lamp",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/audi-a8-matrix-led-reading-lamp"
+    }
+   ]
+  },
+  {
+   "id": "CTRL-08",
+   "name": "Audio / 3D-Sound",
+   "bereich": "E/E – Bedienung & Anzeige",
+   "reihenfolge": 69,
+   "artikel": [
+    {
+     "title": "Audi Q3 Sportback – Infotainment, Audi connect, 3D Sound",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/audi-q3-sportback-infotainment-and-3d-sound"
+    },
+    {
+     "title": "Audi Q3 – Infotainment and 3D Sound",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/audi-q3-infotainment-and-3d-sound"
+    }
+   ]
+  },
+  {
+   "id": "CTRL-09",
+   "name": "Rear Seat Entertainment",
+   "bereich": "E/E – Bedienung & Anzeige",
+   "reihenfolge": 70,
+   "artikel": [
+    {
+     "title": "Rear seat entertainment",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/multimedia_en/rear-seat-entertainment_en"
+    }
+   ]
+  },
+  {
+   "id": "MM-04",
+   "name": "Car-to-X & Schwarmdaten (Gefahrenwarnungen, Ampelinfo, Fahrbahnunebenheiten)",
+   "bereich": "E/E – Multimedia & Konnektivität",
+   "reihenfolge": 71,
+   "artikel": [
+    {
+     "title": "Car-to-x",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/multimedia_en/car-to-x_en"
+    }
+   ]
+  },
+  {
+   "id": "MM-05",
+   "name": "LTE / Mobilfunk & WLAN-Hotspot",
+   "bereich": "E/E – Multimedia & Konnektivität",
+   "reihenfolge": 72,
+   "artikel": [
+    {
+     "title": "LTE",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/multimedia_en/lte_en"
+    }
+   ]
+  },
+  {
+   "id": "MM-07",
+   "name": "holoride (VR-Unterhaltung im Fond)",
+   "bereich": "E/E – Multimedia & Konnektivität",
+   "reihenfolge": 73,
+   "artikel": [
+    {
+     "title": "Audi Q8 Sportback e-tron – Integration of holoride into Audi models",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/multimedia_en/audi-q8-sportback-e-tron-holoride-en"
+    }
+   ]
+  },
+  {
+   "id": "LIGHT-04",
+   "name": "Laserlicht (Zusatzfernlicht)",
+   "bereich": "E/E – Lichttechnik",
+   "reihenfolge": 74,
+   "artikel": [
+    {
+     "title": "Audi Q8 – HD matrix LED headlight with laser as additional high beam & digital OLED rear light",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-q8-lichttechnologie-hd-matrix-led-scheinwerfer-mit-laser-als-zusatzfernlicht-digitale-oled-heckleuchte-en"
+    },
+    {
+     "title": "Audi RS e-tron GT – Lighting technology",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-rs-e-tron-gt-lichttechnologie-en"
+    },
+    {
+     "title": "Audi R8 V10 plus – LED headlights with Audi laser light",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-r8-v10-plus-led-headlights-with-audi-laser-light"
+    },
+    {
+     "title": "Laserlight in Audi R8 LMX",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/laserlight-in-audi-r8-lmx"
+    },
+    {
+     "title": "Matrix Laser technology",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/matrix-laser-technology1"
+    },
+    {
+     "title": "Laserlight in Showcar: Audi Sport quattro laserlight concept",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/Laserlight-in-Showcar-Audi-Sport-quattro-laserlight-concept"
+    },
+    {
+     "title": "Audi R8 Spyder V10 – LED headlight with laser spot",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-r8-spyder-v10-led-headlight-with-laser-spot"
+    }
+   ]
+  },
+  {
+   "id": "SAFE-04",
+   "name": "e-tron Sound / Fußgängerwarngeräusch (AVAS)",
+   "bereich": "E/E – Sicherheitssysteme",
+   "reihenfolge": 75,
+   "artikel": [
+    {
+     "title": "Audi RS e-tron GT – Electric sound",
+     "url": "https://www.audi-technology-portal.de/en/electrics-electronics/safety-systems_en/audi-e-tron-gt-electric-sound"
+    }
+   ]
+  },
+  {
+   "id": "DT-04",
+   "name": "Bidirektionales Laden (Vehicle-to-Home/-Grid)",
+   "bereich": "Antrieb",
+   "reihenfolge": 76,
+   "artikel": [
+    {
+     "title": "Audi A2 e-tron – Battery technology and bidirectional charging",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/battery-and-charging/audi-a2-e-tron-battery-technology-and-bidirectional-charging-en"
+    },
+    {
+     "title": "Audi Q4 e-tron – Bidirectional charging",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/battery-and-charging/audi-q4-e-tron-bidirectional-charging-en"
+    },
+    {
+     "title": "Research project – Bidirectional charging",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-tron-experience_en/research-project-bidirectional-charging"
+    }
+   ]
+  },
+  {
+   "id": "DT-12",
+   "name": "Elektrischer Verdichter (EAV/EPC) & elektrischer Biturbo",
+   "bereich": "Antrieb",
+   "reihenfolge": 77,
+   "artikel": [
+    {
+     "title": "Audi Q5 SUV – Electrified 3.0 V6 TDI",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/transmission-technologies/audi-q5-suv-elektrifizierter-3.0-v6-tdi-mit-mhev-plus-technologie-und-elektrisch-angetriebenem-verdichter-en"
+    },
+    {
+     "title": "Electric biturbo",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/electric-biturbo-en"
+    },
+    {
+     "title": "Audi S6 Avant and S7 with 3.0 V6 TDI",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-s6-avant-tdi-drivetrain"
+    },
+    {
+     "title": "Audi SQ7 TDI – V8 TDI with electric powered compressor and 48 volt subsystem",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-sq7-tdi-v8-tdi-with-electric-powered-compressor-and-48-volt-electrical"
+    },
+    {
+     "title": "Audi SQ8 – Mild hybrid system with electric powered compressor (EPC)",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-sq8-mild-hybrid-system-with-electric-powered-compressor-epc"
+    },
+    {
+     "title": "Audi S6 and S7 as TDI with electrically empowered compressor",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-s7-sportback-electrically-empowered-compressor"
+    }
+   ]
+  },
+  {
+   "id": "DT-14",
+   "name": "Zylinderabschaltung (Cylinder on Demand)",
+   "bereich": "Antrieb",
+   "reihenfolge": 78,
+   "artikel": [
+    {
+     "title": "Audi S8 – Cylinder on Demand",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-s8-cylinder-on-demand-en"
+    },
+    {
+     "title": "Audi SQ8 – 8-cylinder TFSI with cylinder on demand and sport exhaust",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-sq8-8-zylinder-tfsi-antrieb-mit-cylinder-on-demand-und-sportabgasanlage-en"
+    },
+    {
+     "title": "4.0 TFSI engine with cylinder on demand",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/4.0-tfsi-engine-with-cylinder-on-demand-en"
+    }
+   ]
+  },
+  {
+   "id": "DT-18",
+   "name": "quattro mit ultra-Technologie / elektronisch geregelte Lamellenkupplung",
+   "bereich": "Antrieb",
+   "reihenfolge": 79,
+   "artikel": [
+    {
+     "title": "Audi Q3 SUV TFSI quattro – quattro drive and torque distribution",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/transmission-technologies/audi-q3-suv-tfsi-quattro-quattro-drive-and-torque-distribution-en"
+    },
+    {
+     "title": "Audi A4 allroad – quattro ultra and MHEV technology",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/audi-a4-allroad-quattro-ultra-and-mhev-technology"
+    },
+    {
+     "title": "Audi Q5 – quattro with ultra technology",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/audi-q5-quattro-ultra-technology"
+    },
+    {
+     "title": "Audi Q2 – 2.0 TDI quattro S tronic",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/audi-q2-2.0-tdi-quattro-s-tronic-en"
+    },
+    {
+     "title": "Audi quattro with ultra technology",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/audi-quattro-with-ultra-technology-en"
+    },
+    {
+     "title": "Electronically controlled multi-plate clutch",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/electronically-controlled-multi-plate-clutch"
+    },
+    {
+     "title": "Hydraulic multi-plate clutch",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/hydraulic-multi-plate-clutch"
+    }
+   ]
+  },
+  {
+   "id": "DT-20",
+   "name": "Sportdifferenzial / Torque Splitter / Dynamic Torque Control",
+   "bereich": "Antrieb",
+   "reihenfolge": 80,
+   "artikel": [
+    {
+     "title": "Audi RS 5 – quattro with Dynamic Torque Control",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-rs-5-quattro-with-dynamic-torque-control-en"
+    },
+    {
+     "title": "Audi RS 3 – Torque Splitter",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/audi-rs-3-torque-splitter-en"
+    },
+    {
+     "title": "Audi S3 Sedan – Torque Splitter",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/audi-s3-sedan-torque-splitter-en"
+    },
+    {
+     "title": "Audi RS 3 – RS Torque Splitter",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/audi-rs-3-rs-torque-splitter"
+    },
+    {
+     "title": "Sport differential",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/sport-differential"
+    }
+   ]
+  },
+  {
+   "id": "DT-21",
+   "name": "Erdgasantrieb g-tron (bivalent)",
+   "bereich": "Antrieb",
+   "reihenfolge": 81,
+   "artikel": [
+    {
+     "title": "Audi A3 g-tron",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-a3-g-tron_en"
+    },
+    {
+     "title": "Audi A4 Avant g-tron",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-a4-avant-g-tron-en"
+    }
+   ]
+  },
+  {
+   "id": "CH-02",
+   "name": "Dämpferregelung / adaptives Fahrwerk / Audi magnetic ride",
+   "bereich": "Fahrwerk",
+   "reihenfolge": 82,
+   "artikel": [
+    {
+     "title": "Audi RS 5 – Chassis technology",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-rs-5-chassis-technology-en"
+    },
+    {
+     "title": "Audi Q3 Sportback e-hybrid 200kW – Chassis technology",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-q3-sportback-e-hybrid-200kw-chassis-technology-en"
+    },
+    {
+     "title": "Audi SQ5 – Chassis technology",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-sq5-chassis-technology-en"
+    },
+    {
+     "title": "Audi A5 Avant – Drivetrain technology",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-a5-avant-drivetrain-technology-en"
+    },
+    {
+     "title": "Audi S3 Sportback – Adaptive suspension",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-s3-sportback-adaptiv-fahrwerk-en"
+    },
+    {
+     "title": "Audi A3 Sportback – Adaptive suspension",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-a3-sportback-adaptive-suspension"
+    },
+    {
+     "title": "Audi S7 Sportback – Suspension",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-s7-sportback-suspension"
+    },
+    {
+     "title": "Audi A1 Sportback – Suspension with controlled damping",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-a1-sportback-suspension-with-controlled-damping"
+    },
+    {
+     "title": "Audi A5 Coupé – Suspension with damper control",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-a5-coupe-suspension-with-damper-control"
+    },
+    {
+     "title": "Audi magnetic ride",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-magnetic-ride_en"
+    }
+   ]
+  },
+  {
+   "id": "CH-03",
+   "name": "Prädiktive aktive Federung",
+   "bereich": "Fahrwerk",
+   "reihenfolge": 83,
+   "artikel": [
+    {
+     "title": "Audi A8 – MHEV with active suspension",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/hybrid-technologies/audi-a8-mild-hybrid-electric-vehicle-mhev-with-active-suspension"
+    },
+    {
+     "title": "Audi RS e-tron GT performance – Active suspension",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-rs-e-tron-gt-performance-active-suspension-en"
+    },
+    {
+     "title": "Audi A8 – Predictive active suspension",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-s8-predictive-active-suspension"
+    }
+   ]
+  },
+  {
+   "id": "CH-04",
+   "name": "Elektromechanische Wankstabilisierung (eAWS)",
+   "bereich": "Fahrwerk",
+   "reihenfolge": 84,
+   "artikel": [
+    {
+     "title": "Audi SQ8 – Adaptive air suspension plus, eAWS, sport differential and all-wheel steering",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-sq8-adaptive-air-suspension-plus-eaws-sportdifferenzial-und-allradlenkung-en"
+    },
+    {
+     "title": "Audi Q7 – Air suspension with EAWS",
+     "url": "https://www.audi-technology-portal.de/en/chassis/wheel-suspension-steering/audi-q7-air-suspension-with-eaws"
+    },
+    {
+     "title": "Audi SQ8 – Electromechanical active roll stabilization and sport suspension",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-sq8-sport-suspension"
+    },
+    {
+     "title": "Audi SQ7 TDI – 48 volt subsystem with electromechanical active roll stabilization",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-sq7-tdi-48-volt-electrical-sub-system-with-electro-mechanical-active-r"
+    }
+   ]
+  },
+  {
+   "id": "CH-05",
+   "name": "Dynamik-Allradlenkung",
+   "bereich": "Fahrwerk",
+   "reihenfolge": 85,
+   "artikel": [
+    {
+     "title": "Steering technology – Dynamic all-wheel steering",
+     "url": "https://www.audi-technology-portal.de/en/chassis/wheel-suspension-steering/steering-technology-dynamic-all-wheel-steering"
+    },
+    {
+     "title": "Audi Q7 all-wheel steering",
+     "url": "https://www.audi-technology-portal.de/en/chassis/wheel-suspension-steering/audi-q7-all-wheel-steering-eng"
+    },
+    {
+     "title": "Audi A7 Sportback – Dynamic All-Wheel Steering",
+     "url": "https://www.audi-technology-portal.de/en/chassis/wheel-suspension-steering/audi-a7-sportback-dynamic-all-wheel-steering"
+    },
+    {
+     "title": "Audi A6 Sedan – Dynamic All-Wheel Steering",
+     "url": "https://www.audi-technology-portal.de/en/chassis/wheel-suspension-steering/audi-a6-sedan-dynamic-all-wheel-steering"
+    },
+    {
+     "title": "Audi A8 – Dynamic all-wheel steering",
+     "url": "https://www.audi-technology-portal.de/en/chassis/wheel-suspension-steering/audi-a8-dynamic-all-wheel-steering"
+    }
+   ]
+  },
+  {
+   "id": "BODY-01",
+   "name": "Aktive Aerodynamik (steuerbare Kühlluftklappen, adaptiver Heckspoiler)",
+   "bereich": "Karosserie",
+   "reihenfolge": 86,
+   "artikel": [
+    {
+     "title": "Audi A6 Sportback e-tron – Efficiency technologies and Aerodynamics",
+     "url": "https://www.audi-technology-portal.de/en/body/aerodynamics-aeroacoustics/audi-a6-sportback-e-tron-efficiency-technologies-and-aerodynamics-en"
+    },
+    {
+     "title": "Audi Q8 Sportback e-tron – Aerodynamics",
+     "url": "https://www.audi-technology-portal.de/en/body/aerodynamics-aeroacoustics/audi-q8-sportback-e-tron-aerodynamics-en"
+    },
+    {
+     "title": "Audi Q4 (Sportback) e-tron – Aerodynamics",
+     "url": "https://www.audi-technology-portal.de/en/body/aerodynamics-aeroacoustics/audi-q4-sportback-e-tron-aerodynamics"
+    },
+    {
+     "title": "Audi RS e-tron GT – Aerodynamics",
+     "url": "https://www.audi-technology-portal.de/en/body/aerodynamics-aeroacoustics/audi-rs-e-tron-gt-aerodynamic"
+    },
+    {
+     "title": "Audi e-tron S Sportback – Aerodynamics",
+     "url": "https://www.audi-technology-portal.de/en/body/aerodynamics-aeroacoustics/audi-e-tron-s-sportback-aerodynamics"
+    },
+    {
+     "title": "Audi e-tron – Aerodynamics",
+     "url": "https://www.audi-technology-portal.de/en/body/aerodynamics-aeroacoustics/audi-e-tron-aerodynamics"
+    },
+    {
+     "title": "Audi A7 Sportback – Aerodynamics",
+     "url": "https://www.audi-technology-portal.de/en/body/aerodynamics-aeroacoustics/audi-a7-sportback-aerodynamics"
+    }
+   ]
+  },
+  {
+   "id": "BODY-06",
+   "name": "Fußgängerschutz (ggf. aktive Motorhaube)",
+   "bereich": "Karosserie",
+   "reihenfolge": 87,
+   "artikel": [
+    {
+     "title": "Pedestrian Protection",
+     "url": "https://www.audi-technology-portal.de/en/body/stiffnes-crash-safety/pedestrian-protection"
+    }
+   ]
+  },
+  {
+   "id": "BODY-07",
+   "name": "Beleuchtetes Panorama-Glasdach & Ambientebeleuchtung",
+   "bereich": "Karosserie",
+   "reihenfolge": 88,
+   "artikel": [
+    {
+     "title": "Audi Q7 – Interior and illuminated glass roof",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-q7-interior-and-illuminated-glass-roof-ven"
+    },
+    {
+     "title": "Audi SQ9 – Interior and illuminated glass roof",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-sq9-interior-and-illuminated-glass-roof"
+    }
+   ]
+  },
+  {
+   "id": "DT-05",
+   "name": "Induktives Laden (Showcar)",
+   "bereich": "Antrieb",
+   "reihenfolge": 89,
+   "artikel": [
+    {
+     "title": "Inductive charging in show car Audi TT offroad concept",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/electric-drives/inductive-charging-in-show-car-audi-tt-offroad-concept"
+    }
+   ]
+  },
+  {
+   "id": "DT-15",
+   "name": "Motor-Mechanik & Grundprinzipien (Turbolader, Einspritztechnik, Ausgleichswellen, Reibung …)",
+   "bereich": "Antrieb",
+   "reihenfolge": 90,
+   "artikel": [
+    {
+     "title": "FSI/TFSI principle",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/fsi-tfsi-principle"
+    },
+    {
+     "title": "Exhaust turbocharger",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/exhaust-turbocharger"
+    },
+    {
+     "title": "Supercharger",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/supercharger"
+    },
+    {
+     "title": "Charge-air cooler",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/charge-air-cooler"
+    },
+    {
+     "title": "Internal friction",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/internal-friction"
+    },
+    {
+     "title": "Balance shafts",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/balance-shafts"
+    },
+    {
+     "title": "Common rail",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/common-rail_en"
+    },
+    {
+     "title": "Multi-hole nozzles",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/multi-hole-nozzles"
+    },
+    {
+     "title": "Piezo injectors",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/piezo-injectors"
+    },
+    {
+     "title": "TDI principle",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/tdi-principle"
+    },
+    {
+     "title": "Tumble flaps",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/tumble-flaps"
+    },
+    {
+     "title": "Turbochargers with variable turbine geometry (VTG)",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/turbochargers-with-variable-turbine-geometry-vtg"
+    },
+    {
+     "title": "Rightsizing",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-mobility_en/rightsizing_en"
+    }
+   ]
+  },
+  {
+   "id": "DT-17",
+   "name": "Schaltgetriebe & Getriebewirkungsgrad",
+   "bereich": "Antrieb",
+   "reihenfolge": 91,
+   "artikel": [
+    {
+     "title": "Manual transmissions",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/transmission-technologies/manual-transmissions"
+    },
+    {
+     "title": "Efficiency in transmissions",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/transmission-technologies/efficiency-in-transmissions"
+    }
+   ]
+  },
+  {
+   "id": "DT-19",
+   "name": "Mechanische quattro-Komponenten (Torsen, Kronenrad, Visko, Mittendifferenzial)",
+   "bereich": "Antrieb",
+   "reihenfolge": 92,
+   "artikel": [
+    {
+     "title": "The new quattro drive",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/the-new-quattro-drive"
+    },
+    {
+     "title": "Self-locking center differential",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/self-locking-center-differential"
+    },
+    {
+     "title": "Viscous coupling",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/viscous-coupling"
+    },
+    {
+     "title": "Crown gear differential",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/crown-gear-differential"
+    },
+    {
+     "title": "Torsen differential",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/torsen-differential"
+    },
+    {
+     "title": "Bevel gear center differential",
+     "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/bevel-gear-center-differential"
+    },
+    {
+     "title": "Audi RS 7 Sportback performance – Self-locking center differential",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-rs-7-sportback-performance-selbstsperrendes-mittendifferenzial-en"
+    }
+   ]
+  },
+  {
+   "id": "CH-11",
+   "name": "Mechanische Fahrwerkskomponenten (Achsen, Radbremsen, Räder, Reifen, passive Dämpfer/DRC)",
+   "bereich": "Fahrwerk",
+   "reihenfolge": 93,
+   "artikel": [
+    {
+     "title": "Audi RS 3 competition limited – Suspension",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-rs-3-competition-limited-suspension-en"
+    },
+    {
+     "title": "Rear suspension",
+     "url": "https://www.audi-technology-portal.de/en/chassis/wheel-suspension-steering/rear-suspension"
+    },
+    {
+     "title": "Wheel brakes",
+     "url": "https://www.audi-technology-portal.de/en/chassis/brakes-wheels/wheel-brakes"
+    },
+    {
+     "title": "Wheels",
+     "url": "https://www.audi-technology-portal.de/en/chassis/brakes-wheels/wheels"
+    },
+    {
+     "title": "Tires",
+     "url": "https://www.audi-technology-portal.de/en/chassis/brakes-wheels/tires"
+    },
+    {
+     "title": "Audi RS 7 Sportback – Dynamic Ride Control (DRC)",
+     "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-rs7-sportback-dynamic-ride-control-en"
+    },
+    {
+     "title": "Front suspension",
+     "url": "https://www.audi-technology-portal.de/en/chassis/wheel-suspension-steering/front-suspension"
+    }
+   ]
+  },
+  {
+   "id": "BODY-02",
+   "name": "Aerodynamik & Aeroakustik (passiv), Unterboden, Akustik",
+   "bereich": "Karosserie",
+   "reihenfolge": 94,
+   "artikel": [
+    {
+     "title": "Audi A2 e-tron – Aerodynamics",
+     "url": "https://www.audi-technology-portal.de/en/body/aerodynamics-aeroacoustics/audi-a2-e-tron-aerodynamics-en"
+    },
+    {
+     "title": "Audi A6 Sedan – Aerodynamics",
+     "url": "https://www.audi-technology-portal.de/en/body/aerodynamics-aeroacoustics/audi-a6-sedan-aerodynamics-en"
+    },
+    {
+     "title": "Audi A6 Avant – Aerodynamics",
+     "url": "https://www.audi-technology-portal.de/en/body/aerodynamics-aeroacoustics/audi-a6-avant-aerodynamics-ven"
+    },
+    {
+     "title": "Audi RS 3 – Aerodynamics",
+     "url": "https://www.audi-technology-portal.de/en/body/aerodynamics-aeroacoustics/audi-rs-3-aerodynamics-en"
+    },
+    {
+     "title": "Audi A3 Sedan – Aerodynamics",
+     "url": "https://www.audi-technology-portal.de/en/body/aerodynamics-aeroacoustics/audi-a3-sedan-aerodynamics"
+    },
+    {
+     "title": "Audi e-tron – Acoustics",
+     "url": "https://www.audi-technology-portal.de/en/body/aerodynamics-aeroacoustics/audi-e-tron-acoustics"
+    },
+    {
+     "title": "Aeroacoustics",
+     "url": "https://www.audi-technology-portal.de/en/body/aerodynamics-aeroacoustics/aeroacustics"
+    },
+    {
+     "title": "Aerodynamics",
+     "url": "https://www.audi-technology-portal.de/en/body/aerodynamics-aeroacoustics/aerodynamics"
+    },
+    {
+     "title": "Air flow through the engine compartment",
+     "url": "https://www.audi-technology-portal.de/en/body/aerodynamics-aeroacoustics/air-flow-through-the-engine-compartment"
+    },
+    {
+     "title": "Underbody",
+     "url": "https://www.audi-technology-portal.de/en/body/aerodynamics-aeroacoustics/underbody"
+    }
+   ]
+  },
+  {
+   "id": "BODY-03",
+   "name": "Design Exterieur/Interieur, Package & Variabilität",
+   "bereich": "Karosserie",
+   "reihenfolge": 95,
+   "artikel": [
+    {
+     "title": "Audi S6 e-tron – Interior technologies",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-s6-e-tron-interieurtechnologien-en"
+    },
+    {
+     "title": "Audi Q3 Sportback – Design and aeroacoustics",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-q3-sportback-design-and-aeracoustics-en"
+    },
+    {
+     "title": "Audi Q3 SUV – Exterior design",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-q3-suv-exterior-design-en"
+    },
+    {
+     "title": "Audi SQ5 Sportback – Design and aerodynamics",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-sq5-design-and-aerodynamics-en"
+    },
+    {
+     "title": "Audi Q5 – Exterior design",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-q5-exterior-design-en"
+    },
+    {
+     "title": "Audi Q5 – Package and Variability",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-q5-package-and-variability-en"
+    },
+    {
+     "title": "Audi A6 Avant e-tron – Interior and package",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-a6-avant-e-tron-interior-and-package-en"
+    },
+    {
+     "title": "Audi S5 Avant – Interior design",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-s5-avant-interior-design-en"
+    },
+    {
+     "title": "Audi S5 Avant – Exterior design",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-s5-avant-exterior-design-en"
+    },
+    {
+     "title": "Audi Q7 – Package and variability",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-q7-package-and-variability-en"
+    },
+    {
+     "title": "Audi S3 Sedan – Exterior design",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-s3-sedan-exterior-design"
+    },
+    {
+     "title": "Audi Q6 e-tron – Design",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-q6-e-tron-design-en"
+    },
+    {
+     "title": "Audi A3 Sportback – Interior",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-a3-sportback-interieur-en"
+    },
+    {
+     "title": "Audi Q7 – Exterior design",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-q7-exterieurdesign-en"
+    },
+    {
+     "title": "Audi Q8 – Interior, package and variability",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-q8-interieur-package-und-variabilitaet-en"
+    },
+    {
+     "title": "Audi Q8 – Exterior design",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-q8-exterieurdesign-en"
+    },
+    {
+     "title": "Audi Q8 e-tron – Exterior design",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-q8-e-tron-exterior-design"
+    },
+    {
+     "title": "Audi A8 – Exterior design",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-a8-exterior-design"
+    },
+    {
+     "title": "Audi RS 3 – Interior design",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-rs-3-interieur-design-en"
+    },
+    {
+     "title": "Audi RS 3 – Design and daytime running lights",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-rs-3-design-und-tagfahrlicht-en"
+    },
+    {
+     "title": "Audi Q4 e-tron – Interior and package",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-q4-e-tron-interior-and-package-en"
+    },
+    {
+     "title": "Audi RS e-tron GT – Design",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/rs-e-tron-gt-design-en"
+    },
+    {
+     "title": "Audi RS e-tron GT – Interior design and seating position",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-rs-e-tron-gt-interieur-design-and-seating-position"
+    },
+    {
+     "title": "Audi Q7 – Design",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-q7-design-en"
+    },
+    {
+     "title": "Audi S3 Sedan – Design",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-s3-sedan-design"
+    },
+    {
+     "title": "Audi A7 Sportback – Exterior design",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-a7-sportback-exterieurdesign-en"
+    },
+    {
+     "title": "Audi A1 citycarver – Design",
+     "url": "https://www.audi-technology-portal.de/en/body/design-en/audi-a1-citycarver-design-en"
+    }
+   ]
+  },
+  {
+   "id": "BODY-04",
+   "name": "Karosseriebau & Werkstoffe (Audi Space Frame, Aluminium, Stahl, CFK, Multimaterial)",
+   "bereich": "Karosserie",
+   "reihenfolge": 96,
+   "artikel": [
+    {
+     "title": "Audi Space Frame",
+     "url": "https://www.audi-technology-portal.de/en/body/aluminium-bodies/audi-spaceframe-en"
+    },
+    {
+     "title": "New Audi Space Frame with high proportions of aluminum and CFRP",
+     "url": "https://www.audi-technology-portal.de/en/body/aluminium-bodies/new-audi-space-frame-with-high-proportions-of-aluminum-and-cfrp"
+    },
+    {
+     "title": "Audi R8 Spyder V10 – Audi Space Frame",
+     "url": "https://www.audi-technology-portal.de/en/body/aluminium-bodies/audi-r8-spyder-v10-audi-space-frame"
+    },
+    {
+     "title": "Aluminium as a material",
+     "url": "https://www.audi-technology-portal.de/en/body/aluminium-bodies/aluminium-as-a-material"
+    },
+    {
+     "title": "Semi-finished components",
+     "url": "https://www.audi-technology-portal.de/en/body/aluminium-bodies/semi-finished-components"
+    },
+    {
+     "title": "Hot-shaped steels",
+     "url": "https://www.audi-technology-portal.de/en/body/steel-bodies/hot-shaped-steels"
+    },
+    {
+     "title": "Multimaterial Space Frame",
+     "url": "https://www.audi-technology-portal.de/en/body/steel-bodies/multimaterial-space-frame_en"
+    },
+    {
+     "title": "CFRP materials",
+     "url": "https://www.audi-technology-portal.de/en/body/materials/cfrp-materials"
+    },
+    {
+     "title": "Other materials",
+     "url": "https://www.audi-technology-portal.de/en/body/materials/other-materials"
+    }
+   ]
+  },
+  {
+   "id": "BODY-05",
+   "name": "Crashsicherheit, Torsionssteifigkeit, Schwingungsverhalten",
+   "bereich": "Karosserie",
+   "reihenfolge": 97,
+   "artikel": [
+    {
+     "title": "Crash safety",
+     "url": "https://www.audi-technology-portal.de/en/body/stiffnes-crash-safety/crash-safety"
+    },
+    {
+     "title": "Vibration behavior",
+     "url": "https://www.audi-technology-portal.de/en/body/stiffnes-crash-safety/vibration-behavior"
+    },
+    {
+     "title": "Torsional stiffness",
+     "url": "https://www.audi-technology-portal.de/en/body/stiffnes-crash-safety/torsional-stiffness"
+    }
+   ]
+  },
+  {
+   "id": "FUT-01",
+   "name": "Konzept- und Showcars (Design, Mixed-Reality-Bedienkonzept, frühere Konzepte)",
+   "bereich": "Mobilität der Zukunft",
+   "reihenfolge": 98,
+   "artikel": [
+    {
+     "title": "Audi activesphere concept – Design and function",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-tron-experience_en/audi-activesphere-concept-design-and-function"
+    },
+    {
+     "title": "Audi activesphere concept – Mixed reality operating concept",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-tron-experience_en/audi-activesphere-concept-mixed-reality-operating-concept-en"
+    },
+    {
+     "title": "Audi urbansphere concept – Exterior design",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-tron-experience_en/audi-urban-sphere-exterieur-design-en"
+    },
+    {
+     "title": "Audi urbansphere concept – Interior and space concept",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-tron-experience_en/audi-urban-sphere-interior-and-space-concept-en"
+    },
+    {
+     "title": "Audi A6 Avant e-tron concept – Design",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-tron-experience_en/audi-a6-avant-e-tron-concept-design-en"
+    },
+    {
+     "title": "Virtual Design Workshop – Audi grandsphere concept",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-tron-experience_en/virtual-design-workshop-the-highlights-of-the-audi-grandsphere-concept-en"
+    },
+    {
+     "title": "Audi grandsphere concept – Interior design",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-tron-experience_en/audi-grandsphere-concept-interieur-design-en"
+    },
+    {
+     "title": "Audi grandsphere concept – Exterior design",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-tron-experience_en/audi-grandsphere-concept-exterieur-design-en"
+    },
+    {
+     "title": "The first all-electric Audi on the basis of the MLB evo: the Audi e-tron",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-tron-experience_en/the-first-all-electric-audi-on-the-basis-of-the-mlb-evo-the-audi-e-tron"
+    },
+    {
+     "title": "Entering into the world of electric power – the Audi Q4 e-tron concept",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-tron-experience_en/entering-into-the-world-of-electric-power-the-audi-q4-e-tron-concept"
+    },
+    {
+     "title": "Audi e-tron Sportback concept",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-tron-experience_en/audi-e-tron-sportback-concept-en"
+    },
+    {
+     "title": "Audi e-tron quattro concept",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-tron-experience_en/audi-e-tron-quattro-concept"
+    },
+    {
+     "title": "Audi R8 e-tron",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-tron-experience_en/audi-r8-e-tron_en"
+    },
+    {
+     "title": "e-tron technology",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-tron-experience_en/e-tron-technology"
+    },
+    {
+     "title": "Audi Q8 sport concept",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/hybrid-vehicles/audi-q8-sport-concept-en"
+    },
+    {
+     "title": "Audi h-tron quattro concept",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/hybrid-vehicles/audi-h-tron-quattro-concept-eng"
+    },
+    {
+     "title": "Audi prologue Avant",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/hybrid-vehicles/audi-prologue-avant-en"
+    },
+    {
+     "title": "Audi A7 Sportback h-tron quattro",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/hybrid-vehicles/audi-a7-sportback-h-tron-quattro_en"
+    },
+    {
+     "title": "Audi duo",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/hybrid-vehicles/audi-duo_en"
+    },
+    {
+     "title": "e performance research project",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-mobility_en/e-performance-research-project"
+    },
+    {
+     "title": "Audi urban concept Spyder",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-mobility_en/audi-urban-concept-spyder_en"
+    }
+   ]
+  },
+  {
+   "id": "FUT-03",
+   "name": "Kraftstoffe, Rennsport, Ökobilanz, Mobilitätsprojekte (e-gas, e-diesel, R18, Urban Future Award …)",
+   "bereich": "Mobilität der Zukunft",
+   "reihenfolge": 99,
+   "artikel": [
+    {
+     "title": "Audi R18 e-tron quattro",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-tron-experience_en/audi-r18-e-tron-quattro1"
+    },
+    {
+     "title": "The new Audi R18 2016",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/hybrid-vehicles/audi-r18-2016-en"
+    },
+    {
+     "title": "Audi R18 e-tron quattro 2014",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/hybrid-vehicles/audi-r18-e-tron-quattro-2014_en"
+    },
+    {
+     "title": "Audi e-diesel and e-ethanol",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-mobility_en/audi-e-diesel-and-e-ethanol"
+    },
+    {
+     "title": "Audi e-gas",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-mobility_en/audi-e-gas_en"
+    },
+    {
+     "title": "Ecobalance",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-mobility_en/ecobalance"
+    },
+    {
+     "title": "Audi e-bike Wörthersee",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-mobility_en/audi-e-bike-woerthersee_en"
+    },
+    {
+     "title": "Audi Urban Future Award",
+     "url": "https://www.audi-technology-portal.de/en/mobility-for-the-future/audi-future-lab-mobility_en/audi-urban-future-award_en"
+    }
+   ]
+  }
+ ]
+}
