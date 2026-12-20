@@ -156,7 +156,11 @@ def build_funktion(f, c):
         out.append('<section class="card"><h2>Kurztest <span class="tr">· Kısa test</span></h2>'
                    '<p class="meta">Frage antippen, um die Antwort zu sehen. · Cevabı görmek için soruya dokun.</p>'
                    + "".join(qs) + "</section>")
-    quellen = list(f["artikel"]) + list(c.get("weitere_quellen", []))
+    quellen, gesehen = [], set()
+    for q in list(f["artikel"]) + list(c.get("weitere_quellen", [])):
+        if q["url"] not in gesehen:
+            gesehen.add(q["url"])
+            quellen.append(q)
     li = "".join(f'<li><a href="{e(q["url"])}" rel="noopener">{e(q["title"])}</a></li>' for q in quellen)
     out.append('<section class="card"><h2>Portal-Artikel zu dieser Funktion <span class="tr">· İlgili makaleler</span></h2>'
                f'<ol class="quellen">{li}</ol></section>')
