@@ -1,0 +1,120 @@
+{
+  "id": "LIGHT-07",
+  "titel_de": "Lichtsteuerung – Grundfunktionen",
+  "titel_tr": "Aydınlatma kontrolü – temel fonksiyonlar",
+  "gelernt_am": "2026-12-20",
+  "kurz": {
+    "de": "Zur Grundbeleuchtung gehören Abblend- und Fernlicht, Tagfahrlicht, Blinker, Rück- und Bremsleuchten. Die Lichtsteuerung schaltet sie je nach Lichtschalter, Zündung, Fahrsituation und Helligkeit – vieles davon automatisch.",
+    "tr": "Temel aydınlatmaya kısa ve uzun far, gündüz farı, sinyaller, arka lambalar ve fren lambaları giriyor. Aydınlatma kontrolü bunları far düğmesine, kontağa, sürüş durumuna ve ışık seviyesine göre – çoğunu otomatik olarak – açıp kapatıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Von Halogen über Xenon zu LED",
+      "titel_tr": "Halojenden ksenona, oradan LED'e",
+      "de": [
+        "In weniger als zwei Jahrzehnten ging die Entwicklung von Halogen- über Xenon- zu LED-Scheinwerfern – mit besserer Ausleuchtung und weniger Energieverbrauch.",
+        "Audi setzte LED-Scheinwerfer 2008 zuerst im R8 ein.",
+        "Beim LED-Scheinwerfer des A8 (2011) braucht das Abblendlicht etwa 40 Watt pro Scheinwerfer – weniger als Xenon und viel weniger als Halogen. Die Lichtfarbe liegt bei etwa 5.500 Kelvin, nah am Tageslicht, und ermüdet die Augen weniger.",
+        "LEDs sind wartungsfrei und für die Lebensdauer des Autos ausgelegt. Ein Lüfter und ein Kühlkörper regeln die Temperatur jedes Scheinwerfers."
+      ],
+      "tr": [
+        "Yirmi yıldan kısa sürede gelişim halojen farlardan ksenon farlara, oradan LED farlara gitti – daha iyi aydınlatma ve daha az enerji tüketimiyle.",
+        "Audi LED farları ilk olarak 2008'de R8'de kullandı.",
+        "A8'in (2011) LED farında kısa far, far başına yaklaşık 40 watt harcıyor – ksenondan az, halojenden çok daha az. Işık rengi yaklaşık 5.500 Kelvin; gün ışığına yakın ve gözü daha az yoruyor.",
+        "LED'ler bakım gerektirmiyor ve aracın ömrü boyunca dayanacak şekilde tasarlanmış. Her farın sıcaklığını bir fan ve bir soğutucu düzenliyor."
+      ]
+    },
+    {
+      "titel_de": "Die Lichtfunktionen vorne",
+      "titel_tr": "Öndeki ışık fonksiyonları",
+      "de": [
+        "Abblendlicht: normales Fahrlicht, das niemanden blendet.",
+        "Fernlicht: weite Ausleuchtung; ein Assistent kann zwischen Abblend- und Fernlicht umschalten.",
+        "Autobahn- und Kurvenlicht: zusätzliche LEDs leuchten weiter bzw. in die Kurve.",
+        "Tagfahrlicht und Blinker: Beim A8 teilen sie sich einen Bogen aus 22 weißen und 22 gelben LEDs.",
+        "Dynamische Leuchtweitenregulierung: passt die Höhe des Lichtkegels automatisch an Beladung und Fahrsituation an (eingeführt mit dem adaptiven Licht im A8, 2003).",
+        "Dynamischer Blinker (seit 2012, zuerst im R8): Das Licht läuft in Abbiegerichtung und ist aus dem Augenwinkel besser zu erkennen."
+      ],
+      "tr": [
+        "Kısa far: Kimseyi kamaştırmayan normal sürüş farı.",
+        "Uzun far: Uzağı aydınlatır; bir asistan kısa ve uzun far arasında geçiş yapabilir.",
+        "Otoyol ve viraj ışığı: Ek LED'ler daha uzağı veya virajın içini aydınlatır.",
+        "Gündüz farı ve sinyal: A8'de 22 beyaz ve 22 sarı LED'den oluşan bir yayı paylaşıyorlar.",
+        "Dinamik far yüksekliği ayarı: Işık huzmesinin yüksekliğini yüke ve sürüş durumuna göre otomatik ayarlar (A8'de adaptif ışıkla 2003'te geldi).",
+        "Dinamik sinyal (2012'den beri, ilk R8'de): Işık dönüş yönünde akar ve göz ucuyla daha kolay fark edilir."
+      ]
+    },
+    {
+      "titel_de": "Die Lichtfunktionen hinten",
+      "titel_tr": "Arkadaki ışık fonksiyonları",
+      "de": [
+        "Rücklicht, Bremslicht, Blinker, Nebelschlussleuchte und Rückfahrlicht.",
+        "LED-Bremsleuchten erreichen die volle Helligkeit etwa zwei Zehntelsekunden schneller als Glühlampen. Bei 100 km/h gewinnt der Fahrer dahinter so fast 6 Meter Bremsweg.",
+        "Notbremssignal: Bei starker Verzögerung blinkt das Bremslicht schnell, um den Verkehr dahinter zu warnen.",
+        "Beim A8 (2011) hat jede Rückleuchte 72 LEDs; das Rücklicht braucht nur 9 Watt.",
+        "Digitale OLED-Heckleuchten (neuere Modelle): Der Kunde kann verschiedene Lichtsignaturen wählen, und die Leuchten können Warnsymbole für den Verkehr dahinter zeigen (Car-to-X)."
+      ],
+      "tr": [
+        "Arka lamba, fren lambası, sinyal, arka sis lambası ve geri vites lambası.",
+        "LED fren lambaları tam parlaklığa ampullerden yaklaşık saniyenin onda ikisi kadar daha hızlı ulaşıyor. 100 km/s'de arkadaki sürücü böylece yaklaşık 6 metre fazladan fren mesafesi kazanıyor.",
+        "Acil fren sinyali: Sert yavaşlamada fren lambası arkadaki trafiği uyarmak için hızlı yanıp sönüyor.",
+        "A8'de (2011) her arka lambada 72 LED var; arka lamba sadece 9 watt harcıyor.",
+        "Dijital OLED arka lambalar (yeni modeller): Müşteri farklı ışık imzaları seçebiliyor ve lambalar arkadaki trafiğe uyarı sembolleri gösterebiliyor (Car-to-X)."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Automatik",
+      "titel_tr": "Kullanım ve otomatik fonksiyonlar",
+      "de": [
+        "Lichtschalter: Aus, Standlicht, Abblendlicht, AUTO. In AUTO schaltet ein Licht-/Regensensor an der Scheibe das Licht bei Dunkelheit, im Tunnel oder bei Regen ein.",
+        "Blinkerhebel: Blinker, Fernlicht, Lichthupe; kurzes Antippen ergibt meist dreimaliges Komfortblinken.",
+        "Coming home / Leaving home: Das Licht bleibt nach dem Abstellen noch eine Weile an bzw. geht beim Aufschließen an – oft mit einer Licht-Animation.",
+        "Das Tagfahrlicht ist automatisch an, sobald das Auto fährt, und wird bei eingeschaltetem Abblendlicht angepasst."
+      ],
+      "tr": [
+        "Far düğmesi: Kapalı, park lambası, kısa far, AUTO. AUTO'da ön camdaki ışık/yağmur sensörü karanlıkta, tünelde veya yağmurda farları yakıyor.",
+        "Sinyal kolu: sinyal, uzun far, selektör; kısa dokunuş genellikle üç kez konfor sinyali veriyor.",
+        "Coming home / Leaving home: Araç kapatıldıktan sonra ışık bir süre daha yanık kalıyor veya kilit açılınca yanıyor – çoğu zaman bir ışık animasyonuyla.",
+        "Gündüz farı araç hareket edince otomatik yanıyor ve kısa far açılınca uyarlanıyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir?",
+      "de": [
+        "Lichtschalter-Stellungen und Zündungszustände durchgehen: Welche Leuchten sind wann an?",
+        "AUTO-Licht: Helligkeitswert des Lichtsensors simulieren (hell, dunkel, Tunnel).",
+        "Blinker: Frequenz, Komfortblinken, Warnblinker; Ausfallerkennung einer Leuchte.",
+        "Bremslicht mit Bremspedal; Notbremssignal bei starker Verzögerung; Rückfahrlicht bei Rückwärtsgang.",
+        "Coming home: Dauer nach dem Abstellen prüfen.",
+        "Am Prüfstand mit echten Scheinwerfern und Rückleuchten kann man das Ergebnis direkt sehen – zusätzlich die Ansteuersignale messen."
+      ],
+      "tr": [
+        "Far düğmesi konumlarını ve kontak durumlarını tek tek dene: Hangi lambalar ne zaman yanıyor?",
+        "AUTO far: Işık sensörünün parlaklık değerini simüle et (aydınlık, karanlık, tünel).",
+        "Sinyal: frekans, konfor sinyali, dörtlüler; bir lambanın arızasının algılanması.",
+        "Fren pedalıyla fren lambası; sert yavaşlamada acil fren sinyali; geri viteste geri vites lambası.",
+        "Coming home: Araç kapatıldıktan sonraki süreyi kontrol et.",
+        "Gerçek farlı ve arka lambalı test tezgâhında sonucu doğrudan görebilirsin – ayrıca kontrol sinyallerini ölç."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Abblendlicht", "tr": "Kısa far", "erklaerung_tr": "Normal sürüş farı."},
+    {"de": "Tagfahrlicht", "tr": "Gündüz farı", "erklaerung_tr": "Gündüz görünürlük için yanan ışık."},
+    {"de": "Standlicht", "tr": "Park lambası", "erklaerung_tr": "Dururken aracı görünür kılan zayıf ışık."},
+    {"de": "Leuchtweitenregulierung", "tr": "Far yüksekliği ayarı", "erklaerung_tr": "Işık huzmesinin yüksekliğinin ayarlanması."},
+    {"de": "Nebelschlussleuchte", "tr": "Arka sis lambası", "erklaerung_tr": "Siste arkadan görünürlük için parlak kırmızı lamba."},
+    {"de": "Notbremssignal", "tr": "Acil fren sinyali", "erklaerung_tr": "Sert frenlemede fren lambasının hızlı yanıp sönmesi."},
+    {"de": "Komfortblinken", "tr": "Konfor sinyali", "erklaerung_tr": "Kola kısa dokununca sinyalin üç kez yanması."},
+    {"de": "Licht-/Regensensor", "tr": "Işık/yağmur sensörü", "erklaerung_tr": "Ön camda ortam ışığını ve yağmuru ölçen sensör."},
+    {"de": "Kelvin", "tr": "Kelvin", "erklaerung_tr": "Işık renginin birimi; yüksek değer daha beyaz/mavimsi ışık."}
+  ],
+  "quiz": [
+    {"frage_de": "Wie viel schneller ist eine LED-Bremsleuchte als eine Glühlampe?", "frage_tr": "LED fren lambası ampulden ne kadar hızlı?", "antwort_de": "Etwa zwei Zehntelsekunden – bei 100 km/h fast 6 Meter Bremsweg.", "antwort_tr": "Yaklaşık saniyenin onda ikisi – 100 km/s'de yaklaşık 6 metre fren mesafesi."},
+    {"frage_de": "Was macht der Lichtschalter in Stellung AUTO?", "frage_tr": "Far düğmesi AUTO konumunda ne yapar?", "antwort_de": "Ein Sensor schaltet das Licht bei Dunkelheit, im Tunnel oder bei Regen automatisch ein.", "antwort_tr": "Bir sensör farları karanlıkta, tünelde veya yağmurda otomatik yakar."},
+    {"frage_de": "In welchem Modell kam der dynamische Blinker zuerst?", "frage_tr": "Dinamik sinyal ilk hangi modelde geldi?", "antwort_de": "Im R8 (2012).", "antwort_tr": "R8'de (2012)."},
+    {"frage_de": "Was ist das Notbremssignal?", "frage_tr": "Acil fren sinyali nedir?", "antwort_de": "Bei starker Verzögerung blinkt das Bremslicht schnell.", "antwort_tr": "Sert yavaşlamada fren lambasının hızlı yanıp sönmesi."},
+    {"frage_de": "Welche Lichtfarbe haben die LED-Scheinwerfer des A8 ungefähr?", "frage_tr": "A8'in LED farlarının ışık rengi yaklaşık kaç?", "antwort_de": "Etwa 5.500 Kelvin.", "antwort_tr": "Yaklaşık 5.500 Kelvin."}
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "ADAS-10",
+  "titel_de": "Notbremsassistent (Audi pre sense front / city)",
+  "titel_tr": "Acil fren asistanı (Audi pre sense front / city)",
+  "gelernt_am": "2026-12-20",
+  "kurz": {
+    "de": "Der Notbremsassistent beobachtet die Straße vor dem Auto. Droht ein Auffahrunfall oder ein Zusammenstoß mit einem Fußgänger, warnt er zuerst den Fahrer und bremst notfalls selbst – bis zur Vollbremsung.",
+    "tr": "Acil fren asistanı aracın önündeki yolu izliyor. Arkadan çarpma veya bir yayaya çarpma tehlikesi varsa önce sürücüyü uyarıyor, gerekirse kendisi fren yapıyor – tam frenlemeye kadar."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Das System erkennt Fahrzeuge und Fußgänger vor dem Auto, neuere Versionen auch Radfahrer.",
+        "Ziel: einen Unfall ganz vermeiden oder zumindest die Aufprallgeschwindigkeit senken, damit die Folgen geringer sind.",
+        "Audi pre sense city (A4, 2015): bis 85 km/h, Frontkamera mit bis zu 100 m Reichweite. Bis 40 km/h kann es Unfälle innerhalb der Systemgrenzen ganz vermeiden, darüber die Geschwindigkeit verringern.",
+        "Audi pre sense front (Q2): Ein Radarsensor erkennt Fahrzeuge und querende Fußgänger – auch bei schlechter Sicht wie Nebel.",
+        "Im Q6 e-tron: Fußgängererkennung bis etwa 85 km/h, Fahrzeugerkennung bis zur Höchstgeschwindigkeit."
+      ],
+      "tr": [
+        "Sistem aracın önündeki araçları ve yayaları, yeni sürümlerde bisikletlileri de algılıyor.",
+        "Amaç: kazayı tamamen önlemek ya da en azından çarpma hızını düşürüp sonuçları hafifletmek.",
+        "Audi pre sense city (A4, 2015): 85 km/s'ye kadar, 100 m'ye kadar menzilli ön kamera. 40 km/s'ye kadar sistem sınırları içinde kazayı tamamen önleyebiliyor, daha yüksek hızlarda hızı azaltıyor.",
+        "Audi pre sense front (Q2): Bir radar sensörü araçları ve karşıdan karşıya geçen yayaları algılıyor – sis gibi kötü görüşte de.",
+        "Q6 e-tron'da: yaya algılama yaklaşık 85 km/s'ye kadar, araç algılama azami hıza kadar."
+      ]
+    },
+    {
+      "titel_de": "Die Warnkaskade – Schritt für Schritt",
+      "titel_tr": "Uyarı kademesi – adım adım",
+      "de": [
+        "Stufe 1: optische und akustische Warnung im Kombiinstrument.",
+        "Stufe 2: kurzer Bremsruck als spürbare Warnung. Tritt der Fahrer jetzt auf die Bremse, verstärkt der Bremsassistent die Bremswirkung.",
+        "Stufe 3: Reagiert der Fahrer nicht, bremst das Auto selbst – zuerst teilweise, dann mit voller Kraft.",
+        "Zusätzlich können Schutzmaßnahmen für die Insassen starten (Gurte straffen, Fenster schließen) – siehe Funktion „Audi pre sense 360 / basic / rear“.",
+        "Nach einem Aufprall verhindert der Multikollisionsbremsassistent, dass das Auto unkontrolliert weiterrollt."
+      ],
+      "tr": [
+        "1. kademe: Gösterge panelinde görsel ve sesli uyarı.",
+        "2. kademe: Hissedilir uyarı olarak kısa bir fren darbesi. Sürücü şimdi frene basarsa fren asistanı fren gücünü artırıyor.",
+        "3. kademe: Sürücü tepki vermezse araç kendisi fren yapıyor – önce kısmen, sonra tam güçle.",
+        "Ayrıca yolcular için koruma önlemleri başlayabiliyor (emniyet kemerlerini germe, camları kapatma) – bkz. „Audi pre sense 360 / basic / rear“ fonksiyonu.",
+        "Çarpışmadan sonra çoklu çarpışma fren asistanı aracın kontrolsüz yuvarlanmasını önlüyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler katılır?",
+      "de": [
+        "Umfeldsensoren: Frontkamera hinter der Windschutzscheibe und/oder Radar vorne.",
+        "Fahrerassistenzrechner: bewertet, ob eine Kollision droht.",
+        "Bremssystem (ESC/ESP): baut den Bremsdruck auf.",
+        "Kombiinstrument und Lautsprecher: Warnungen.",
+        "Airbag-Steuergerät und Gurtstraffer: Insassenschutz."
+      ],
+      "tr": [
+        "Çevre sensörleri: Ön camın arkasındaki ön kamera ve/veya ön radar.",
+        "Sürüş asistanı bilgisayarı: Çarpışma tehlikesi olup olmadığını değerlendiriyor.",
+        "Fren sistemi (ESC/ESP): Fren basıncını oluşturuyor.",
+        "Gösterge paneli ve hoparlörler: Uyarılar.",
+        "Hava yastığı kontrol ünitesi ve kemer gergileri: Yolcu koruması."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanımı",
+      "de": [
+        "Die Funktion ist serienmäßig und standardmäßig eingeschaltet. Im MMI kann man meist den Zeitpunkt der Vorwarnung (früh/mittel/spät) einstellen oder die Warnung ausschalten. Beim nächsten Start ist sie in der Regel wieder aktiv."
+      ],
+      "tr": [
+        "Fonksiyon standart donanım ve varsayılan olarak açık. MMI'da genellikle ön uyarı zamanı (erken/orta/geç) ayarlanabiliyor veya uyarı kapatılabiliyor. Bir sonraki çalıştırmada genelde tekrar aktif oluyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir?",
+      "de": [
+        "Szenarien simulieren: stehendes Fahrzeug, bremsendes Vorderfahrzeug, querender Fußgänger.",
+        "Warnkaskade prüfen: Kommen Warnung, Bremsruck und Bremsung in der richtigen Reihenfolge und zum richtigen Zeitpunkt?",
+        "Bremsanforderung: Wird die richtige Verzögerung an das Bremssystem geschickt?",
+        "Fahrerreaktion: Bremst der Fahrer, muss der Bremsassistent unterstützen; lenkt er aus, darf das System nicht stören.",
+        "Geschwindigkeitsgrenzen und Fehlerfall (Sensor verschmutzt oder ausgefallen) prüfen."
+      ],
+      "tr": [
+        "Senaryoları simüle et: duran araç, fren yapan öndeki araç, yoldan geçen yaya.",
+        "Uyarı kademesini kontrol et: Uyarı, fren darbesi ve frenleme doğru sırayla ve doğru zamanda geliyor mu?",
+        "Fren isteği: Fren sistemine doğru yavaşlama değeri gönderiliyor mu?",
+        "Sürücü tepkisi: Sürücü frene basarsa fren asistanı desteklemeli; direksiyonla kaçarsa sistem engel olmamalı.",
+        "Hız sınırlarını ve hata durumunu (sensör kirli veya arızalı) kontrol et."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Warnkaskade", "tr": "Uyarı kademesi", "erklaerung_tr": "Adım adım güçlenen uyarılar: görsel/sesli, fren darbesi, frenleme."},
+    {"de": "Bremsruck", "tr": "Fren darbesi", "erklaerung_tr": "Sürücüyü uyandırmak için kısa, hissedilir fren."},
+    {"de": "Teilbremsung", "tr": "Kısmi frenleme", "erklaerung_tr": "Tam güçte olmayan otomatik frenleme."},
+    {"de": "Vollbremsung", "tr": "Tam frenleme", "erklaerung_tr": "Mümkün olan en güçlü frenleme."},
+    {"de": "Bremsassistent", "tr": "Fren asistanı", "erklaerung_tr": "Sürücünün fren basıncını acil durumda artıran sistem."},
+    {"de": "Aufprallgeschwindigkeit", "tr": "Çarpma hızı", "erklaerung_tr": "Çarpışma anındaki hız; ne kadar düşükse sonuç o kadar hafif."},
+    {"de": "Multikollisionsbremsassistent", "tr": "Çoklu çarpışma fren asistanı", "erklaerung_tr": "İlk çarpmadan sonra aracı frenleyerek ikinci kazayı önleyen sistem."}
+  ],
+  "quiz": [
+    {"frage_de": "Welche drei Stufen hat die Warnkaskade?", "frage_tr": "Uyarı kademesinin üç adımı nedir?", "antwort_de": "Optische/akustische Warnung, Bremsruck, automatische Bremsung.", "antwort_tr": "Görsel/sesli uyarı, fren darbesi, otomatik frenleme."},
+    {"frage_de": "Bis zu welcher Geschwindigkeit kann pre sense city Unfälle ganz vermeiden?", "frage_tr": "pre sense city hangi hıza kadar kazaları tamamen önleyebilir?", "antwort_de": "Bis 40 km/h, innerhalb der Systemgrenzen.", "antwort_tr": "Sistem sınırları içinde 40 km/s'ye kadar."},
+    {"frage_de": "Welcher Vorteil hat Radar gegenüber Kamera?", "frage_tr": "Radarın kameraya göre avantajı nedir?", "antwort_de": "Es funktioniert auch bei schlechter Sicht, zum Beispiel bei Nebel.", "antwort_tr": "Kötü görüşte de çalışır, örneğin siste."},
+    {"frage_de": "Was macht das Auto nach einem Aufprall?", "frage_tr": "Çarpışmadan sonra araç ne yapar?", "antwort_de": "Der Multikollisionsbremsassistent bremst, damit es nicht unkontrolliert weiterrollt.", "antwort_tr": "Çoklu çarpışma fren asistanı fren yapar, araç kontrolsüz yuvarlanmaz."}
+  ],
+  "weitere_quellen": [
+    {"title": "Audi Q6 e-tron – Driver assistance systems", "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q6-e-tron-driver-assistance-systems-en"}
+  ]
+}

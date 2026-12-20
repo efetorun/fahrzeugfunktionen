@@ -1,0 +1,106 @@
+{
+  "id": "ADAS-13",
+  "titel_de": "Notfallassistent (Emergency Assist)",
+  "titel_tr": "Acil durum asistanı (Emergency Assist)",
+  "gelernt_am": "2026-12-20",
+  "kurz": {
+    "de": "Der Notfallassistent hilft, wenn der Fahrer plötzlich nicht mehr reagiert – zum Beispiel wegen eines medizinischen Notfalls. Er warnt zuerst, und wenn keine Reaktion kommt, bremst er das Auto in der Spur bis zum Stillstand.",
+    "tr": "Acil durum asistanı, sürücü aniden tepki veremez hale gelirse yardım ediyor – örneğin bir sağlık sorunu yüzünden. Önce uyarıyor, tepki gelmezse aracı şeridinde tamamen durana kadar frenliyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Wann greift die Funktion ein?",
+      "titel_tr": "Fonksiyon ne zaman devreye girer?",
+      "de": [
+        "Das System erkennt, dass der Fahrer nicht mehr aktiv ist: keine Lenkbewegung, keine Pedalbetätigung, keine Hände am Lenkrad.",
+        "Beim Q2 (2016) startete der Notfallassistent, wenn der Fahrer nicht auf die Warnungen des Spurhalteassistenten (Audi active lane assist) reagierte.",
+        "Die Lenkunterstützung muss dafür aktiv sein, denn das Auto muss sich selbst in der Spur halten können."
+      ],
+      "tr": [
+        "Sistem sürücünün artık aktif olmadığını algılıyor: direksiyon hareketi yok, pedallara basılmıyor, eller direksiyonda değil.",
+        "Q2'de (2016) sürücü şerit takip asistanının (Audi active lane assist) uyarılarına tepki vermezse acil durum asistanı başlıyordu.",
+        "Bunun için direksiyon desteği açık olmalı; çünkü araç kendisini şeritte tutabilmeli."
+      ]
+    },
+    {
+      "titel_de": "Ablauf Schritt für Schritt",
+      "titel_tr": "Adım adım işleyiş",
+      "de": [
+        "1. Optische und akustische Warnungen im Kombiinstrument.",
+        "2. Mehrere kurze Bremsrucke, um den Fahrer zu wecken. Die Warnblinkanlage wird eingeschaltet, um andere Verkehrsteilnehmer zu warnen.",
+        "3. Reagiert der Fahrer immer noch nicht, bremst das Auto in der eigenen Spur bis zum Stillstand und aktiviert die elektrische Parkbremse.",
+        "Im Q6 e-tron werden zusätzlich die Gurte gestrafft, und je nach Land wird automatisch ein Notruf abgesetzt.",
+        "Sobald der Fahrer wieder eingreift (lenkt, bremst oder Gas gibt), kann er übernehmen."
+      ],
+      "tr": [
+        "1. Gösterge panelinde görsel ve sesli uyarılar.",
+        "2. Sürücüyü uyandırmak için birkaç kısa fren darbesi. Diğer trafiği uyarmak için dörtlüler yakılıyor.",
+        "3. Sürücü hâlâ tepki vermezse araç kendi şeridinde tamamen durana kadar fren yapıyor ve elektrikli park frenini çekiyor.",
+        "Q6 e-tron'da ayrıca kemerler geriliyor ve ülkeye göre otomatik acil çağrı yapılıyor.",
+        "Sürücü tekrar müdahale ederse (direksiyon, fren veya gaz) kontrolü alabiliyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler katılır?",
+      "de": [
+        "Lenkrad-Sensorik (Lenkmoment oder kapazitive Erkennung) für die Fahreraktivität.",
+        "Frontkamera und Spurhalte-/Fahrassistenzfunktion für das Halten der Spur.",
+        "Bremssystem und elektrische Parkbremse.",
+        "Lichtsteuerung (Warnblinker), Kombiinstrument, Airbag-Steuergerät (Gurtstraffer).",
+        "Notrufsystem (eCall) über das Konnektivitäts-Steuergerät."
+      ],
+      "tr": [
+        "Sürücü aktivitesi için direksiyon sensörleri (direksiyon torku veya kapasitif algılama).",
+        "Şeritte kalmak için ön kamera ve şerit takip/sürüş asistanı fonksiyonu.",
+        "Fren sistemi ve elektrikli park freni.",
+        "Aydınlatma kontrolü (dörtlüler), gösterge paneli, hava yastığı kontrol ünitesi (kemer gergileri).",
+        "Bağlantı (konnektivite) kontrol ünitesi üzerinden acil çağrı sistemi (eCall)."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanımı",
+      "de": [
+        "Der Fahrer bedient den Notfallassistenten nicht. Er ist Teil der Spurhalte- bzw. Fahrassistenzfunktion und arbeitet im Hintergrund, solange diese eingeschaltet ist."
+      ],
+      "tr": [
+        "Sürücü acil durum asistanını kullanmıyor. Şerit takip veya sürüş asistanı fonksiyonunun bir parçası ve o açık olduğu sürece arka planda çalışıyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir?",
+      "de": [
+        "Inaktiven Fahrer simulieren: kein Lenkmoment, keine Pedale, keine Hände am Lenkrad.",
+        "Ablauf prüfen: Warnungen, Bremsrucke, Warnblinker, Abbremsen bis zum Stillstand, Parkbremse.",
+        "Abbruch: Greift der Fahrer während des Ablaufs ein, muss das System sofort abbrechen.",
+        "Notruf: Wird die Anforderung an das Notrufsystem gesendet (soweit am Prüfstand vorhanden)?",
+        "Zeitpunkte: Kommen die einzelnen Stufen nach der vorgesehenen Zeit?"
+      ],
+      "tr": [
+        "Pasif sürücüyü simüle et: direksiyon torku yok, pedal yok, eller direksiyonda değil.",
+        "İşleyişi kontrol et: uyarılar, fren darbeleri, dörtlüler, tamamen durana kadar frenleme, park freni.",
+        "İptal: Sürücü işleyiş sırasında müdahale ederse sistem hemen durmalı.",
+        "Acil çağrı: İstek acil çağrı sistemine gönderiliyor mu (test tezgâhında varsa)?",
+        "Zamanlama: Her adım öngörülen süreden sonra mı geliyor?"
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Fahrerinaktivität", "tr": "Sürücü pasifliği", "erklaerung_tr": "Sürücünün direksiyon, pedal veya başka bir şekilde tepki vermemesi."},
+    {"de": "Spurhalteassistent", "tr": "Şerit takip asistanı", "erklaerung_tr": "Aracı şeritte tutmak için direksiyona müdahale eden sistem."},
+    {"de": "elektrische Parkbremse", "tr": "Elektrikli park freni", "erklaerung_tr": "Düğmeyle veya otomatik çekilen el freni."},
+    {"de": "Notruf (eCall)", "tr": "Acil çağrı (eCall)", "erklaerung_tr": "Acil durumda aracın otomatik olarak yardım çağırması."},
+    {"de": "Lenkmoment", "tr": "Direksiyon torku", "erklaerung_tr": "Sürücünün direksiyona uyguladığı kuvvet."}
+  ],
+  "quiz": [
+    {"frage_de": "Woran erkennt das System einen inaktiven Fahrer?", "frage_tr": "Sistem pasif sürücüyü nereden anlar?", "antwort_de": "Keine Lenkbewegung, keine Pedale, keine Hände am Lenkrad und keine Reaktion auf Warnungen.", "antwort_tr": "Direksiyon hareketi yok, pedal yok, eller direksiyonda değil ve uyarılara tepki yok."},
+    {"frage_de": "Was macht das Auto am Ende des Ablaufs?", "frage_tr": "İşleyişin sonunda araç ne yapar?", "antwort_de": "Es bremst in der Spur bis zum Stillstand und zieht die Parkbremse.", "antwort_tr": "Şeridinde tamamen durana kadar frenler ve park frenini çeker."},
+    {"frage_de": "Warum wird die Warnblinkanlage eingeschaltet?", "frage_tr": "Dörtlüler neden yakılır?", "antwort_de": "Um andere Verkehrsteilnehmer zu warnen.", "antwort_tr": "Diğer trafiği uyarmak için."},
+    {"frage_de": "Was muss passieren, wenn der Fahrer wieder lenkt?", "frage_tr": "Sürücü tekrar direksiyonu çevirirse ne olmalı?", "antwort_de": "Das System bricht ab und der Fahrer übernimmt.", "antwort_tr": "Sistem durur ve sürücü kontrolü alır."}
+  ],
+  "weitere_quellen": [
+    {"title": "Audi Q6 e-tron – Driver assistance systems", "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q6-e-tron-driver-assistance-systems-en"}
+  ]
+}

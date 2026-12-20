@@ -1,0 +1,113 @@
+{
+  "id": "CTRL-01",
+  "titel_de": "MMI-Bedien- und Displaykonzept",
+  "titel_tr": "MMI kullanım ve ekran konsepti",
+  "gelernt_am": "2026-12-20",
+  "kurz": {
+    "de": "MMI (Multi Media Interface) ist das zentrale Bediensystem bei Audi. Über Touch-Displays, Sprache und Lenkradtasten steuert man Navigation, Medien, Telefon und viele Fahrzeugeinstellungen.",
+    "tr": "MMI (Multi Media Interface), Audi'nin merkezi kullanım sistemi. Dokunmatik ekranlar, ses ve direksiyon tuşlarıyla navigasyon, medya, telefon ve birçok araç ayarı kontrol ediliyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Wie hat sich MMI entwickelt?",
+      "titel_tr": "MMI nasıl gelişti?",
+      "de": [
+        "Frühe MMI-Systeme wurden mit Dreh-Drück-Steller und Tasten auf der Mittelkonsole bedient.",
+        "MMI touch (ab 2011, große Limousinen und A7): ein Touchpad, auf dem der Fahrer Buchstaben und Ziffern mit dem Finger schreibt, etwa für ein Navigationsziel oder eine Telefonnummer. Die Handschrift wird von neuronalen Netzen erkannt – auch lateinische, kyrillische, chinesische, japanische und koreanische Zeichen. Ein Wisch von rechts nach links löscht ein falsches Zeichen.",
+        "Vorteil gegenüber Sprachbedienung damals: Es funktioniert auch, wenn Mitfahrer reden oder Musik läuft.",
+        "Später kamen große Touch-Displays mit haptischer und akustischer Rückmeldung. Im A3 Sportback gibt es zum Beispiel ein 10,1-Zoll-Touchdisplay mit Handschrifterkennung und natürlicher Sprachbedienung. Die dritte Generation des modularen Infotainment-Baukastens hat etwa zehnmal so viel Rechenleistung wie die Vorgängerin."
+      ],
+      "tr": [
+        "İlk MMI sistemleri orta konsoldaki döner-basmalı düğme ve tuşlarla kullanılıyordu.",
+        "MMI touch (2011'den itibaren, büyük sedanlar ve A7): Sürücünün parmakla harf ve rakam yazdığı bir dokunmatik yüzey; örneğin navigasyon hedefi veya telefon numarası için. El yazısı yapay sinir ağlarıyla tanınıyor – Latin, Kiril, Çince, Japonca ve Korece karakterler dahil. Sağdan sola kaydırma yanlış karakteri siliyor.",
+        "O zamanki sesli kumandaya göre avantajı: Yolcular konuşurken veya müzik çalarken de çalışıyor.",
+        "Sonra haptik ve sesli geri bildirimli büyük dokunmatik ekranlar geldi. Örneğin A3 Sportback'te el yazısı tanıma ve doğal dil sesli kumandalı 10,1 inç dokunmatik ekran var. Modüler infotainment platformunun üçüncü nesli, öncekinin yaklaşık on katı işlem gücüne sahip."
+      ]
+    },
+    {
+      "titel_de": "Das aktuelle Displaykonzept (E³-Modelle)",
+      "titel_tr": "Güncel ekran konsepti (E³ modelleri)",
+      "de": [
+        "MMI-Panoramadisplay: ein freistehendes, gebogenes OLED-Display. Es vereint das Audi virtual cockpit (11,9 Zoll) und das MMI-Touchdisplay (14,5 Zoll).",
+        "MMI-Beifahrerdisplay (optional, 10,9 Zoll): Der Beifahrer kann zum Beispiel Medien steuern oder Filme schauen. Ein Sichtschutz-Modus verhindert, dass der Fahrer dabei abgelenkt wird.",
+        "Head-up-Display, optional als Augmented-Reality-Version: Informationen erscheinen scheinbar auf der Straße. Beim neuen A5/S5 lassen sich erstmals Funktionen direkt über das Head-up-Display bedienen.",
+        "Optional ein Interaktionslicht – ein Lichtband, das mit den Insassen kommuniziert.",
+        "Bei neueren Modellen basiert das Infotainment auf Android Automotive OS; Apps lassen sich über einen Store direkt ins Auto laden."
+      ],
+      "tr": [
+        "MMI panorama ekranı: Ayrı duran, kavisli bir OLED ekran. Audi virtual cockpit'i (11,9 inç) ve MMI dokunmatik ekranını (14,5 inç) birleştiriyor.",
+        "MMI yolcu ekranı (opsiyonel, 10,9 inç): Ön yolcu örneğin medyayı kontrol edebiliyor veya film izleyebiliyor. Gizlilik modu sürücünün dikkatinin dağılmasını önlüyor.",
+        "Head-up ekran, opsiyonel olarak artırılmış gerçeklik (AR) sürümü: Bilgiler sanki yolun üzerinde görünüyor. Yeni A5/S5'te ilk kez fonksiyonlar doğrudan head-up ekran üzerinden kullanılabiliyor.",
+        "Opsiyonel olarak bir etkileşim ışığı – yolcularla iletişim kuran bir ışık şeridi.",
+        "Yeni modellerde infotainment Android Automotive OS tabanlı; uygulamalar bir mağazadan doğrudan araca yüklenebiliyor."
+      ]
+    },
+    {
+      "titel_de": "Infotainment-Grundfunktionen",
+      "titel_tr": "Infotainment temel fonksiyonları",
+      "de": [
+        "Navigation mit Kartenanzeige und Zielführung.",
+        "Medien: Radio (FM/DAB), Streaming, USB, Bluetooth-Audio.",
+        "Telefon: Kopplung per Bluetooth, Kontakte, Smartphone-Integration (zum Beispiel Apple CarPlay, Android Auto).",
+        "Sprachbedienung mit natürlicher Sprache.",
+        "Fahrzeugeinstellungen: Licht, Klima, Assistenzsysteme, Fahrprofile (zum Beispiel Audi drive select)."
+      ],
+      "tr": [
+        "Harita gösterimli ve yol tarifli navigasyon.",
+        "Medya: radyo (FM/DAB), streaming, USB, Bluetooth ses.",
+        "Telefon: Bluetooth ile eşleştirme, rehber, akıllı telefon entegrasyonu (örneğin Apple CarPlay, Android Auto).",
+        "Doğal dille sesli kumanda.",
+        "Araç ayarları: aydınlatma, klima, asistan sistemleri, sürüş profilleri (örneğin Audi drive select)."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler katılır?",
+      "de": [
+        "Infotainment-Rechner (bei E³ der HCP3) mit Displays, Lautsprechern, Mikrofonen und Antennen.",
+        "Konnektivitäts-Steuergerät für Mobilfunk und Online-Dienste.",
+        "Über das Fahrzeugnetz: Signale von fast allen Domänen – Antrieb, Licht, Klima, Assistenz."
+      ],
+      "tr": [
+        "Ekranlar, hoparlörler, mikrofonlar ve antenlerle infotainment bilgisayarı (E³'te HCP3).",
+        "Mobil ağ ve çevrimiçi hizmetler için bağlantı kontrol ünitesi.",
+        "Araç ağı üzerinden: neredeyse tüm alanlardan sinyaller – motor, aydınlatma, klima, asistan."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir?",
+      "de": [
+        "Hochlauf: Wie schnell sind die Displays nach dem Einsteigen bereit?",
+        "Bedienung: Touch, Sprache und Lenkradtasten führen zur gleichen Funktion.",
+        "Fahrzeugeinstellungen im MMI ändern und prüfen, ob das Signal beim Ziel-Steuergerät ankommt (zum Beispiel Lichteinstellung).",
+        "Telefon koppeln, Medienquelle wechseln, Navigation starten.",
+        "Fehlerfall: Ein Steuergerät fehlt – zeigt das MMI die Funktion als nicht verfügbar an?"
+      ],
+      "tr": [
+        "Açılış: Araca binildikten sonra ekranlar ne kadar hızlı hazır oluyor?",
+        "Kullanım: Dokunmatik, ses ve direksiyon tuşları aynı fonksiyona götürüyor.",
+        "MMI'da araç ayarlarını değiştir ve sinyalin hedef kontrol ünitesine ulaşıp ulaşmadığını kontrol et (örneğin aydınlatma ayarı).",
+        "Telefon eşleştir, medya kaynağını değiştir, navigasyonu başlat.",
+        "Hata durumu: Bir kontrol ünitesi yok – MMI fonksiyonu kullanılamaz olarak gösteriyor mu?"
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "MMI (Multi Media Interface)", "tr": "MMI", "erklaerung_tr": "Audi'nin merkezi kullanım ve infotainment sistemi."},
+    {"de": "Touchpad", "tr": "Dokunmatik yüzey", "erklaerung_tr": "Parmakla yazı veya hareket girilen yüzey."},
+    {"de": "Handschrifterkennung", "tr": "El yazısı tanıma", "erklaerung_tr": "Parmakla yazılan harflerin sistem tarafından tanınması."},
+    {"de": "haptische Rückmeldung", "tr": "Haptik geri bildirim", "erklaerung_tr": "Dokunulduğunda hissedilen hafif titreşim veya tıklama."},
+    {"de": "Beifahrerdisplay", "tr": "Yolcu ekranı", "erklaerung_tr": "Ön yolcunun önündeki ayrı ekran."},
+    {"de": "Augmented Reality", "tr": "Artırılmış gerçeklik", "erklaerung_tr": "Dijital bilginin gerçek görüntünün üzerine bindirilmesi."},
+    {"de": "Infotainment", "tr": "Bilgi-eğlence sistemi", "erklaerung_tr": "Bilgi (navigasyon) ve eğlencenin (medya) birleşimi."},
+    {"de": "Sprachbedienung", "tr": "Sesli kumanda", "erklaerung_tr": "Fonksiyonların konuşarak kontrol edilmesi."}
+  ],
+  "quiz": [
+    {"frage_de": "Wofür steht MMI?", "frage_tr": "MMI neyin kısaltması?", "antwort_de": "Multi Media Interface.", "antwort_tr": "Multi Media Interface."},
+    {"frage_de": "Was vereint das MMI-Panoramadisplay?", "frage_tr": "MMI panorama ekranı neyi birleştirir?", "antwort_de": "Das Audi virtual cockpit (11,9 Zoll) und das MMI-Touchdisplay (14,5 Zoll).", "antwort_tr": "Audi virtual cockpit'i (11,9 inç) ve MMI dokunmatik ekranını (14,5 inç)."},
+    {"frage_de": "Wie löscht man bei MMI touch ein falsch erkanntes Zeichen?", "frage_tr": "MMI touch'ta yanlış tanınan karakter nasıl silinir?", "antwort_de": "Mit einem Wisch von rechts nach links.", "antwort_tr": "Sağdan sola kaydırarak."},
+    {"frage_de": "Welcher Domänenrechner ist bei E³ für das Infotainment zuständig?", "frage_tr": "E³'te infotainment'tan hangi alan bilgisayarı sorumlu?", "antwort_de": "HCP3.", "antwort_tr": "HCP3."},
+    {"frage_de": "Was ist ein typischer Durchgängigkeitstest am HiL?", "frage_tr": "HiL'de tipik bir uçtan uca test nedir?", "antwort_de": "Eine Einstellung im MMI ändern und prüfen, ob sie beim Ziel-Steuergerät ankommt.", "antwort_tr": "MMI'da bir ayarı değiştirip hedef kontrol ünitesine ulaşıp ulaşmadığını kontrol etmek."}
+  ]
+}

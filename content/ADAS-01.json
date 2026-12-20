@@ -1,0 +1,114 @@
+{
+  "id": "ADAS-01",
+  "titel_de": "Adaptiver Fahrassistent und ACC mit Stop&Go",
+  "titel_tr": "Adaptif sürüş asistanı ve Stop&Go'lu ACC",
+  "gelernt_am": "2026-12-20",
+  "kurz": {
+    "de": "Die adaptive Geschwindigkeitsregelung (ACC) hält eine eingestellte Geschwindigkeit und einen Abstand zum Vorderfahrzeug. Sie bremst und beschleunigt selbst, im Stau bis zum Stillstand. Der adaptive Fahrassistent hilft zusätzlich beim Lenken, damit das Auto in der Spur bleibt.",
+    "tr": "Adaptif hız sabitleyici (ACC), ayarlanan hızı ve öndeki araçla mesafeyi koruyor. Kendisi fren yapıp hızlanıyor, trafikte tamamen durana kadar. Adaptif sürüş asistanı ayrıca direksiyonda yardım ediyor, böylece araç şeridinde kalıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Der Fahrer stellt eine Wunschgeschwindigkeit und einen Abstand ein. Ist die Straße frei, hält das Auto die Geschwindigkeit wie ein Tempomat.",
+        "Fährt ein langsameres Auto voraus, bremst das System und folgt ihm mit dem eingestellten Abstand. Wird die Straße wieder frei, beschleunigt es auf die Wunschgeschwindigkeit.",
+        "Stop&Go: Im Stau bremst das System bis zum Stillstand. Nach kurzem Halt fährt es automatisch wieder an; nach längerem Halt muss der Fahrer kurz Gas geben oder den Bedienhebel antippen.",
+        "Die ACC-Version mit Stop&Go arbeitete schon 2011 im Bereich von 0 bis 250 km/h. Die automatische Bremsung ist begrenzt (etwa 4 m/s²); stärkeres Bremsen bleibt Aufgabe des Fahrers."
+      ],
+      "tr": [
+        "Sürücü bir hedef hız ve mesafe ayarlıyor. Yol boşsa araç hızı normal hız sabitleyici gibi koruyor.",
+        "Önde daha yavaş bir araç varsa sistem fren yapıyor ve ayarlanan mesafeyle onu takip ediyor. Yol tekrar boşalınca hedef hıza kadar hızlanıyor.",
+        "Stop&Go: Trafikte sistem tamamen durana kadar fren yapıyor. Kısa bir duruştan sonra kendiliğinden kalkıyor; uzun duruştan sonra sürücünün gaza hafifçe basması veya kumanda koluna dokunması gerekiyor.",
+        "Stop&Go'lu ACC 2011'de bile 0–250 km/s aralığında çalışıyordu. Otomatik frenleme sınırlı (yaklaşık 4 m/s²); daha sert fren sürücünün görevi."
+      ]
+    },
+    {
+      "titel_de": "Adaptiver Fahrassistent: Längs- und Querführung",
+      "titel_tr": "Adaptif sürüş asistanı: boyuna ve yanal kontrol",
+      "de": [
+        "Der adaptive Fahrassistent kombiniert ACC (Gas und Bremse = Längsführung) mit Lenkunterstützung (Querführung).",
+        "Im Audi Q6 e-tron („adaptiver Fahrassistent plus“) lenkt er sanft zur Spurmitte, reagiert auf einscherende Fahrzeuge und passt die Geschwindigkeit an Tempolimits, Kurven, Kreuzungen, Kreisverkehre und Ausfahrten an. Vor Stoppschildern verringert er das Tempo, damit der Fahrer bequem übernehmen kann.",
+        "Hände am Lenkrad: Beim Q2 erkennt ein kapazitives Lenkrad die Berührung. Nur wenn der Fahrer das Lenkrad leicht berührt, bleibt die Lenkunterstützung aktiv. Der Fahrer bleibt immer verantwortlich.",
+        "Der Stauassistent ist ein Teil davon: Er unterstützt im zähen Verkehr bei niedrigen Geschwindigkeiten auch beim Lenken."
+      ],
+      "tr": [
+        "Adaptif sürüş asistanı ACC'yi (gaz ve fren = boyuna kontrol) direksiyon desteğiyle (yanal kontrol) birleştiriyor.",
+        "Audi Q6 e-tron'da („adaptif sürüş asistanı plus“) aracı yumuşakça şerit ortasına yönlendiriyor, şeride giren araçlara tepki veriyor ve hızı hız sınırlarına, virajlara, kavşaklara, göbeklere ve çıkışlara göre ayarlıyor. Dur levhalarından önce hızı düşürüyor; böylece sürücü rahatça kontrolü alabiliyor.",
+        "Eller direksiyonda: Q2'de kapasitif bir direksiyon dokunmayı algılıyor. Direksiyon desteği yalnızca sürücü direksiyona hafifçe dokunuyorsa açık kalıyor. Sorumluluk her zaman sürücüde.",
+        "Trafik sıkışıklığı asistanı bunun bir parçası: Yavaş akan trafikte düşük hızlarda direksiyonda da destek veriyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Sensoren und Systeme sind beteiligt?",
+      "titel_tr": "Hangi sensörler ve sistemler katılır?",
+      "de": [
+        "Radar vorne: misst Abstand und Geschwindigkeit des Vorderfahrzeugs. Die frühere ACC-Version hatte zwei beheizte Radarsensoren (76,5 GHz, Sichtfeld etwa 40 Grad, Reichweite etwa 250 m).",
+        "Frontkamera: erkennt Fahrbahnmarkierungen und Verkehrszeichen.",
+        "Beim Q6 e-tron zusätzlich Ultraschallsensoren und – je nach Region – hochauflösende Kartendaten und Schwarmdaten aus der Cloud.",
+        "Navigationsdaten helfen, die Geschwindigkeit vor Kurven anzupassen.",
+        "Ausführende Systeme: Antrieb (Beschleunigen), Bremssystem (Verzögern), elektromechanische Lenkung (Lenkeingriff), Kombiinstrument (Anzeige)."
+      ],
+      "tr": [
+        "Ön radar: Öndeki aracın mesafesini ve hızını ölçüyor. Eski ACC sürümünde iki ısıtmalı radar sensörü vardı (76,5 GHz, yaklaşık 40 derece görüş alanı, yaklaşık 250 m menzil).",
+        "Ön kamera: Şerit çizgilerini ve trafik levhalarını algılıyor.",
+        "Q6 e-tron'da ayrıca ultrasonik sensörler ve – bölgeye göre – yüksek çözünürlüklü harita verileri ve buluttan sürü verileri.",
+        "Navigasyon verileri virajlardan önce hızın ayarlanmasına yardım ediyor.",
+        "Uygulayan sistemler: motor (hızlanma), fren sistemi (yavaşlama), elektromekanik direksiyon (direksiyon müdahalesi), gösterge paneli (gösterim)."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanımı",
+      "de": [
+        "Einschalten und Geschwindigkeit setzen: je nach Modell über einen Hebel an der Lenksäule oder über Tasten am Multifunktionslenkrad.",
+        "Der Abstand und die Fahrdynamik lassen sich in Stufen einstellen.",
+        "Im Kombiinstrument sieht der Fahrer die Wunschgeschwindigkeit, ob ein Vorderfahrzeug erkannt ist und ob die Lenkunterstützung aktiv ist.",
+        "Bremspedal treten schaltet die Regelung ab. Gas geben überstimmt sie kurzzeitig."
+      ],
+      "tr": [
+        "Açma ve hız ayarlama: Modele göre direksiyon kolonundaki bir kolla veya çok fonksiyonlu direksiyondaki tuşlarla.",
+        "Mesafe ve sürüş dinamiği kademeli olarak ayarlanabiliyor.",
+        "Sürücü gösterge panelinde hedef hızı, öndeki aracın algılanıp algılanmadığını ve direksiyon desteğinin açık olup olmadığını görüyor.",
+        "Fren pedalına basmak sistemi kapatıyor. Gaza basmak onu kısa süreliğine geçersiz kılıyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir?",
+      "de": [
+        "Vorderfahrzeug simulieren: Annähern, Folgen, Bremsen bis zum Stillstand, Wiederanfahren.",
+        "Einscherer: Ein Fahrzeug wechselt plötzlich vor dem eigenen Auto die Spur.",
+        "Fahrereingriffe: Bremspedal (Abschalten), Gaspedal (Überstimmen), Hände vom Lenkrad (Übernahmeaufforderung).",
+        "Einstellungen: Wunschgeschwindigkeit und Abstandsstufen ändern; Anzeige im Kombiinstrument prüfen.",
+        "Fehlerfall: Radar oder Kamera fällt aus – das System muss abschalten und den Fahrer informieren."
+      ],
+      "tr": [
+        "Öndeki aracı simüle et: yaklaşma, takip etme, tamamen durana kadar frenleme, tekrar kalkış.",
+        "Şeride giren araç: Bir araç aniden aracın önüne şerit değiştiriyor.",
+        "Sürücü müdahaleleri: fren pedalı (kapanma), gaz pedalı (geçersiz kılma), eller direksiyondan çekilmiş (kontrolü alma uyarısı).",
+        "Ayarlar: Hedef hızı ve mesafe kademelerini değiştir; gösterge panelindeki gösterimi kontrol et.",
+        "Hata durumu: Radar veya kamera devre dışı – sistem kapanmalı ve sürücüyü bilgilendirmeli."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Längsführung", "tr": "Boyuna kontrol", "erklaerung_tr": "Hızlanma ve frenleme, yani ileri-geri yöndeki kontrol."},
+    {"de": "Querführung", "tr": "Yanal kontrol", "erklaerung_tr": "Direksiyon, yani aracı şeritte tutma."},
+    {"de": "Vorderfahrzeug", "tr": "Öndeki araç", "erklaerung_tr": "Takip edilen, hemen önde giden araç."},
+    {"de": "Wunschgeschwindigkeit", "tr": "Hedef hız", "erklaerung_tr": "Sürücünün ayarladığı hız."},
+    {"de": "Einscherer", "tr": "Şeride giren araç", "erklaerung_tr": "Yan şeritten aniden önüne geçen araç."},
+    {"de": "Übernahmeaufforderung", "tr": "Kontrolü alma uyarısı", "erklaerung_tr": "Sistemin sürücüden direksiyonu/kontrolü geri almasını istemesi."},
+    {"de": "kapazitives Lenkrad", "tr": "Kapasitif direksiyon", "erklaerung_tr": "Elin dokunmasını algılayan direksiyon."},
+    {"de": "Schwarmdaten", "tr": "Sürü verileri", "erklaerung_tr": "Birçok aracın topladığı ve buluttan paylaşılan yol bilgileri."},
+    {"de": "Überstimmen", "tr": "Geçersiz kılmak", "erklaerung_tr": "Sürücünün sistemin kararını kendi müdahalesiyle aşması."}
+  ],
+  "quiz": [
+    {"frage_de": "Was ist der Unterschied zwischen ACC und adaptivem Fahrassistenten?", "frage_tr": "ACC ile adaptif sürüş asistanı arasındaki fark nedir?", "antwort_de": "ACC regelt nur Gas und Bremse; der adaptive Fahrassistent unterstützt zusätzlich beim Lenken.", "antwort_tr": "ACC yalnızca gaz ve freni kontrol eder; adaptif sürüş asistanı ayrıca direksiyonda destek verir."},
+    {"frage_de": "Was muss der Fahrer nach einem längeren Halt im Stau tun?", "frage_tr": "Trafikte uzun bir duruştan sonra sürücü ne yapmalı?", "antwort_de": "Kurz Gas geben oder den Bedienhebel antippen.", "antwort_tr": "Gaza hafifçe basmalı veya kumanda koluna dokunmalı."},
+    {"frage_de": "Welcher Sensor misst den Abstand zum Vorderfahrzeug?", "frage_tr": "Öndeki araçla mesafeyi hangi sensör ölçer?", "antwort_de": "Der Radarsensor vorne.", "antwort_tr": "Ön radar sensörü."},
+    {"frage_de": "Was passiert, wenn der Fahrer auf die Bremse tritt?", "frage_tr": "Sürücü frene basarsa ne olur?", "antwort_de": "Die Regelung schaltet ab.", "antwort_tr": "Sistem kapanır."},
+    {"frage_de": "Nenne zwei typische HiL-Testszenarien.", "frage_tr": "İki tipik HiL test senaryosu say.", "antwort_de": "Zum Beispiel Folgen bis zum Stillstand mit Wiederanfahren und ein plötzlich einscherendes Fahrzeug.", "antwort_tr": "Örneğin tamamen durana kadar takip edip tekrar kalkma ve aniden şeride giren bir araç."}
+  ]
+}

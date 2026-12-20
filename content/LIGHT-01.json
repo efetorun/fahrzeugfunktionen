@@ -1,0 +1,118 @@
+{
+  "id": "LIGHT-01",
+  "titel_de": "Matrix-LED-Scheinwerfer",
+  "titel_tr": "Matrix LED farlar",
+  "gelernt_am": "2026-12-20",
+  "kurz": {
+    "de": "Matrix-LED-Scheinwerfer bestehen aus vielen einzelnen LEDs, die getrennt geschaltet werden. Erkennt die Kamera ein anderes Auto, werden nur die LEDs abgeschaltet, die es blenden würden. So bleibt das Fernlicht an, ohne andere zu blenden.",
+    "tr": "Matrix LED farlar ayrı ayrı açılıp kapatılan çok sayıda LED'den oluşuyor. Kamera başka bir araç görürse yalnızca onu kamaştıracak LED'ler kapatılıyor. Böylece uzun far açık kalıyor ama kimsenin gözü kamaşmıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Wie funktioniert das blendfreie Fernlicht?",
+      "titel_tr": "Kamaştırmayan uzun far nasıl çalışır?",
+      "de": [
+        "Das Fernlicht ist in viele Segmente aufgeteilt – bei den ersten Matrix-LED-Scheinwerfern waren es 25 Segmente pro Scheinwerfer.",
+        "Jede kleine LED arbeitet mit Linsen und Reflektoren und kann einzeln aus-, an- oder gedimmt werden.",
+        "Eine Kamera an der Windschutzscheibe erkennt entgegenkommende und vorausfahrende Fahrzeuge. Die passenden Segmente werden ausgeblendet, der Rest der Straße bleibt hell.",
+        "Zusätzlich nutzt der Scheinwerfer Daten der Navigation und anderer Sensoren, zum Beispiel für ein intelligentes Kurvenlicht.",
+        "Weitere Merkmale: dynamischer Blinker (das Licht läuft in Abbiegerichtung) und eigene Tagfahrlicht-Grafiken."
+      ],
+      "tr": [
+        "Uzun far birçok segmente ayrılmış – ilk Matrix LED farlarda far başına 25 segment vardı.",
+        "Her küçük LED mercek ve reflektörlerle çalışıyor ve tek tek kapatılabiliyor, açılabiliyor veya kısılabiliyor.",
+        "Ön camdaki bir kamera karşıdan gelen ve öndeki araçları algılıyor. İlgili segmentler karartılıyor, yolun geri kalanı aydınlık kalıyor.",
+        "Far ayrıca navigasyon ve diğer sensörlerin verilerini kullanıyor, örneğin akıllı viraj ışığı için.",
+        "Diğer özellikler: dinamik sinyal (ışık dönüş yönünde akıyor) ve özel gündüz farı grafikleri."
+      ]
+    },
+    {
+      "titel_de": "Die Weiterentwicklung: HD Matrix und Digital Matrix",
+      "titel_tr": "Gelişim: HD Matrix ve Digital Matrix",
+      "de": [
+        "HD-Matrix-LED (A8, 2017) mit Laserlicht als zusätzlichem Fernlicht.",
+        "Digitale Matrix-LED mit Mikro-LED-Technik (zum Beispiel Q7): sehr viele, sehr kleine Lichtpunkte. Damit kann der Scheinwerfer Lichtteppiche und Symbole auf die Straße werfen.",
+        "Spurlicht: Beim Spurwechsel zeigt es an, wenn ein Fahrzeug im toten Winkel erkannt wurde.",
+        "Orientierungslicht: zeigt auf Autobahn und Landstraße zusätzlich zur Anzeige im Kombiinstrument, wenn das Auto die Spur verlässt. In Baustellen wird das Spurlicht zugunsten des Orientierungslichts gedimmt.",
+        "Schneeflocken-Symbol: wird außerorts auf die Straße projiziert, um vor möglicher Glätte zu warnen.",
+        "Markierungslicht: hebt nachts Personen am Straßenrand mit gezieltem Licht hervor.",
+        "Diese Funktionen lassen sich im MMI ein- und ausschalten."
+      ],
+      "tr": [
+        "HD Matrix LED (A8, 2017): ek uzun far olarak lazer ışığıyla.",
+        "Mikro LED teknolojili dijital Matrix LED (örneğin Q7): çok sayıda, çok küçük ışık noktası. Bununla far yola ışık halıları ve semboller yansıtabiliyor.",
+        "Şerit ışığı: Şerit değiştirirken kör noktada bir araç algılandığını gösteriyor.",
+        "Yönlendirme ışığı: Otoyolda ve şehir dışı yollarda, gösterge panelindeki uyarıya ek olarak aracın şeritten çıktığını gösteriyor. Yol çalışmalarında şerit ışığı yönlendirme ışığı lehine kısılıyor.",
+        "Kar tanesi sembolü: Şehir dışında olası buzlanmaya karşı uyarmak için yola yansıtılıyor.",
+        "İşaretleme ışığı: Geceleri yol kenarındaki kişileri hedefli ışıkla belirginleştiriyor.",
+        "Bu fonksiyonlar MMI'dan açılıp kapatılabiliyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanımı",
+      "de": [
+        "Lichtschalter auf AUTO stellen. Den Fernlichtassistenten schaltet man in der Regel durch Drücken des Blinkerhebels nach vorne ein.",
+        "Das blendfreie Fernlicht arbeitet dann außerorts ab einer bestimmten Geschwindigkeit automatisch. Der Fahrer kann jederzeit selbst abblenden oder die Lichthupe nutzen.",
+        "Im Kombiinstrument zeigt ein Symbol, ob der Fernlichtassistent aktiv ist."
+      ],
+      "tr": [
+        "Far düğmesini AUTO'ya getir. Uzun far asistanı genellikle sinyal kolunu ileri iterek açılıyor.",
+        "Kamaştırmayan uzun far o zaman şehir dışında belirli bir hızın üzerinde otomatik çalışıyor. Sürücü istediği an kısa fara geçebilir veya selektör yapabilir.",
+        "Gösterge panelindeki bir sembol uzun far asistanının açık olup olmadığını gösteriyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler katılır?",
+      "de": [
+        "Frontkamera (Objekterkennung), Navigation (Streckenverlauf, Ortschaft), Fahrzeuggeschwindigkeit und Lenkwinkel.",
+        "Lichtsteuerung (bei E³ im Komfort-Rechner HCP4) und die Steuerelektronik in den Scheinwerfern.",
+        "Lichtschalter, Blinkerhebel, MMI und Kombiinstrument."
+      ],
+      "tr": [
+        "Ön kamera (nesne algılama), navigasyon (yolun gidişatı, yerleşim yeri), araç hızı ve direksiyon açısı.",
+        "Aydınlatma kontrolü (E³'te konfor bilgisayarı HCP4'te) ve farların içindeki kontrol elektroniği.",
+        "Far düğmesi, sinyal kolu, MMI ve gösterge paneli."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir?",
+      "de": [
+        "Kameraobjekte simulieren (Gegenverkehr, Vorderfahrzeug) und prüfen, ob die richtigen Segmente ausgeblendet werden.",
+        "Bedingungen: Geschwindigkeit, innerorts/außerorts, Lichtschalter AUTO, Assistent ein/aus.",
+        "Fahrereingriff: Lichthupe oder manuelles Abblenden muss sofort wirken.",
+        "Dynamischer Blinker: Ablauf und Frequenz prüfen.",
+        "Fehlerfall: Kamera fällt aus – der Scheinwerfer muss in einen sicheren Zustand gehen (zum Beispiel Abblendlicht) und eine Meldung zeigen."
+      ],
+      "tr": [
+        "Kamera nesnelerini simüle et (karşı trafik, öndeki araç) ve doğru segmentlerin karartılıp karartılmadığını kontrol et.",
+        "Koşullar: hız, şehir içi/dışı, far düğmesi AUTO, asistan açık/kapalı.",
+        "Sürücü müdahalesi: Selektör veya elle kısa fara geçiş hemen etkili olmalı.",
+        "Dinamik sinyal: Akış sırasını ve frekansı kontrol et.",
+        "Hata durumu: Kamera devre dışı – far güvenli bir duruma geçmeli (örneğin kısa far) ve mesaj göstermeli."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Matrix-LED", "tr": "Matrix LED", "erklaerung_tr": "Tek tek kontrol edilen çok sayıda LED'den oluşan far."},
+    {"de": "Segment", "tr": "Segment", "erklaerung_tr": "Uzun farın ayrı ayrı açılıp kapatılabilen bölümü."},
+    {"de": "blendfreies Fernlicht", "tr": "Kamaştırmayan uzun far", "erklaerung_tr": "Diğer araçları kamaştırmadan açık kalan uzun far."},
+    {"de": "Fernlichtassistent", "tr": "Uzun far asistanı", "erklaerung_tr": "Uzun farı otomatik açıp kapatan veya ayarlayan sistem."},
+    {"de": "Abblendlicht", "tr": "Kısa far", "erklaerung_tr": "Normal sürüş farı."},
+    {"de": "Lichthupe", "tr": "Selektör", "erklaerung_tr": "Uzun farı kısa süre yakıp söndürmek."},
+    {"de": "dynamischer Blinker", "tr": "Dinamik sinyal", "erklaerung_tr": "Işığın dönüş yönünde akarak yandığı sinyal."},
+    {"de": "toter Winkel", "tr": "Kör nokta", "erklaerung_tr": "Aynalarda görülemeyen bölge."}
+  ],
+  "quiz": [
+    {"frage_de": "Wie viele Segmente hatte das Fernlicht der ersten Matrix-LED-Scheinwerfer?", "frage_tr": "İlk Matrix LED farların uzun farında kaç segment vardı?", "antwort_de": "25 Segmente pro Scheinwerfer.", "antwort_tr": "Far başına 25 segment."},
+    {"frage_de": "Womit erkennt der Scheinwerfer andere Fahrzeuge?", "frage_tr": "Far diğer araçları neyle algılar?", "antwort_de": "Mit der Kamera an der Windschutzscheibe.", "antwort_tr": "Ön camdaki kamerayla."},
+    {"frage_de": "Was zeigt das Spurlicht beim Spurwechsel an?", "frage_tr": "Şerit ışığı şerit değiştirirken neyi gösterir?", "antwort_de": "Dass ein Fahrzeug im toten Winkel erkannt wurde.", "antwort_tr": "Kör noktada bir araç algılandığını."},
+    {"frage_de": "Was muss bei einem Kameraausfall passieren?", "frage_tr": "Kamera arızalanırsa ne olmalı?", "antwort_de": "Der Scheinwerfer geht in einen sicheren Zustand, zum Beispiel Abblendlicht, und zeigt eine Meldung.", "antwort_tr": "Far güvenli bir duruma geçer, örneğin kısa far, ve mesaj gösterir."}
+  ],
+  "weitere_quellen": [
+    {"title": "Matrix LED headlights", "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/matrix-led-headlights"},
+    {"title": "Lighting technologies and functional principles", "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/lichttechnologien-und-funktionsprinzipien-en"}
+  ]
+}

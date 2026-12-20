@@ -1,0 +1,105 @@
+{
+  "id": "ADAS-14",
+  "titel_de": "Verkehrszeichenerkennung und Tempolimit-Anzeige",
+  "titel_tr": "Trafik levhası tanıma ve hız sınırı gösterimi",
+  "gelernt_am": "2026-12-20",
+  "kurz": {
+    "de": "Eine Kamera erkennt Verkehrszeichen am Straßenrand. Das Auto zeigt dem Fahrer das aktuell erlaubte Tempo im Kombiinstrument oder im Head-up-Display an und kann je nach Ausstattung die Geschwindigkeit daran anpassen.",
+    "tr": "Bir kamera yol kenarındaki trafik levhalarını tanıyor. Araç o anki izin verilen hızı sürücüye gösterge panelinde veya head-up ekranda gösteriyor ve donanıma göre hızı buna göre ayarlayabiliyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Sie entlastet den Fahrer: Er muss nicht jedes Schild selbst im Kopf behalten.",
+        "Erkannt werden Tempolimit-Schilder am Straßenrand, digitale Anzeigen über der Autobahn und Zusatzzeichen mit Piktogrammen (zum Beispiel „bei Nässe“) – innerhalb der Systemgrenzen.",
+        "Das erkannte Tempo erscheint im Kombiinstrument oder im Head-up-Display.",
+        "Seit der EU-Verordnung zur allgemeinen Fahrzeugsicherheit (GSR) sind die Verkehrszeichenerkennung und ein Tempolimit-Assistent bei Neufahrzeugen in Europa Pflicht. Im Q6 e-tron sind sie deshalb serienmäßig."
+      ],
+      "tr": [
+        "Sürücünün yükünü azaltıyor: Her levhayı aklında tutmak zorunda kalmıyor.",
+        "Sistem sınırları içinde yol kenarındaki hız sınırı levhaları, otoyoldaki dijital göstergeler ve piktogramlı ek levhalar (örneğin „ıslak zeminde“) tanınıyor.",
+        "Tanınan hız gösterge panelinde veya head-up ekranda görünüyor.",
+        "AB genel araç güvenliği yönetmeliğinden (GSR) beri Avrupa'da yeni araçlarda trafik levhası tanıma ve hız sınırı asistanı zorunlu. Bu yüzden Q6 e-tron'da standart."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Zentraler Sensor ist die Kamera an der Windschutzscheibe hinter dem Innenspiegel.",
+        "Die erkannten Schilder werden abgeglichen mit: Daten der Navigation, den erlaubten Höchstgeschwindigkeiten des jeweiligen Landes und Fahrzeuginformationen.",
+        "Beispiele für Fahrzeuginformationen: Ist der Scheibenwischer an (für „bei Nässe“)? Wie spät ist es (für Schilder mit Uhrzeit)?",
+        "So entscheidet das System, welches Tempo gerade wirklich gilt."
+      ],
+      "tr": [
+        "Ana sensör, ön camda iç dikiz aynasının arkasındaki kamera.",
+        "Tanınan levhalar şunlarla karşılaştırılıyor: navigasyon verileri, ilgili ülkedeki azami hızlar ve araç bilgileri.",
+        "Araç bilgisi örnekleri: Silecek açık mı („ıslak zeminde“ için)? Saat kaç (saatli levhalar için)?",
+        "Böylece sistem o anda gerçekten hangi hızın geçerli olduğuna karar veriyor."
+      ]
+    },
+    {
+      "titel_de": "Tempolimit-Assistent und Begrenzer",
+      "titel_tr": "Hız sınırı asistanı ve sınırlayıcı",
+      "de": [
+        "Überschreitet der Fahrer das erkannte Tempo, kann das Auto optisch und akustisch warnen.",
+        "Der verkehrszeichenbasierte Geschwindigkeitsbegrenzer kann das erkannte Limit übernehmen, damit das Auto nicht schneller fährt.",
+        "Der adaptive Fahrassistent kann das Tempo ebenfalls an erkannte Limits anpassen.",
+        "Der Fahrer bleibt verantwortlich: Erkennung kann fehlen oder falsch sein, etwa bei verdeckten oder verschmutzten Schildern."
+      ],
+      "tr": [
+        "Sürücü tanınan hızı aşarsa araç görsel ve sesli uyarı verebiliyor.",
+        "Levhaya dayalı hız sınırlayıcı, tanınan sınırı devralabiliyor; böylece araç daha hızlı gitmiyor.",
+        "Adaptif sürüş asistanı da hızı tanınan sınırlara göre ayarlayabiliyor.",
+        "Sorumluluk sürücüde: Örneğin kapalı veya kirli levhalarda tanıma eksik ya da yanlış olabilir."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanımı",
+      "de": [
+        "Die Anzeige läuft automatisch. Im MMI lassen sich meist Warnschwelle und Warnton einstellen. Den Begrenzer schaltet man über die Tempomat- bzw. Begrenzer-Bedienung ein."
+      ],
+      "tr": [
+        "Gösterim otomatik. MMI'da genellikle uyarı eşiği ve uyarı sesi ayarlanabiliyor. Sınırlayıcı hız sabitleyici/sınırlayıcı kumandasıyla açılıyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir?",
+      "de": [
+        "Kamera-Erkennung simulieren (Schild 80, 100, Ende-Schild) und die Anzeige im Kombiinstrument und Head-up-Display prüfen.",
+        "Konflikt: Kamera und Navigation sagen etwas anderes – welches Tempo wird angezeigt?",
+        "Zusatzzeichen: „bei Nässe“ mit Scheibenwischer an und aus, Schilder mit Uhrzeit.",
+        "Warnung bei Überschreitung und Übernahme durch Begrenzer oder Fahrassistent prüfen.",
+        "Fehlerfall: Kamera nicht verfügbar – Anzeige muss verschwinden oder als nicht verfügbar markiert sein."
+      ],
+      "tr": [
+        "Kamera tanımasını simüle et (80, 100 levhası, sınır sonu levhası) ve gösterge paneli ile head-up ekrandaki gösterimi kontrol et.",
+        "Çelişki: Kamera ve navigasyon farklı bir şey söylüyor – hangi hız gösteriliyor?",
+        "Ek levhalar: silecek açık ve kapalıyken „ıslak zeminde“, saatli levhalar.",
+        "Aşımda uyarıyı ve sınırlayıcının veya sürüş asistanının devralmasını kontrol et.",
+        "Hata durumu: Kamera yok – gösterim kaybolmalı veya kullanılamaz olarak işaretlenmeli."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Verkehrszeichenerkennung", "tr": "Trafik levhası tanıma", "erklaerung_tr": "Kameranın levhaları tanıyıp sürücüye göstermesi."},
+    {"de": "Zusatzzeichen", "tr": "Ek levha", "erklaerung_tr": "Ana levhanın altında koşul belirten levha (ıslak zeminde, saat vb.)."},
+    {"de": "Wechselverkehrszeichen", "tr": "Değişken trafik levhası", "erklaerung_tr": "Otoyolda dijital, değişebilen hız göstergesi."},
+    {"de": "Geschwindigkeitsbegrenzer", "tr": "Hız sınırlayıcı", "erklaerung_tr": "Aracın belirli bir hızı aşmasını engelleyen fonksiyon."},
+    {"de": "Head-up-Display", "tr": "Head-up ekran", "erklaerung_tr": "Bilgileri ön cama yansıtan ekran."},
+    {"de": "Plausibilisierung", "tr": "Doğrulama", "erklaerung_tr": "Bir bilginin başka kaynaklarla karşılaştırılıp mantıklı olup olmadığının kontrolü."}
+  ],
+  "quiz": [
+    {"frage_de": "Wo sitzt die Kamera für die Verkehrszeichenerkennung?", "frage_tr": "Trafik levhası tanıma kamerası nerede?", "antwort_de": "An der Windschutzscheibe hinter dem Innenspiegel.", "antwort_tr": "Ön camda, iç dikiz aynasının arkasında."},
+    {"frage_de": "Womit werden erkannte Schilder abgeglichen?", "frage_tr": "Tanınan levhalar neyle karşılaştırılır?", "antwort_de": "Mit Navigationsdaten, den Landes-Höchstgeschwindigkeiten und Fahrzeuginformationen wie Scheibenwischer und Uhrzeit.", "antwort_tr": "Navigasyon verileri, ülkedeki azami hızlar ve silecek, saat gibi araç bilgileriyle."},
+    {"frage_de": "Warum ist die Funktion im Q6 e-tron serienmäßig?", "frage_tr": "Fonksiyon Q6 e-tron'da neden standart?", "antwort_de": "Weil die EU-Verordnung zur Fahrzeugsicherheit (GSR) sie vorschreibt.", "antwort_tr": "Çünkü AB araç güvenliği yönetmeliği (GSR) bunu zorunlu kılıyor."},
+    {"frage_de": "Welcher Testfall prüft einen Konflikt?", "frage_tr": "Hangi test durumu bir çelişkiyi kontrol eder?", "antwort_de": "Kamera erkennt ein anderes Tempo als die Navigation liefert.", "antwort_tr": "Kameranın navigasyondan farklı bir hız tanıması."}
+  ],
+  "weitere_quellen": [
+    {"title": "Audi Q6 e-tron – Driver assistance systems", "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q6-e-tron-driver-assistance-systems-en"}
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "SW-01",
+  "titel_de": "Software-Update und Over-the-Air-Update",
+  "titel_tr": "Yazılım güncellemesi ve kablosuz (OTA) güncelleme",
+  "gelernt_am": "2026-12-20",
+  "kurz": {
+    "de": "Bei modernen Audi-Modellen lässt sich die Software der Steuergeräte erneuern – in der Werkstatt oder drahtlos über das Mobilfunknetz („Over the Air“). So kommen Fehlerbehebungen und neue Funktionen ins Auto, ohne dass Teile getauscht werden müssen.",
+    "tr": "Modern Audi modellerinde kontrol ünitelerinin yazılımı yenilenebiliyor – serviste ya da mobil ağ üzerinden kablosuz olarak („Over the Air“). Böylece parça değiştirmeden hata düzeltmeleri ve yeni fonksiyonlar araca geliyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was ist ein Software-Update?",
+      "titel_tr": "Yazılım güncellemesi nedir?",
+      "de": [
+        "Jedes Steuergerät hat Software. Bei einem Update wird eine neue Version in das Steuergerät geschrieben („geflasht“).",
+        "Klassisch passiert das in der Werkstatt mit einem Diagnosetester.",
+        "Over-the-Air (OTA) heißt: Das Auto lädt das Update selbst über das Mobilfunknetz herunter. Die E³-Architektur ist von Anfang an dafür ausgelegt."
+      ],
+      "tr": [
+        "Her kontrol ünitesinin bir yazılımı var. Güncellemede üniteye yeni bir sürüm yazılıyor („flaşlama“).",
+        "Klasik yöntemde bu serviste bir teşhis cihazıyla yapılıyor.",
+        "Over-the-Air (OTA): Araç güncellemeyi mobil ağ üzerinden kendisi indiriyor. E³ mimarisi baştan bunun için tasarlandı."
+      ]
+    },
+    {
+      "titel_de": "Hardware- und Software-Update zum Modelljahr",
+      "titel_tr": "Model yılı için donanım ve yazılım güncellemesi",
+      "de": [
+        "Zum Start eines neuen Modelljahrs gibt Audi bei Modellen auf PPE und PPC (zum Beispiel A5, A6, Q5, A6 e-tron und Q6 e-tron) ein umfassendes Hardware- und Software-Paket heraus.",
+        "Ein Hardware-Beispiel sind neue Scheinwerfer. Auf der Software-Seite kommen neue Funktionen für Fahrerassistenz und Unterhaltung hinzu.",
+        "Solche Hardware-Änderungen gelten für neu gebaute Fahrzeuge. Bestehende Fahrzeuge können je nach Funktion Software-Neuerungen bekommen."
+      ],
+      "tr": [
+        "Yeni model yılının başında Audi, PPE ve PPC modelleri için (örneğin A5, A6, Q5, A6 e-tron ve Q6 e-tron) kapsamlı bir donanım ve yazılım paketi çıkarıyor.",
+        "Donanım örneği yeni farlar. Yazılım tarafında sürüş asistanı ve eğlence için yeni fonksiyonlar ekleniyor.",
+        "Bu tür donanım değişiklikleri yeni üretilen araçlar için geçerli. Mevcut araçlar fonksiyona göre yazılım yenilikleri alabiliyor."
+      ]
+    },
+    {
+      "titel_de": "So läuft ein OTA-Update für den Kunden (allgemein)",
+      "titel_tr": "Müşteri için OTA güncellemesi nasıl işler (genel)",
+      "de": [
+        "Das Fahrzeug meldet im MMI, dass ein Update verfügbar ist. Der Download läuft oft im Hintergrund, auch während der Fahrt.",
+        "Die Installation startet erst nach Zustimmung des Fahrers und nur, wenn bestimmte Bedingungen erfüllt sind: Fahrzeug steht, Zündung aus, Batterie ausreichend geladen.",
+        "Während der Installation kann das Auto für eine gewisse Zeit nicht gefahren werden.",
+        "Je nach Markt und Modell können manche Funktionen auch nachträglich gebucht und freigeschaltet werden (zum Beispiel über die myAudi-App)."
+      ],
+      "tr": [
+        "Araç, MMI'da bir güncelleme olduğunu bildiriyor. İndirme çoğu zaman arka planda, sürüş sırasında da yapılıyor.",
+        "Kurulum ancak sürücü onay verdikten sonra ve belirli koşullar sağlandığında başlıyor: araç duruyor, kontak kapalı, akü yeterince dolu.",
+        "Kurulum sırasında araç bir süre sürülemiyor.",
+        "Pazara ve modele göre bazı fonksiyonlar sonradan satın alınıp etkinleştirilebiliyor (örneğin myAudi uygulamasıyla)."
+      ]
+    },
+    {
+      "titel_de": "Warum ist das wichtig?",
+      "titel_tr": "Neden önemli?",
+      "de": [
+        "Fehler lassen sich beheben, ohne dass der Kunde in die Werkstatt muss.",
+        "Sicherheitslücken können schnell geschlossen werden.",
+        "Das Auto kann über seine Lebenszeit neue Funktionen bekommen."
+      ],
+      "tr": [
+        "Müşteri servise gitmeden hatalar düzeltilebiliyor.",
+        "Güvenlik açıkları hızlıca kapatılabiliyor.",
+        "Araç kullanım ömrü boyunca yeni fonksiyonlar kazanabiliyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir?",
+      "de": [
+        "Flashen: Neue Software aufspielen und danach die Softwareversion im Steuergerät auslesen.",
+        "Abbruch: Was passiert bei Unterspannung oder bei einer Unterbrechung während des Updates? Das Steuergerät darf nicht unbrauchbar werden.",
+        "Voraussetzungen: Startet die Installation nur, wenn Fahrzeug steht, Zündung aus und Batterie genug geladen ist?",
+        "Nach dem Update: Codierung, Fehlerspeicher und Grundfunktionen prüfen (Regressionstest).",
+        "Verträglichkeit: Arbeiten alle Steuergeräte mit dem neuen Softwarestand zusammen?"
+      ],
+      "tr": [
+        "Flaşlama: Yeni yazılımı yükle ve ardından kontrol ünitesindeki yazılım sürümünü oku.",
+        "Yarıda kesilme: Güncelleme sırasında düşük voltaj veya kesinti olursa ne oluyor? Kontrol ünitesi kullanılamaz hale gelmemeli.",
+        "Ön koşullar: Kurulum yalnızca araç dururken, kontak kapalıyken ve akü yeterince doluyken mi başlıyor?",
+        "Güncellemeden sonra: Kodlama, hata kayıtları ve temel fonksiyonları kontrol et (regresyon testi).",
+        "Uyumluluk: Tüm kontrol üniteleri yeni yazılım sürümüyle birlikte çalışıyor mu?"
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Flashen", "tr": "Flaşlama", "erklaerung_tr": "Kontrol ünitesine yeni yazılım yazma."},
+    {"de": "Over-the-Air (OTA)", "tr": "Kablosuz güncelleme", "erklaerung_tr": "Güncellemenin mobil ağ üzerinden yapılması."},
+    {"de": "Softwarestand", "tr": "Yazılım sürümü", "erklaerung_tr": "Kontrol ünitesinde yüklü olan yazılımın versiyonu."},
+    {"de": "Modelljahr", "tr": "Model yılı", "erklaerung_tr": "Üretim döneminin adı; genelde her yıl değişiklik getirir."},
+    {"de": "Freischaltung", "tr": "Etkinleştirme", "erklaerung_tr": "Araçta var olan bir fonksiyonun yazılımla açılması."},
+    {"de": "Codierung", "tr": "Kodlama", "erklaerung_tr": "Kontrol ünitesine aracın donanımını bildiren ayar."},
+    {"de": "Regressionstest", "tr": "Regresyon testi", "erklaerung_tr": "Değişiklikten sonra eski fonksiyonların hâlâ çalıştığının kontrolü."}
+  ],
+  "quiz": [
+    {"frage_de": "Was bedeutet „Over the Air“?", "frage_tr": "„Over the Air“ ne demek?", "antwort_de": "Das Update kommt drahtlos über das Mobilfunknetz ins Auto.", "antwort_tr": "Güncelleme araca kablosuz olarak mobil ağ üzerinden geliyor."},
+    {"frage_de": "Wann darf die Installation starten?", "frage_tr": "Kurulum ne zaman başlayabilir?", "antwort_de": "Nach Zustimmung des Fahrers, wenn das Auto steht, die Zündung aus ist und die Batterie genug geladen ist.", "antwort_tr": "Sürücü onay verdikten sonra, araç dururken, kontak kapalıyken ve akü yeterince doluyken."},
+    {"frage_de": "Nenne ein Hardware-Beispiel aus dem Modelljahres-Update.", "frage_tr": "Model yılı güncellemesinden bir donanım örneği ver.", "antwort_de": "Neue Scheinwerfer.", "antwort_tr": "Yeni farlar."},
+    {"frage_de": "Was prüft man nach einem Update am HiL?", "frage_tr": "HiL'de güncellemeden sonra ne kontrol edilir?", "antwort_de": "Softwareversion, Codierung, Fehlerspeicher und die Grundfunktionen.", "antwort_tr": "Yazılım sürümü, kodlama, hata kayıtları ve temel fonksiyonlar."}
+  ],
+  "weitere_quellen": [
+    {"title": "Audi Pressemitteilung: Neue Audi Elektronikarchitektur E³ 1.2", "url": "https://www.audi.com/de/pressemitteilungen/neue-audi-elektronikarchitektur-e3-12-macht-vorsprung-durch-technik-erlebbar-15925"}
+  ]
+}

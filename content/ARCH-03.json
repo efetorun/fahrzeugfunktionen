@@ -1,0 +1,105 @@
+{
+  "id": "ARCH-03",
+  "titel_de": "Vernetzung und Bussysteme im Fahrzeug",
+  "titel_tr": "Araçta ağ yapısı ve veri yolları",
+  "gelernt_am": "2026-12-20",
+  "kurz": {
+    "de": "Steuergeräte müssen ständig Informationen austauschen, zum Beispiel die Geschwindigkeit oder einen Tastendruck. Dafür gibt es Bussysteme: gemeinsame Datenleitungen, über die viele Teilnehmer Nachrichten senden und empfangen.",
+    "tr": "Kontrol ünitelerinin sürekli bilgi alışverişi yapması gerekiyor, örneğin hız ya da bir tuşa basılması. Bunun için veri yolları (bus) var: birçok cihazın mesaj gönderip aldığı ortak veri hatları."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was ist ein Bussystem?",
+      "titel_tr": "Veri yolu (bus) nedir?",
+      "de": [
+        "Statt jedes Gerät mit jedem anderen zu verkabeln, hängen viele Steuergeräte an einer gemeinsamen Leitung und schicken Botschaften. Jede Botschaft hat eine Kennung, damit die Empfänger wissen, was drinsteht.",
+        "Ein Gateway verbindet die verschiedenen Bussysteme und leitet Botschaften von einem Netz ins andere weiter.",
+        "Das spart Kabel: Das Bordnetz einer großen Limousine kann bis zu 1.500 Leitungen haben und etwa 50 kg wiegen. Beim A8 wurden rund 8 kg eingespart, vor allem durch dünnere Leitungen und eine Batterie-Hauptleitung aus Aluminium statt Kupfer."
+      ],
+      "tr": [
+        "Her cihazı diğer her cihaza kablolamak yerine birçok kontrol ünitesi ortak bir hatta bağlanıyor ve mesaj gönderiyor. Her mesajın bir kimliği var; alıcılar böylece içinde ne olduğunu biliyor.",
+        "Bir gateway (geçit) farklı veri yollarını birbirine bağlıyor ve mesajları bir ağdan diğerine aktarıyor.",
+        "Bu kablodan tasarruf sağlıyor: Büyük bir sedanın kablo demeti 1.500'e kadar hat içerebiliyor ve yaklaşık 50 kg geliyor. A8'de özellikle daha ince kablolar ve bakır yerine alüminyum akü ana hattı sayesinde yaklaşık 8 kg tasarruf edilmiş."
+      ]
+    },
+    {
+      "titel_de": "Die wichtigsten Bussysteme (allgemein)",
+      "titel_tr": "En önemli veri yolları (genel)",
+      "de": [
+        "CAN: robust und weit verbreitet, typisch bis 500 kbit/s (maximal 1 Mbit/s). Für viele Steuergeräte im Antrieb, Fahrwerk und Komfort.",
+        "CAN FD: Weiterentwicklung von CAN mit mehr Daten pro Botschaft und höherer Datenrate.",
+        "LIN: einfach und günstig, bis etwa 20 kbit/s. Für kleine Teilnehmer wie Schalter, Sensoren oder Stellmotoren.",
+        "FlexRay: schnell (10 Mbit/s) und zeitlich genau planbar. Gut für Fahrwerk und Assistenz, wo Daten pünktlich ankommen müssen.",
+        "Automotive Ethernet: sehr hohe Datenraten (100 Mbit/s bis Gigabit). Für Kameras, Infotainment und die Verbindung großer Domänenrechner.",
+        "Hinweis: Welche Busse ein Modell genau nutzt, hängt von seiner Architektur ab."
+      ],
+      "tr": [
+        "CAN: Dayanıklı ve çok yaygın, tipik olarak 500 kbit/s'ye kadar (en fazla 1 Mbit/s). Motor, süspansiyon ve konfor alanındaki birçok kontrol ünitesi için.",
+        "CAN FD: CAN'in geliştirilmiş hali; mesaj başına daha fazla veri ve daha yüksek hız.",
+        "LIN: Basit ve ucuz, yaklaşık 20 kbit/s'ye kadar. Anahtarlar, sensörler veya küçük motorlar gibi küçük cihazlar için.",
+        "FlexRay: Hızlı (10 Mbit/s) ve zamanlaması kesin planlanabilir. Verinin tam zamanında ulaşması gereken süspansiyon ve asistan sistemleri için uygun.",
+        "Automotive Ethernet: Çok yüksek veri hızı (100 Mbit/s'den gigabit'e). Kameralar, infotainment ve büyük alan bilgisayarlarının bağlantısı için.",
+        "Not: Bir modelin hangi veri yollarını kullandığı mimarisine bağlı."
+      ]
+    },
+    {
+      "titel_de": "FlexRay bei Audi",
+      "titel_tr": "Audi'de FlexRay",
+      "de": [
+        "Audi hat FlexRay zum ersten Mal im A8 eingesetzt. Er überträgt Daten zwischen den Fahrwerks-Steuergeräten und den Assistenzsystemen in Echtzeit.",
+        "Die Bandbreite stieg gegenüber der vorherigen Architektur um den Faktor 20.",
+        "Das „Audi Sensor Array“ (SARA) bündelt und verwaltet die Sensordaten."
+      ],
+      "tr": [
+        "Audi FlexRay'i ilk kez A8'de kullandı. Süspansiyon kontrol üniteleri ile asistan sistemleri arasında verileri gerçek zamanlı iletiyor.",
+        "Bant genişliği önceki mimariye göre 20 kat arttı.",
+        "„Audi Sensor Array“ (SARA) sensör verilerini toplayıp yönetiyor."
+      ]
+    },
+    {
+      "titel_de": "Wo begegnet man dem im Alltag?",
+      "titel_tr": "Günlük işte nerede karşılaşılır?",
+      "de": [
+        "Der Fahrer merkt das Netzwerk nicht. Als Tester sieht man es beim Mitschneiden des Busverkehrs (zum Beispiel mit CANoe), in Fehlerspeichereinträgen wie „Botschaft fehlt“ und bei der Diagnose über den Tester (ODIS/IDEX)."
+      ],
+      "tr": [
+        "Sürücü ağı fark etmez. Test mühendisi olarak veri yolu trafiğini kaydederken (örneğin CANoe ile), „mesaj eksik“ gibi hata kayıtlarında ve test cihazıyla (ODIS/IDEX) teşhis yaparken görürsün."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir?",
+      "de": [
+        "Botschaften prüfen: Kommt jede Botschaft im richtigen Zeitabstand und mit plausiblen Werten?",
+        "Timeout: Was passiert, wenn eine Botschaft ausbleibt? Der Empfänger muss einen Ersatzwert nutzen und einen Fehler eintragen.",
+        "Busfehler: Kurzschluss oder Unterbrechung einer Leitung simulieren und die Reaktion der Teilnehmer prüfen.",
+        "Aufwecken und Einschlafen: Wecken sich die Teilnehmer richtig gegenseitig, und wird der Bus nach dem Abstellen wieder ruhig?",
+        "Gateway: Werden Botschaften korrekt zwischen den Netzen weitergeleitet?"
+      ],
+      "tr": [
+        "Mesajları kontrol et: Her mesaj doğru zaman aralığında ve mantıklı değerlerle geliyor mu?",
+        "Zaman aşımı (timeout): Bir mesaj gelmezse ne oluyor? Alıcı yedek değer kullanmalı ve hata kaydetmeli.",
+        "Veri yolu hatası: Bir hattaki kısa devreyi veya kopukluğu simüle et ve cihazların tepkisini kontrol et.",
+        "Uyanma ve uykuya geçme: Cihazlar birbirini doğru uyandırıyor mu, araç kapatıldıktan sonra veri yolu tekrar sessizleşiyor mu?",
+        "Gateway: Mesajlar ağlar arasında doğru aktarılıyor mu?"
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Bussystem", "tr": "Veri yolu", "erklaerung_tr": "Birçok cihazın ortak kullandığı veri hattı."},
+    {"de": "Botschaft", "tr": "Mesaj", "erklaerung_tr": "Veri yolunda gönderilen bilgi paketi, örneğin hız değeri."},
+    {"de": "Gateway", "tr": "Geçit (gateway)", "erklaerung_tr": "Farklı veri yollarını bağlayan ve mesajları aktaran ünite."},
+    {"de": "Datenrate", "tr": "Veri hızı", "erklaerung_tr": "Saniyede iletilen veri miktarı (kbit/s, Mbit/s)."},
+    {"de": "Bordnetz / Kabelbaum", "tr": "Araç elektrik ağı / kablo demeti", "erklaerung_tr": "Araçtaki tüm kabloların ve bağlantıların toplamı."},
+    {"de": "Timeout", "tr": "Zaman aşımı", "erklaerung_tr": "Beklenen mesajın belirlenen sürede gelmemesi."},
+    {"de": "Echtzeit", "tr": "Gerçek zaman", "erklaerung_tr": "Verinin kesin ve kısa bir süre içinde ulaşması."},
+    {"de": "Busmitschnitt", "tr": "Veri yolu kaydı", "erklaerung_tr": "Veri yolundaki tüm mesajların test için kaydedilmesi."}
+  ],
+  "quiz": [
+    {"frage_de": "Was macht ein Gateway?", "frage_tr": "Gateway ne yapar?", "antwort_de": "Es verbindet verschiedene Bussysteme und leitet Botschaften weiter.", "antwort_tr": "Farklı veri yollarını bağlar ve mesajları aktarır."},
+    {"frage_de": "Welcher Bus ist einfach und günstig für kleine Teilnehmer wie Schalter?", "frage_tr": "Anahtarlar gibi küçük cihazlar için basit ve ucuz veri yolu hangisi?", "antwort_de": "LIN.", "antwort_tr": "LIN."},
+    {"frage_de": "Wo hat Audi FlexRay zuerst eingesetzt?", "frage_tr": "Audi FlexRay'i ilk nerede kullandı?", "antwort_de": "Im A8.", "antwort_tr": "A8'de."},
+    {"frage_de": "Warum braucht man Automotive Ethernet?", "frage_tr": "Automotive Ethernet neden gerekli?", "antwort_de": "Für sehr hohe Datenmengen, zum Beispiel von Kameras oder zwischen Domänenrechnern.", "antwort_tr": "Çok yüksek veri miktarları için, örneğin kameralardan veya alan bilgisayarları arasında."},
+    {"frage_de": "Was muss ein Steuergerät tun, wenn eine Botschaft ausbleibt?", "frage_tr": "Bir mesaj gelmezse kontrol ünitesi ne yapmalı?", "antwort_de": "Einen Ersatzwert verwenden und einen Fehler speichern.", "antwort_tr": "Yedek bir değer kullanmalı ve hata kaydetmeli."}
+  ]
+}

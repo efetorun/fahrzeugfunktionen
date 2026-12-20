@@ -1,0 +1,87 @@
+{
+  "id": "MM-02",
+  "titel_de": "Prädiktive Streckendaten",
+  "titel_tr": "Öngörülü güzergâh verileri",
+  "gelernt_am": "2026-12-20",
+  "kurz": {
+    "de": "Die Navigation kennt die Straße vor dem Auto: Kurven, Kreuzungen, Tempolimits. Diese Informationen schickt sie vorab an andere Systeme – zum Beispiel an Licht, Getriebe und Abstandsregelung –, damit sie sich rechtzeitig auf die kommende Situation einstellen.",
+    "tr": "Navigasyon aracın önündeki yolu biliyor: virajlar, kavşaklar, hız sınırları. Bu bilgileri önceden diğer sistemlere gönderiyor – örneğin aydınlatmaya, şanzımana ve mesafe kontrolüne – böylece onlar gelecek duruma zamanında hazırlanıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Die Kartendaten der Navigation enthalten viele Details zum Straßennetz.",
+        "Über ein von Audi entwickeltes Protokoll schickt die Navigation diese Informationen vorab an die Rechner anderer Systeme.",
+        "So können sich diese Systeme schon anpassen, bevor das Auto die Stelle erreicht. Das verbessert Sicherheit und Fahrkomfort.",
+        "Allgemein nennt man diese Vorschau auf die vorausliegende Strecke auch „elektronischen Horizont“."
+      ],
+      "tr": [
+        "Navigasyonun harita verileri yol ağı hakkında çok sayıda ayrıntı içeriyor.",
+        "Navigasyon, Audi'nin geliştirdiği bir protokolle bu bilgileri önceden diğer sistemlerin bilgisayarlarına gönderiyor.",
+        "Böylece bu sistemler araç o noktaya varmadan önce kendini ayarlayabiliyor. Bu güvenliği ve sürüş konforunu artırıyor.",
+        "Önümüzdeki yolun bu ön izlemesine genel olarak „elektronik ufuk“ da deniyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme nutzen die Daten?",
+      "titel_tr": "Verileri hangi sistemler kullanıyor?",
+      "de": [
+        "ACC mit Stop&Go: kann auf der Autobahn den Verlauf der Fahrspuren in Kurven berechnen und vor Kurven die Geschwindigkeit anpassen.",
+        "Scheinwerfer: Das Licht kann sich auf Kurven und Kreuzungen einstellen.",
+        "Kreuzungslicht: Es schaltet sich in der Stadt beim Annähern an eine Kreuzung ein – auch ohne Blinker.",
+        "Automatikgetriebe: vermeidet auf kurvigen Landstraßen unnötiges Hochschalten auf kurzen Geraden.",
+        "Je nach Modell nutzen auch Effizienzassistenten, Hybrid- und Elektroantriebe sowie die Ladeplanung diese Daten."
+      ],
+      "tr": [
+        "Stop&Go'lu ACC: Otoyolda virajlardaki şeritlerin gidişatını hesaplayabiliyor ve virajlardan önce hızı ayarlıyor.",
+        "Farlar: Işık virajlara ve kavşaklara göre ayarlanabiliyor.",
+        "Kavşak ışığı: Şehirde bir kavşağa yaklaşırken – sinyal verilmese bile – yanıyor.",
+        "Otomatik şanzıman: Virajlı yollarda kısa düzlüklerde gereksiz yere vites büyütmekten kaçınıyor.",
+        "Modele göre verimlilik asistanları, hibrit ve elektrikli aktarma organları ve şarj planlaması da bu verileri kullanıyor."
+      ]
+    },
+    {
+      "titel_de": "Was merkt der Fahrer?",
+      "titel_tr": "Sürücü neyi fark eder?",
+      "de": [
+        "Der Fahrer bedient nichts. Er merkt nur, dass das Auto „vorausschauend“ fährt: Das Licht geht an der Kreuzung schon an, das Auto bremst vor der Kurve sanft ab, das Getriebe schaltet passend.",
+        "Wichtig: Sind die Kartendaten veraltet, kann die Vorschau falsch sein."
+      ],
+      "tr": [
+        "Sürücü bir şey kullanmıyor. Sadece aracın „önceden görerek“ sürdüğünü fark ediyor: Işık kavşakta zaten yanıyor, araç virajdan önce yumuşakça yavaşlıyor, şanzıman uygun vitese geçiyor.",
+        "Önemli: Harita verileri eskiyse ön izleme yanlış olabilir."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir?",
+      "de": [
+        "Position und Route simulieren (GPS-Simulation) und prüfen, ob die Navigation die Streckendaten auf das Fahrzeugnetz sendet.",
+        "Empfänger prüfen: Reagiert das Licht vor einer simulierten Kreuzung, passt ACC die Geschwindigkeit vor einer Kurve an?",
+        "Ohne Navigation oder ohne GPS-Empfang: Die Systeme müssen ohne Vorschau normal weiterarbeiten.",
+        "Ländervarianten: Kartendaten und Funktionen können sich je nach Markt unterscheiden."
+      ],
+      "tr": [
+        "Konumu ve güzergâhı simüle et (GPS simülasyonu) ve navigasyonun güzergâh verilerini araç ağına gönderip göndermediğini kontrol et.",
+        "Alıcıları kontrol et: Işık simüle edilmiş bir kavşaktan önce tepki veriyor mu, ACC virajdan önce hızı ayarlıyor mu?",
+        "Navigasyon veya GPS sinyali yokken: Sistemler ön izleme olmadan normal çalışmaya devam etmeli.",
+        "Ülke varyantları: Harita verileri ve fonksiyonlar pazara göre farklı olabilir."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "prädiktiv", "tr": "Öngörülü", "erklaerung_tr": "Gelecekteki durumu önceden hesaba katan."},
+    {"de": "elektronischer Horizont", "tr": "Elektronik ufuk", "erklaerung_tr": "Navigasyonun önümüzdeki yol hakkında diğer sistemlere verdiği bilgi."},
+    {"de": "Kreuzungslicht", "tr": "Kavşak ışığı", "erklaerung_tr": "Kavşakta yanları aydınlatan ek ışık."},
+    {"de": "Kartendaten", "tr": "Harita verileri", "erklaerung_tr": "Yolların, virajların, hız sınırlarının dijital kaydı."},
+    {"de": "GPS-Simulation", "tr": "GPS simülasyonu", "erklaerung_tr": "Test tezgâhında sahte konum sinyalleri üretmek."}
+  ],
+  "quiz": [
+    {"frage_de": "Woher kommen die prädiktiven Streckendaten?", "frage_tr": "Öngörülü güzergâh verileri nereden gelir?", "antwort_de": "Aus den Kartendaten der Navigation.", "antwort_tr": "Navigasyonun harita verilerinden."},
+    {"frage_de": "Was macht das Automatikgetriebe mit den Daten?", "frage_tr": "Otomatik şanzıman bu verilerle ne yapar?", "antwort_de": "Es vermeidet auf kurvigen Strecken unnötiges Hochschalten auf kurzen Geraden.", "antwort_tr": "Virajlı yollarda kısa düzlüklerde gereksiz vites büyütmekten kaçınır."},
+    {"frage_de": "Wann schaltet sich das Kreuzungslicht ein?", "frage_tr": "Kavşak ışığı ne zaman yanar?", "antwort_de": "Beim Annähern an eine Kreuzung in der Stadt, auch ohne Blinker.", "antwort_tr": "Şehirde bir kavşağa yaklaşırken, sinyal olmadan da."},
+    {"frage_de": "Was muss passieren, wenn kein GPS-Empfang da ist?", "frage_tr": "GPS sinyali yoksa ne olmalı?", "antwort_de": "Die Systeme arbeiten ohne Vorschau normal weiter.", "antwort_tr": "Sistemler ön izleme olmadan normal çalışmaya devam eder."}
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "CTRL-02",
+  "titel_de": "Kombiinstrument, Audi virtual cockpit und Multifunktionslenkrad",
+  "titel_tr": "Gösterge paneli, Audi virtual cockpit ve çok fonksiyonlu direksiyon",
+  "gelernt_am": "2026-12-20",
+  "kurz": {
+    "de": "Das Kombiinstrument hinter dem Lenkrad zeigt dem Fahrer alles Wichtige: Geschwindigkeit, Warnungen, Navigation, Assistenzsysteme. Bedient wird es über das Multifunktionslenkrad, sodass die Hände am Lenkrad bleiben.",
+    "tr": "Direksiyonun arkasındaki gösterge paneli sürücüye tüm önemli bilgileri gösteriyor: hız, uyarılar, navigasyon, asistan sistemleri. Çok fonksiyonlu direksiyonla kullanılıyor; böylece eller direksiyonda kalıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Vom Fahrerinformationssystem zum virtual cockpit",
+      "titel_tr": "Sürücü bilgi sisteminden virtual cockpit'e",
+      "de": [
+        "Früher saß das Fahrerinformationssystem (FIS/DIS) als Display zwischen den Rundinstrumenten (Tacho und Drehzahlmesser).",
+        "Aufbau des DIS: oben eine Menüleiste mit Registerkarten, in der auch wichtige Warnungen und Hinweise kurz erscheinen; in der Mitte das große Hauptfeld; unten eine Statuszeile mit Uhrzeit, Außentemperatur und Kilometerstand.",
+        "Der Bordcomputer mit Effizienzprogramm gibt Tipps zum sparsamen Fahren, zeigt eine Schaltempfehlung und zeigt, wie stark Verbraucher wie die Heckscheibenheizung den Verbrauch erhöhen.",
+        "Heute ist das Kombiinstrument meist volldigital: das Audi virtual cockpit. Im A3 Sportback gibt es eine „plus“-Version mit 12,3 Zoll und drei Ansichten, die auch eine große Navigationskarte zeigen kann. Im neuen A5/S5 ist es Teil des Panoramadisplays (11,9 Zoll)."
+      ],
+      "tr": [
+        "Eskiden sürücü bilgi sistemi (FIS/DIS), yuvarlak göstergelerin (hız ve devir göstergesi) arasında bir ekrandı.",
+        "DIS'in yapısı: üstte sekmeli bir menü çubuğu, burada önemli uyarılar ve bilgiler de kısa süre görünüyor; ortada büyük ana alan; altta saat, dış sıcaklık ve kilometre sayacı içeren bir durum satırı.",
+        "Verimlilik programlı yol bilgisayarı tasarruflu sürüş için ipuçları veriyor, vites değiştirme önerisi gösteriyor ve arka cam ısıtıcısı gibi tüketicilerin yakıt tüketimini ne kadar artırdığını gösteriyor.",
+        "Bugün gösterge paneli çoğunlukla tamamen dijital: Audi virtual cockpit. A3 Sportback'te 12,3 inç ve üç görünümlü, büyük navigasyon haritası da gösterebilen bir „plus“ sürümü var. Yeni A5/S5'te panorama ekranın bir parçası (11,9 inç)."
+      ]
+    },
+    {
+      "titel_de": "Was wird angezeigt?",
+      "titel_tr": "Neler gösteriliyor?",
+      "de": [
+        "Geschwindigkeit, Drehzahl oder Leistung (bei E-Autos), Reichweite, Ladezustand bzw. Tankinhalt.",
+        "Kontrollleuchten und Warnmeldungen (zum Beispiel Bremse, Airbag, Motor, Reifendruck).",
+        "Zustand der Assistenzsysteme (zum Beispiel ACC aktiv, erkanntes Tempolimit, Spurhalten).",
+        "Navigation, Medien und Telefon.",
+        "Je nach Fahrprofil und Einstellung unterschiedliche Ansichten."
+      ],
+      "tr": [
+        "Hız, devir veya güç (elektrikli araçlarda), menzil, şarj durumu veya depo seviyesi.",
+        "Uyarı lambaları ve uyarı mesajları (örneğin fren, hava yastığı, motor, lastik basıncı).",
+        "Asistan sistemlerinin durumu (örneğin ACC açık, tanınan hız sınırı, şerit takibi).",
+        "Navigasyon, medya ve telefon.",
+        "Sürüş profiline ve ayara göre farklı görünümler."
+      ]
+    },
+    {
+      "titel_de": "Das Multifunktionslenkrad",
+      "titel_tr": "Çok fonksiyonlu direksiyon",
+      "de": [
+        "In den Speichen sitzen Tasten und Dreh-Drück-Walzen (oder Touch-Flächen). Damit blättert man durch Menüs, regelt die Lautstärke, nimmt Anrufe an und startet die Sprachbedienung.",
+        "Schaltwippen hinter dem Lenkrad: bei Verbrennern zum Schalten, bei E-Autos oft zum Einstellen der Rekuperation.",
+        "Alle Audi-Bedienelemente sollen eine klare haptische und akustische Rückmeldung geben, wenn man sie betätigt."
+      ],
+      "tr": [
+        "Direksiyon kollarında tuşlar ve döner-basmalı tekerlekler (veya dokunmatik yüzeyler) var. Bunlarla menülerde gezinilir, ses ayarlanır, aramalar cevaplanır ve sesli kumanda başlatılır.",
+        "Direksiyon arkasındaki vites kulakçıkları: içten yanmalı araçlarda vites değiştirmek için, elektrikli araçlarda çoğu zaman rejenerasyonu (geri kazanım) ayarlamak için.",
+        "Tüm Audi kumandaları basıldığında net bir haptik ve sesli geri bildirim vermeli."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler katılır?",
+      "de": [
+        "Kombiinstrument bzw. Display des virtual cockpit, angesteuert vom Infotainment-Rechner (je nach Architektur).",
+        "Lenksäulenelektronik mit den Lenkradtasten.",
+        "Signale aus fast allen Steuergeräten: Antrieb (Geschwindigkeit, Drehzahl), Bremse, Airbag, Assistenz, Licht."
+      ],
+      "tr": [
+        "Gösterge paneli veya virtual cockpit ekranı; mimariye göre infotainment bilgisayarı tarafından kontrol ediliyor.",
+        "Direksiyon tuşlarıyla direksiyon kolonu elektroniği.",
+        "Neredeyse tüm kontrol ünitelerinden sinyaller: motor (hız, devir), fren, hava yastığı, asistan, aydınlatma."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir?",
+      "de": [
+        "Kontrollleuchten: Leuchten sie beim Einschalten zur Selbstprüfung kurz auf und gehen dann aus? Erscheint die richtige Leuchte bei einem simulierten Fehler?",
+        "Anzeigewerte: Geschwindigkeit, Reichweite und Temperatur gegen die simulierten Werte prüfen.",
+        "Lenkradtasten: Jede Taste löst die richtige Aktion aus.",
+        "Warnmeldungen: Priorität prüfen – eine kritische Warnung muss vor einer Info erscheinen.",
+        "Fehlerfall: Eine Botschaft fehlt – zeigt das Display einen Ersatzwert oder eine Fehlermeldung?"
+      ],
+      "tr": [
+        "Uyarı lambaları: Açılışta kendi kendini kontrol için kısa süre yanıp sonra sönüyorlar mı? Simüle edilen bir hatada doğru lamba yanıyor mu?",
+        "Gösterilen değerler: Hız, menzil ve sıcaklığı simüle edilen değerlerle karşılaştır.",
+        "Direksiyon tuşları: Her tuş doğru işlemi yapıyor mu?",
+        "Uyarı mesajları: Önceliği kontrol et – kritik bir uyarı bilgi mesajından önce görünmeli.",
+        "Hata durumu: Bir mesaj gelmiyor – ekran yedek değer mi yoksa hata mesajı mı gösteriyor?"
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Kombiinstrument", "tr": "Gösterge paneli", "erklaerung_tr": "Direksiyonun arkasındaki ekran/göstergeler."},
+    {"de": "Fahrerinformationssystem (FIS/DIS)", "tr": "Sürücü bilgi sistemi", "erklaerung_tr": "Göstergeler arasındaki bilgi ekranı."},
+    {"de": "Kontrollleuchte", "tr": "Uyarı lambası", "erklaerung_tr": "Bir durumu veya arızayı gösteren sembol ışığı."},
+    {"de": "Bordcomputer", "tr": "Yol bilgisayarı", "erklaerung_tr": "Tüketim, ortalama hız, menzil gibi değerleri gösteren fonksiyon."},
+    {"de": "Schaltwippen", "tr": "Vites kulakçıkları", "erklaerung_tr": "Direksiyon arkasındaki küçük kollar."},
+    {"de": "Rekuperation", "tr": "Rejenerasyon (geri kazanım)", "erklaerung_tr": "Frenlemede enerjinin aküye geri kazanılması."},
+    {"de": "Dreh-Drück-Walze", "tr": "Döner-basmalı tekerlek", "erklaerung_tr": "Çevrilerek ve basılarak kullanılan kumanda."}
+  ],
+  "quiz": [
+    {"frage_de": "Was steht in der Statuszeile des DIS?", "frage_tr": "DIS'in durum satırında ne var?", "antwort_de": "Uhrzeit, Außentemperatur und Kilometerstand.", "antwort_tr": "Saat, dış sıcaklık ve kilometre sayacı."},
+    {"frage_de": "Wie groß ist das virtual cockpit plus im A3 Sportback?", "frage_tr": "A3 Sportback'teki virtual cockpit plus kaç inç?", "antwort_de": "12,3 Zoll.", "antwort_tr": "12,3 inç."},
+    {"frage_de": "Wofür sind die Schaltwippen bei einem E-Auto oft da?", "frage_tr": "Elektrikli araçta vites kulakçıkları çoğu zaman ne işe yarar?", "antwort_de": "Zum Einstellen der Rekuperation.", "antwort_tr": "Rejenerasyonu ayarlamak için."},
+    {"frage_de": "Was prüft man bei den Kontrollleuchten beim Einschalten?", "frage_tr": "Açılışta uyarı lambalarında ne kontrol edilir?", "antwort_de": "Ob sie zur Selbstprüfung kurz aufleuchten und dann wieder ausgehen.", "antwort_tr": "Kendi kendini kontrol için kısa süre yanıp sonra tekrar sönüp sönmedikleri."}
+  ],
+  "weitere_quellen": [
+    {"title": "Audi A3 Sportback – Operating experience", "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/audi-a3-sportback-operating-experience"},
+    {"title": "Audi S5 Sedan – Operation and infotainment", "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/audi-s5-sedan-operation-and-infotainment-en"}
+  ]
+}

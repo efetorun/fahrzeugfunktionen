@@ -1,0 +1,110 @@
+{
+  "id": "ADAS-12",
+  "titel_de": "Audi pre sense 360 / basic / rear – Insassenschutz vor dem Unfall",
+  "titel_tr": "Audi pre sense 360 / basic / rear – kazadan önce yolcu koruması",
+  "gelernt_am": "2026-12-20",
+  "kurz": {
+    "de": "Audi pre sense bereitet die Insassen auf einen möglichen Unfall vor, schon bevor er passiert: Gurte werden gestrafft, Fenster und Schiebedach geschlossen, die Warnblinkanlage eingeschaltet. So wirken Gurte und Airbags im Ernstfall besser.",
+    "tr": "Audi pre sense, olası bir kazadan önce yolcuları hazırlıyor: Emniyet kemerleri geriliyor, camlar ve sunroof kapanıyor, dörtlüler yanıyor. Böylece kemerler ve hava yastıkları gerçek bir kazada daha iyi çalışıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Die Varianten",
+      "titel_tr": "Çeşitleri",
+      "de": [
+        "pre sense basic: wertet die Sensoren des ESP aus. Bei einer Vollbremsung oder wenn das Auto ins Schleudern kommt, startet es die Schutzmaßnahmen.",
+        "pre sense front: überwacht den Verkehr vor dem Auto und arbeitet mit der Notbremsfunktion zusammen (siehe Notbremsassistent).",
+        "pre sense rear: erkennt einen drohenden Auffahrunfall von hinten mit den Sensoren des Spurwechselassistenten.",
+        "pre sense side (Teil von pre sense 360): erkennt einen drohenden Seitenaufprall.",
+        "pre sense 360 (A7/A8, 2018): erkennt Kollisionsgefahren rundum und kombiniert alle Teile."
+      ],
+      "tr": [
+        "pre sense basic: ESP sensörlerini değerlendiriyor. Tam frenlemede veya araç kayınca koruma önlemlerini başlatıyor.",
+        "pre sense front: Aracın önündeki trafiği izliyor ve acil fren fonksiyonuyla birlikte çalışıyor (bkz. acil fren asistanı).",
+        "pre sense rear: Arkadan gelecek bir çarpmayı şerit değiştirme asistanının sensörleriyle algılıyor.",
+        "pre sense side (pre sense 360'ın bir parçası): Yandan gelecek bir çarpmayı algılıyor.",
+        "pre sense 360 (A7/A8, 2018): Çevredeki tüm çarpışma tehlikelerini algılıyor ve tüm parçaları birleştiriyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Schutzmaßnahmen gibt es?",
+      "titel_tr": "Hangi koruma önlemleri var?",
+      "de": [
+        "Vordere Gurte werden elektrisch gestrafft. Das ist umkehrbar: Kommt es nicht zum Unfall, werden die Gurte wieder gelockert.",
+        "Seitenfenster und Schiebedach schließen sich.",
+        "Die Warnblinkanlage wird eingeschaltet.",
+        "Je nach Ausstattung: Sitze werden in eine bessere Position gefahren (Memory-Sitze), Seitenwangen gefüllt.",
+        "pre sense 360 mit aktivem Fahrwerk (A8): Vor einem Seitenaufprall hebt das Fahrwerk die Karosserie auf der betroffenen Seite sehr schnell um einige Zentimeter an. So trifft der Stoß auf besonders feste Bereiche der Karosserie.",
+        "In Kombination mit der Notbremsung: Die Geschwindigkeit kann vor dem Aufprall um bis zu 40 km/h verringert werden (pre sense plus); die Gurte sind etwa eine halbe Sekunde vor dem Aufprall voll gestrafft."
+      ],
+      "tr": [
+        "Ön emniyet kemerleri elektrikle geriliyor. Bu geri alınabilir: Kaza olmazsa kemerler tekrar gevşetiliyor.",
+        "Yan camlar ve sunroof kapanıyor.",
+        "Dörtlüler (flaşörler) yanıyor.",
+        "Donanıma göre: koltuklar daha iyi bir pozisyona getiriliyor (hafızalı koltuklar), yan destekler dolduruluyor.",
+        "Aktif süspansiyonlu pre sense 360 (A8): Yandan çarpmadan önce süspansiyon, çarpma tarafında gövdeyi çok hızlı şekilde birkaç santimetre kaldırıyor. Böylece darbe gövdenin özellikle sağlam bölgelerine geliyor.",
+        "Acil frenlemeyle birlikte: Hız çarpmadan önce 40 km/s'ye kadar düşürülebiliyor (pre sense plus); kemerler çarpmadan yaklaşık yarım saniye önce tamamen gerilmiş oluyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler katılır?",
+      "de": [
+        "ESP-Sensoren (Drehrate, Querbeschleunigung, Bremsdruck) für pre sense basic.",
+        "Radar vorne und hinten, Kamera für front, rear und side.",
+        "Airbag-Steuergerät und elektrische Gurtstraffer.",
+        "Türsteuergeräte (Fenster), Dachmodul (Schiebedach), Lichtsteuerung (Warnblinker), Sitzsteuergeräte.",
+        "Bei pre sense 360: aktives Fahrwerk."
+      ],
+      "tr": [
+        "pre sense basic için ESP sensörleri (dönüş hızı, yanal ivme, fren basıncı).",
+        "front, rear ve side için ön ve arka radar, kamera.",
+        "Hava yastığı kontrol ünitesi ve elektrikli kemer gergileri.",
+        "Kapı kontrol üniteleri (camlar), tavan modülü (sunroof), aydınlatma kontrolü (dörtlüler), koltuk kontrol üniteleri.",
+        "pre sense 360'ta: aktif süspansiyon."
+      ]
+    },
+    {
+      "titel_de": "Was merkt der Fahrer?",
+      "titel_tr": "Sürücü neyi fark eder?",
+      "de": [
+        "Normalerweise nichts. In einer kritischen Situation spürt er, wie sich der Gurt strafft, hört die Fenster schließen und sieht die Warnblinkanlage. Bedienen muss er nichts; manche Teile lassen sich im MMI einstellen."
+      ],
+      "tr": [
+        "Normalde hiçbir şey. Kritik bir durumda kemerin gerildiğini hissediyor, camların kapandığını duyuyor ve dörtlüleri görüyor. Bir şey kullanmasına gerek yok; bazı parçalar MMI'da ayarlanabiliyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir?",
+      "de": [
+        "Auslöser simulieren: Vollbremsung, Schleudern (ESP-Signale), drohender Auffahrunfall von vorne oder hinten.",
+        "Reaktionen prüfen: Gurtstraffer-Ansteuerung, Fenster und Schiebedach schließen, Warnblinker an.",
+        "Rücknahme: Wenn kein Unfall passiert, müssen die Gurte wieder gelockert werden.",
+        "Einklemmschutz beim automatischen Schließen der Fenster beachten.",
+        "Fehlerfall: Ein beteiligtes Steuergerät fehlt – die übrigen Maßnahmen sollen trotzdem funktionieren."
+      ],
+      "tr": [
+        "Tetikleyicileri simüle et: tam frenleme, kayma (ESP sinyalleri), önden veya arkadan gelecek çarpışma.",
+        "Tepkileri kontrol et: kemer gergisi kontrolü, camların ve sunroof'un kapanması, dörtlülerin yanması.",
+        "Geri alma: Kaza olmazsa kemerler tekrar gevşetilmeli.",
+        "Camlar otomatik kapanırken sıkışma korumasına dikkat et.",
+        "Hata durumu: İlgili bir kontrol ünitesi yok – diğer önlemler yine de çalışmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Insassenschutz", "tr": "Yolcu koruması", "erklaerung_tr": "Araçtakileri kazada korumaya yönelik tüm önlemler."},
+    {"de": "Gurtstraffer (reversibel)", "tr": "Geri alınabilir kemer gergisi", "erklaerung_tr": "Kemeri motorla geren ve sonra tekrar gevşetebilen parça."},
+    {"de": "Warnblinkanlage", "tr": "Dörtlüler", "erklaerung_tr": "Tüm sinyallerin aynı anda yanıp sönmesi."},
+    {"de": "Seitenaufprall", "tr": "Yandan çarpma", "erklaerung_tr": "Aracın yan tarafına gelen darbe."},
+    {"de": "Schleudern", "tr": "Kayma / savrulma", "erklaerung_tr": "Aracın kontrolden çıkıp yana kayması."},
+    {"de": "Einklemmschutz", "tr": "Sıkışma koruması", "erklaerung_tr": "Cam kapanırken bir engel varsa durup geri açılması."}
+  ],
+  "quiz": [
+    {"frage_de": "Was löst pre sense basic aus?", "frage_tr": "pre sense basic'i ne tetikler?", "antwort_de": "Eine Vollbremsung oder Schleudern, erkannt über ESP-Sensoren.", "antwort_tr": "ESP sensörleriyle algılanan tam frenleme veya kayma."},
+    {"frage_de": "Nenne drei Schutzmaßnahmen.", "frage_tr": "Üç koruma önlemi say.", "antwort_de": "Gurte straffen, Fenster und Schiebedach schließen, Warnblinker einschalten.", "antwort_tr": "Kemerleri germek, camları ve sunroof'u kapatmak, dörtlüleri yakmak."},
+    {"frage_de": "Was passiert mit den Gurten, wenn es nicht zum Unfall kommt?", "frage_tr": "Kaza olmazsa kemerlere ne olur?", "antwort_de": "Sie werden wieder gelockert.", "antwort_tr": "Tekrar gevşetilir."},
+    {"frage_de": "Was macht das aktive Fahrwerk bei pre sense 360 vor einem Seitenaufprall?", "frage_tr": "pre sense 360'ta aktif süspansiyon yandan çarpmadan önce ne yapar?", "antwort_de": "Es hebt die Karosserie auf der betroffenen Seite um einige Zentimeter an.", "antwort_tr": "Çarpma tarafında gövdeyi birkaç santimetre kaldırır."}
+  ]
+}

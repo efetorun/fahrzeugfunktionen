@@ -1,0 +1,94 @@
+{
+  "id": "ARCH-02",
+  "titel_de": "Zentraler Fahrerassistenzrechner (zFAS)",
+  "titel_tr": "Merkezi sürüş asistanı bilgisayarı (zFAS)",
+  "gelernt_am": "2026-12-20",
+  "kurz": {
+    "de": "Der zFAS ist ein zentraler Rechner für die Fahrerassistenz. Er sammelt die Daten aller Umfeldsensoren, baut daraus ein Bild der Umgebung und stellt es allen Assistenzsystemen zur Verfügung.",
+    "tr": "zFAS, sürüş asistanı için merkezi bir bilgisayar. Tüm çevre sensörlerinin verilerini topluyor, bunlardan çevrenin bir görüntüsünü oluşturuyor ve bunu tüm asistan sistemlerine sunuyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was ist der zFAS?",
+      "titel_tr": "zFAS nedir?",
+      "de": [
+        "zFAS heißt „zentrales Fahrerassistenzsteuergerät“. Audi hat ihn mit dem A8 (2017) eingeführt.",
+        "Er ersetzt mehrere einzelne Steuergeräte, die früher jeweils nur eine Assistenzfunktion hatten.",
+        "Im zFAS arbeiten Hochleistungsrechner; das Gerät ist etwa so groß wie ein Tablet."
+      ],
+      "tr": [
+        "zFAS, „merkezi sürüş asistanı kontrol ünitesi“ demek. Audi bunu A8 (2017) ile kullanmaya başladı.",
+        "Eskiden her biri tek bir asistan fonksiyonuna sahip olan birkaç ayrı kontrol ünitesinin yerini alıyor.",
+        "zFAS'ın içinde yüksek performanslı bilgisayarlar çalışıyor; cihaz yaklaşık bir tablet büyüklüğünde."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert er?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Sich ergänzende Sensoren liefern Daten – je nach Ausstattung zum Beispiel Radar, Kamera, Ultraschall und Laserscanner.",
+        "Datenfusion: Der zFAS führt die Daten zusammen und erstellt dauerhaft ein Umfeldmodell, also ein Bild davon, was rund um das Auto passiert.",
+        "Im A8 ist die Datenfusion redundant auf den zFAS und das Radar-Steuergerät verteilt. Diese doppelte Auslegung hat zum Beispiel die Notbremsung verbessert.",
+        "Erkannte Verkehrszeichen werden mit der digitalen Karte abgeglichen."
+      ],
+      "tr": [
+        "Birbirini tamamlayan sensörler veri sağlıyor – donanıma göre örneğin radar, kamera, ultrasonik sensörler ve lazer tarayıcı.",
+        "Veri birleştirme (füzyon): zFAS verileri birleştirip sürekli bir çevre modeli oluşturuyor, yani aracın etrafında neler olduğunun bir görüntüsünü.",
+        "A8'de veri birleştirme yedekli olarak zFAS ile radar kontrol ünitesi arasında paylaşılmış. Bu çift yapı örneğin acil frenlemeyi iyileştirmiş.",
+        "Algılanan trafik levhaları dijital haritayla karşılaştırılıyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Funktionen nutzen ihn?",
+      "titel_tr": "Hangi fonksiyonlar kullanıyor?",
+      "de": [
+        "Im A8: adaptiver Fahrassistent, aktives Fahrwerk, Parkassistenz, Stau-Pilot, Kreuzungsassistent und Notbremsung.",
+        "In neueren Modellen mit E³-Architektur übernimmt der Domänenrechner HCP2 die Fahrerassistenz – die Idee des zentralen Rechners wurde also weitergeführt."
+      ],
+      "tr": [
+        "A8'de: adaptif sürüş asistanı, aktif süspansiyon, park asistanı, trafik sıkışıklığı pilotu, kavşak asistanı ve acil frenleme.",
+        "E³ mimarili yeni modellerde sürüş asistanını HCP2 alan bilgisayarı üstleniyor – yani merkezi bilgisayar fikri devam ettirilmiş."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanımı",
+      "de": [
+        "Den zFAS bedient man nicht direkt. Der Fahrer schaltet die einzelnen Assistenzsysteme ein, zum Beispiel über Hebel, Lenkradtasten oder das MMI, und sieht ihren Zustand im Kombiinstrument."
+      ],
+      "tr": [
+        "zFAS doğrudan kullanılmıyor. Sürücü tek tek asistan sistemlerini açıyor (örneğin kol, direksiyon tuşları veya MMI ile) ve durumlarını gösterge panelinde görüyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir?",
+      "de": [
+        "Vernetzung: Empfängt der Rechner alle Sensordaten, und schickt er seine Anforderungen an Antrieb, Bremse und Lenkung?",
+        "Umfeld simulieren: Am HiL werden Sensordaten simuliert, zum Beispiel ein vorausfahrendes Fahrzeug, um die Reaktion der Funktionen zu prüfen.",
+        "Sensorausfall: Fällt ein Sensor aus, müssen die Funktionen sauber abschalten oder eingeschränkt weiterarbeiten – mit einer Meldung an den Fahrer.",
+        "Hochlauf, Diagnose und Aufspielen neuer Software prüfen."
+      ],
+      "tr": [
+        "Ağ bağlantısı: Bilgisayar tüm sensör verilerini alıyor mu ve isteklerini motora, frene ve direksiyona gönderiyor mu?",
+        "Çevreyi simüle etmek: HiL'de sensör verileri simüle edilir, örneğin öndeki bir araç; fonksiyonların tepkisi kontrol edilir.",
+        "Sensör arızası: Bir sensör devre dışı kalırsa fonksiyonlar düzgün kapanmalı veya kısıtlı çalışmaya devam etmeli – sürücüye mesaj verilerek.",
+        "Açılış, arıza teşhisi ve yeni yazılım yükleme kontrol edilir."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Umfeldmodell", "tr": "Çevre modeli", "erklaerung_tr": "Aracın etrafındaki araçların, yayaların ve şeritlerin dijital görüntüsü."},
+    {"de": "Datenfusion", "tr": "Veri birleştirme", "erklaerung_tr": "Farklı sensörlerin verilerinin tek bir resimde birleştirilmesi."},
+    {"de": "Redundanz", "tr": "Yedeklilik", "erklaerung_tr": "Önemli bir görevin iki kez yapılması; biri bozulursa diğeri devam eder."},
+    {"de": "Umfeldsensor", "tr": "Çevre sensörü", "erklaerung_tr": "Radar, kamera, ultrasonik sensör gibi çevreyi algılayan sensör."},
+    {"de": "Laserscanner", "tr": "Lazer tarayıcı", "erklaerung_tr": "Lazer ışınıyla çevreyi tarayan sensör (lidar)."},
+    {"de": "Stau-Pilot", "tr": "Trafik sıkışıklığı pilotu", "erklaerung_tr": "Yoğun trafikte sürüşü üstlenmek için geliştirilen fonksiyon."}
+  ],
+  "quiz": [
+    {"frage_de": "Wofür steht zFAS?", "frage_tr": "zFAS neyin kısaltması?", "antwort_de": "Zentrales Fahrerassistenzsteuergerät.", "antwort_tr": "Merkezi sürüş asistanı kontrol ünitesi."},
+    {"frage_de": "Was ist das Umfeldmodell?", "frage_tr": "Çevre modeli nedir?", "antwort_de": "Ein aus allen Sensordaten erzeugtes Bild der Umgebung, das alle Assistenzsysteme nutzen.", "antwort_tr": "Tüm sensör verilerinden oluşturulan ve tüm asistan sistemlerinin kullandığı çevre görüntüsü."},
+    {"frage_de": "Welcher Domänenrechner übernimmt bei E³ die Fahrerassistenz?", "frage_tr": "E³'te sürüş asistanını hangi alan bilgisayarı üstleniyor?", "antwort_de": "HCP2.", "antwort_tr": "HCP2."},
+    {"frage_de": "Was muss passieren, wenn ein Sensor ausfällt?", "frage_tr": "Bir sensör arızalanırsa ne olmalı?", "antwort_de": "Die Funktionen schalten sauber ab oder arbeiten eingeschränkt weiter, und der Fahrer bekommt eine Meldung.", "antwort_tr": "Fonksiyonlar düzgün kapanmalı veya kısıtlı çalışmalı ve sürücüye mesaj verilmeli."}
+  ]
+}

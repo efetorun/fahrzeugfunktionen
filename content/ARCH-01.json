@@ -1,0 +1,117 @@
+{
+  "id": "ARCH-01",
+  "titel_de": "E³-Elektronikarchitektur (E³ 1.2)",
+  "titel_tr": "E³ elektronik mimarisi (E³ 1.2)",
+  "gelernt_am": "2026-12-20",
+  "kurz": {
+    "de": "E³ ist die neue Elektronikarchitektur von Audi. Statt sehr vieler einzelner Steuergeräte übernehmen wenige leistungsstarke Rechner die Arbeit – jeder ist für einen Bereich (eine Domäne) zuständig. Dadurch wird das Auto updatefähig und lässt sich um neue Funktionen erweitern.",
+    "tr": "E³, Audi'nin yeni elektronik mimarisi. Çok sayıda ayrı kontrol ünitesi yerine birkaç güçlü bilgisayar işi üstleniyor – her biri bir alandan (domain) sorumlu. Böylece araç güncellenebilir oluyor ve yeni fonksiyonlarla genişletilebiliyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was ist E³?",
+      "titel_tr": "E³ nedir?",
+      "de": [
+        "E³ steht für „End-to-End-Elektronikarchitektur“. Audi hat sie zusammen mit CARIAD, der Software-Firma des VW-Konzerns, entwickelt.",
+        "Die Ausprägung E³ 1.2 kam zuerst im Audi Q6 e-tron auf der Plattform PPE (Premium Platform Electric) zum Einsatz. Auch Modelle auf der Plattform PPC (Premium Platform Combustion) wie der neue A5 nutzen E³.",
+        "Ziel war eine skalierbare, zukunftsfähige Architektur, die im ganzen Konzern verwendet werden kann.",
+        "Früher hatte fast jede Funktion ihr eigenes Steuergerät. Bei E³ werden die Funktionen nach Domänen auf wenige Hochleistungsrechner verteilt."
+      ],
+      "tr": [
+        "E³, „End-to-End Elektronik Mimari“ anlamına geliyor. Audi bunu VW grubunun yazılım şirketi CARIAD ile birlikte geliştirdi.",
+        "E³ 1.2 sürümü ilk olarak PPE platformundaki (Premium Platform Electric) Audi Q6 e-tron'da kullanıldı. Yeni A5 gibi PPC platformundaki (Premium Platform Combustion) modeller de E³ kullanıyor.",
+        "Amaç, tüm grupta kullanılabilecek, ölçeklenebilir ve geleceğe hazır bir mimari oluşturmaktı.",
+        "Eskiden neredeyse her fonksiyonun kendi kontrol ünitesi vardı. E³'te fonksiyonlar alanlara göre birkaç yüksek performanslı bilgisayara dağıtılıyor."
+      ]
+    },
+    {
+      "titel_de": "Die fünf Domänenrechner (HCP)",
+      "titel_tr": "Beş alan bilgisayarı (HCP)",
+      "de": [
+        "Audi nennt die Hochleistungsrechner „High-Performance Computing Platform“, kurz HCP. Fünf davon bilden das zentrale Nervensystem von E³ 1.2.",
+        "HCP1: Antrieb und Fahrwerk, also Längs- und Querdynamik. Er liefert zum Beispiel die Daten für die Ansteuerung des Pulswechselrichters der E-Maschine.",
+        "HCP2: Fahrerassistenzsysteme.",
+        "HCP3: alle Infotainment-Funktionen.",
+        "HCP4: Komfortfunktionen wie Lichtsteuerung, Klimatisierung und Sitzverstellung.",
+        "HCP5: zentrale Vernetzung der Domänenrechner untereinander und Verbindung des Fahrzeugs zur digitalen Außenwelt. Beim Laden leitet zum Beispiel ein Kommunikationssteuergerät an der Ladedose die Informationen an den HCP5 weiter.",
+        "Neben den HCPs gibt es weiterhin Sensoren, Aktoren und weitere Steuergeräte, die an die Domänenrechner angebunden sind."
+      ],
+      "tr": [
+        "Audi bu yüksek performanslı bilgisayarlara „High-Performance Computing Platform“, kısaca HCP diyor. Bunlardan beşi E³ 1.2'nin merkezi sinir sistemini oluşturuyor.",
+        "HCP1: Aktarma organları ve süspansiyon, yani boyuna ve yanal dinamik. Örneğin elektrik motorunun invertörünü kontrol etmek için gereken verileri sağlıyor.",
+        "HCP2: Sürüş asistanı sistemleri.",
+        "HCP3: Tüm infotainment fonksiyonları.",
+        "HCP4: Aydınlatma kontrolü, klima ve koltuk ayarı gibi konfor fonksiyonları.",
+        "HCP5: Alan bilgisayarlarının birbirine bağlanması ve aracın dijital dış dünyayla bağlantısı. Örneğin şarjda, şarj soketindeki bir iletişim ünitesi bilgileri HCP5'e iletiyor.",
+        "HCP'lerin yanında alan bilgisayarlarına bağlı sensörler, aktüatörler ve başka kontrol üniteleri de var."
+      ]
+    },
+    {
+      "titel_de": "Was bringt die neue Architektur?",
+      "titel_tr": "Yeni mimari ne kazandırıyor?",
+      "de": [
+        "Updates „over the air“ über das Mobilfunknetz und die Erweiterung um neue Funktionen.",
+        "Security-by-Design: IT-Sicherheit und Updatefähigkeit sind von Anfang an mitgeplant.",
+        "Car-to-X-Funktionen sind angebunden, und für besonders rechenintensive Aufgaben kann ein Server-Backend genutzt werden.",
+        "Für Kunden ein vollständig vernetzter, digitaler Innenraum."
+      ],
+      "tr": [
+        "Mobil ağ üzerinden „over the air“ güncellemeler ve yeni fonksiyonlarla genişleme.",
+        "Security-by-Design: BT güvenliği ve güncellenebilirlik baştan planlanmış.",
+        "Car-to-X fonksiyonları bağlı; çok işlem gücü isteyen görevler için bir sunucu (backend) kullanılabiliyor.",
+        "Müşteri için tamamen birbirine bağlı, dijital bir iç mekân."
+      ]
+    },
+    {
+      "titel_de": "Was merkt der Fahrer?",
+      "titel_tr": "Sürücü neyi fark eder?",
+      "de": [
+        "Die Architektur selbst bedient man nicht. Man merkt sie daran, dass Displays schnell reagieren, dass das Auto Software-Updates bekommt und dass Funktionen zusammenarbeiten – zum Beispiel Navigation, Licht und Assistenzsysteme."
+      ],
+      "tr": [
+        "Mimarinin kendisi kullanılmıyor. Ekranların hızlı tepki vermesinden, aracın yazılım güncellemesi almasından ve fonksiyonların birlikte çalışmasından fark ediliyor – örneğin navigasyon, aydınlatma ve asistan sistemleri."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir?",
+      "de": [
+        "Hochlauf und Herunterfahren: Wachen alle Domänenrechner und Steuergeräte korrekt auf und schlafen danach wieder ein (Busruhe)?",
+        "Klemmenwechsel: Verhalten bei Zündung ein/aus und beim Herstellen der Fahrbereitschaft.",
+        "Kommunikation: Kommen die Botschaften zwischen den Domänenrechnern rechtzeitig und vollständig an?",
+        "Fehlerfall: Was passiert, wenn ein Rechner oder eine Verbindung ausfällt? Fehlerspeicher und Ersatzreaktionen prüfen.",
+        "Unterspannung: Wie reagiert das Energiemanagement bei schwacher 12-Volt-Batterie?",
+        "Codierung: Passt die Konfiguration zur Ausstattung des Fahrzeugs?"
+      ],
+      "tr": [
+        "Açılış ve kapanış: Tüm alan bilgisayarları ve kontrol üniteleri doğru uyanıyor ve sonra tekrar uykuya geçiyor mu (veri yolu sessizliği)?",
+        "Kontak değişimi: Kontak açma/kapama ve sürüşe hazır hale gelme sırasındaki davranış.",
+        "Haberleşme: Alan bilgisayarları arasındaki mesajlar zamanında ve eksiksiz ulaşıyor mu?",
+        "Hata durumu: Bir bilgisayar veya bağlantı devre dışı kalırsa ne oluyor? Hata kayıtlarını ve yedek tepkileri kontrol et.",
+        "Düşük voltaj: 12 volt akü zayıfken enerji yönetimi nasıl tepki veriyor?",
+        "Kodlama: Konfigürasyon aracın donanımına uyuyor mu?"
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Elektronikarchitektur", "tr": "Elektronik mimari", "erklaerung_tr": "Araçtaki bilgisayarların, kontrol ünitelerinin ve bağlantıların genel yapısı."},
+    {"de": "Domäne", "tr": "Alan (domain)", "erklaerung_tr": "Birbirine yakın fonksiyonların grubu, örneğin sürüş asistanı veya konfor."},
+    {"de": "Domänenrechner (HCP)", "tr": "Alan bilgisayarı (HCP)", "erklaerung_tr": "Bir alanın tüm fonksiyonlarını yöneten güçlü bilgisayar."},
+    {"de": "Steuergerät", "tr": "Kontrol ünitesi (ECU)", "erklaerung_tr": "Belirli bir görevi yöneten küçük bilgisayar."},
+    {"de": "Over-the-Air-Update", "tr": "Kablosuz güncelleme", "erklaerung_tr": "Yazılımın mobil ağ üzerinden, servise gitmeden güncellenmesi."},
+    {"de": "Backend", "tr": "Sunucu tarafı", "erklaerung_tr": "Aracın internet üzerinden bağlandığı üretici sunucuları."},
+    {"de": "Busruhe", "tr": "Veri yolu sessizliği", "erklaerung_tr": "Araç kapandıktan sonra ağın uykuya geçmesi; aküyü korumak için önemli."},
+    {"de": "Security-by-Design", "tr": "Tasarımdan gelen güvenlik", "erklaerung_tr": "Güvenliğin sonradan eklenmeyip baştan planlanması."}
+  ],
+  "quiz": [
+    {"frage_de": "Wofür steht E³?", "frage_tr": "E³ neyin kısaltması?", "antwort_de": "Für „End-to-End-Elektronikarchitektur“.", "antwort_tr": "„End-to-End Elektronik Mimari“nin."},
+    {"frage_de": "Welcher HCP ist für das Infotainment zuständig?", "frage_tr": "Hangi HCP infotainment'tan sorumlu?", "antwort_de": "HCP3.", "antwort_tr": "HCP3."},
+    {"frage_de": "Welcher HCP verbindet das Fahrzeug mit der Außenwelt?", "frage_tr": "Hangi HCP aracı dış dünyaya bağlıyor?", "antwort_de": "HCP5.", "antwort_tr": "HCP5."},
+    {"frage_de": "In welchem Modell kam E³ 1.2 zuerst?", "frage_tr": "E³ 1.2 ilk hangi modelde kullanıldı?", "antwort_de": "Im Audi Q6 e-tron (Plattform PPE).", "antwort_tr": "Audi Q6 e-tron'da (PPE platformu)."},
+    {"frage_de": "Warum ist der Hochlauf aller Rechner ein wichtiger HiL-Test?", "frage_tr": "Tüm bilgisayarların açılışı neden önemli bir HiL testi?", "antwort_de": "Weil viele Funktionen nur arbeiten, wenn alle beteiligten Rechner richtig aufwachen und miteinander sprechen.", "antwort_tr": "Çünkü birçok fonksiyon ancak ilgili tüm bilgisayarlar doğru uyanıp birbiriyle haberleşirse çalışır."}
+  ],
+  "weitere_quellen": [
+    {"title": "Audi Pressemitteilung: Neue Audi Elektronikarchitektur E³ 1.2", "url": "https://www.audi.com/de/pressemitteilungen/neue-audi-elektronikarchitektur-e3-12-macht-vorsprung-durch-technik-erlebbar-15925"},
+    {"title": "Audi Medieninformation: Premium Platform Electric (PPE)", "url": "https://www.audi.com/de/medieninformationen/premium-platform-electric-ppe-technologiesprung-fuer-die-naechste-generation-vollelektrischer-premiummobilitaet-von-audi-16021"}
+  ]
+}

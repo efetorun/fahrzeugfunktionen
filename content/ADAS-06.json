@@ -1,0 +1,88 @@
+{
+  "id": "ADAS-06",
+  "titel_de": "Ausstiegswarnung (Exit Warning)",
+  "titel_tr": "İnerken uyarı (Exit Warning)",
+  "gelernt_am": "2026-12-20",
+  "kurz": {
+    "de": "Die Ausstiegswarnung schützt beim Aussteigen. Kommt von hinten ein Auto oder Radfahrer, während jemand die Tür öffnen will, warnt das Fahrzeug mit Licht und Ton – so wird ein Zusammenstoß mit der aufgehenden Tür vermieden.",
+    "tr": "İnerken uyarı sistemi araçtan inerken koruma sağlıyor. Biri kapıyı açmak isterken arkadan bir araç veya bisikletli geliyorsa, araç ışık ve sesle uyarıyor – böylece açılan kapıya çarpma önleniyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Die Funktion ist aktiv, sobald das Auto steht. Sie warnt die Insassen beim Öffnen der Tür, wenn sich von hinten ein Fahrzeug nähert.",
+        "Beim A4 (2015) blieb die Warnung nach dem Ausschalten der Zündung noch etwa drei Minuten aktiv.",
+        "Im A4 leuchten Lichtleiter in der inneren Türöffnung auf; in gefährlichen Situationen blinken zusätzlich helle rote LEDs.",
+        "Im Q6 e-tron leuchten beim Ziehen am Türgriff der LED-Streifen in der Tür und eine LED im Außenspiegel, ein Ton erklingt, und das Öffnen der Tür wird kurz verzögert."
+      ],
+      "tr": [
+        "Fonksiyon araç durur durmaz aktif oluyor. Arkadan bir araç yaklaşıyorsa yolcuları kapıyı açarken uyarıyor.",
+        "A4'te (2015) uyarı kontak kapatıldıktan sonra yaklaşık üç dakika daha aktif kalıyordu.",
+        "A4'te iç kapı açma bölgesindeki ışık iletkenleri yanıyor; tehlikeli durumlarda ayrıca parlak kırmızı LED'ler yanıp sönüyor.",
+        "Q6 e-tron'da kapı koluna çekildiğinde kapıdaki LED şerit ve dış aynadaki bir LED yanıyor, bir ses çalıyor ve kapının açılması kısa süre geciktiriliyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler katılır?",
+      "de": [
+        "Radarsensoren hinten überwachen den Bereich hinter und neben dem Auto. Es sind oft dieselben Sensoren wie für den Spurwechselassistenten (Audi side assist).",
+        "Türsteuergeräte erkennen, dass ein Türgriff betätigt wird, und steuern die Warnleuchten in der Tür.",
+        "Je nach Modell: elektrischer Türöffner, der das Öffnen kurz verzögern kann.",
+        "Die Energieversorgung muss auch kurz nach dem Abstellen noch für die Sensoren reichen (Nachlauf)."
+      ],
+      "tr": [
+        "Arka radar sensörleri aracın arkasını ve yanlarını izliyor. Bunlar çoğu zaman şerit değiştirme asistanıyla (Audi side assist) aynı sensörler.",
+        "Kapı kontrol üniteleri kapı kolunun kullanıldığını algılıyor ve kapıdaki uyarı ışıklarını yönetiyor.",
+        "Modele göre: kapının açılmasını kısa süre geciktirebilen elektrikli kapı açıcı.",
+        "Araç kapatıldıktan kısa süre sonra da sensörlerin enerjisi yetmeli (gecikmeli çalışma)."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanımı",
+      "de": [
+        "Der Fahrer muss nichts tun: Die Funktion arbeitet automatisch, wenn das Auto steht. Bei vielen Modellen lässt sie sich im MMI zusammen mit dem Spurwechselassistenten ein- oder ausschalten."
+      ],
+      "tr": [
+        "Sürücünün bir şey yapmasına gerek yok: Fonksiyon araç dururken otomatik çalışıyor. Birçok modelde MMI'da şerit değiştirme asistanıyla birlikte açılıp kapatılabiliyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir?",
+      "de": [
+        "Objekt von hinten simulieren (Auto, Radfahrer) und Türgriff betätigen: Leuchten die Warn-LEDs, kommt der Ton, wird die Tür verzögert?",
+        "Kein Objekt: Es darf keine Warnung kommen.",
+        "Zeitverhalten: Ist die Funktion nach Zündung aus noch für die vorgesehene Zeit aktiv – und danach aus?",
+        "Alle Türen prüfen, auch hinten links und hinten rechts.",
+        "Fehlerfall: Radarsensor nicht verfügbar – Meldung an den Fahrer?"
+      ],
+      "tr": [
+        "Arkadan bir nesne simüle et (araç, bisikletli) ve kapı kolunu çek: Uyarı LED'leri yanıyor mu, ses geliyor mu, kapı gecikiyor mu?",
+        "Nesne yok: Hiç uyarı gelmemeli.",
+        "Zamanlama: Kontak kapandıktan sonra fonksiyon öngörülen süre boyunca aktif kalıyor mu – ve sonra kapanıyor mu?",
+        "Tüm kapıları kontrol et, arka sol ve arka sağ dahil.",
+        "Hata durumu: Radar sensörü yok – sürücüye mesaj veriliyor mu?"
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Ausstiegswarnung", "tr": "İnerken uyarı", "erklaerung_tr": "Kapı açılırken arkadan gelen trafiğe karşı uyarı."},
+    {"de": "Türsteuergerät", "tr": "Kapı kontrol ünitesi", "erklaerung_tr": "Kapıdaki camları, kilitleri ve ışıkları yöneten ünite."},
+    {"de": "Lichtleiter", "tr": "Işık iletkeni", "erklaerung_tr": "Işığı bir şerit boyunca dağıtan plastik parça."},
+    {"de": "Nachlauf", "tr": "Gecikmeli çalışma", "erklaerung_tr": "Kontak kapandıktan sonra bir sistemin bir süre daha çalışması."},
+    {"de": "Spurwechselassistent", "tr": "Şerit değiştirme asistanı", "erklaerung_tr": "Kör noktadaki araçlara karşı uyaran sistem (Audi side assist)."}
+  ],
+  "quiz": [
+    {"frage_de": "Wann ist die Ausstiegswarnung aktiv?", "frage_tr": "İnerken uyarı ne zaman aktif?", "antwort_de": "Wenn das Auto steht – und noch kurze Zeit nach dem Ausschalten der Zündung.", "antwort_tr": "Araç dururken – ve kontak kapandıktan sonra kısa bir süre daha."},
+    {"frage_de": "Womit erkennt das Auto Fahrzeuge von hinten?", "frage_tr": "Araç arkadan gelen araçları neyle algılar?", "antwort_de": "Mit Radarsensoren hinten.", "antwort_tr": "Arka radar sensörleriyle."},
+    {"frage_de": "Wie warnt der Q6 e-tron?", "frage_tr": "Q6 e-tron nasıl uyarır?", "antwort_de": "LED-Streifen in der Tür, LED im Außenspiegel, Ton und kurz verzögertes Öffnen der Tür.", "antwort_tr": "Kapıdaki LED şerit, dış aynadaki LED, ses ve kapının kısa süre geç açılması."},
+    {"frage_de": "Welcher Negativtest ist wichtig?", "frage_tr": "Hangi negatif test önemli?", "antwort_de": "Ohne Objekt von hinten darf keine Warnung kommen.", "antwort_tr": "Arkadan nesne yokken hiç uyarı gelmemeli."}
+  ],
+  "weitere_quellen": [
+    {"title": "Audi Q6 e-tron – Driver assistance systems", "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q6-e-tron-driver-assistance-systems-en"}
+  ]
+}
