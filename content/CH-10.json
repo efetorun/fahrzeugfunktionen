@@ -1,0 +1,122 @@
+{
+  "id": "CH-10",
+  "titel_de": "Audi drive select und drive select Assistent",
+  "titel_tr": "Audi drive select ve drive select asistanı",
+  "gelernt_am": "2026-12-20",
+  "kurz": {
+    "de": "Mit Audi drive select wählt der Fahrer, wie sich das Auto anfühlen soll: komfortabel, ausgewogen oder sportlich. Ein einziger Moduswechsel verstellt gleichzeitig mehrere Systeme wie Fahrwerk, Lenkung, Motor und Getriebe.",
+    "tr": "Audi drive select ile sürücü aracın nasıl hissettireceğini seçer: konforlu, dengeli ya da sportif. Tek bir mod değişikliği aynı anda süspansiyon, direksiyon, motor ve şanzıman gibi birden fazla sistemi ayarlar."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Ne işe yarar?",
+      "de": [
+        "Audi drive select ist ein Fahrdynamiksystem. Es bündelt die Einstellungen vieler Systeme in wenigen Fahrmodi, damit der Fahrer nicht jedes System einzeln einstellen muss.",
+        "Typische Modi sind „comfort“ (bequem), „auto“ (ausgewogen) und „dynamic“ (sportlich). Dazu kommt „individual“, in dem der Fahrer jedes System selbst einstellt. Neuere Modelle haben zusätzlich „efficiency“ (sparsam); SUV- und allroad-Modelle je nach Ausstattung auch Modi für schlechte Wege („offroad“ / „allroad“).",
+        "Der drive select Assistent in neueren Modellen (Plattformen PPE und PPC) wählt den Modus automatisch passend zum Fahrstil und zur aktuellen Fahrsituation."
+      ],
+      "tr": [
+        "Audi drive select bir sürüş dinamiği sistemi. Birçok sistemin ayarını birkaç sürüş modunda topluyor; böylece sürücünün her sistemi tek tek ayarlaması gerekmiyor.",
+        "Tipik modlar: „comfort“ (konforlu), „auto“ (dengeli) ve „dynamic“ (sportif). Bunlara ek olarak sürücünün her sistemi kendisinin ayarladığı „individual“ modu var. Yeni modellerde ayrıca „efficiency“ (ekonomik) modu bulunuyor; SUV ve allroad modellerde donanıma göre bozuk yollar için modlar da olabiliyor („offroad“ / „allroad“).",
+        "Yeni modellerdeki (PPE ve PPC platformları) drive select asistanı, modu sürüş tarzına ve o anki sürüş durumuna göre otomatik seçiyor."
+      ]
+    },
+    {
+      "titel_de": "Was wird dabei verstellt?",
+      "titel_tr": "Neler ayarlanıyor?",
+      "de": [
+        "Fahrwerk: Härte der Stoßdämpfer und – falls vorhanden – Höhe der Luftfederung.",
+        "Motor: wie direkt das Auto auf das Gaspedal reagiert (Gaspedalkennlinie).",
+        "Automatikgetriebe: wann hoch- und heruntergeschaltet wird (Schaltpunkte).",
+        "Lenkung: wie stark die Lenkung unterstützt (leicht oder straff); bei Progressiv- oder Dynamiklenkung auch die Übersetzung.",
+        "Sicherheitssysteme: zum Beispiel, wie früh die Gurtstraffer im Notfall vorbereitet werden.",
+        "Je nach Ausstattung weitere Module: Sportdifferenzial, Kurvenlicht (adaptive light), Dynamiklenkung, Motorsound, Abstandsregeltempomat oder Klimaanlage im efficiency-Modus."
+      ],
+      "tr": [
+        "Süspansiyon: amortisörlerin sertliği ve – varsa – havalı süspansiyonun yüksekliği.",
+        "Motor: aracın gaz pedalına ne kadar hızlı tepki verdiği (gaz pedalı karakteristiği).",
+        "Otomatik şanzıman: ne zaman vites büyütüp küçülttüğü (vites geçiş noktaları).",
+        "Direksiyon: direksiyonun ne kadar destek verdiği (hafif ya da sıkı); progresif veya dinamik direksiyonda ayrıca direksiyon oranı.",
+        "Güvenlik sistemleri: örneğin acil durumda emniyet kemeri gerdiricilerinin ne kadar erken hazırlandığı.",
+        "Donanıma göre ek modüller: spor diferansiyel, viraj ışığı (adaptive light), dinamik direksiyon, motor sesi, mesafeli hız sabitleyici veya efficiency modunda klima."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanımı",
+      "de": [
+        "Je nach Modell über eine Taste in der Mittelkonsole (oft in der Nähe des Wählhebels) oder über das MMI-Menü. Bei neueren RS-Modellen gibt es zusätzlich eine RS-Taste am Lenkrad für gespeicherte RS-Modi.",
+        "Der gewählte Modus wird im Kombiinstrument bzw. im MMI kurz angezeigt.",
+        "Im Modus „individual“ stellt der Fahrer im MMI jedes System einzeln ein, zum Beispiel Lenkung „comfort“ und Motor „dynamic“.",
+        "Hinweis: Die genaue Bedienung unterscheidet sich je nach Modell und Baujahr – im Zweifel gilt die Betriebsanleitung des Fahrzeugs."
+      ],
+      "tr": [
+        "Modele göre orta konsoldaki bir tuşla (genelde vites kolunun yakınında) ya da MMI menüsünden seçiliyor. Yeni RS modellerde ayrıca direksiyonda kayıtlı RS modları için bir RS tuşu var.",
+        "Seçilen mod gösterge panelinde veya MMI ekranında kısa süre gösteriliyor.",
+        "„individual“ modunda sürücü MMI'da her sistemi ayrı ayarlıyor, örneğin direksiyon „comfort“, motor „dynamic“.",
+        "Not: Kullanım modele ve model yılına göre değişiyor – emin olunmayan durumda aracın kullanım kılavuzu geçerli."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler devrede?",
+      "de": [
+        "Bedienteil (Taste oder MMI) → ein zentrales Steuergerät verteilt den gewählten Modus über das Fahrzeugnetz.",
+        "Empfänger sind unter anderem: Motorsteuerung, Getriebesteuerung, Lenkung, Fahrwerks- bzw. Dämpferregelung, Luftfederung, Allrad- bzw. Differenzialsteuerung, Licht, Klimaanlage und Kombiinstrument.",
+        "Bei neueren Modellen mit E3-Architektur übernehmen große Domänenrechner viele dieser Aufgaben."
+      ],
+      "tr": [
+        "Kumanda (tuş veya MMI) → merkezi bir kontrol ünitesi seçilen modu araç ağı üzerinden dağıtıyor.",
+        "Bu bilgiyi alanlar arasında şunlar var: motor kontrolü, şanzıman kontrolü, direksiyon, süspansiyon/amortisör kontrolü, havalı süspansiyon, dört çeker/diferansiyel kontrolü, aydınlatma, klima ve gösterge paneli.",
+        "E3 mimarili yeni modellerde bu görevlerin birçoğunu büyük alan bilgisayarları (domain computer) üstleniyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir?",
+      "de": [
+        "Moduswechsel: Jeden Modus per Taste und per MMI wählen und prüfen, ob alle beteiligten Steuergeräte den neuen Modus übernehmen (Signale auf dem Bus prüfen).",
+        "Anzeige: Erscheint der richtige Modus im Kombiinstrument und im MMI?",
+        "individual: Wirkt jede Einzeleinstellung nur auf das richtige System?",
+        "Neustart: Welcher Modus ist nach dem Aus- und Einschalten aktiv – der zuletzt gewählte oder ein Standardmodus? Das muss der Spezifikation entsprechen.",
+        "Fehlerfall: Fällt ein beteiligtes Steuergerät aus oder fehlt eine Botschaft – wie reagieren die anderen? Gibt es eine Fehlermeldung oder einen Ersatzmodus?",
+        "Varianten: Ein Fahrzeug ohne Luftfederung darf auch keine Luftfederungs-Einstellungen anbieten."
+      ],
+      "tr": [
+        "Mod değişimi: Her modu tuşla ve MMI'dan seç; ilgili tüm kontrol ünitelerinin yeni modu alıp almadığını kontrol et (veri yolundaki sinyallere bak).",
+        "Gösterge: Gösterge panelinde ve MMI'da doğru mod çıkıyor mu?",
+        "individual: Her tekil ayar sadece doğru sisteme mi etki ediyor?",
+        "Yeniden başlatma: Araç kapatılıp açıldıktan sonra hangi mod aktif – son seçilen mi, varsayılan mod mu? Bu, spesifikasyona uygun olmalı.",
+        "Hata durumu: İlgili bir kontrol ünitesi devre dışı kalırsa ya da bir mesaj gelmezse diğerleri nasıl tepki veriyor? Hata mesajı veya yedek mod var mı?",
+        "Varyantlar: Havalı süspansiyonu olmayan bir araç, havalı süspansiyon ayarlarını da göstermemeli."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Fahrdynamik", "tr": "Sürüş dinamiği", "erklaerung_tr": "Aracın hızlanma, frenleme ve virajdaki davranışı."},
+    {"de": "Fahrmodus", "tr": "Sürüş modu", "erklaerung_tr": "Birçok sistemin ayarlarını bir arada tutan seçenek (comfort, dynamic …)."},
+    {"de": "Kennlinie", "tr": "Karakteristik eğrisi", "erklaerung_tr": "Bir sistemin girdiye nasıl tepki vereceğini belirleyen ayar, örneğin gaz pedalı ne kadar basılınca ne kadar güç."},
+    {"de": "Dämpferregelung", "tr": "Amortisör kontrolü", "erklaerung_tr": "Amortisörlerin sertliğinin elektronik olarak ayarlanması."},
+    {"de": "Schaltpunkt", "tr": "Vites geçiş noktası", "erklaerung_tr": "Otomatik şanzımanın vites değiştirdiği devir/hız."},
+    {"de": "Lenkunterstützung", "tr": "Direksiyon desteği", "erklaerung_tr": "Direksiyonu çevirmeyi kolaylaştıran elektrikli yardım."},
+    {"de": "Gurtstraffer", "tr": "Emniyet kemeri gerdiricisi", "erklaerung_tr": "Tehlike anında kemeri sıkan sistem."},
+    {"de": "Sportdifferenzial", "tr": "Spor diferansiyel", "erklaerung_tr": "Gücü arka tekerlekler arasında farklı dağıtarak viraj dönüşünü kolaylaştıran sistem."},
+    {"de": "Klemmenwechsel", "tr": "Kontak durumu değişimi", "erklaerung_tr": "Aracın kontağının açılıp kapanması (test için önemli an)."}
+  ],
+  "quiz": [
+    {"frage_de": "Welche drei Grundmodi hat Audi drive select typischerweise?", "frage_tr": "Audi drive select'in tipik üç temel modu hangileri?",
+     "antwort_de": "comfort, auto und dynamic (dazu individual und je nach Modell efficiency).", "antwort_tr": "comfort, auto ve dynamic (ek olarak individual ve modele göre efficiency)."},
+    {"frage_de": "Was macht der Modus „individual“?", "frage_tr": "„individual“ modu ne yapar?",
+     "antwort_de": "Der Fahrer stellt jedes System einzeln ein, zum Beispiel Lenkung und Motor unterschiedlich.", "antwort_tr": "Sürücü her sistemi ayrı ayarlar, örneğin direksiyonu ve motoru farklı modlarda."},
+    {"frage_de": "Nenne drei Systeme, die drive select verändert.", "frage_tr": "drive select'in değiştirdiği üç sistem say.",
+     "antwort_de": "Zum Beispiel Stoßdämpfer, Gaspedalkennlinie, Schaltpunkte, Lenkunterstützung.", "antwort_tr": "Örneğin amortisörler, gaz pedalı karakteristiği, vites geçiş noktaları, direksiyon desteği."},
+    {"frage_de": "Was macht der drive select Assistent?", "frage_tr": "drive select asistanı ne yapar?",
+     "antwort_de": "Er wählt den Modus automatisch passend zu Fahrstil und Fahrsituation.", "antwort_tr": "Modu sürüş tarzına ve sürüş durumuna göre otomatik seçer."},
+    {"frage_de": "Warum ist drive select ein guter Test für ein Gesamtfahrzeug-HiL?", "frage_tr": "drive select neden tüm araç HiL'i için iyi bir test?",
+     "antwort_de": "Weil ein einziger Moduswechsel viele Steuergeräte gleichzeitig betrifft – man prüft, ob alle die Einstellung richtig übernehmen.", "antwort_tr": "Çünkü tek bir mod değişikliği aynı anda birçok kontrol ünitesini etkiler – hepsinin ayarı doğru alıp almadığı kontrol edilir."}
+  ],
+  "weitere_quellen": [
+    {"title": "PPE- und PPC-Modelle, Elektronikarchitektur E3: Safety and driving dynamics (drive select Assistent)", "url": "https://www.audi-technology-portal.de/en/electrics-electronics/safety-systems_en/ppe-und-ppc-modelle-elektronikarchitektur-e3-safty-and-driving-dynamics-en"}
+  ]
+}
