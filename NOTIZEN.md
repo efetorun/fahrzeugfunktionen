@@ -9,13 +9,13 @@ Diese Datei ist die Übergabe für jede neue Sitzung mit Claude. Wer hier weiter
 - Ergebnis ist diese GitHub-Pages-Seite: https://efetorun.github.io/fahrzeugfunktionen/
 - Die Unterhaltung mit dem Repo-Inhaber läuft auf **Türkisch**; die Seiteninhalte sind zweisprachig (DE/TR).
 
-## Stand (20.12.2026)
+## Stand (21.12.2026)
 
-- 16 von 99 gelernt: CH-10, ARCH-01, ARCH-02, ARCH-03, SW-01, ADAS-01, ADAS-06, ADAS-10, ADAS-12, ADAS-13, ADAS-14, CTRL-01, CTRL-02, MM-02, LIGHT-01, LIGHT-07.
+- 31 von 99 gelernt: ARCH-01, ARCH-02, ARCH-03, SW-01, ADAS-01, ADAS-06, ADAS-10, ADAS-12, ADAS-13, ADAS-14, CTRL-01, CTRL-02, MM-02, LIGHT-01, LIGHT-07, SAFE-01, SAFE-03, DT-01, DT-02, DT-07, DT-08, DT-10, CH-07, CH-10, ADAS-02, ADAS-03, ADAS-04, ADAS-05, ADAS-07, ADAS-08, ADAS-09.
 - Welche Funktion „gelernt“ ist, ergibt sich allein daraus, ob `content/<ID>.json` existiert.
 
 **Nächste 15** (nach `reihenfolge` in `tools/katalog.json`):
-SAFE-01, SAFE-03, DT-01, DT-02, DT-07, DT-08, DT-10, CH-07, ADAS-02, ADAS-03, ADAS-04, ADAS-05, ADAS-07, ADAS-08, ADAS-09.
+ADAS-15, ADAS-16, ADAS-17, ADAS-18, ADAS-21, CTRL-03, MM-01, MM-03, MM-06, LIGHT-02, LIGHT-03, LIGHT-05, LIGHT-06, SAFE-02, DT-03.
 
 Die Reihenfolge allgemein: Funktionen mit hoher HiL-Relevanz zuerst, dann mittlere, niedrige, Rest; innerhalb davon in Katalogreihenfolge. `reihenfolge` im Katalog bildet das bereits ab – einfach die nächsten ohne Inhaltsdatei nehmen.
 
@@ -61,6 +61,8 @@ Keine Abhängigkeiten außer Python 3. `.nojekyll` wird nicht gebraucht.
 4. `content/<ID>.json` schreiben, `gelernt_am` = heutiges Datum.
 5. `python3 tools/build.py`
 6. Prüfen: alle JSON gültig; Seiten bei 390 px und 1200 px ohne horizontalen Überlauf und ohne Konsolenfehler (Playwright).
+   - `playwright install` ist im Container gesperrt (cdn.playwright.dev). Stattdessen `pip install playwright` und Chrome Headless Shell direkt laden: `https://storage.googleapis.com/chrome-for-testing-public/131.0.6778.85/linux64/chrome-headless-shell-linux64.zip`, dann `chromium.launch(executable_path=…)`.
+   - Portal-Artikel: `curl` auf audi-technology-portal.de ist gesperrt, WebFetch funktioniert. SAFE-Funktionen haben keine Katalogartikel → Allgemeinwissen + `weitere_quellen`.
 7. Hochladen über die GitHub-Weboberfläche mit Claude in Chrome (der Inhaber ist dort angemeldet). Pro Ordner: `https://github.com/efetorun/fahrzeugfunktionen/upload/main/<ordner>` öffnen, Dateien in das File-Input laden, Commit-Zusammenfassung und Beschreibung ausfüllen, „Commit changes“.
    - `funktionen/` (neue HTML-Seiten), `content/` (neue JSON), Wurzel (`index.html`); `assets/` und `tools/` nur, wenn geändert.
    - Commit-Beschreibung:
