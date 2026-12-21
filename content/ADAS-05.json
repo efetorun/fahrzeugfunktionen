@@ -1,0 +1,111 @@
+{
+  "id": "ADAS-05",
+  "titel_de": "Spurwechselwarnung (Audi side assist)",
+  "titel_tr": "Şerit değiştirme uyarısı (Audi side assist)",
+  "gelernt_am": "2026-12-21",
+  "kurz": {
+    "de": "Zwei Radarsensoren im Heck überwachen den Bereich hinter und neben dem Auto bis etwa 70 m. Ist ein Fahrzeug im toten Winkel oder nähert es sich schnell, leuchtet eine LED im Außenspiegel. Setzt der Fahrer trotzdem den Blinker, blinkt die LED hell als Warnung. Verwandt ist die Ausstiegswarnung, die beim Öffnen der Tür vor Radfahrern warnt.",
+    "tr": "Arkadaki iki radar sensörü aracın arkasını ve yanını yaklaşık 70 m'ye kadar izliyor. Kör noktada bir araç varsa veya hızla yaklaşıyorsa yan aynada bir LED yanıyor. Sürücü buna rağmen sinyal verirse LED uyarı olarak parlak şekilde yanıp sönüyor. Benzer bir fonksiyon da kapıyı açarken bisikletlilere karşı uyaran iniş uyarısı."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Beim Spurwechsel übersieht man leicht Fahrzeuge im toten Winkel oder solche, die mit hoher Geschwindigkeit von hinten kommen. Side assist hilft dabei.",
+        "Das System warnt nur, es greift nicht ein (keine Lenk- oder Bremseingriffe). In Kombination mit dem Spurhalteassistenten können neuere Systeme allerdings gegenlenken.",
+        "Aktiv ab einer Mindestgeschwindigkeit – beim Audi Q2 (2016) ab 15 km/h.",
+        "Bei Audi heißt die Funktion je nach Generation ‚side assist‘ oder ‚Spurwechselwarnung‘."
+      ],
+      "tr": [
+        "Şerit değiştirirken kör noktadaki veya arkadan yüksek hızla gelen araçları gözden kaçırmak kolay. Side assist burada yardımcı oluyor.",
+        "Sistem sadece uyarıyor, müdahale etmiyor (direksiyon veya fren müdahalesi yok). Ancak şerit takip asistanıyla birlikte yeni sistemler ters yönde direksiyon çevirebiliyor.",
+        "Belirli bir minimum hızdan itibaren aktif – Audi Q2'de (2016) 15 km/s'den itibaren.",
+        "Audi'de fonksiyonun adı nesle göre 'side assist' veya 'Spurwechselwarnung' (şerit değiştirme uyarısı)."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Sensoren: Zwei Radarsensoren hinten links und rechts (früher 24 GHz, heute meist 77-GHz-Eckradare) erfassen bis etwa 70 m nach hinten.",
+        "Ein Steuergerät wertet Position und Relativgeschwindigkeit der Objekte aus und entscheidet, ob ein Fahrzeug kritisch ist: im toten Winkel oder so schnell, dass es bald neben dem eigenen Auto ist.",
+        "Informationsstufe: Eine gelbe LED im Gehäuse des betroffenen Außenspiegels leuchtet. Sie ist so angebracht, dass der Fahrer sie vor allem beim Blick in den Spiegel sieht – damit sie nicht ständig ablenkt.",
+        "Warnstufe: Setzt der Fahrer trotzdem den Blinker in diese Richtung, wird die LED heller und blinkt mehrmals.",
+        "Die Helligkeit passt sich dem Umgebungslicht an und kann im MMI eingestellt werden."
+      ],
+      "tr": [
+        "Sensörler: Arkada solda ve sağda iki radar sensörü (eskiden 24 GHz, bugün genelde 77 GHz köşe radarları) yaklaşık 70 m geriye kadar algılıyor.",
+        "Bir kontrol ünitesi nesnelerin konumunu ve göreli hızını değerlendiriyor ve bir aracın kritik olup olmadığına karar veriyor: kör noktada mı, yoksa yakında aracın yanına gelecek kadar hızlı mı.",
+        "Bilgi kademesi: İlgili yan aynanın gövdesindeki sarı bir LED yanıyor. Sürücü onu esas olarak aynaya baktığında görecek şekilde yerleştirilmiş – sürekli dikkat dağıtmasın diye.",
+        "Uyarı kademesi: Sürücü buna rağmen o yöne sinyal verirse LED daha parlak oluyor ve birkaç kez yanıp sönüyor.",
+        "Parlaklık ortam ışığına uyuyor ve MMI'dan ayarlanabiliyor."
+      ]
+    },
+    {
+      "titel_de": "Ausstiegswarnung",
+      "titel_tr": "İniş (kapı açma) uyarısı",
+      "de": [
+        "Die gleichen Heckradare arbeiten auch im Stand. Will ein Insasse die Tür öffnen, während sich von hinten ein Radfahrer oder Auto nähert, warnt das System.",
+        "Beim Q6 e-tron leuchten dazu der Lichtstreifen in der Tür und die Spiegel-LED, ein Ton erklingt, und das Öffnen der Tür wird kurz verzögert.",
+        "Die Funktion bleibt nach dem Abstellen des Fahrzeugs noch einige Minuten aktiv."
+      ],
+      "tr": [
+        "Aynı arka radarlar araç dururken de çalışıyor. Bir yolcu arkadan bir bisikletli veya araç yaklaşırken kapıyı açmak isterse sistem uyarıyor.",
+        "Q6 e-tron'da bunun için kapıdaki ışık şeridi ve ayna LED'i yanıyor, bir ses çalıyor ve kapının açılması kısa bir süre geciktiriliyor.",
+        "Fonksiyon araç kapatıldıktan sonra da birkaç dakika aktif kalıyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanım",
+      "de": [
+        "Ein- und Ausschalten im MMI unter Fahrerassistenz; der Zustand bleibt meist über den Neustart gespeichert.",
+        "Helligkeit der Spiegel-LED einstellbar.",
+        "Grenzen: verschmutzte oder durch Fahrradträger/Anhänger verdeckte Sensoren; bei Anhängerbetrieb wird die Funktion oft deaktiviert."
+      ],
+      "tr": [
+        "MMI'da sürüş asistanı altında açma kapama; durum genelde yeniden başlatmada kayıtlı kalıyor.",
+        "Ayna LED'inin parlaklığı ayarlanabiliyor.",
+        "Sınırlar: kirli veya bisiklet taşıyıcı/römorkla örtülmüş sensörler; römorkla kullanımda fonksiyon çoğu zaman devre dışı kalıyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Radar-Objekte simulieren (Objektliste oder Radar-Zielsimulator): Fahrzeug im toten Winkel, schnell von hinten, langsam überholtes Fahrzeug, das nicht warnen soll.",
+        "Stufen prüfen: Information ohne Blinker, Warnung mit Blinker; richtige Seite; Helligkeit bei Tag und Nacht.",
+        "Geschwindigkeit: knapp unter und über der Aktivierungsschwelle.",
+        "Ausstiegswarnung: Fahrzeug steht, Türgriff wird betätigt, Radfahrer nähert sich – LED, Ton und ggf. Verzögerung prüfen; auch nach dem Ausschalten der Zündung.",
+        "Störfälle: Sensor blockiert oder fehlt, Anhänger angehängt – Meldung ‚nicht verfügbar‘, keine Falschwarnungen."
+      ],
+      "tr": [
+        "Radar nesnelerini simüle etmek (nesne listesi veya radar hedef simülatörü): kör noktada araç, arkadan hızlı gelen, uyarı vermemesi gereken yavaşça sollanan araç.",
+        "Kademeleri kontrol etmek: sinyalsiz bilgi, sinyalli uyarı; doğru taraf; gündüz ve gece parlaklık.",
+        "Hız: aktivasyon eşiğinin hemen altı ve üstü.",
+        "İniş uyarısı: araç duruyor, kapı kolu çekiliyor, bisikletli yaklaşıyor – LED, ses ve varsa gecikmeyi kontrol etmek; kontak kapatıldıktan sonra da.",
+        "Arıza durumları: sensör engellenmiş veya yok, römork takılı – 'kullanılamıyor' mesajı, yanlış uyarı yok."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Toter Winkel", "tr": "Kör nokta", "erklaerung_tr": "Aynalarda görünmeyen, aracın yan arkasındaki bölge."},
+    {"de": "Spurwechselwarnung", "tr": "Şerit değiştirme uyarısı", "erklaerung_tr": "Kör noktadaki veya hızla yaklaşan araçlara karşı uyaran sistem."},
+    {"de": "Eckradar", "tr": "Köşe radarı", "erklaerung_tr": "Tamponun köşelerinde, yanları ve arkayı izleyen radar."},
+    {"de": "Relativgeschwindigkeit", "tr": "Göreli hız", "erklaerung_tr": "Diğer aracın kendi araca göre hız farkı."},
+    {"de": "Informationsstufe / Warnstufe", "tr": "Bilgi / uyarı kademesi", "erklaerung_tr": "Sürekli yanan LED (bilgi) ve sinyalde yanıp sönen LED (uyarı)."},
+    {"de": "Ausstiegswarnung", "tr": "İniş uyarısı", "erklaerung_tr": "Kapı açılırken arkadan gelen trafiğe karşı uyarı."},
+    {"de": "Radar-Zielsimulator", "tr": "Radar hedef simülatörü", "erklaerung_tr": "Test için radara sahte nesne yansıması veren cihaz."}
+  ],
+  "quiz": [
+    {"frage_de": "Wie weit nach hinten erfasst side assist?", "frage_tr": "Side assist ne kadar geriye kadar algılıyor?", "antwort_de": "Bis etwa 70 m.", "antwort_tr": "Yaklaşık 70 m'ye kadar."},
+    {"frage_de": "Was ist der Unterschied zwischen Informations- und Warnstufe?", "frage_tr": "Bilgi ve uyarı kademesi arasındaki fark ne?", "antwort_de": "Information: LED leuchtet dauerhaft. Warnung (bei gesetztem Blinker): LED wird heller und blinkt.", "antwort_tr": "Bilgi: LED sürekli yanıyor. Uyarı (sinyal verilince): LED daha parlak oluyor ve yanıp sönüyor."},
+    {"frage_de": "Warum ist die LED so angebracht, dass man sie vor allem beim Blick in den Spiegel sieht?", "frage_tr": "LED neden esas olarak aynaya bakınca görülecek şekilde yerleştirilmiş?", "antwort_de": "Damit sie den Fahrer nicht ständig ablenkt, aber beim Spurwechsel-Blick auffällt.", "antwort_tr": "Sürücünün dikkatini sürekli dağıtmasın ama şerit değiştirirken bakınca dikkat çeksin diye."},
+    {"frage_de": "Ab welcher Geschwindigkeit ist side assist beim Q2 aktiv?", "frage_tr": "Q2'de side assist hangi hızdan itibaren aktif?", "antwort_de": "Ab 15 km/h.", "antwort_tr": "15 km/s'den itibaren."},
+    {"frage_de": "Was macht die Ausstiegswarnung?", "frage_tr": "İniş uyarısı ne yapıyor?", "antwort_de": "Sie warnt beim Türöffnen vor sich von hinten nähernden Radfahrern oder Fahrzeugen, teils mit kurzer Verzögerung der Türöffnung.", "antwort_tr": "Kapı açılırken arkadan yaklaşan bisikletlilere veya araçlara karşı uyarıyor, bazen kapı açılmasını kısa süre geciktirerek."}
+  ],
+  "weitere_quellen": [
+    {"title": "Audi Q6 e-tron – Driver assistance systems", "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q6-e-tron-driver-assistance-systems-en"}
+  ]
+}

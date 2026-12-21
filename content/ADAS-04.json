@@ -1,0 +1,116 @@
+{
+  "id": "ADAS-04",
+  "titel_de": "Assistierter Spurwechsel (fahrerinitiiert)",
+  "titel_tr": "Destekli şerit değiştirme (sürücü başlatmalı)",
+  "gelernt_am": "2026-12-21",
+  "kurz": {
+    "de": "Ist der adaptive Fahrassistent auf der Autobahn aktiv, kann der Fahrer per Blinker einen Spurwechsel anstoßen. Das Auto prüft mit Radar und Kameras, ob die Nachbarspur frei ist, und lenkt dann selbst hinüber. Der Fahrer entscheidet, das Auto führt aus. Bei Audi kam die Funktion u. a. mit einem Update für PPE- und PPC-Modelle (Q6 e-tron, A6, A5, Q5) Ende 2025.",
+    "tr": "Otoyolda adaptif sürüş asistanı aktifken sürücü sinyalle bir şerit değişimi başlatabiliyor. Araç radar ve kameralarla yan şeridin boş olup olmadığını kontrol ediyor ve sonra kendisi geçiyor. Sürücü karar veriyor, araç uyguluyor. Audi'de fonksiyon diğerlerinin yanında 2025 sonunda PPE ve PPC modelleri (Q6 e-tron, A6, A5, Q5) için bir güncellemeyle geldi."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Normalerweise hält der adaptive Fahrassistent das Auto in seiner Spur, solange der Fahrer die Hände am Lenkrad hat. Für einen Spurwechsel musste der Fahrer bisher selbst lenken.",
+        "Mit dem assistierten Spurwechsel genügt es, den Blinker in die gewünschte Richtung zu setzen. Wenn die Situation es zulässt, lenkt das Auto selbstständig in die Zielspur und führt dort weiter.",
+        "‚Fahrerinitiiert‘ heißt: Das Auto schlägt keinen Spurwechsel von sich aus vor. Der Fahrer stößt ihn an und bleibt verantwortlich, auch für den Schulterblick.",
+        "Typisch nur auf Autobahnen bzw. baulich getrennten Straßen mit erkennbaren Markierungen, in einem bestimmten Geschwindigkeitsbereich; genaue Grenzen hängen von Modell und Markt ab (in der EU regelt UN-R 79 solche Lenkfunktionen)."
+      ],
+      "tr": [
+        "Normalde adaptif sürüş asistanı, sürücünün elleri direksiyondayken aracı şeridinde tutuyor. Şerit değiştirmek için sürücünün şimdiye kadar kendisi direksiyonu çevirmesi gerekiyordu.",
+        "Destekli şerit değiştirmede istenen yöne sinyal vermek yetiyor. Durum uygunsa araç kendiliğinden hedef şeride geçiyor ve orada devam ediyor.",
+        "'Sürücü başlatmalı' şu demek: Araç kendiliğinden şerit değişimi önermiyor. Sürücü başlatıyor ve omuz üstü kontrol dahil sorumlu kalıyor.",
+        "Tipik olarak sadece otoyollarda veya fiziksel olarak ayrılmış, çizgileri tanınabilen yollarda ve belirli bir hız aralığında; kesin sınırlar modele ve pazara bağlı (AB'de bu tür direksiyon fonksiyonlarını UN-R 79 düzenliyor)."
+      ]
+    },
+    {
+      "titel_de": "Ablauf eines Spurwechsels",
+      "titel_tr": "Bir şerit değişiminin akışı",
+      "de": [
+        "1. Voraussetzungen: adaptiver Fahrassistent aktiv, Hände am Lenkrad (bzw. Hands-free-Modus), Spurmarkierungen erkannt, Nachbarspur vorhanden.",
+        "2. Fahrer setzt den Blinker (je nach Modell muss er ihn ganz einrasten lassen).",
+        "3. Prüfung: Heckradare (wie beim Spurwechselwarner), Frontradar und Kameras überwachen die Zielspur – auch schnell von hinten kommende Fahrzeuge.",
+        "4. Ausführung: Ist die Lücke groß genug, lenkt das Auto ruhig hinüber, mit begrenzter Querbeschleunigung. Die Geschwindigkeit wird bei Bedarf angepasst.",
+        "5. Abschluss: In der neuen Spur übernimmt wieder die Spurführung, der Blinker wird zurückgesetzt.",
+        "Abbruch: Taucht während des Manövers ein Fahrzeug auf, lenkt der Fahrer gegen oder wird die Zeit überschritten, bricht das System ab und bleibt bzw. kehrt in die Ausgangsspur zurück."
+      ],
+      "tr": [
+        "1. Ön koşullar: adaptif sürüş asistanı aktif, eller direksiyonda (veya eller serbest modu), şerit çizgileri tanınmış, yan şerit mevcut.",
+        "2. Sürücü sinyal veriyor (modele göre kolu tamamen oturtması gerekiyor).",
+        "3. Kontrol: Arka radarlar (şerit değiştirme uyarısındaki gibi), ön radar ve kameralar hedef şeridi izliyor – arkadan hızla gelen araçlar dahil.",
+        "4. Uygulama: Boşluk yeterince büyükse araç sakin şekilde, sınırlı yanal ivmeyle geçiyor. Gerekirse hız ayarlanıyor.",
+        "5. Bitiş: Yeni şeritte şerit ortalama tekrar devralıyor, sinyal kapanıyor.",
+        "İptal: Manevra sırasında bir araç belirirse, sürücü ters yöne direksiyon çevirirse veya süre aşılırsa sistem iptal ediyor ve başlangıç şeridinde kalıyor veya oraya dönüyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Frontkamera und Frontradar: Spurerkennung und Verkehr vorne.",
+        "Heck- bzw. Eckradare: Verkehr in der Nachbarspur und von hinten.",
+        "Zentrales Fahrerassistenz-Steuergerät: Umfeldmodell, Entscheidung, Trajektorie.",
+        "Elektromechanische Lenkung: setzt das angeforderte Lenkmoment/den Lenkwinkel um.",
+        "Kartendaten: Straßentyp und ob die Funktion dort erlaubt ist.",
+        "Kombiinstrument und Head-up-Display: zeigen Bereitschaft, Ablauf und Abbruch."
+      ],
+      "tr": [
+        "Ön kamera ve ön radar: şerit tanıma ve öndeki trafik.",
+        "Arka veya köşe radarları: yan şeritteki ve arkadan gelen trafik.",
+        "Merkezi sürüş asistanı kontrol ünitesi: çevre modeli, karar, yörünge.",
+        "Elektromekanik direksiyon: istenen direksiyon torkunu/açısını uyguluyor.",
+        "Harita verileri: yol türü ve fonksiyonun orada izinli olup olmadığı.",
+        "Gösterge paneli ve head-up display: hazır olma, akış ve iptali gösteriyor."
+      ]
+    },
+    {
+      "titel_de": "Was zeigt das Auto an?",
+      "titel_tr": "Araç neyi gösteriyor?",
+      "de": [
+        "Im Kombiinstrument wird die Zielspur hervorgehoben, ein Pfeil zeigt die geplante Bewegung.",
+        "Ist ein Wechsel gerade nicht möglich (Nachbarspur belegt), zeigt das System das an und wartet eine gewisse Zeit, bevor es aufgibt.",
+        "Der Blinker blinkt während des gesamten Manövers."
+      ],
+      "tr": [
+        "Gösterge panelinde hedef şerit vurgulanıyor, bir ok planlanan hareketi gösteriyor.",
+        "Değişim o anda mümkün değilse (yan şerit dolu) sistem bunu gösteriyor ve vazgeçmeden önce bir süre bekliyor.",
+        "Sinyal tüm manevra boyunca yanıp sönüyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Szenarien: freie Nachbarspur, belegte Spur, Fahrzeug nähert sich schnell von hinten, Fahrzeug schert während des Manövers ein.",
+        "Fahrereingriffe: Blinker vorzeitig zurücknehmen, Gegenlenken, Bremsen – das Manöver muss sauber abbrechen.",
+        "Randbedingungen: unter/über dem Geschwindigkeitsbereich, Landstraße statt Autobahn (Kartendaten), fehlende Markierung, Baustelle.",
+        "Qualität: Querbeschleunigung und Dauer des Manövers, Zeitpunkt des Blinkens vor Lenkbeginn.",
+        "Sensorausfall: ein Heckradar fällt aus – kein Spurwechsel zu dieser Seite, Meldung an den Fahrer."
+      ],
+      "tr": [
+        "Senaryolar: boş yan şerit, dolu şerit, arkadan hızla yaklaşan araç, manevra sırasında araya giren araç.",
+        "Sürücü müdahaleleri: sinyali erken geri almak, ters direksiyon, fren – manevra düzgün iptal edilmeli.",
+        "Sınır koşulları: hız aralığının altı/üstü, otoyol yerine kırsal yol (harita verileri), eksik çizgi, yol çalışması.",
+        "Kalite: manevranın yanal ivmesi ve süresi, direksiyon başlamadan önceki sinyal süresi.",
+        "Sensör arızası: bir arka radar arızalanıyor – o tarafa şerit değişimi yok, sürücüye mesaj."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Assistierter Spurwechsel", "tr": "Destekli şerit değiştirme", "erklaerung_tr": "Sürücünün sinyaliyle aracın kendisinin şerit değiştirmesi."},
+    {"de": "Fahrerinitiiert", "tr": "Sürücü başlatmalı", "erklaerung_tr": "Manevrayı araç değil, sürücü (sinyalle) başlatıyor."},
+    {"de": "Zielspur", "tr": "Hedef şerit", "erklaerung_tr": "Aracın geçmek istediği komşu şerit."},
+    {"de": "Trajektorie", "tr": "Yörünge", "erklaerung_tr": "Aracın izleyeceği planlanmış yol."},
+    {"de": "Querbeschleunigung", "tr": "Yanal ivme", "erklaerung_tr": "Yana doğru ivme; konfor ve güvenlik için sınırlanıyor."},
+    {"de": "UN-R 79", "tr": "UN-R 79 yönetmeliği", "erklaerung_tr": "Direksiyon sistemleri ve otomatik direksiyon fonksiyonları için BM/AB kuralı."},
+    {"de": "Umfeldmodell", "tr": "Çevre modeli", "erklaerung_tr": "Sensör verilerinden oluşturulan, aracın etrafındaki nesnelerin dijital resmi."}
+  ],
+  "quiz": [
+    {"frage_de": "Wie startet der Fahrer einen assistierten Spurwechsel?", "frage_tr": "Sürücü destekli şerit değişimini nasıl başlatıyor?", "antwort_de": "Durch Setzen des Blinkers in die gewünschte Richtung, während der adaptive Fahrassistent aktiv ist.", "antwort_tr": "Adaptif sürüş asistanı aktifken istenen yöne sinyal vererek."},
+    {"frage_de": "Welche Sensoren überwachen die Zielspur nach hinten?", "frage_tr": "Hedef şeridi arkaya doğru hangi sensörler izliyor?", "antwort_de": "Die Heck- bzw. Eckradare (wie beim Spurwechselwarner).", "antwort_tr": "Arka veya köşe radarları (şerit değiştirme uyarısındaki gibi)."},
+    {"frage_de": "Wann bricht das System den Spurwechsel ab?", "frage_tr": "Sistem şerit değişimini ne zaman iptal ediyor?", "antwort_de": "Wenn ein Fahrzeug in der Zielspur auftaucht, der Fahrer gegenlenkt oder bremst, oder die Zeit abläuft.", "antwort_tr": "Hedef şeritte bir araç belirdiğinde, sürücü ters direksiyon çevirdiğinde veya fren yaptığında ya da süre dolduğunda."},
+    {"frage_de": "Was bedeutet ‚fahrerinitiiert‘?", "frage_tr": "'Sürücü başlatmalı' ne anlama geliyor?", "antwort_de": "Das Auto schlägt keinen Spurwechsel selbst vor; der Fahrer entscheidet und bleibt verantwortlich.", "antwort_tr": "Araç kendiliğinden şerit değişimi önermiyor; sürücü karar veriyor ve sorumlu kalıyor."},
+    {"frage_de": "Mit welchem Update kam die Funktion zu Audi-PPE/PPC-Modellen?", "frage_tr": "Fonksiyon Audi PPE/PPC modellerine hangi güncellemeyle geldi?", "antwort_de": "Mit einem Hard- und Software-Update zum Modelljahreswechsel Ende 2025 (u. a. A5, A6, Q5, Q6 e-tron).", "antwort_tr": "2025 sonundaki model yılı değişiminde bir donanım ve yazılım güncellemesiyle (ör. A5, A6, Q5, Q6 e-tron)."}
+  ]
+}

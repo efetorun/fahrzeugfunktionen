@@ -1,0 +1,115 @@
+{
+  "id": "DT-08",
+  "titel_de": "Rekuperation und Brake-Blending",
+  "titel_tr": "Rejenerasyon (enerji geri kazanımı) ve fren harmanlama",
+  "gelernt_am": "2026-12-21",
+  "kurz": {
+    "de": "Bei der Rekuperation bremst die E-Maschine als Generator und lädt dabei die Batterie. Brake-Blending sorgt dafür, dass elektrisches und hydraulisches Bremsen unmerklich zusammenarbeiten: Bis etwa 0,3 g bremst bei Audi-E-Autos meist nur der Motor, erst darüber kommen die Radbremsen dazu. Über 90 % aller Bremsungen im Alltag lassen sich so rein elektrisch abdecken.",
+    "tr": "Rejenerasyonda elektrik motoru jeneratör olarak fren yapıyor ve bu sırada bataryayı şarj ediyor. Fren harmanlama (brake blending), elektrikli ve hidrolik frenlemenin fark edilmeden birlikte çalışmasını sağlıyor: Audi elektrikli araçlarında yaklaşık 0,3 g'ye kadar çoğunlukla sadece motor fren yapıyor, ancak bunun üzerinde tekerlek frenleri devreye giriyor. Günlük kullanımda frenlemelerin %90'dan fazlası böylece tamamen elektrikli karşılanabiliyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Beim normalen Bremsen wird Bewegungsenergie in den Bremsscheiben zu Wärme. Bei der Rekuperation wandelt die E-Maschine sie stattdessen in Strom um, der in die Batterie zurückfließt.",
+        "Zwei Arten: Schubrekuperation, wenn der Fahrer vom Gas geht, und Bremsrekuperation, wenn er das Bremspedal tritt.",
+        "Beim ersten Audi e-tron (2018) lieferte die Rekuperation bis zu 30 % der Reichweite. Aus 100 km/h waren bis zu 220 kW Rekuperationsleistung möglich.",
+        "Beim Q6 e-tron werden laut Audi rund 95 % der Bremsungen im Alltag durch Rekuperation abgedeckt."
+      ],
+      "tr": [
+        "Normal frenlemede hareket enerjisi fren disklerinde ısıya dönüşüyor. Rejenerasyonda ise elektrik motoru bu enerjiyi elektriğe çeviriyor ve bataryaya geri gönderiyor.",
+        "İki tür var: sürücü gazdan ayağını çektiğinde boşta (coasting) rejenerasyon ve fren pedalına bastığında fren rejenerasyonu.",
+        "İlk Audi e-tron'da (2018) rejenerasyon menzilin %30'una kadarını sağlıyordu. 100 km/s'den 220 kW'a kadar geri kazanım gücü mümkündü.",
+        "Audi'ye göre Q6 e-tron'da günlük frenlemelerin yaklaşık %95'i rejenerasyonla karşılanıyor."
+      ]
+    },
+    {
+      "titel_de": "Brake-Blending: elektrisch und hydraulisch gemischt",
+      "titel_tr": "Fren harmanlama: elektrikli ve hidrolik karışık",
+      "de": [
+        "Der Fahrer tritt auf das Bremspedal und wünscht eine bestimmte Verzögerung. Das Bremssystem berechnet, wie viel davon die E-Maschinen leisten können, und ergänzt den Rest hydraulisch.",
+        "Voraussetzung ist ein entkoppeltes Bremssystem (Brake-by-Wire, z. B. das integrierte Bremsregelsystem): Pedal und Hydraulik sind getrennt, ein Pedalsimulator erzeugt das gewohnte Pedalgefühl. So spürt der Fahrer nicht, wie viel gerade elektrisch und wie viel mechanisch gebremst wird.",
+        "Bis etwa 0,3 g verzögert der e-tron nur elektrisch; darüber kommen die Scheibenbremsen dazu. Die Aufteilung wird pro Achse entschieden.",
+        "Wie viel rekuperiert werden kann, hängt von der Batterie ab: Ist sie voll oder sehr kalt, nimmt sie wenig Strom auf. Dann bremst das System unmerklich mehr hydraulisch.",
+        "Damit die selten genutzten Scheiben nicht rosten, bremst das System in Abständen bewusst mit den Radbremsen (Bremsscheiben-Reinigung)."
+      ],
+      "tr": [
+        "Sürücü fren pedalına basıyor ve belirli bir yavaşlama istiyor. Fren sistemi bunun ne kadarını elektrik motorlarının karşılayabileceğini hesaplıyor ve geri kalanı hidrolik olarak tamamlıyor.",
+        "Bunun şartı pedal ile hidroliği ayıran bir fren sistemi (brake-by-wire, ör. entegre fren kontrol sistemi): Bir pedal simülatörü alışılmış pedal hissini oluşturuyor. Böylece sürücü o anda ne kadar elektrikli, ne kadar mekanik fren yapıldığını hissetmiyor.",
+        "e-tron yaklaşık 0,3 g'ye kadar sadece elektrikli yavaşlıyor; bunun üzerinde disk frenler ekleniyor. Dağılım her aks için ayrı belirleniyor.",
+        "Ne kadar geri kazanım yapılabileceği bataryaya bağlı: Doluysa veya çok soğuksa az akım alıyor. O zaman sistem fark ettirmeden daha fazla hidrolik fren yapıyor.",
+        "Az kullanılan diskler paslanmasın diye sistem belli aralıklarla bilerek tekerlek frenleriyle fren yapıyor (disk temizleme)."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanım",
+      "de": [
+        "Schaltwippen am Lenkrad: Beim e-tron drei Stufen – Segeln ohne Schleppmoment, Stufe 1 (leichte Verzögerung) und Stufe 2 (starke Verzögerung, nahezu ‚One-Pedal‘-Fahren).",
+        "Automatikmodus im MMI: Der prädiktive Effizienzassistent passt die Verzögerung vorausschauend an – anhand von Navigationsdaten (Tempolimits, Kurven, Ortseingänge) und vorausfahrendem Verkehr.",
+        "Fahrstufe B (je nach Modell): dauerhaft starke Rekuperation.",
+        "Die Leistungsanzeige im Kombiinstrument zeigt im Bereich ‚Charge‘, wie stark gerade rekuperiert wird."
+      ],
+      "tr": [
+        "Direksiyondaki vites kulakçıkları: e-tron'da üç kademe – sürükleme torku olmadan süzülme, kademe 1 (hafif yavaşlama) ve kademe 2 (güçlü yavaşlama, neredeyse 'tek pedal' sürüş).",
+        "MMI'da otomatik mod: Öngörülü verimlilik asistanı yavaşlamayı önceden ayarlıyor – navigasyon verilerine (hız sınırları, virajlar, yerleşim girişleri) ve öndeki trafiğe göre.",
+        "B vites konumu (modele göre): sürekli güçlü rejenerasyon.",
+        "Gösterge panelindeki güç göstergesi 'Charge' bölümünde o anda ne kadar güçlü geri kazanım yapıldığını gösteriyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Bremssystem mit Pedalwegsensor und Pedalsimulator: ermittelt den Verzögerungswunsch und baut hydraulischen Druck auf.",
+        "Antriebssteuerung und Inverter: setzen das generatorische Moment an jeder Achse um.",
+        "Batteriemanagement: meldet, wie viel Ladeleistung die Batterie gerade aufnehmen kann.",
+        "ESC/ABS: hat Vorrang. Droht ein Rad zu blockieren oder wird das Fahrzeug instabil, wird die Rekuperation sofort reduziert.",
+        "Navigation, Kamera und Radar: liefern die Daten für die vorausschauende Rekuperation."
+      ],
+      "tr": [
+        "Pedal yolu sensörü ve pedal simülatörü olan fren sistemi: yavaşlama isteğini belirliyor ve hidrolik basınç oluşturuyor.",
+        "Tahrik kontrolü ve invertör: her akstaki jeneratör torkunu uyguluyor.",
+        "Batarya yönetimi: bataryanın o anda ne kadar şarj gücü alabileceğini bildiriyor.",
+        "ESC/ABS: önceliği var. Bir tekerlek kilitlenecek gibi olursa veya araç dengesizleşirse rejenerasyon hemen azaltılıyor.",
+        "Navigasyon, kamera ve radar: öngörülü rejenerasyon için verileri sağlıyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Pedalprofile: verschiedene Bremspedal-Stellungen vorgeben; Gesamtverzögerung muss konstant bleiben, egal wie elektrisch und hydraulisch aufgeteilt wird.",
+        "Batterie-Randbedingungen: SoC nahe 100 % und niedrige Temperatur simulieren – weniger Rekuperation, mehr Hydraulik, ohne spürbaren Sprung.",
+        "Übergänge: beim Ausrollen bis zum Stillstand (Rekuperation nimmt bei kleiner Geschwindigkeit ab) und beim Wechsel der Rekuperationsstufe.",
+        "Stabilität: Niedrigreibwert (Eis) auf einer Achse – ABS/ESC-Eingriff muss die Rekuperation sofort zurücknehmen.",
+        "Fehlerfälle: Ausfall einer E-Maschine oder Kommunikationsfehler – volle Bremswirkung muss hydraulisch erhalten bleiben."
+      ],
+      "tr": [
+        "Pedal profilleri: farklı fren pedalı konumları vermek; elektrikli ve hidrolik dağılım nasıl olursa olsun toplam yavaşlama sabit kalmalı.",
+        "Batarya sınır koşulları: %100'e yakın SoC ve düşük sıcaklık simüle etmek – daha az rejenerasyon, daha fazla hidrolik, hissedilir bir sıçrama olmadan.",
+        "Geçişler: duruşa kadar süzülürken (düşük hızda rejenerasyon azalıyor) ve rejenerasyon kademesi değişirken.",
+        "Denge: bir aksta düşük sürtünme (buz) – ABS/ESC müdahalesi rejenerasyonu hemen geri çekmeli.",
+        "Arıza durumları: bir elektrik motorunun arızası veya iletişim hatası – tam fren etkisi hidrolik olarak korunmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Rekuperation", "tr": "Rejenerasyon / enerji geri kazanımı", "erklaerung_tr": "Frenleme enerjisini motoru jeneratör gibi kullanarak elektriğe çevirmek."},
+    {"de": "Schubrekuperation", "tr": "Boşta rejenerasyon", "erklaerung_tr": "Gaz bırakıldığında yapılan geri kazanım."},
+    {"de": "Brake-Blending", "tr": "Fren harmanlama", "erklaerung_tr": "Elektrikli ve hidrolik frenin fark ettirmeden birlikte kullanılması."},
+    {"de": "Pedalsimulator", "tr": "Pedal simülatörü", "erklaerung_tr": "Brake-by-wire sistemlerde alışılmış pedal hissini oluşturan parça."},
+    {"de": "Segeln", "tr": "Süzülme (coasting)", "erklaerung_tr": "Gaz bırakıldığında motorun fren yapmadan aracın serbestçe yuvarlanması."},
+    {"de": "One-Pedal-Driving", "tr": "Tek pedal sürüş", "erklaerung_tr": "Güçlü rejenerasyonla aracı çoğunlukla sadece gaz pedalıyla yavaşlatmak."},
+    {"de": "Prädiktiver Effizienzassistent (PEA)", "tr": "Öngörülü verimlilik asistanı", "erklaerung_tr": "Rota ve trafik verisine göre yavaşlamayı önceden ayarlayan sistem."},
+    {"de": "g (Erdbeschleunigung)", "tr": "g (yerçekimi ivmesi)", "erklaerung_tr": "Yaklaşık 9,81 m/s²; 0,3 g ≈ 3 m/s² yavaşlama."}
+  ],
+  "quiz": [
+    {"frage_de": "Bis zu welcher Verzögerung bremst der Audi e-tron meist rein elektrisch?", "frage_tr": "Audi e-tron hangi yavaşlamaya kadar çoğunlukla tamamen elektrikli fren yapıyor?", "antwort_de": "Bis etwa 0,3 g.", "antwort_tr": "Yaklaşık 0,3 g'ye kadar."},
+    {"frage_de": "Warum braucht man für Brake-Blending ein entkoppeltes Bremssystem?", "frage_tr": "Fren harmanlama için neden ayrık bir fren sistemi gerekiyor?", "antwort_de": "Damit das Pedalgefühl gleich bleibt, egal wie viel elektrisch oder hydraulisch gebremst wird.", "antwort_tr": "Ne kadar elektrikli veya hidrolik fren yapılırsa yapılsın pedal hissi aynı kalsın diye."},
+    {"frage_de": "Wann kann die Batterie wenig rekuperieren?", "frage_tr": "Batarya ne zaman az geri kazanım yapabilir?", "antwort_de": "Wenn sie fast voll oder sehr kalt ist.", "antwort_tr": "Neredeyse doluyken veya çok soğukken."},
+    {"frage_de": "Welche drei Rekuperationsstufen hat der e-tron über die Wippen?", "frage_tr": "e-tron'da kulakçıklarla seçilen üç rejenerasyon kademesi hangileri?", "antwort_de": "Segeln (kein Schleppmoment), Stufe 1 (leicht), Stufe 2 (stark).", "antwort_tr": "Süzülme (sürükleme torku yok), kademe 1 (hafif), kademe 2 (güçlü)."},
+    {"frage_de": "Warum bremst das System manchmal bewusst mit den Scheiben?", "frage_tr": "Sistem neden bazen bilerek disklerle fren yapıyor?", "antwort_de": "Damit die selten genutzten Bremsscheiben nicht rosten.", "antwort_tr": "Az kullanılan fren diskleri paslanmasın diye."}
+  ]
+}

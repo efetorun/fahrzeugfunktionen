@@ -1,0 +1,106 @@
+{
+  "id": "ADAS-02",
+  "titel_de": "Hands-free-Fahren (adaptiver Fahrassistent plus)",
+  "titel_tr": "Eller serbest sürüş (adaptif sürüş asistanı plus)",
+  "gelernt_am": "2026-12-21",
+  "kurz": {
+    "de": "Auf freigegebenen Autobahnabschnitten darf der Fahrer bis 130 km/h die Hände vom Lenkrad nehmen. Das Auto lenkt, bremst und beschleunigt selbst. Eine Kamera an der Lenksäule prüft, ob der Fahrer auf die Straße schaut. Es bleibt Level 2: Der Fahrer ist verantwortlich und muss jederzeit übernehmen können.",
+    "tr": "Onaylı otoyol bölümlerinde sürücü 130 km/s'ye kadar ellerini direksiyondan çekebiliyor. Araç kendisi direksiyonu çeviriyor, fren yapıyor ve hızlanıyor. Direksiyon kolonundaki bir kamera sürücünün yola bakıp bakmadığını kontrol ediyor. Yine de Seviye 2: Sürücü sorumlu ve her an kontrolü devralabilmeli."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Der adaptive Fahrassistent (siehe ACC/adaptiver Fahrassistent) verlangt normalerweise, dass der Fahrer die Hände am Lenkrad hat. Die Hands-free-Funktion erweitert das: Auf geeigneten Abschnitten bietet das System an, freihändig zu fahren.",
+        "Laut Audi (2025/2026, zuerst für den großen SUV Q9 bzw. SQ9): nur auf freigegebenen Autobahn- und Highway-Abschnitten, bis 130 km/h (85 mph), zunächst in Deutschland, USA und Kanada, später weitere Märkte und Modelle.",
+        "Das System übernimmt Lenken, Beschleunigen und Bremsen. Setzt der Fahrer den Blinker, unterstützt es einen Spurwechsel in diese Richtung.",
+        "Wichtig: Es handelt sich um teilautomatisiertes Fahren nach SAE-Level 2. Die Augen müssen auf der Straße bleiben – ‚hands-off‘, aber nicht ‚eyes-off‘."
+      ],
+      "tr": [
+        "Adaptif sürüş asistanı (bkz. ACC/adaptif sürüş asistanı) normalde sürücünün ellerinin direksiyonda olmasını istiyor. Eller serbest fonksiyonu bunu genişletiyor: Uygun bölümlerde sistem eller serbest sürüş öneriyor.",
+        "Audi'ye göre (2025/2026, önce büyük SUV Q9 veya SQ9 için): sadece onaylı otoyol bölümlerinde, 130 km/s'ye (85 mph) kadar, önce Almanya, ABD ve Kanada'da, sonra başka pazarlar ve modeller.",
+        "Sistem direksiyonu, hızlanmayı ve frenlemeyi üstleniyor. Sürücü sinyal verirse o yöne şerit değiştirmeyi destekliyor.",
+        "Önemli: Bu SAE Seviye 2'ye göre kısmi otomatik sürüş. Gözler yolda kalmalı – 'eller serbest' ama 'gözler serbest' değil."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es? Sensoren und Bedingungen",
+      "titel_tr": "Nasıl çalışır? Sensörler ve koşullar",
+      "de": [
+        "Umfeld: Langstreckenradar im Frontstoßfänger, seitliche Radarsensoren und die Frontkamera an der Windschutzscheibe erfassen Fahrspuren, Fahrzeuge und Verkehrszeichen.",
+        "Karte: Ob ein Abschnitt freigegeben ist, ergibt sich aus Navigations-Geodaten (z. B. baulich getrennte Fahrbahnen, keine Kreuzungen). Außerhalb dieser Bereiche gibt es kein Hands-free.",
+        "Fahrerbeobachtung: Eine Infrarotkamera an der Lenksäule verfolgt Augen- und Kopfposition. Schaut der Fahrer zu lange weg, folgen gestufte optische, akustische und haptische Warnungen.",
+        "Weitere Bedingungen (typisch): klare Fahrbahnmarkierungen, funktionierende Sensoren, kein Anhängerbetrieb, keine Baustelle, die das System nicht sicher erfasst."
+      ],
+      "tr": [
+        "Çevre: Ön tampondaki uzun menzilli radar, yan radar sensörleri ve ön camdaki ön kamera şeritleri, araçları ve trafik işaretlerini algılıyor.",
+        "Harita: Bir bölümün onaylı olup olmadığı navigasyon coğrafi verilerinden çıkıyor (ör. fiziksel olarak ayrılmış yollar, kavşak yok). Bu bölgelerin dışında eller serbest yok.",
+        "Sürücü izleme: Direksiyon kolonundaki bir kızılötesi kamera göz ve baş pozisyonunu takip ediyor. Sürücü çok uzun süre başka yere bakarsa kademeli görsel, sesli ve dokunsal uyarılar geliyor.",
+        "Diğer koşullar (tipik): net şerit çizgileri, çalışan sensörler, römork yok, sistemin güvenle algılayamadığı bir yol çalışması yok."
+      ]
+    },
+    {
+      "titel_de": "Übergabe und Notfall",
+      "titel_tr": "Devir ve acil durum",
+      "de": [
+        "Endet der freigegebene Abschnitt oder kann das System eine Situation nicht sicher beherrschen, fordert es den Fahrer zur Übernahme auf – zuerst mit Hinweis, dann mit zunehmend deutlichen Ton- und Lichtsignalen.",
+        "Der Fahrer übernimmt, indem er das Lenkrad greift; der adaptive Fahrassistent läuft dann normal mit Händen am Lenkrad weiter.",
+        "Reagiert der Fahrer gar nicht (z. B. medizinischer Notfall), bringt der Notfallassistent das Auto kontrolliert zum Stehen, schaltet Warnblinker ein und kann je nach Ausstattung einen Notruf auslösen."
+      ],
+      "tr": [
+        "Onaylı bölüm biterse veya sistem bir durumu güvenle yönetemezse sürücüden kontrolü devralmasını istiyor – önce bir bildirimle, sonra giderek belirginleşen ses ve ışık sinyalleriyle.",
+        "Sürücü direksiyonu tutarak devralıyor; adaptif sürüş asistanı ardından eller direksiyondayken normal şekilde devam ediyor.",
+        "Sürücü hiç tepki vermezse (ör. tıbbi acil durum), acil durum asistanı aracı kontrollü şekilde durduruyor, dörtlü flaşörü açıyor ve donanıma göre acil çağrı başlatabiliyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanım",
+      "de": [
+        "Der Fahrer aktiviert wie gewohnt den adaptiven Fahrassistenten. Ist Hands-free möglich, erscheint ein Hinweis im Audi virtual cockpit; die Statusanzeige (oft mit Farbwechsel des Lenkradsymbols) zeigt den Modus.",
+        "Spurwechsel: Blinker setzen, das Auto prüft die Nachbarspur und lenkt hinüber.",
+        "Abschalten: Bremspedal, Bedienhebel, oder aktives Lenken über den Übersteuerungsschwellwert."
+      ],
+      "tr": [
+        "Sürücü adaptif sürüş asistanını her zamanki gibi açıyor. Eller serbest mümkünse Audi virtual cockpit'te bir bildirim çıkıyor; durum göstergesi (çoğu zaman direksiyon simgesinin renk değiştirmesiyle) modu gösteriyor.",
+        "Şerit değiştirme: sinyal ver, araç yan şeridi kontrol edip geçiyor.",
+        "Kapatma: fren pedalı, kumanda kolu veya geçersiz kılma eşiğinin üzerinde aktif direksiyon hareketi."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Szenarien in der Fahrsimulation: Einfahrt in und Ausfahrt aus freigegebenen Abschnitten (Kartendaten), Geschwindigkeit um 130 km/h, Baustelle, fehlende Markierungen.",
+        "Fahrerbeobachtung: Blickrichtung und Augenschluss simulieren (oder Signal der Kamera vorgeben); Eskalationsstufen und Zeiten prüfen.",
+        "Übergabe: Fahrer reagiert sofort, spät oder nie – bis zum Notfallstopp mit Warnblinker.",
+        "Spurwechsel: Blinker mit freier und belegter Nachbarspur; Abbruch, wenn sich ein Fahrzeug schnell nähert.",
+        "Degradation: Ausfall eines Radars, der Frontkamera oder der Innenraumkamera – Hands-free darf dann nicht angeboten werden bzw. muss sauber beendet werden."
+      ],
+      "tr": [
+        "Sürüş simülasyonunda senaryolar: onaylı bölümlere giriş ve çıkış (harita verileri), 130 km/s civarı hız, yol çalışması, eksik şerit çizgileri.",
+        "Sürücü izleme: bakış yönünü ve göz kapanmasını simüle etmek (veya kamera sinyalini vermek); eskalasyon kademelerini ve süreleri kontrol etmek.",
+        "Devir: sürücü hemen, geç veya hiç tepki vermiyor – dörtlü flaşörlü acil duruşa kadar.",
+        "Şerit değiştirme: yan şerit boş ve doluyken sinyal; bir araç hızla yaklaşırsa iptal.",
+        "Kısıtlama: bir radarın, ön kameranın veya iç kameranın arızası – o zaman eller serbest önerilmemeli veya düzgün şekilde sonlandırılmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Hands-free / hands-off", "tr": "Eller serbest", "erklaerung_tr": "Sürücünün ellerini direksiyondan çekebildiği sürüş modu."},
+    {"de": "SAE-Level 2", "tr": "SAE Seviye 2", "erklaerung_tr": "Kısmi otomasyon: araç boyuna ve yanal kontrolü yapıyor, sorumluluk sürücüde."},
+    {"de": "Fahrerbeobachtungskamera", "tr": "Sürücü izleme kamerası", "erklaerung_tr": "Göz ve baş hareketlerinden dikkati ölçen iç mekân kamerası."},
+    {"de": "Übernahmeaufforderung", "tr": "Devralma talebi", "erklaerung_tr": "Sistemin sürücüden kontrolü geri almasını istemesi."},
+    {"de": "Notfallassistent", "tr": "Acil durum asistanı", "erklaerung_tr": "Sürücü tepki vermezse aracı kontrollü durduran fonksiyon."},
+    {"de": "Freigegebener Abschnitt", "tr": "Onaylı yol bölümü", "erklaerung_tr": "Harita verisine göre eller serbest sürüşe izin verilen otoyol kısmı."},
+    {"de": "Langstreckenradar", "tr": "Uzun menzilli radar", "erklaerung_tr": "Öndeki araçları uzaktan algılayan radar sensörü."}
+  ],
+  "quiz": [
+    {"frage_de": "Bis zu welcher Geschwindigkeit ist Hands-free-Fahren möglich?", "frage_tr": "Eller serbest sürüş hangi hıza kadar mümkün?", "antwort_de": "Bis 130 km/h (85 mph).", "antwort_tr": "130 km/s'ye (85 mph) kadar."},
+    {"frage_de": "Woher weiß das Auto, ob ein Abschnitt freigegeben ist?", "frage_tr": "Araç bir bölümün onaylı olduğunu nereden biliyor?", "antwort_de": "Aus den Navigations-Geodaten (Kartendaten).", "antwort_tr": "Navigasyon coğrafi verilerinden (harita verileri)."},
+    {"frage_de": "Warum ist Hands-free trotzdem nur Level 2?", "frage_tr": "Eller serbest neden yine de sadece Seviye 2?", "antwort_de": "Weil der Fahrer die Verantwortung behält und die Straße ständig beobachten muss.", "antwort_tr": "Çünkü sorumluluk sürücüde kalıyor ve yolu sürekli izlemek zorunda."},
+    {"frage_de": "Was macht die Kamera an der Lenksäule?", "frage_tr": "Direksiyon kolonundaki kamera ne yapıyor?", "antwort_de": "Sie verfolgt Augen- und Kopfposition, um die Aufmerksamkeit des Fahrers zu prüfen.", "antwort_tr": "Sürücünün dikkatini kontrol etmek için göz ve baş pozisyonunu takip ediyor."},
+    {"frage_de": "Was passiert, wenn der Fahrer auf keine Übernahmeaufforderung reagiert?", "frage_tr": "Sürücü hiçbir devralma talebine tepki vermezse ne olur?", "antwort_de": "Der Notfallassistent bremst das Auto kontrolliert bis zum Stillstand.", "antwort_tr": "Acil durum asistanı aracı kontrollü şekilde durana kadar frenliyor."}
+  ]
+}

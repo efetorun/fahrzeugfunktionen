@@ -1,0 +1,109 @@
+{
+  "id": "ADAS-09",
+  "titel_de": "Abbiegeassistent (vorne und hinten)",
+  "titel_tr": "Dönüş asistanı (ön ve arka)",
+  "gelernt_am": "2026-12-21",
+  "kurz": {
+    "de": "Der vordere Abbiegeassistent überwacht beim Linksabbiegen den Gegenverkehr. Erkennt er eine gefährliche Situation, bremst er das Auto bis zum Stillstand – noch in der eigenen Spur. Bei Q7 und A4 (2015) arbeitete er zwischen 2 und 10 km/h, beim Q6 e-tron bis 25 km/h. Der hintere Abbiegeassistent warnt beim Abbiegen vor Radfahrern, die von hinten kommen.",
+    "tr": "Ön dönüş asistanı sola dönerken karşıdan gelen trafiği izliyor. Tehlikeli bir durum algılarsa aracı durana kadar frenliyor – hâlâ kendi şeridindeyken. Q7 ve A4'te (2015) 2 ile 10 km/s arasında çalışıyordu, Q6 e-tron'da 25 km/s'ye kadar. Arka dönüş asistanı ise dönerken arkadan gelen bisikletlilere karşı uyarıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Linksabbiege-Unfälle mit dem Gegenverkehr gehören zu den häufigsten schweren Kreuzungsunfällen. Oft unterschätzt der Fahrer Abstand oder Geschwindigkeit des entgegenkommenden Autos.",
+        "Der vordere Abbiegeassistent läuft im Hintergrund, sobald der Fahrer den Blinker (in Linksverkehr-Ländern entsprechend gespiegelt) setzt und langsam fährt.",
+        "Erkennt er, dass ein entgegenkommendes Fahrzeug den Weg kreuzen wird, bremst er automatisch bis zum Stillstand. Das Auto bleibt dabei in seiner eigenen Spur und blockiert nicht den Gegenverkehr.",
+        "Q7 und A4 (2015): aktiv von 2 bis 10 km/h. Q6 e-tron (2024): Bremsung bis 25 km/h, Status im Kombiinstrument."
+      ],
+      "tr": [
+        "Karşıdan gelen trafikle sola dönüş kazaları en sık görülen ağır kavşak kazaları arasında. Sürücü çoğu zaman karşıdan gelen aracın mesafesini veya hızını küçümsüyor.",
+        "Ön dönüş asistanı sürücü sinyal verdiğinde (soldan trafik olan ülkelerde ayna simetriği) ve yavaş giderken arka planda çalışıyor.",
+        "Karşıdan gelen bir aracın yolu keseceğini algılarsa otomatik olarak durana kadar fren yapıyor. Araç bu sırada kendi şeridinde kalıyor ve karşı trafiği engellemiyor.",
+        "Q7 ve A4 (2015): 2 ile 10 km/s arasında aktif. Q6 e-tron (2024): 25 km/s'ye kadar frenleme, durum gösterge panelinde."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Sensoren: Frontradar und Frontkamera (bei neueren Modellen zusätzlich Eckradare) erfassen entgegenkommende Fahrzeuge.",
+        "Das System schätzt aus Blinker, Lenkwinkel und Geschwindigkeit den eigenen Abbiegeweg und vergleicht ihn mit der Bahn des Gegenverkehrs.",
+        "Ist die Lücke zu klein, wird ein Bremsvorgang ausgelöst – je nach Situation zuerst mit Warnung, im kritischen Fall direkt mit automatischer Bremsung bis zum Stillstand.",
+        "Gibt der Fahrer deutlich Gas oder lenkt er aktiv weg, kann er das System übersteuern."
+      ],
+      "tr": [
+        "Sensörler: Ön radar ve ön kamera (yeni modellerde ayrıca köşe radarları) karşıdan gelen araçları algılıyor.",
+        "Sistem sinyal, direksiyon açısı ve hızdan kendi dönüş yolunu tahmin ediyor ve bunu karşı trafiğin yörüngesiyle karşılaştırıyor.",
+        "Boşluk çok küçükse bir frenleme tetikleniyor – duruma göre önce uyarıyla, kritik durumda doğrudan durana kadar otomatik frenlemeyle.",
+        "Sürücü belirgin şekilde gaza basarsa veya aktif olarak direksiyon çevirirse sistemi geçersiz kılabiliyor."
+      ]
+    },
+    {
+      "titel_de": "Abbiegeassistent hinten",
+      "titel_tr": "Arka dönüş asistanı",
+      "de": [
+        "Beim Rechtsabbiegen (in Rechtsverkehr) übersieht man leicht Radfahrer oder Motorradfahrer, die rechts von hinten kommen.",
+        "Der hintere Abbiegeassistent nutzt die Heckradare (wie der Spurwechselwarner) und warnt mit dem Licht im Außenspiegel, wenn beim Abbiegen jemand von hinten kommt.",
+        "Beim Q6 e-tron funktioniert er auch aus dem Stand, etwa beim Ausparken aus einer Längsparklücke."
+      ],
+      "tr": [
+        "Sağa dönerken (sağdan trafikte) sağ arkadan gelen bisikletlileri veya motosikletlileri gözden kaçırmak kolay.",
+        "Arka dönüş asistanı arka radarları kullanıyor (şerit değiştirme uyarısı gibi) ve dönerken arkadan biri gelirse yan aynadaki ışıkla uyarıyor.",
+        "Q6 e-tron'da duruştan da çalışıyor, ör. paralel park yerinden çıkarken."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanım",
+      "de": [
+        "Kein eigener Schalter: Die Funktion ist Teil der Notbremsfunktion bzw. Fahrerassistenz und wird über den Blinker aktiviert. Ein- und Ausschalten im MMI möglich (je nach Modell zusammen mit Audi pre sense).",
+        "Anzeige: Status bzw. Eingriff im Kombiinstrument; nach einer automatischen Bremsung muss der Fahrer das Auto wieder übernehmen.",
+        "Grenzen: verdeckte Sicht durch abbiegende Fahrzeuge auf der Gegenseite, sehr schnelle Fahrzeuge, schlechtes Wetter."
+      ],
+      "tr": [
+        "Ayrı bir düğme yok: Fonksiyon acil fren veya sürüş asistanının bir parçası ve sinyalle aktif oluyor. MMI'dan açılıp kapatılabiliyor (modele göre Audi pre sense ile birlikte).",
+        "Gösterge: durum veya müdahale gösterge panelinde; otomatik frenlemeden sonra sürücü aracı tekrar devralmalı.",
+        "Sınırlar: karşı tarafta dönen araçların görüşü kapatması, çok hızlı araçlar, kötü hava."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Szenario Linksabbiegen: eigenes Fahrzeug blinkt und biegt mit 2–25 km/h ab, Gegenverkehr mit unterschiedlichen Geschwindigkeiten und Lücken.",
+        "Prüfen: Bremsung bis Stillstand nur bei echter Gefahr; Haltepunkt noch in der eigenen Spur; keine Bremsung bei ausreichender Lücke.",
+        "Bedingungen: ohne Blinker, außerhalb des Geschwindigkeitsbereichs, Rechtsabbiegen – kein Eingriff (vordere Funktion).",
+        "Übersteuern: Kickdown oder starkes Lenken während der Bremsung.",
+        "Hinten: Radfahrer von hinten beim Abbiegen und beim Anfahren aus der Parklücke – Spiegel-Warnung auf der richtigen Seite."
+      ],
+      "tr": [
+        "Sola dönüş senaryosu: kendi araç sinyal veriyor ve 2–25 km/s ile dönüyor, karşı trafik farklı hızlar ve boşluklarla.",
+        "Kontrol: sadece gerçek tehlikede durana kadar frenleme; duruş noktası hâlâ kendi şeridinde; yeterli boşlukta frenleme yok.",
+        "Koşullar: sinyalsiz, hız aralığının dışında, sağa dönüş – müdahale yok (ön fonksiyon).",
+        "Geçersiz kılma: frenleme sırasında kickdown veya güçlü direksiyon.",
+        "Arka: dönerken ve park yerinden kalkarken arkadan bisikletli – doğru tarafta ayna uyarısı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Abbiegeassistent", "tr": "Dönüş asistanı", "erklaerung_tr": "Dönerken karşı trafiğe veya arkadan gelenlere karşı koruyan sistem."},
+    {"de": "Gegenverkehr", "tr": "Karşıdan gelen trafik", "erklaerung_tr": "Karşı yönden gelen araçlar."},
+    {"de": "Linksabbieger-Unfall", "tr": "Sola dönüş kazası", "erklaerung_tr": "Sola dönen aracın karşıdan gelen araçla çarpışması."},
+    {"de": "Automatische Notbremsung", "tr": "Otomatik acil frenleme", "erklaerung_tr": "Sistemin çarpışmayı önlemek için kendiliğinden fren yapması."},
+    {"de": "Übersteuern (Fahrereingriff)", "tr": "Geçersiz kılma", "erklaerung_tr": "Sürücünün gaz veya direksiyonla sistem müdahalesini bastırması."},
+    {"de": "Längsparklücke", "tr": "Paralel park yeri", "erklaerung_tr": "Yola paralel park edilen yer."},
+    {"de": "Audi pre sense", "tr": "Audi pre sense", "erklaerung_tr": "Audi'nin önleyici güvenlik ve acil fren sistemleri ailesi."}
+  ],
+  "quiz": [
+    {"frage_de": "In welchem Geschwindigkeitsbereich arbeitete der Abbiegeassistent bei Q7/A4 (2015)?", "frage_tr": "Q7/A4'te (2015) dönüş asistanı hangi hız aralığında çalışıyordu?", "antwort_de": "Zwischen 2 und 10 km/h.", "antwort_tr": "2 ile 10 km/s arasında."},
+    {"frage_de": "Was löst die Funktion aus?", "frage_tr": "Fonksiyonu ne tetikliyor?", "antwort_de": "Das Setzen des Blinkers (zum Abbiegen über die Gegenfahrbahn) bei niedriger Geschwindigkeit.", "antwort_tr": "Düşük hızda (karşı şeridi geçerek dönmek için) sinyal verilmesi."},
+    {"frage_de": "Warum ist es wichtig, dass das Auto in der eigenen Spur stehen bleibt?", "frage_tr": "Aracın kendi şeridinde durması neden önemli?", "antwort_de": "Damit es den Gegenverkehr nicht blockiert und selbst nicht zum Hindernis wird.", "antwort_tr": "Karşı trafiği engellemesin ve kendisi bir engel haline gelmesin diye."},
+    {"frage_de": "Wovor warnt der hintere Abbiegeassistent?", "frage_tr": "Arka dönüş asistanı neye karşı uyarıyor?", "antwort_de": "Vor Radfahrern oder anderen Verkehrsteilnehmern, die beim Abbiegen von hinten kommen.", "antwort_tr": "Dönerken arkadan gelen bisikletlilere veya diğer yol kullanıcılarına karşı."},
+    {"frage_de": "Bis zu welcher Geschwindigkeit bremst der vordere Abbiegeassistent beim Q6 e-tron?", "frage_tr": "Q6 e-tron'da ön dönüş asistanı hangi hıza kadar fren yapıyor?", "antwort_de": "Bis 25 km/h.", "antwort_tr": "25 km/s'ye kadar."}
+  ],
+  "weitere_quellen": [
+    {"title": "Audi Q6 e-tron – Driver assistance systems", "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q6-e-tron-driver-assistance-systems-en"}
+  ]
+}

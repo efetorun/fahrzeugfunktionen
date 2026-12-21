@@ -1,0 +1,116 @@
+{
+  "id": "SAFE-03",
+  "titel_de": "Notruf (eCall) und Pannenruf",
+  "titel_tr": "Acil çağrı (eCall) ve arıza çağrısı",
+  "gelernt_am": "2026-12-21",
+  "kurz": {
+    "de": "Nach einem schweren Unfall ruft das Auto selbst die Notrufzentrale an und schickt Position und wichtige Fahrzeugdaten mit. Über eine SOS-Taste können Insassen den Notruf auch manuell auslösen. Der Pannenruf verbindet bei einer Panne mit dem Pannendienst des Herstellers. In der EU ist der gesetzliche eCall für neue Modelle seit 2018 Pflicht.",
+    "tr": "Ağır bir kazadan sonra araç acil çağrı merkezini kendisi arıyor ve konumu ile önemli araç verilerini gönderiyor. Yolcular bir SOS tuşuyla acil çağrıyı manuel olarak da başlatabiliyor. Arıza çağrısı ise bir arızada üreticinin yol yardımı servisine bağlıyor. AB'de yasal eCall, 2018'den beri yeni modellerde zorunlu."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Automatischer Notruf: Erkennt das Airbagsteuergerät einen schweren Crash, startet das Telematiksteuergerät ohne Zutun der Insassen einen Notruf.",
+        "Manueller Notruf: Über eine abgedeckte SOS-Taste im Dachbedienteil können Insassen selbst Hilfe rufen, z. B. bei einem medizinischen Notfall oder wenn sie einen Unfall anderer beobachten.",
+        "Daten und Sprache: Zuerst wird ein Mindestdatensatz (MSD) an die Notrufzentrale gesendet, danach wird eine Sprechverbindung über Mikrofon und Lautsprecher im Fahrzeug aufgebaut.",
+        "Pannenruf: Eine zweite Taste (oft mit Schraubenschlüssel-Symbol) verbindet mit dem Pannendienst. Dieser bekommt ebenfalls Position und Fahrzeugdaten, damit er gezielt helfen kann."
+      ],
+      "tr": [
+        "Otomatik acil çağrı: Hava yastığı kontrol ünitesi ağır bir çarpışma algıladığında, telematik kontrol ünitesi yolcular hiçbir şey yapmadan acil çağrı başlatıyor.",
+        "Manuel acil çağrı: Tavan konsolundaki kapaklı SOS tuşuyla yolcular kendileri yardım çağırabiliyor, ör. tıbbi bir acil durumda veya başkalarının kazasını gördüklerinde.",
+        "Veri ve ses: Önce acil çağrı merkezine minimum veri seti (MSD) gönderiliyor, ardından araçtaki mikrofon ve hoparlör üzerinden sesli bağlantı kuruluyor.",
+        "Arıza çağrısı: İkinci bir tuş (çoğu zaman anahtar simgeli) yol yardım servisine bağlıyor. Servis de konum ve araç verilerini alıyor, böylece doğru yardımı gönderebiliyor."
+      ]
+    },
+    {
+      "titel_de": "Gesetzlicher eCall und Hersteller-Notruf",
+      "titel_tr": "Yasal eCall ve üretici acil çağrısı",
+      "de": [
+        "Der gesetzliche eCall (EU-Verordnung 2015/758) ist seit 31. März 2018 für alle neu typgenehmigten Pkw und leichten Nutzfahrzeuge in der EU Pflicht. Er wählt die europäische Notrufnummer 112 und landet bei der nächsten öffentlichen Notrufzentrale (PSAP).",
+        "Der Mindestdatensatz enthält u. a.: Zeitpunkt, genaue Position und Fahrtrichtung, Fahrzeugidentifikation (FIN), Antriebsart, Art der Auslösung (automatisch/manuell) und, falls bekannt, die Zahl der angelegten Gurte.",
+        "Viele Hersteller bieten zusätzlich einen eigenen Notrufdienst (TPS-eCall) über einen Dienstleister an, der vorfiltert und mehrsprachig weiterleitet. Fällt dieser aus oder ist er nicht verfügbar, muss automatisch der 112-eCall greifen.",
+        "Datenschutz: Der gesetzliche eCall ist im Normalbetrieb ‚schlafend‘ – das Fahrzeug ist nicht dauerhaft verfolgbar. Daten werden erst im Notfall gesendet."
+      ],
+      "tr": [
+        "Yasal eCall (AB Yönetmeliği 2015/758), 31 Mart 2018'den beri AB'de yeni tip onayı alan tüm binek araçlar ve hafif ticari araçlar için zorunlu. Avrupa acil numarası 112'yi arıyor ve en yakın kamu acil çağrı merkezine (PSAP) düşüyor.",
+        "Minimum veri seti şunları içeriyor: zaman, tam konum ve gidiş yönü, araç kimliği (şasi no.), tahrik türü, tetikleme şekli (otomatik/manuel) ve biliniyorsa takılı kemer sayısı.",
+        "Birçok üretici ayrıca bir hizmet sağlayıcı üzerinden kendi acil çağrı servisini (TPS-eCall) sunuyor; bu servis çağrıyı ön değerlendirmeden geçirip çok dilli olarak yönlendiriyor. Bu servis çalışmazsa veya ulaşılamazsa otomatik olarak 112-eCall devreye girmeli.",
+        "Veri koruma: Yasal eCall normal işletimde 'uyuyor' – araç sürekli takip edilemiyor. Veriler sadece acil durumda gönderiliyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Telematiksteuergerät (Online-Connectivity-Unit) mit Mobilfunkmodem, eingebauter SIM (eSIM) und GNSS-Empfänger für die Position.",
+        "Notrufantenne und eine Pufferbatterie, damit der Notruf auch funktioniert, wenn die 12-V-Batterie oder die Hauptantenne beim Unfall beschädigt wird.",
+        "Airbagsteuergerät: liefert das Crashsignal für den automatischen Notruf.",
+        "Dachbedienteil mit SOS- und Pannenruf-Taste, Status-LED, Mikrofon; Lautsprecher (teilweise ein eigener Notfall-Lautsprecher).",
+        "Kombiinstrument/MMI: zeigen den Status des Notrufs und Fehlermeldungen (‚Notruffunktion eingeschränkt‘)."
+      ],
+      "tr": [
+        "Mobil modem, gömülü SIM (eSIM) ve konum için GNSS alıcısı olan telematik kontrol ünitesi (online bağlantı ünitesi).",
+        "Acil çağrı anteni ve yedek batarya; böylece 12 V batarya veya ana anten kazada hasar görse bile acil çağrı çalışıyor.",
+        "Hava yastığı kontrol ünitesi: otomatik acil çağrı için çarpışma sinyalini veriyor.",
+        "SOS ve arıza çağrısı tuşlu tavan konsolu, durum LED'i, mikrofon; hoparlör (bazen ayrı bir acil durum hoparlörü).",
+        "Gösterge paneli/MMI: acil çağrının durumunu ve hata mesajlarını ('Acil çağrı fonksiyonu kısıtlı') gösteriyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanım",
+      "de": [
+        "SOS-Taste: Abdeckung öffnen und Taste drücken. Ein versehentlicher Anruf kann meist innerhalb weniger Sekunden durch erneutes Drücken abgebrochen werden.",
+        "Die LED im Dachbedienteil zeigt den Zustand: z. B. grün = bereit, blinkend = Verbindung läuft, rot = Störung.",
+        "Beim automatischen Notruf muss niemand etwas tun. Die Zentrale spricht die Insassen an; antwortet niemand, schickt sie trotzdem Rettungskräfte zur übermittelten Position.",
+        "Der Pannenruf wird über eine eigene Taste oder das MMI gestartet."
+      ],
+      "tr": [
+        "SOS tuşu: kapağı açıp tuşa basmak. Yanlışlıkla yapılan bir arama genelde birkaç saniye içinde tuşa tekrar basarak iptal edilebiliyor.",
+        "Tavan konsolundaki LED durumu gösteriyor: ör. yeşil = hazır, yanıp sönen = bağlantı kuruluyor, kırmızı = arıza.",
+        "Otomatik acil çağrıda kimsenin bir şey yapması gerekmiyor. Merkez yolcularla konuşuyor; kimse cevap vermezse de gönderilen konuma kurtarma ekibi yolluyor.",
+        "Arıza çağrısı ayrı bir tuşla veya MMI üzerinden başlatılıyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Auslösung: Crashsignal simulieren (automatisch) und SOS-Taste betätigen (manuell); prüfen, dass jeweils die richtige Art im Datensatz steht.",
+        "Mindestdatensatz: Position, Fahrtrichtung, FIN, Antriebsart und Gurtstatus mit den simulierten Eingangswerten vergleichen. Dafür wird statt eines echten Netzes meist ein Mobilfunk- und GNSS-Simulator verwendet.",
+        "Rückfallebenen: Hauptbatterie abschalten, Antenne trennen, Hersteller-Notruf nicht erreichbar – der 112-eCall muss trotzdem funktionieren.",
+        "Abbruch und Wiederholung: versehentlichen Anruf abbrechen; Verhalten bei Netzabbruch während des Gesprächs (Wiederwahl).",
+        "Diagnose: Fehler wie defektes Mikrofon oder leere Pufferbatterie müssen erkannt und dem Fahrer angezeigt werden."
+      ],
+      "tr": [
+        "Tetikleme: çarpışma sinyalini simüle etmek (otomatik) ve SOS tuşuna basmak (manuel); her seferinde veri setinde doğru türün yazdığını kontrol etmek.",
+        "Minimum veri seti: konum, yön, şasi no., tahrik türü ve kemer durumunu simüle edilen giriş değerleriyle karşılaştırmak. Bunun için gerçek şebeke yerine genelde bir mobil şebeke ve GNSS simülatörü kullanılıyor.",
+        "Yedek seviyeler: ana bataryayı kapatmak, anteni ayırmak, üretici acil servisine ulaşılamaması – 112-eCall yine de çalışmalı.",
+        "İptal ve tekrar: yanlışlıkla yapılan aramayı iptal etmek; görüşme sırasında şebeke koparsa davranış (yeniden arama).",
+        "Teşhis: arızalı mikrofon veya boş yedek batarya gibi hatalar algılanmalı ve sürücüye gösterilmeli."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "eCall", "tr": "eCall (acil çağrı)", "erklaerung_tr": "AB'de zorunlu, kazadan sonra 112'yi otomatik arayan sistem."},
+    {"de": "Mindestdatensatz (MSD)", "tr": "Minimum veri seti", "erklaerung_tr": "Acil çağrıyla gönderilen konum, yön, araç kimliği gibi temel bilgiler."},
+    {"de": "Notrufzentrale (PSAP)", "tr": "Acil çağrı merkezi", "erklaerung_tr": "112 çağrılarını karşılayan kamu merkezi (Public Safety Answering Point)."},
+    {"de": "Pannenruf", "tr": "Arıza çağrısı / yol yardımı", "erklaerung_tr": "Arıza durumunda üreticinin yol yardım servisine bağlanma."},
+    {"de": "Telematiksteuergerät", "tr": "Telematik kontrol ünitesi", "erklaerung_tr": "Mobil modem ve GNSS ile aracı internete ve servislere bağlayan ünite."},
+    {"de": "GNSS", "tr": "Uydu konumlama", "erklaerung_tr": "GPS, Galileo gibi uydu sistemlerinin genel adı."},
+    {"de": "Pufferbatterie", "tr": "Yedek batarya", "erklaerung_tr": "Ana batarya devre dışı kalsa bile acil çağrıyı besleyen küçük batarya."},
+    {"de": "Dachbedienteil", "tr": "Tavan konsolu", "erklaerung_tr": "İç aynanın yanındaki, SOS tuşu ve lambaları barındıran panel."}
+  ],
+  "quiz": [
+    {"frage_de": "Seit wann ist eCall in der EU für neue Typgenehmigungen Pflicht?", "frage_tr": "eCall AB'de yeni tip onayları için ne zamandan beri zorunlu?", "antwort_de": "Seit 31. März 2018.", "antwort_tr": "31 Mart 2018'den beri."},
+    {"frage_de": "Welche Nummer wählt der gesetzliche eCall?", "frage_tr": "Yasal eCall hangi numarayı arıyor?", "antwort_de": "Die europäische Notrufnummer 112.", "antwort_tr": "Avrupa acil numarası 112'yi."},
+    {"frage_de": "Nenne vier Inhalte des Mindestdatensatzes.", "frage_tr": "Minimum veri setinin dört içeriğini say.", "antwort_de": "Zeitpunkt, Position, Fahrtrichtung, FIN (außerdem Antriebsart, Auslöseart, Gurtzahl).", "antwort_tr": "Zaman, konum, gidiş yönü, şasi no. (ayrıca tahrik türü, tetikleme şekli, kemer sayısı)."},
+    {"frage_de": "Warum hat das Notrufsystem eine eigene Pufferbatterie?", "frage_tr": "Acil çağrı sisteminin neden kendi yedek bataryası var?", "antwort_de": "Damit der Notruf auch funktioniert, wenn die 12-V-Batterie oder das Bordnetz beim Unfall beschädigt wird.", "antwort_tr": "12 V batarya veya araç elektrik sistemi kazada hasar görse bile acil çağrının çalışması için."},
+    {"frage_de": "Was ist der Unterschied zwischen Notruf und Pannenruf?", "frage_tr": "Acil çağrı ile arıza çağrısı arasındaki fark ne?", "antwort_de": "Notruf geht an die Rettungsleitstelle (Leben in Gefahr), Pannenruf an den Pannendienst des Herstellers (Fahrzeug liegengeblieben).", "antwort_tr": "Acil çağrı kurtarma merkezine gidiyor (hayati tehlike), arıza çağrısı üreticinin yol yardımına (araç yolda kaldı)."}
+  ],
+  "weitere_quellen": [
+    {"title": "EU-Verordnung 2015/758 über eCall (EUR-Lex)", "url": "https://eur-lex.europa.eu/eli/reg/2015/758/oj"}
+  ]
+}

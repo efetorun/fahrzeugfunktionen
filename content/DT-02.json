@@ -1,0 +1,109 @@
+{
+  "id": "DT-02",
+  "titel_de": "Lademanagement und Ladekommunikation",
+  "titel_tr": "Şarj yönetimi ve şarj iletişimi",
+  "gelernt_am": "2026-12-21",
+  "kurz": {
+    "de": "Das Lademanagement steuert alles rund ums Laden: AC an der Wallbox, DC an der Schnellladesäule, Ladeklappe und Steckerverriegelung, Ladeziel und Ladetimer, Plug & Charge und die Vorkonditionierung der Batterie. Dazu ‚spricht‘ das Auto mit der Ladesäule und vereinbart, wie viel Strom fließen darf.",
+    "tr": "Şarj yönetimi şarjla ilgili her şeyi kontrol ediyor: wallbox'ta AC, hızlı şarj istasyonunda DC, şarj kapağı ve fiş kilidi, şarj hedefi ve şarj zamanlayıcısı, Plug & Charge ve bataryanın ön koşullandırması. Bunun için araç şarj istasyonuyla 'konuşuyor' ve ne kadar akım akabileceği konusunda anlaşıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "AC- und DC-Laden",
+      "titel_tr": "AC ve DC şarj",
+      "de": [
+        "AC-Laden (Wechselstrom): Die Wallbox oder Ladesäule liefert Wechselstrom, das Ladegerät im Auto (Onboard-Charger) wandelt ihn in Gleichstrom für die Batterie. Typisch bei Audi: 11 kW serienmäßig, beim e-tron/Q8 e-tron optional 22 kW mit zweitem Ladegerät. Kleinere Modelle wie der Q4 35 e-tron: 7,4 kW.",
+        "DC-Laden (Gleichstrom): Die Ladesäule liefert direkt Gleichstrom; das Onboard-Ladegerät wird umgangen. Der e-tron war 2018 das erste Serienauto mit bis zu 150 kW. Der Q8 55 e-tron lädt mit bis zu 170 kW, von 10 auf 80 % in rund 31 Minuten.",
+        "Stecker: In Europa CCS (Combined Charging System). Der obere Teil entspricht dem AC-Typ-2-Stecker, unten kommen zwei dicke DC-Kontakte dazu.",
+        "Die Ladeleistung ist nicht konstant: Sie hängt von Ladezustand und Temperatur ab (Ladekurve). Bei hohem SoC sinkt sie stark, deshalb gibt man meist 10–80 % an."
+      ],
+      "tr": [
+        "AC şarj (alternatif akım): Wallbox veya şarj istasyonu alternatif akım veriyor, araçtaki şarj cihazı (onboard charger) bunu batarya için doğru akıma çeviriyor. Audi'de tipik: standart 11 kW, e-tron/Q8 e-tron'da ikinci şarj cihazıyla opsiyonel 22 kW. Q4 35 e-tron gibi küçük modellerde: 7,4 kW.",
+        "DC şarj (doğru akım): İstasyon doğrudan doğru akım veriyor; araçtaki şarj cihazı devre dışı kalıyor. e-tron 2018'de 150 kW'a kadar şarj eden ilk seri üretim araçtı. Q8 55 e-tron 170 kW'a kadar şarj ediyor, %10'dan %80'e yaklaşık 31 dakikada.",
+        "Fiş: Avrupa'da CCS (Combined Charging System). Üst kısım AC Tip 2 fişine karşılık geliyor, altında iki kalın DC kontağı ekleniyor.",
+        "Şarj gücü sabit değil: Şarj durumuna ve sıcaklığa bağlı (şarj eğrisi). Yüksek SoC'de çok düşüyor, bu yüzden genelde %10–80 veriliyor."
+      ]
+    },
+    {
+      "titel_de": "Ladekommunikation: wie Auto und Säule sich verständigen",
+      "titel_tr": "Şarj iletişimi: araç ve istasyon nasıl anlaşıyor",
+      "de": [
+        "Basis (IEC 61851): Über die Leitungen CP (Control Pilot) und PP (Proximity Pilot) erkennt das Auto, dass ein Stecker steckt und welche Strombelastbarkeit das Kabel hat. Die Säule teilt über das PWM-Tastverhältnis auf CP mit, wie viel AC-Strom maximal erlaubt ist.",
+        "Höhere Kommunikation (DIN 70121 / ISO 15118): Beim DC-Laden tauschen Auto und Säule digitale Nachrichten über Powerline-Kommunikation (PLC) auf der CP-Leitung aus. Das Auto fordert Spannung und Strom an, die Säule regelt nach.",
+        "Ablauf DC grob: Stecker erkannt → verriegeln → Verbindung aufbauen → Isolationsprüfung durch die Säule → Vorladung → Laden mit vom Auto angeforderten Werten → Stromabsenkung → Entriegeln.",
+        "Plug & Charge (ISO 15118): Das Auto weist sich mit einem digitalen Zertifikat aus. Stecker rein, Laden startet, Abrechnung läuft automatisch – ohne Karte oder App. Beim Q8 e-tron serienmäßig."
+      ],
+      "tr": [
+        "Temel (IEC 61851): Araç CP (Control Pilot) ve PP (Proximity Pilot) hatları üzerinden fişin takılı olduğunu ve kablonun akım kapasitesini anlıyor. İstasyon, CP'deki PWM görev oranıyla maksimum izin verilen AC akımı bildiriyor.",
+        "Üst seviye iletişim (DIN 70121 / ISO 15118): DC şarjda araç ve istasyon CP hattı üzerinden güç hattı iletişimiyle (PLC) dijital mesajlar alışverişi yapıyor. Araç gerilim ve akım istiyor, istasyon buna göre ayarlıyor.",
+        "Kabaca DC akışı: fiş algılandı → kilitle → bağlantı kur → istasyon izolasyon testi yapıyor → ön şarj → aracın istediği değerlerle şarj → akımı düşür → kilidi aç.",
+        "Plug & Charge (ISO 15118): Araç kendini dijital bir sertifikayla tanıtıyor. Fişi tak, şarj başlıyor, faturalama otomatik – kart veya uygulama olmadan. Q8 e-tron'da standart."
+      ]
+    },
+    {
+      "titel_de": "Komfortfunktionen: Timer, Ladeziel, Vorkonditionierung",
+      "titel_tr": "Konfor fonksiyonları: zamanlayıcı, şarj hedefi, ön koşullandırma",
+      "de": [
+        "Ladeziel: Der Fahrer stellt z. B. 80 % ein, um die Batterie im Alltag zu schonen, und 100 % nur vor langen Fahrten.",
+        "Ladetimer / Abfahrtszeit: Das Auto lädt zu einer bestimmten Zeit, z. B. in der Nacht mit günstigem Strom, und ist zur Abfahrt fertig. Gleichzeitig kann der Innenraum vorklimatisiert werden, solange der Stecker noch steckt.",
+        "Intelligentes Laden zu Hause: Mit einem Heim-Energiemanagement kann die Wallbox andere Verbraucher im Haus berücksichtigen (keine Überlastung), günstige Tarife nutzen und bevorzugt Solarstrom laden.",
+        "Batterie-Vorkonditionierung: Ist ein Schnelllader als Navigationsziel gesetzt, heizt oder kühlt das Thermomanagement die Batterie vorher auf die ideale Temperatur, damit die volle DC-Leistung möglich ist. Beim Laden mit hoher Leistung wird die Batterie aktiv gekühlt, beim e-tron über ein Thermomanagement mit vier Kreisläufen."
+      ],
+      "tr": [
+        "Şarj hedefi: Sürücü günlük kullanımda bataryayı korumak için ör. %80 ayarlıyor, %100'ü sadece uzun yolculuklardan önce.",
+        "Şarj zamanlayıcısı / hareket saati: Araç belirli bir saatte şarj oluyor, ör. gece ucuz elektrikle, ve hareket saatinde hazır oluyor. Aynı anda, fiş hâlâ takılıyken iç mekân önceden klimalanabiliyor.",
+        "Evde akıllı şarj: Bir ev enerji yönetim sistemiyle wallbox evdeki diğer tüketicileri hesaba katabiliyor (aşırı yük yok), ucuz tarifeleri kullanabiliyor ve öncelikle güneş enerjisiyle şarj edebiliyor.",
+        "Batarya ön koşullandırma: Navigasyonda hedef olarak bir hızlı şarj istasyonu seçilmişse, termal yönetim bataryayı önceden ideal sıcaklığa ısıtıyor veya soğutuyor; böylece tam DC gücü mümkün oluyor. Yüksek güçle şarjda batarya aktif olarak soğutuluyor, e-tron'da dört devreli bir termal yönetimle."
+      ]
+    },
+    {
+      "titel_de": "Ladeklappe und Steckerverriegelung",
+      "titel_tr": "Şarj kapağı ve fiş kilidi",
+      "de": [
+        "Die Ladeklappe öffnet je nach Modell elektrisch per Tastendruck oder durch Drücken auf die Klappe; beim e-tron gab es Ladeanschlüsse auf beiden Seiten.",
+        "Ein Elektromotor verriegelt den Stecker während des Ladens, damit er nicht unter Last gezogen werden kann (Lichtbogen) und nicht gestohlen wird. Für den Notfall gibt es eine mechanische Notentriegelung.",
+        "Eine LED am Ladeanschluss zeigt den Status: z. B. grün pulsierend = lädt, grün dauerhaft = fertig, rot = Fehler."
+      ],
+      "tr": [
+        "Şarj kapağı modele göre bir tuşla elektrikli olarak veya kapağa bastırarak açılıyor; e-tron'da her iki yanda şarj soketi vardı.",
+        "Bir elektrik motoru şarj sırasında fişi kilitliyor; böylece yük altında çekilemiyor (elektrik arkı) ve çalınamıyor. Acil durum için mekanik bir acil açma var.",
+        "Şarj soketindeki bir LED durumu gösteriyor: ör. yeşil yanıp sönen = şarj oluyor, sürekli yeşil = bitti, kırmızı = hata."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Ladesäulen-Emulator: CP/PP-Signale und PLC-Kommunikation einer AC- oder DC-Säule nachbilden; verschiedene Kabel (Strombelastbarkeit) und PWM-Werte vorgeben.",
+        "Ablauf prüfen: Verriegelung vor Ladebeginn, Isolationsprüfung, Vorladung, angeforderte Werte passend zu SoC und Temperatur, sauberes Beenden und Entriegeln.",
+        "Störungen: Kommunikationsabbruch, Stecker ziehen während des Ladens, Verriegelung blockiert, Übertemperatur am Ladeanschluss – Ladung muss sicher abbrechen.",
+        "Komfort: Ladeziel, Ladetimer und Abfahrtszeit einstellen; Ladestart zur richtigen Zeit; Stopp beim Ladeziel.",
+        "Plug & Charge: Ablauf mit gültigem, abgelaufenem und fehlendem Zertifikat (Rückfall auf Karte/App)."
+      ],
+      "tr": [
+        "Şarj istasyonu emülatörü: AC veya DC istasyonun CP/PP sinyallerini ve PLC iletişimini taklit etmek; farklı kablolar (akım kapasitesi) ve PWM değerleri vermek.",
+        "Akışı kontrol etmek: şarj başlamadan kilitleme, izolasyon testi, ön şarj, SoC ve sıcaklığa uygun istenen değerler, düzgün bitirme ve kilidi açma.",
+        "Arızalar: iletişim kopması, şarj sırasında fişi çekmek, kilidin takılması, şarj soketinde aşırı sıcaklık – şarj güvenli şekilde durmalı.",
+        "Konfor: şarj hedefi, zamanlayıcı ve hareket saati ayarlamak; şarjın doğru saatte başlaması; şarj hedefinde durması.",
+        "Plug & Charge: geçerli, süresi dolmuş ve eksik sertifikayla akış (kart/uygulamaya geri dönüş)."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Onboard-Ladegerät (OBC)", "tr": "Araç içi şarj cihazı", "erklaerung_tr": "AC şarjda alternatif akımı batarya için doğru akıma çeviren cihaz."},
+    {"de": "CCS", "tr": "CCS (Combined Charging System)", "erklaerung_tr": "Avrupa'daki AC+DC birleşik şarj soketi standardı."},
+    {"de": "Control Pilot (CP)", "tr": "Kontrol pilot hattı", "erklaerung_tr": "Araç ile istasyon arasındaki iletişim hattı; PWM ve PLC bu hat üzerinden."},
+    {"de": "Proximity Pilot (PP)", "tr": "Yakınlık pilot hattı", "erklaerung_tr": "Fişin takılı olduğunu ve kablonun akım kapasitesini bildiren hat."},
+    {"de": "Powerline-Kommunikation (PLC)", "tr": "Güç hattı iletişimi", "erklaerung_tr": "Hat üzerine bindirilmiş dijital veri iletimi; DC şarjda kullanılıyor."},
+    {"de": "Plug & Charge", "tr": "Tak ve şarj et", "erklaerung_tr": "Aracın sertifikayla kendini tanıttığı, kartsız şarj başlatma (ISO 15118)."},
+    {"de": "Ladekurve", "tr": "Şarj eğrisi", "erklaerung_tr": "Şarj gücünün SoC'ye göre nasıl değiştiğini gösteren eğri."},
+    {"de": "Vorkonditionierung", "tr": "Ön koşullandırma", "erklaerung_tr": "Hızlı şarjdan önce bataryayı ideal sıcaklığa getirmek."}
+  ],
+  "quiz": [
+    {"frage_de": "Was ist der Hauptunterschied zwischen AC- und DC-Laden?", "frage_tr": "AC ve DC şarj arasındaki temel fark ne?", "antwort_de": "Bei AC wandelt das Ladegerät im Auto den Strom um, bei DC liefert die Säule direkt Gleichstrom an die Batterie.", "antwort_tr": "AC'de akımı araçtaki şarj cihazı dönüştürüyor, DC'de istasyon bataryaya doğrudan doğru akım veriyor."},
+    {"frage_de": "Wie teilt eine AC-Säule den maximalen Strom mit?", "frage_tr": "Bir AC istasyonu maksimum akımı nasıl bildiriyor?", "antwort_de": "Über das PWM-Tastverhältnis auf der CP-Leitung.", "antwort_tr": "CP hattındaki PWM görev oranıyla."},
+    {"frage_de": "Warum wird der Stecker beim Laden verriegelt?", "frage_tr": "Şarj sırasında fiş neden kilitleniyor?", "antwort_de": "Damit er nicht unter Last gezogen wird (Lichtbogen, Gefahr) und gegen Diebstahl.", "antwort_tr": "Yük altında çekilmesin diye (elektrik arkı, tehlike) ve hırsızlığa karşı."},
+    {"frage_de": "Was bringt die Vorkonditionierung?", "frage_tr": "Ön koşullandırma ne sağlıyor?", "antwort_de": "Die Batterie hat beim Ankommen am Schnelllader die richtige Temperatur und kann mit voller Leistung laden.", "antwort_tr": "Batarya hızlı şarj istasyonuna varınca doğru sıcaklıkta oluyor ve tam güçle şarj olabiliyor."},
+    {"frage_de": "Welche Norm steht hinter Plug & Charge?", "frage_tr": "Plug & Charge'ın arkasında hangi standart var?", "antwort_de": "ISO 15118.", "antwort_tr": "ISO 15118."}
+  ]
+}

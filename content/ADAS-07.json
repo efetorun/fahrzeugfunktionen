@@ -1,0 +1,115 @@
+{
+  "id": "ADAS-07",
+  "titel_de": "Querverkehrassistent hinten",
+  "titel_tr": "Arka çapraz trafik asistanı",
+  "gelernt_am": "2026-12-21",
+  "kurz": {
+    "de": "Beim langsamen Rückwärtsausparken – etwa aus einer Querparklücke oder einer engen Einfahrt – sieht man den Querverkehr oft nicht. Der Querverkehrassistent hinten nutzt die Heckradare und warnt in drei Stufen: optisch, akustisch und mit einem kurzen Bremsruck. Neuere Systeme können in kritischen Fällen auch selbst bremsen.",
+    "tr": "Yavaşça geri geri park yerinden çıkarken – ör. dik bir park yerinden veya dar bir giriş yolundan – çapraz trafiği çoğu zaman göremiyorsunuz. Arka çapraz trafik asistanı arka radarları kullanıyor ve üç kademede uyarıyor: görsel, sesli ve kısa bir fren darbesiyle. Yeni sistemler kritik durumlarda kendisi de fren yapabiliyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Steht man rückwärts eingeparkt zwischen hohen Fahrzeugen, sieht man weder im Spiegel noch über die Rückfahrkamera, was von links oder rechts kommt.",
+        "Der Querverkehrassistent erkennt herannahende Fahrzeuge quer hinter dem Auto und warnt den Fahrer, bevor er in deren Weg fährt.",
+        "Bei Audi ist er eine Ergänzung zur Einparkhilfe und arbeitet, wenn die Einparkhilfe aktiv ist und langsam rückwärts gefahren wird (Q7 2015, A4 2015, Q2 2016).",
+        "Er nutzt die gleichen Heckradare wie der Spurwechselwarner (side assist)."
+      ],
+      "tr": [
+        "Yüksek araçların arasında geri geri park ettiğinizde ne aynada ne de geri görüş kamerasında soldan veya sağdan neyin geldiğini görebiliyorsunuz.",
+        "Çapraz trafik asistanı aracın arkasından çapraz olarak yaklaşan araçları algılıyor ve sürücü onların yoluna çıkmadan önce uyarıyor.",
+        "Audi'de park yardımının bir tamamlayıcısı ve park yardımı aktifken ve yavaşça geri gidilirken çalışıyor (Q7 2015, A4 2015, Q2 2016).",
+        "Şerit değiştirme uyarısıyla (side assist) aynı arka radarları kullanıyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es? Die drei Warnstufen",
+      "titel_tr": "Nasıl çalışır? Üç uyarı kademesi",
+      "de": [
+        "Die Heckradare in den Stoßfängerecken haben einen weiten Erfassungswinkel und sehen schräg nach hinten zur Seite. Das Steuergerät berechnet aus Abstand und Geschwindigkeit der Objekte, ob es zu einer Kollision kommen könnte (Zeit bis zur Kollision).",
+        "Stufe 1 – optisch: Im MMI-Display erscheint im Bild der Einparkhilfe oder Rückfahrkamera eine Markierung auf der Seite, von der das Fahrzeug kommt.",
+        "Stufe 2 – akustisch: Ein Warnton ertönt.",
+        "Stufe 3 – haptisch: ein kurzer Bremsruck, damit der Fahrer sofort reagiert. Die älteren Systeme bremsen nicht bis zum Stillstand.",
+        "Neuere Generationen (z. B. Q6 e-tron) können in besonders kritischen Situationen auch automatisch bremsen. Je nach Modell werden auch Radfahrer und Fußgänger erkannt."
+      ],
+      "tr": [
+        "Tampon köşelerindeki arka radarlar geniş bir algılama açısına sahip ve çapraz olarak arkaya ve yana bakıyor. Kontrol ünitesi nesnelerin mesafesi ve hızından bir çarpışma olup olmayacağını hesaplıyor (çarpışmaya kalan süre).",
+        "Kademe 1 – görsel: MMI ekranında park yardımı veya geri görüş kamerası görüntüsünde aracın geldiği tarafta bir işaret çıkıyor.",
+        "Kademe 2 – sesli: Bir uyarı sesi çalıyor.",
+        "Kademe 3 – dokunsal: Sürücü hemen tepki versin diye kısa bir fren darbesi. Eski sistemler duruşa kadar fren yapmıyor.",
+        "Yeni nesiller (ör. Q6 e-tron) özellikle kritik durumlarda otomatik olarak fren de yapabiliyor. Modele göre bisikletliler ve yayalar da algılanıyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanım",
+      "de": [
+        "Kein eigener Schalter nötig: Die Funktion wird mit der Einparkhilfe aktiv, z. B. beim Einlegen des Rückwärtsgangs.",
+        "Ein- und Ausschalten im MMI unter Fahrerassistenz bzw. Einparken.",
+        "Grenzen: Sicht der Radare durch Schmutz, Schnee, Fahrradträger oder angrenzende Wände verdeckt; sehr schnelle oder sehr langsame Objekte; schräge Parklücken."
+      ],
+      "tr": [
+        "Ayrı bir düğmeye gerek yok: Fonksiyon park yardımıyla birlikte aktif oluyor, ör. geri vites takıldığında.",
+        "MMI'da sürüş asistanı veya park menüsünden açma kapama.",
+        "Sınırlar: radarların görüşünün kir, kar, bisiklet taşıyıcı veya yandaki duvarlarla kapanması; çok hızlı veya çok yavaş nesneler; eğik park yerleri."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Heckradare (links/rechts): erkennen den Querverkehr.",
+        "Einparkhilfe-Steuergerät bzw. zentrales Fahrerassistenz-Steuergerät: Bewertung und Warnlogik.",
+        "MMI/Infotainment: optische Warnung im Kamerabild; Lautsprecher für den Ton.",
+        "ESC/Bremssystem: Bremsruck und ggf. automatische Bremsung.",
+        "Getriebe/Wählhebel: Rückwärtsgang als Aktivierungsbedingung."
+      ],
+      "tr": [
+        "Arka radarlar (sol/sağ): çapraz trafiği algılıyor.",
+        "Park yardımı kontrol ünitesi veya merkezi sürüş asistanı kontrol ünitesi: değerlendirme ve uyarı mantığı.",
+        "MMI/bilgi-eğlence: kamera görüntüsünde görsel uyarı; ses için hoparlör.",
+        "ESC/fren sistemi: fren darbesi ve gerekirse otomatik frenleme.",
+        "Şanzıman/vites kolu: aktivasyon koşulu olarak geri vites."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Szenario: eigenes Fahrzeug fährt langsam rückwärts, ein Fahrzeug kreuzt von links bzw. rechts mit verschiedenen Geschwindigkeiten und Abständen.",
+        "Stufen prüfen: optisch → akustisch → Bremsruck zum richtigen Zeitpunkt und auf der richtigen Seite; Bremsruck-Dauer und -Stärke.",
+        "Negative Fälle: Fahrzeug fährt hinter dem Auto vorbei, ohne Kollisionsgefahr; parkende Fahrzeuge daneben – keine Warnung.",
+        "Bedingungen: Vorwärtsgang, zu hohe Rückwärtsgeschwindigkeit, Einparkhilfe aus – Funktion inaktiv.",
+        "Fehlerfälle: ein Radar fällt aus oder ist blockiert – Meldung und eingeschränkte Funktion."
+      ],
+      "tr": [
+        "Senaryo: kendi araç yavaşça geri gidiyor, bir araç farklı hız ve mesafelerle soldan veya sağdan geçiyor.",
+        "Kademeleri kontrol etmek: görsel → sesli → doğru zamanda ve doğru tarafta fren darbesi; fren darbesinin süresi ve gücü.",
+        "Negatif durumlar: araç çarpışma tehlikesi olmadan arkadan geçip gidiyor; yanda park etmiş araçlar – uyarı yok.",
+        "Koşullar: ileri vites, çok yüksek geri hız, park yardımı kapalı – fonksiyon pasif.",
+        "Arıza durumları: bir radar arızalı veya engellenmiş – mesaj ve kısıtlı fonksiyon."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Querverkehr", "tr": "Çapraz trafik", "erklaerung_tr": "Aracın gidiş yönüne dik geçen trafik."},
+    {"de": "Querparklücke", "tr": "Dik park yeri", "erklaerung_tr": "Yola dik açıyla park edilen yer."},
+    {"de": "Bremsruck", "tr": "Fren darbesi", "erklaerung_tr": "Sürücüyü uyarmak için çok kısa, hissedilir fren müdahalesi."},
+    {"de": "Zeit bis zur Kollision (TTC)", "tr": "Çarpışmaya kalan süre", "erklaerung_tr": "Mevcut hızlarla çarpışmaya kaç saniye kaldığı."},
+    {"de": "Einparkhilfe", "tr": "Park yardımı", "erklaerung_tr": "Ultrasonik sensörlerle mesafe uyarısı veren sistem."},
+    {"de": "Rückfahrkamera", "tr": "Geri görüş kamerası", "erklaerung_tr": "Geri giderken aracın arkasını ekranda gösteren kamera."},
+    {"de": "Heckradar", "tr": "Arka radar", "erklaerung_tr": "Arka tampon köşelerinde arkayı ve yanları izleyen radar sensörü."}
+  ],
+  "quiz": [
+    {"frage_de": "Welche drei Warnstufen hat der Querverkehrassistent hinten?", "frage_tr": "Arka çapraz trafik asistanının üç uyarı kademesi hangileri?", "antwort_de": "Optisch (MMI), akustisch (Ton), haptisch (kurzer Bremsruck).", "antwort_tr": "Görsel (MMI), sesli (ses), dokunsal (kısa fren darbesi)."},
+    {"frage_de": "Welche Sensoren nutzt er?", "frage_tr": "Hangi sensörleri kullanıyor?", "antwort_de": "Die Heckradare, die auch der Spurwechselwarner nutzt.", "antwort_tr": "Şerit değiştirme uyarısının da kullandığı arka radarları."},
+    {"frage_de": "Wann ist die Funktion aktiv?", "frage_tr": "Fonksiyon ne zaman aktif?", "antwort_de": "Beim langsamen Rückwärtsfahren mit aktiver Einparkhilfe.", "antwort_tr": "Park yardımı aktifken yavaşça geri giderken."},
+    {"frage_de": "Bremst das ältere System das Auto bis zum Stillstand?", "frage_tr": "Eski sistem aracı duruşa kadar frenliyor mu?", "antwort_de": "Nein, nur ein kurzer Bremsruck als Warnung; neuere Systeme können in kritischen Fällen automatisch bremsen.", "antwort_tr": "Hayır, uyarı olarak sadece kısa bir fren darbesi; yeni sistemler kritik durumlarda otomatik fren yapabiliyor."},
+    {"frage_de": "Nenne einen negativen Testfall.", "frage_tr": "Bir negatif test durumu say.", "antwort_de": "Ein Fahrzeug fährt hinten vorbei, ohne dass Kollisionsgefahr besteht – es darf keine Warnung kommen.", "antwort_tr": "Bir araç çarpışma tehlikesi olmadan arkadan geçiyor – uyarı gelmemeli."}
+  ],
+  "weitere_quellen": [
+    {"title": "Audi Q6 e-tron – Driver assistance systems", "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q6-e-tron-driver-assistance-systems-en"}
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "DT-01",
+  "titel_de": "HV-Batteriesystem: Batteriemanagement und Sicherheit",
+  "titel_tr": "HV batarya sistemi: batarya yönetimi ve güvenlik",
+  "gelernt_am": "2026-12-21",
+  "kurz": {
+    "de": "Die Hochvoltbatterie speichert die Energie für den elektrischen Antrieb. Das Batteriemanagementsystem (BMS) überwacht jede Zelle: Spannung, Strom, Temperatur und Ladezustand. Es schaltet die Batterie über Schütze zu oder ab, prüft ständig die Isolation und sorgt dafür, dass die Batterie lange hält und sicher bleibt.",
+    "tr": "Yüksek voltaj bataryası elektrikli tahrik için enerjiyi depoluyor. Batarya yönetim sistemi (BMS) her hücreyi izliyor: gerilim, akım, sıcaklık ve şarj durumu. Bataryayı kontaktörlerle devreye alıyor veya ayırıyor, izolasyonu sürekli kontrol ediyor ve bataryanın uzun ömürlü ve güvenli kalmasını sağlıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht das Batteriesystem?",
+      "titel_tr": "Batarya sistemi ne yapar?",
+      "de": [
+        "Die Batterie liefert Energie an E-Maschinen, Heizung, Klimakompressor und über einen DC/DC-Wandler an das 12-V-Bordnetz. Beim Laden und Rekuperieren nimmt sie Energie auf.",
+        "Beispiel Audi e-tron (2018): 95 kWh brutto, 396 V Nennspannung, 36 Zellmodule mit je 12 Pouch-Zellen auf zwei Ebenen, rund 700 kg schwer. Der Audi Q8 e-tron hat 114 kWh brutto / 106 kWh netto.",
+        "Brutto und netto: Ein Teil der Kapazität wird nie genutzt (oben und unten), weil Vollladung und Tiefentladung die Zellen schädigen. Lithium-Ionen-Zellen mögen außerdem keine Extremtemperaturen.",
+        "Audi garantiert z. B. beim Q4 e-tron mindestens 70 % Kapazität nach acht Jahren oder 160.000 km."
+      ],
+      "tr": [
+        "Batarya; elektrik motorlarına, ısıtıcıya, klima kompresörüne ve bir DC/DC dönüştürücü üzerinden 12 V araç ağına enerji veriyor. Şarj ve rejenerasyon sırasında enerji alıyor.",
+        "Örnek Audi e-tron (2018): 95 kWh brüt, 396 V nominal gerilim, iki katta her biri 12 pouch hücreli 36 hücre modülü, yaklaşık 700 kg. Audi Q8 e-tron'da 114 kWh brüt / 106 kWh net var.",
+        "Brüt ve net: Kapasitenin bir kısmı hiç kullanılmıyor (üstte ve altta), çünkü tam şarj ve derin deşarj hücrelere zarar veriyor. Lityum iyon hücreler aşırı sıcaklıkları da sevmiyor.",
+        "Audi örneğin Q4 e-tron'da sekiz yıl veya 160.000 km sonra en az %70 kapasite garanti ediyor."
+      ]
+    },
+    {
+      "titel_de": "Aufbau und Steuergeräte",
+      "titel_tr": "Yapı ve kontrol üniteleri",
+      "de": [
+        "Zellen → Module → Batteriesystem. Jedes Modul hat einen Zellmodul-Controller (CMC), der Spannung und Temperatur der Zellen misst.",
+        "Der Batteriemanagement-Controller (BMC) sammelt alle Werte. Beim e-tron sitzt er außerhalb der Batterie an der rechten A-Säule. Er berechnet Ladezustand (SoC), Alterung (SoH) und die erlaubte Lade- und Entladeleistung und meldet sie an Antrieb und Ladesteuerung.",
+        "Die Batterie-Anschlussbox (BJB) enthält die HV-Schütze, Sicherungen und die Strommessung. Sie ist die elektrische Schnittstelle zum Fahrzeug.",
+        "Zellausgleich (Balancing): Zellen altern unterschiedlich. Das BMS gleicht die Spannungen an, damit keine einzelne Zelle überladen oder tiefentladen wird.",
+        "Thermomanagement: Kühlplatten unter den Modulen (beim e-tron mit Wärmeleitgel) halten die Batterie im Wohlfühlbereich, beim Q4 e-tron z. B. um 30 °C."
+      ],
+      "tr": [
+        "Hücreler → modüller → batarya sistemi. Her modülde hücrelerin gerilim ve sıcaklığını ölçen bir hücre modülü kontrolcüsü (CMC) var.",
+        "Batarya yönetim kontrolcüsü (BMC) tüm değerleri topluyor. e-tron'da bataryanın dışında, sağ A sütununda duruyor. Şarj durumunu (SoC), yaşlanmayı (SoH) ve izin verilen şarj ve deşarj gücünü hesaplayıp tahrik ve şarj kontrolüne bildiriyor.",
+        "Batarya bağlantı kutusu (BJB) HV kontaktörlerini, sigortaları ve akım ölçümünü içeriyor. Araca olan elektriksel arayüz bu.",
+        "Hücre dengeleme (balancing): Hücreler farklı yaşlanıyor. BMS gerilimleri eşitliyor, böylece hiçbir hücre aşırı şarj veya derin deşarj olmuyor.",
+        "Termal yönetim: Modüllerin altındaki soğutma plakaları (e-tron'da ısı iletken jel ile) bataryayı ideal aralıkta tutuyor, Q4 e-tron'da ör. 30 °C civarında."
+      ]
+    },
+    {
+      "titel_de": "Sicherheitsfunktionen",
+      "titel_tr": "Güvenlik fonksiyonları",
+      "de": [
+        "Schütze: Plus- und Minus-Schütz trennen die Batterie allpolig vom Fahrzeug. Beim Einschalten wird zuerst über einen Vorladewiderstand der Zwischenkreis langsam geladen (Vorladung), erst dann schließt das Hauptschütz – sonst würde ein riesiger Einschaltstrom fließen.",
+        "Isolationsüberwachung: Das HV-System ist vom Chassis isoliert. Das BMS misst ständig den Isolationswiderstand. Sinkt er (z. B. durch Feuchtigkeit oder Beschädigung), gibt es eine Warnung; bei einem schweren Fehler wird das System abgeschaltet.",
+        "Interlock (Pilotlinie): Eine Niedervolt-Schleife läuft durch alle HV-Stecker. Wird ein Stecker gezogen oder ein Deckel geöffnet, wird die Schleife unterbrochen und die Schütze öffnen.",
+        "Grenzwerte: Überspannung, Unterspannung, Überstrom und Übertemperatur einzelner Zellen führen zu Leistungsreduzierung oder Abschaltung.",
+        "Mechanik: stabiler Aluminiumrahmen, Bodenplatte gegen Steinschlag (beim e-tron 3,5 mm), crashsichere Einbaulage. Beim Unfall öffnen die Schütze in Millisekunden (siehe Crash-Reaktionskette)."
+      ],
+      "tr": [
+        "Kontaktörler: Artı ve eksi kontaktör bataryayı araçtan tüm kutuplarda ayırıyor. Açılışta önce bir ön şarj direnci üzerinden ara devre yavaşça dolduruluyor (ön şarj), ancak sonra ana kontaktör kapanıyor – aksi halde çok büyük bir ani akım akardı.",
+        "İzolasyon izleme: HV sistemi şasiden izole. BMS izolasyon direncini sürekli ölçüyor. Düşerse (ör. nem veya hasar nedeniyle) uyarı veriliyor; ciddi bir hatada sistem kapatılıyor.",
+        "Interlock (pilot hattı): Tüm HV fişlerinden geçen bir düşük voltaj döngüsü var. Bir fiş çekilirse veya kapak açılırsa döngü kesiliyor ve kontaktörler açılıyor.",
+        "Sınır değerler: Tek tek hücrelerde aşırı gerilim, düşük gerilim, aşırı akım ve aşırı sıcaklık güç düşürmeye veya kapatmaya yol açıyor.",
+        "Mekanik: sağlam alüminyum çerçeve, taş darbesine karşı taban plakası (e-tron'da 3,5 mm), çarpışmaya dayanıklı yerleşim. Kazada kontaktörler milisaniyeler içinde açılıyor (bkz. Çarpışma tepki zinciri)."
+      ]
+    },
+    {
+      "titel_de": "Was merkt der Fahrer?",
+      "titel_tr": "Sürücü ne fark eder?",
+      "de": [
+        "Ladezustand und Reichweite im Kombiinstrument; Leistungsanzeige (Powermeter), die bei kalter oder fast leerer Batterie geringere verfügbare Leistung zeigt.",
+        "Warnmeldungen bei Fehlern im Hochvoltsystem (oft gelb = eingeschränkt, rot = anhalten).",
+        "Bei kalter Batterie: geringere Ladeleistung und Rekuperation, bis das Thermomanagement sie aufgeheizt hat."
+      ],
+      "tr": [
+        "Gösterge panelinde şarj durumu ve menzil; batarya soğukken veya neredeyse boşken daha düşük kullanılabilir gücü gösteren güç göstergesi (powermeter).",
+        "Yüksek voltaj sistemindeki hatalarda uyarı mesajları (çoğu zaman sarı = kısıtlı, kırmızı = dur).",
+        "Batarya soğukken: termal yönetim ısıtana kadar daha düşük şarj gücü ve rejenerasyon."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Am HiL wird die Batterie meist durch ein Zell- oder Batterieemulator ersetzt, der Spannungen und Temperaturen einzelner Zellen vorgibt.",
+        "Ein- und Ausschalten: Reihenfolge Vorladung → Hauptschütz prüfen; Abbruch der Vorladung, wenn die Zwischenkreisspannung nicht schnell genug steigt.",
+        "Isolationsfehler: Widerstand zwischen HV und Masse stufenweise verringern; Warnung und Abschaltung bei den richtigen Schwellen.",
+        "Interlock öffnen, Crashsignal geben, Zelle über- oder unterspannen, Übertemperatur simulieren – jeweils die erwartete Reaktion (Leistungsreduzierung, Abschaltung, Meldung) prüfen.",
+        "Plausibilität: SoC-Berechnung bei Lade- und Entladeprofilen; gemeldete Leistungsgrenzen müssen zu Temperatur und SoC passen."
+      ],
+      "tr": [
+        "HiL'de batarya genelde tek tek hücrelerin gerilim ve sıcaklıklarını veren bir hücre veya batarya emülatörüyle değiştiriliyor.",
+        "Açma ve kapama: ön şarj → ana kontaktör sırasını kontrol etmek; ara devre gerilimi yeterince hızlı yükselmezse ön şarjın iptal edilmesi.",
+        "İzolasyon hatası: HV ile şase arasındaki direnci adım adım düşürmek; doğru eşiklerde uyarı ve kapatma.",
+        "Interlock'u açmak, çarpışma sinyali vermek, hücreye aşırı veya düşük gerilim vermek, aşırı sıcaklık simüle etmek – her seferinde beklenen tepkiyi (güç düşürme, kapatma, mesaj) kontrol etmek.",
+        "Tutarlılık: şarj ve deşarj profillerinde SoC hesabı; bildirilen güç sınırları sıcaklık ve SoC ile uyumlu olmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Batteriemanagementsystem (BMS)", "tr": "Batarya yönetim sistemi", "erklaerung_tr": "Hücreleri izleyen, SoC hesaplayan ve kontaktörleri kontrol eden sistem."},
+    {"de": "Ladezustand (SoC)", "tr": "Şarj durumu", "erklaerung_tr": "Bataryanın yüzde kaç dolu olduğu (State of Charge)."},
+    {"de": "Alterungszustand (SoH)", "tr": "Sağlık durumu", "erklaerung_tr": "Bataryanın yeniye göre kalan kapasitesi (State of Health)."},
+    {"de": "Schütz", "tr": "Kontaktör", "erklaerung_tr": "HV bataryayı araçtan ayıran yüksek akım anahtarı."},
+    {"de": "Vorladung", "tr": "Ön şarj", "erklaerung_tr": "Ani akımı önlemek için ara devreyi dirençle yavaşça doldurma."},
+    {"de": "Isolationswiderstand", "tr": "İzolasyon direnci", "erklaerung_tr": "HV hatları ile araç gövdesi arasındaki direnç; düşükse tehlike var."},
+    {"de": "HV-Interlock", "tr": "HV kilitleme döngüsü", "erklaerung_tr": "Tüm HV fişlerinden geçen kontrol hattı; kesilirse sistem kapanıyor."},
+    {"de": "Zellausgleich (Balancing)", "tr": "Hücre dengeleme", "erklaerung_tr": "Hücre gerilimlerini birbirine eşitleme."},
+    {"de": "Pouch-Zelle", "tr": "Kese (pouch) hücre", "erklaerung_tr": "Esnek, folyo kaplı düz hücre tipi."}
+  ],
+  "quiz": [
+    {"frage_de": "Warum gibt es eine Vorladung, bevor das Hauptschütz schließt?", "frage_tr": "Ana kontaktör kapanmadan önce neden ön şarj var?", "antwort_de": "Damit der Zwischenkreiskondensator langsam geladen wird und kein riesiger Einschaltstrom die Schütze beschädigt.", "antwort_tr": "Ara devre kondansatörü yavaşça dolsun ve büyük bir ani akım kontaktörlere zarar vermesin diye."},
+    {"frage_de": "Was überwacht die Isolationsüberwachung?", "frage_tr": "İzolasyon izleme neyi izliyor?", "antwort_de": "Den Widerstand zwischen HV-System und Fahrzeugmasse – also ob irgendwo Spannung zur Karosserie durchschlagen könnte.", "antwort_tr": "HV sistemi ile araç şasesi arasındaki direnci – yani bir yerden gövdeye gerilim kaçıp kaçamayacağını."},
+    {"frage_de": "Welche Aufgaben haben CMC, BMC und BJB beim Audi e-tron?", "frage_tr": "Audi e-tron'da CMC, BMC ve BJB'nin görevleri ne?", "antwort_de": "CMC misst Zellwerte pro Modul, BMC berechnet SoC/Leistungsgrenzen und steuert, BJB enthält Schütze, Sicherungen und Strommessung.", "antwort_tr": "CMC modül başına hücre değerlerini ölçüyor, BMC SoC/güç sınırlarını hesaplayıp yönetiyor, BJB kontaktörleri, sigortaları ve akım ölçümünü barındırıyor."},
+    {"frage_de": "Was ist der Unterschied zwischen Brutto- und Nettokapazität?", "frage_tr": "Brüt ve net kapasite arasındaki fark ne?", "antwort_de": "Netto ist der nutzbare Teil; ein Puffer oben und unten schützt die Zellen vor Schäden.", "antwort_tr": "Net, kullanılabilir kısım; üstte ve altta bir tampon hücreleri hasardan koruyor."},
+    {"frage_de": "Was passiert, wenn der HV-Interlock unterbrochen wird?", "frage_tr": "HV interlock kesilirse ne olur?", "antwort_de": "Das BMS öffnet die Schütze und das HV-System wird spannungsfrei geschaltet.", "antwort_tr": "BMS kontaktörleri açıyor ve HV sistemi gerilimsiz hale getiriliyor."}
+  ]
+}

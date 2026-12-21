@@ -1,0 +1,110 @@
+{
+  "id": "ADAS-03",
+  "titel_de": "Spurhalteassistent (Audi active lane assist)",
+  "titel_tr": "Şerit takip asistanı (Audi active lane assist)",
+  "gelernt_am": "2026-12-21",
+  "kurz": {
+    "de": "Eine Kamera hinter der Windschutzscheibe erkennt die Fahrbahnmarkierungen. Droht das Auto ohne Blinker über eine Linie zu fahren, lenkt der Spurhalteassistent über die elektromechanische Lenkung sanft zurück. Auf Wunsch vibriert zusätzlich das Lenkrad. Die frühere Version ‚lane assist‘ warnte nur durch Vibration.",
+    "tr": "Ön camın arkasındaki bir kamera şerit çizgilerini algılıyor. Araç sinyal vermeden bir çizgiyi geçecek gibi olursa şerit takip asistanı elektromekanik direksiyon üzerinden aracı yumuşakça geri yönlendiriyor. İstenirse direksiyon ayrıca titriyor. Önceki versiyon 'lane assist' sadece titreşimle uyarıyordu."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Der Spurhalteassistent soll unbeabsichtigtes Verlassen der Fahrspur verhindern – z. B. bei Unaufmerksamkeit oder Müdigkeit auf der Landstraße oder Autobahn.",
+        "Er arbeitet laut Audi-Artikel (Stand 2011) ab etwa 60 km/h. Er ist kein Spurführungssystem: Er lenkt nicht dauernd, sondern greift ein, wenn das Auto sich einer Linie nähert.",
+        "Setzt der Fahrer den Blinker, nimmt das System an, dass der Spurwechsel gewollt ist, und greift nicht ein.",
+        "Das dauerhafte Mittig-Führen in der Spur ist dagegen Aufgabe des adaptiven Fahrassistenten (siehe ADAS-01)."
+      ],
+      "tr": [
+        "Şerit takip asistanı şeridin istemeden terk edilmesini önlemek için var – ör. kırsal yolda veya otoyolda dikkatsizlik veya yorgunlukta.",
+        "Audi makalesine göre (2011 durumu) yaklaşık 60 km/s'den itibaren çalışıyor. Bir şerit ortalama sistemi değil: Sürekli direksiyon çevirmiyor, araç bir çizgiye yaklaştığında müdahale ediyor.",
+        "Sürücü sinyal verirse sistem şerit değişiminin istendiğini varsayıyor ve müdahale etmiyor.",
+        "Şeridin ortasında sürekli tutma ise adaptif sürüş asistanının görevi (bkz. ADAS-01)."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Kamera: Eine Farbkamera vor dem Innenspiegel blickt über 50 m weit mit einem Öffnungswinkel von rund 40° auf die Straße und liefert 25 Bilder pro Sekunde. Sie unterscheidet sogar gelbe Baustellenmarkierungen von weißen Linien.",
+        "Bildverarbeitung: Software erkennt die Linien und berechnet die Position des Autos in der Spur, den Winkel zur Linie und die Zeit bis zum Überfahren.",
+        "Eingriff: Wird die Linie zu früh erreicht, fordert das System von der elektromechanischen Servolenkung ein zusätzliches Lenkmoment an. Der Eingriff ist spürbar, aber schwach – der Fahrer kann ihn jederzeit überstimmen.",
+        "Die gleichen Kamerabilder nutzen auch andere Funktionen: Verkehrszeichenerkennung, ACC, Audi pre sense front und die Leuchtweitenregelung.",
+        "Hände-am-Lenkrad-Erkennung: Neuere Systeme prüfen über das Lenkmoment oder ein kapazitives Lenkrad, ob der Fahrer lenkt, und fordern ihn sonst zur Übernahme auf."
+      ],
+      "tr": [
+        "Kamera: İç aynanın önündeki bir renkli kamera yaklaşık 40° görüş açısıyla 50 m'den fazla ileriye bakıyor ve saniyede 25 görüntü veriyor. Sarı yol çalışması çizgilerini beyaz çizgilerden bile ayırt ediyor.",
+        "Görüntü işleme: Yazılım çizgileri tanıyor ve aracın şeritteki konumunu, çizgiye olan açısını ve çizgiyi geçmeye kalan süreyi hesaplıyor.",
+        "Müdahale: Çizgiye çok erken ulaşılacaksa sistem elektromekanik direksiyondan ek bir direksiyon torku istiyor. Müdahale hissediliyor ama zayıf – sürücü onu her an geçersiz kılabilir.",
+        "Aynı kamera görüntülerini başka fonksiyonlar da kullanıyor: trafik işareti tanıma, ACC, Audi pre sense front ve far seviye ayarı.",
+        "Eller direksiyonda algılama: Yeni sistemler direksiyon torku veya kapasitif direksiyon üzerinden sürücünün direksiyonu tutup tutmadığını kontrol ediyor ve tutmuyorsa devralmasını istiyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanım",
+      "de": [
+        "Einschalten über eine Taste am Blinkerhebel oder im MMI-Menü der Fahrerassistenz.",
+        "Im MMI wählt der Fahrer den Eingriffszeitpunkt: früh (das Auto bleibt eher in der Spurmitte) oder spät (Eingriff erst kurz vor der Linie). Zusätzlich kann die Lenkradvibration zugeschaltet werden, die Stärke ist in drei Stufen einstellbar.",
+        "Anzeige im Kombiinstrument: Linien grau = bereit, aber nicht aktiv; grün = aktiv; rot/gelb = Eingriff auf dieser Seite.",
+        "Die Variante ‚Audi lane assist‘ (ohne Lenkeingriff, für Modelle mit hydraulischer Lenkung) warnte nur über einen Vibrationsmotor in einer Lenkradspeiche."
+      ],
+      "tr": [
+        "Sinyal kolundaki bir tuşla veya MMI'daki sürüş asistanı menüsünden açılıyor.",
+        "Sürücü MMI'da müdahale zamanını seçiyor: erken (araç daha çok şerit ortasında kalıyor) veya geç (müdahale çizgiye çok yaklaşınca). Ayrıca direksiyon titreşimi açılabiliyor, şiddeti üç kademede ayarlanabiliyor.",
+        "Gösterge panelinde: gri çizgiler = hazır ama aktif değil; yeşil = aktif; kırmızı/sarı = o tarafta müdahale.",
+        "'Audi lane assist' varyantı (direksiyon müdahalesi olmadan, hidrolik direksiyonlu modeller için) sadece direksiyon kolundaki bir titreşim motoruyla uyarıyordu."
+      ]
+    },
+    {
+      "titel_de": "Grenzen",
+      "titel_tr": "Sınırlar",
+      "de": [
+        "Schlechte oder fehlende Markierungen, Schnee, Gegenlicht, starker Regen oder eine verschmutzte Scheibe vor der Kamera.",
+        "Enge Kurven: Das schwache Lenkmoment reicht nicht immer, um das Auto in der Spur zu halten.",
+        "Unter der Mindestgeschwindigkeit ist das System passiv."
+      ],
+      "tr": [
+        "Kötü veya eksik şerit çizgileri, kar, karşıdan gelen güneş, şiddetli yağmur veya kameranın önündeki camın kirli olması.",
+        "Dar virajlar: Zayıf direksiyon torku aracı şeritte tutmaya her zaman yetmiyor.",
+        "Minimum hızın altında sistem pasif."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Kamera-HiL: Die Kamera schaut auf einen Monitor mit simulierter Straße, oder die Objektliste/das Videosignal wird direkt eingespeist.",
+        "Szenarien: langsames Abdriften nach links/rechts mit verschiedenen Winkeln; Eingriff früh/spät; mit und ohne Blinker.",
+        "Markierungsarten: durchgezogen, gestrichelt, gelbe Baustellenlinien, fehlende Linie auf einer Seite.",
+        "Geschwindigkeitsgrenzen: knapp unter und über der Aktivierungsschwelle.",
+        "Lenkeingriff: angefordertes Lenkmoment und Begrenzung prüfen; Fahrer übersteuert – System muss sofort nachgeben. Fehlerfall Lenkung oder Kamera – Abschaltung mit Meldung."
+      ],
+      "tr": [
+        "Kamera HiL'i: Kamera simüle edilmiş bir yolun gösterildiği bir monitöre bakıyor veya nesne listesi/video sinyali doğrudan besleniyor.",
+        "Senaryolar: farklı açılarla sola/sağa yavaşça kayma; erken/geç müdahale; sinyalli ve sinyalsiz.",
+        "Çizgi türleri: düz, kesikli, sarı yol çalışması çizgileri, bir tarafta eksik çizgi.",
+        "Hız sınırları: aktivasyon eşiğinin hemen altı ve üstü.",
+        "Direksiyon müdahalesi: istenen direksiyon torkunu ve sınırlamasını kontrol etmek; sürücü geçersiz kılıyor – sistem hemen geri çekilmeli. Direksiyon veya kamera arızası – mesajla kapatma."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Spurhalteassistent", "tr": "Şerit takip asistanı", "erklaerung_tr": "Şerit dışına çıkmayı direksiyon müdahalesiyle önleyen sistem."},
+    {"de": "Spurverlassenswarnung", "tr": "Şerit terk uyarısı", "erklaerung_tr": "Sadece uyaran (titreşim/ses) daha basit versiyon."},
+    {"de": "Elektromechanische Servolenkung (EPS)", "tr": "Elektromekanik direksiyon", "erklaerung_tr": "Elektrik motoruyla destek veren ve ek tork uygulayabilen direksiyon."},
+    {"de": "Lenkmoment", "tr": "Direksiyon torku", "erklaerung_tr": "Direksiyona uygulanan döndürme kuvveti."},
+    {"de": "Fahrbahnmarkierung", "tr": "Şerit çizgisi", "erklaerung_tr": "Yoldaki beyaz veya sarı çizgiler."},
+    {"de": "Übersteuern (durch den Fahrer)", "tr": "Geçersiz kılma", "erklaerung_tr": "Sürücünün sistem müdahalesine karşı direksiyon çevirmesi."},
+    {"de": "Hands-on-Erkennung", "tr": "Eller direksiyonda algılama", "erklaerung_tr": "Sürücünün direksiyonu tutup tutmadığını tespit etme."}
+  ],
+  "quiz": [
+    {"frage_de": "Ab welcher Geschwindigkeit arbeitet active lane assist (Stand 2011)?", "frage_tr": "active lane assist (2011 durumu) hangi hızdan itibaren çalışıyor?", "antwort_de": "Ab etwa 60 km/h.", "antwort_tr": "Yaklaşık 60 km/s'den itibaren."},
+    {"frage_de": "Warum greift das System nicht ein, wenn der Blinker gesetzt ist?", "frage_tr": "Sinyal verildiğinde sistem neden müdahale etmiyor?", "antwort_de": "Weil dann ein gewollter Spurwechsel angenommen wird.", "antwort_tr": "Çünkü o zaman istenen bir şerit değişimi varsayılıyor."},
+    {"frage_de": "Was ist der Unterschied zwischen früher und später Eingriffseinstellung?", "frage_tr": "Erken ve geç müdahale ayarı arasındaki fark ne?", "antwort_de": "Früh hält das Auto eher in der Mitte, spät greift erst kurz vor der Linie ein.", "antwort_tr": "Erken, aracı daha çok ortada tutuyor; geç, ancak çizgiye çok yaklaşınca müdahale ediyor."},
+    {"frage_de": "Welche anderen Funktionen nutzen dieselbe Frontkamera?", "frage_tr": "Aynı ön kamerayı başka hangi fonksiyonlar kullanıyor?", "antwort_de": "Verkehrszeichenerkennung, ACC, Audi pre sense front, Leuchtweitenregelung.", "antwort_tr": "Trafik işareti tanıma, ACC, Audi pre sense front, far seviye ayarı."},
+    {"frage_de": "Was unterscheidet lane assist von active lane assist?", "frage_tr": "lane assist'i active lane assist'ten ayıran ne?", "antwort_de": "lane assist warnt nur per Lenkradvibration, active lane assist lenkt aktiv zurück.", "antwort_tr": "lane assist sadece direksiyon titreşimiyle uyarıyor, active lane assist aktif olarak geri yönlendiriyor."}
+  ]
+}

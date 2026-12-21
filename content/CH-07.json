@@ -1,0 +1,112 @@
+{
+  "id": "CH-07",
+  "titel_de": "ESC/ABS, elektronische Quersperre und integriertes Bremsregelsystem (Brake-by-Wire)",
+  "titel_tr": "ESC/ABS, elektronik diferansiyel kilidi ve entegre fren kontrol sistemi (brake-by-wire)",
+  "gelernt_am": "2026-12-21",
+  "kurz": {
+    "de": "ABS verhindert blockierende Räder beim Bremsen, ESC hält das Auto in Kurven und bei Ausweichmanövern stabil, indem es einzelne Räder gezielt abbremst. Die elektronische Quersperre nutzt das gleiche Prinzip für bessere Traktion. Beim integrierten Bremsregelsystem sind Bremspedal und Hydraulik entkoppelt (Brake-by-Wire): Ein Elektromotor baut den Druck auf – schneller als klassisch und ideal für die Rekuperation.",
+    "tr": "ABS frenlemede tekerleklerin kilitlenmesini önlüyor, ESC ise tek tek tekerlekleri hedefli frenleyerek aracı virajlarda ve kaçış manevralarında dengede tutuyor. Elektronik diferansiyel kilidi daha iyi çekiş için aynı prensibi kullanıyor. Entegre fren kontrol sisteminde fren pedalı ile hidrolik ayrılmış (brake-by-wire): Basıncı bir elektrik motoru oluşturuyor – klasik sistemden daha hızlı ve rejenerasyon için ideal."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "ABS und ESC: was sie machen",
+      "titel_tr": "ABS ve ESC: ne yapıyorlar",
+      "de": [
+        "ABS (Antiblockiersystem): Bei einer Vollbremsung würden die Räder blockieren, und das Auto ließe sich nicht mehr lenken. ABS misst ständig die Raddrehzahlen. Droht ein Rad zu blockieren, senkt es den Bremsdruck an diesem Rad kurz ab und baut ihn wieder auf – viele Male pro Sekunde. So bleibt das Auto lenkbar.",
+        "ASR/TCS (Antriebsschlupfregelung): Drehen beim Anfahren Räder durch, bremst das System das Rad und/oder reduziert das Antriebsmoment.",
+        "ESC (Elektronische Stabilitätskontrolle): Vergleicht, wohin der Fahrer lenken will (Lenkwinkel) mit dem, was das Auto tatsächlich macht (Gierrate, Querbeschleunigung). Schiebt das Auto über die Vorderräder (Untersteuern) oder bricht das Heck aus (Übersteuern), bremst ESC einzelne Räder gezielt ab und erzeugt so ein Gegenmoment.",
+        "Weitere Funktionen im gleichen Steuergerät: Bremsassistent, Berganfahrhilfe, Auto Hold, elektronische Parkbremse, und die Bremsungen für Assistenzsysteme wie ACC und Notbremsassistent."
+      ],
+      "tr": [
+        "ABS (kilitlenme önleyici fren sistemi): Ani bir tam frenlemede tekerlekler kilitlenir ve araç artık yönlendirilemezdi. ABS tekerlek devirlerini sürekli ölçüyor. Bir tekerlek kilitlenecek gibi olursa, o tekerlekteki fren basıncını kısa süre düşürüp tekrar yükseltiyor – saniyede birçok kez. Böylece araç yönlendirilebilir kalıyor.",
+        "ASR/TCS (patinaj önleme): Kalkışta tekerlekler patinaj yaparsa sistem tekerleği frenliyor ve/veya tahrik torkunu düşürüyor.",
+        "ESC (elektronik denge kontrolü): Sürücünün nereye gitmek istediğini (direksiyon açısı) aracın gerçekte ne yaptığıyla (yalpa hızı, yanal ivme) karşılaştırıyor. Araç önden kayıyorsa (önden savrulma) veya arka kaçıyorsa (arkadan savrulma), ESC tek tek tekerlekleri hedefli frenleyerek karşı bir moment oluşturuyor.",
+        "Aynı kontrol ünitesindeki diğer fonksiyonlar: fren asistanı, yokuş kalkış desteği, Auto Hold, elektronik park freni ve ACC ile acil fren asistanı gibi asistan sistemlerinin frenlemeleri."
+      ]
+    },
+    {
+      "titel_de": "Elektronische Quersperre",
+      "titel_tr": "Elektronik diferansiyel kilidi",
+      "de": [
+        "In einer Kurve wird das kurveninnere Vorderrad entlastet. Beim Beschleunigen würde es durchdrehen, und das offene Differenzial gäbe dem äußeren Rad dann auch kaum Kraft.",
+        "Die elektronische Quersperre ist eine Softwarefunktion im ESC (bei Audi seit Jahren in Fronttrieblern). Sie bremst das entlastete Innenrad leicht und früh ab – bevor großer Schlupf entsteht. Dadurch fließt mehr Antriebsmoment zum Außenrad.",
+        "Ergebnis: Das Auto lenkt williger ein, untersteuert weniger und bleibt länger neutral. Das eigentliche ESC muss später und sanfter oder gar nicht eingreifen."
+      ],
+      "tr": [
+        "Bir virajda iç taraftaki ön tekerleğin yükü azalıyor. Hızlanırken patinaj yapar ve açık diferansiyel dış tekerleğe de neredeyse hiç güç vermezdi.",
+        "Elektronik diferansiyel kilidi ESC içindeki bir yazılım fonksiyonu (Audi'de yıllardır önden çekişli modellerde). Yükü azalan iç tekerleği hafifçe ve erken frenliyor – büyük bir kayma oluşmadan önce. Böylece dış tekerleğe daha fazla tahrik torku gidiyor.",
+        "Sonuç: Araç virajlara daha istekli giriyor, daha az önden savruluyor ve daha uzun nötr kalıyor. Asıl ESC daha geç ve daha yumuşak müdahale ediyor ya da hiç etmiyor."
+      ]
+    },
+    {
+      "titel_de": "Integriertes Bremsregelsystem (Brake-by-Wire)",
+      "titel_tr": "Entegre fren kontrol sistemi (brake-by-wire)",
+      "de": [
+        "Klassisch: Der Bremskraftverstärker (Unterdruck oder elektromechanisch) verstärkt die Pedalkraft, ein separates ESC-Modul regelt den Druck an den Rädern.",
+        "Integriert: Bremskraftverstärkung, ESC/ABS und Pedalsimulator sind in einem Gerät. Das Pedal ist von der Hydraulik entkoppelt. Ein Pedalwegsensor misst den Bremswunsch, ein Elektromotor mit Spindeltrieb schiebt einen Kolben und baut den Druck auf. Ein zweiter Kolben mit Federelement erzeugt das gewohnte Pedalgefühl.",
+        "Vorteile beim Audi e-tron / Q8 e-tron: Druckaufbau etwa doppelt so schnell wie bei herkömmlichen Systemen; bei einer automatischen Notbremsung rund 150 ms bis zum maximalen Druck; Bremsweg laut Audi bis zu 20 % kürzer. Weil der Druck so schnell kommt, darf das Lüftspiel zwischen Belag und Scheibe größer sein – weniger Restbremsmoment, mehr Reichweite.",
+        "Das Pedal pulsiert bei ABS-Regelung nicht mehr, und der Übergang zwischen Rekuperation und Reibbremse ist nicht spürbar (siehe Rekuperation und Brake-Blending).",
+        "Neuere Modelle (z. B. A5 e-hybrid, RS 5) nutzen ein integriertes Bremssystem mit Blending; beim RS 5 kommt eine neu entwickelte ABS-Software (‚ABS 2.0‘) für feiner dosierte Regelung dazu.",
+        "Sicherheit: Fällt die elektrische Druckerzeugung aus, gibt es eine hydraulische Rückfallebene: Das Pedal wirkt dann direkt auf den Hauptzylinder (mit höherer Pedalkraft). Assistenzfunktionen werden zusätzlich oft durch ein zweites Bremsmodul abgesichert."
+      ],
+      "tr": [
+        "Klasik: Fren servosu (vakumlu veya elektromekanik) pedal kuvvetini artırıyor, ayrı bir ESC modülü tekerleklerdeki basıncı ayarlıyor.",
+        "Entegre: Fren servosu, ESC/ABS ve pedal simülatörü tek bir cihazda. Pedal hidrolikten ayrılmış. Bir pedal yolu sensörü fren isteğini ölçüyor, mil tahrikli bir elektrik motoru bir pistonu itip basıncı oluşturuyor. Yaylı ikinci bir piston alışılmış pedal hissini veriyor.",
+        "Audi e-tron / Q8 e-tron'daki avantajlar: basınç oluşturma klasik sistemlerden yaklaşık iki kat hızlı; otomatik acil frenlemede maksimum basınca yaklaşık 150 ms; Audi'ye göre fren mesafesi %20'ye kadar daha kısa. Basınç çok hızlı geldiği için balata ile disk arasındaki boşluk daha büyük olabiliyor – daha az artık fren torku, daha fazla menzil.",
+        "ABS çalışırken pedal artık titremiyor ve rejenerasyon ile sürtünme freni arasındaki geçiş hissedilmiyor (bkz. Rejenerasyon ve fren harmanlama).",
+        "Yeni modeller (ör. A5 e-hybrid, RS 5) harmanlama özellikli entegre fren sistemi kullanıyor; RS 5'te buna daha hassas ayar için yeni geliştirilmiş bir ABS yazılımı ('ABS 2.0') ekleniyor.",
+        "Güvenlik: Elektrikli basınç üretimi arızalanırsa hidrolik bir yedek seviye var: Pedal o zaman doğrudan ana silindire etki ediyor (daha yüksek pedal kuvvetiyle). Asistan fonksiyonları ayrıca çoğu zaman ikinci bir fren modülüyle güvenceye alınıyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanım",
+      "de": [
+        "ESC-Taste: kurz drücken = Sportmodus (ASR aus, ESC greift später ein, z. B. zum Freifahren im Schnee); lang drücken = ESC weitgehend aus (je nach Modell).",
+        "Warnleuchten: ESC-Symbol blinkt bei Regeleingriff, leuchtet dauerhaft bei Störung; ABS- und Bremsenwarnleuchte bei Fehlern.",
+        "Audi drive select beeinflusst je nach Modell auch die ESC-Abstimmung."
+      ],
+      "tr": [
+        "ESC tuşu: kısa basma = spor modu (ASR kapalı, ESC daha geç müdahale ediyor, ör. karda kurtulmak için); uzun basma = ESC büyük ölçüde kapalı (modele göre).",
+        "Uyarı lambaları: ESC simgesi müdahale sırasında yanıp sönüyor, arızada sürekli yanıyor; hatalarda ABS ve fren uyarı lambası.",
+        "Audi drive select modele göre ESC ayarını da etkiliyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Am Brems-HiL ist oft die echte Hydraulikeinheit mit Bremsleitungen und Radbremsen aufgebaut; ein Fahrdynamikmodell rechnet Radgeschwindigkeiten und Gierrate.",
+        "ABS: Vollbremsung auf Hoch-, Niedrig- und µ-Split-Reibwert; prüfen, dass kein Rad dauerhaft blockiert und das Fahrzeug lenkbar bleibt.",
+        "ESC: Standardmanöver wie Sinus mit Haltezeit oder doppelter Spurwechsel; Eingriffszeitpunkt und gebremstes Rad prüfen.",
+        "Brake-by-Wire: Druckaufbauzeit bei Notbremsanforderung messen; Rückfallebene testen (Motor aus, Versorgung weg) – Bremswirkung muss bleiben.",
+        "Sensorfehler: Raddrehzahl-, Gierraten- oder Lenkwinkelsensor stören – richtige Degradation und Warnleuchte."
+      ],
+      "tr": [
+        "Fren HiL'inde çoğu zaman fren hatları ve tekerlek frenleriyle gerçek hidrolik ünite kurulu; bir sürüş dinamiği modeli tekerlek hızlarını ve yalpa hızını hesaplıyor.",
+        "ABS: yüksek, düşük ve µ-split sürtünmede tam frenleme; hiçbir tekerleğin sürekli kilitlenmediğini ve aracın yönlendirilebilir kaldığını kontrol etmek.",
+        "ESC: bekletmeli sinüs veya çift şerit değiştirme gibi standart manevralar; müdahale zamanını ve frenlenen tekerleği kontrol etmek.",
+        "Brake-by-wire: acil fren talebinde basınç oluşturma süresini ölçmek; yedek seviyeyi test etmek (motor kapalı, besleme yok) – fren etkisi kalmalı.",
+        "Sensör hataları: tekerlek devir, yalpa hızı veya direksiyon açısı sensörünü bozmak – doğru kısıtlama ve uyarı lambası."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "ABS", "tr": "Kilitlenme önleyici fren sistemi", "erklaerung_tr": "Frenlemede tekerlek kilitlenmesini önleyerek direksiyon hâkimiyetini koruyor."},
+    {"de": "ESC", "tr": "Elektronik denge kontrolü", "erklaerung_tr": "Tekerlekleri tek tek frenleyerek savrulmayı önleyen sistem."},
+    {"de": "Gierrate", "tr": "Yalpa (yaw) hızı", "erklaerung_tr": "Aracın dikey eksen etrafında dönme hızı."},
+    {"de": "Untersteuern / Übersteuern", "tr": "Önden / arkadan savrulma", "erklaerung_tr": "Aracın istenenden az (önden kayma) veya fazla (arka kaçma) dönmesi."},
+    {"de": "Elektronische Quersperre", "tr": "Elektronik diferansiyel kilidi", "erklaerung_tr": "Virajda iç tekerleği frenleyerek dış tekerleğe tork aktaran yazılım."},
+    {"de": "Brake-by-Wire", "tr": "Kablolu (elektronik) fren", "erklaerung_tr": "Pedal ile hidroliğin ayrı olduğu, basıncı elektriğin oluşturduğu fren."},
+    {"de": "Lüftspiel", "tr": "Balata-disk boşluğu", "erklaerung_tr": "Fren yapılmazken balata ile disk arasındaki küçük boşluk."},
+    {"de": "µ-Split", "tr": "Farklı sürtünmeli yol", "erklaerung_tr": "Sol ve sağ tekerleklerin farklı tutunduğu yol (ör. bir taraf buz)."},
+    {"de": "Rückfallebene", "tr": "Yedek seviye", "erklaerung_tr": "Ana sistem arızalandığında devreye giren daha basit çalışma modu."}
+  ],
+  "quiz": [
+    {"frage_de": "Wie verhindert ABS das Blockieren?", "frage_tr": "ABS kilitlenmeyi nasıl önlüyor?", "antwort_de": "Es senkt den Druck am blockiergefährdeten Rad kurz ab und baut ihn wieder auf – viele Male pro Sekunde.", "antwort_tr": "Kilitlenme tehlikesi olan tekerlekte basıncı kısa süre düşürüp tekrar yükseltiyor – saniyede birçok kez."},
+    {"frage_de": "Welche Größen vergleicht ESC?", "frage_tr": "ESC hangi büyüklükleri karşılaştırıyor?", "antwort_de": "Lenkwinkel (Fahrerwunsch) mit Gierrate und Querbeschleunigung (tatsächliches Verhalten).", "antwort_tr": "Direksiyon açısını (sürücü isteği) yalpa hızı ve yanal ivmeyle (gerçek davranış)."},
+    {"frage_de": "Was macht die elektronische Quersperre?", "frage_tr": "Elektronik diferansiyel kilidi ne yapıyor?", "antwort_de": "Sie bremst das entlastete kurveninnere Rad leicht ab, damit mehr Moment zum Außenrad fließt.", "antwort_tr": "Yükü azalan iç tekerleği hafifçe frenliyor, böylece dış tekerleğe daha fazla tork gidiyor."},
+    {"frage_de": "Nenne zwei Vorteile des integrierten Bremsregelsystems.", "frage_tr": "Entegre fren kontrol sisteminin iki avantajını say.", "antwort_de": "Etwa doppelt so schneller Druckaufbau (kürzerer Bremsweg) und unmerkliches Blending mit der Rekuperation; außerdem weniger Restbremsmoment.", "antwort_tr": "Yaklaşık iki kat hızlı basınç oluşturma (daha kısa fren mesafesi) ve rejenerasyonla fark edilmeyen harmanlama; ayrıca daha az artık fren torku."},
+    {"frage_de": "Was passiert, wenn bei Brake-by-Wire die elektrische Druckerzeugung ausfällt?", "frage_tr": "Brake-by-wire'da elektrikli basınç üretimi arızalanırsa ne olur?", "antwort_de": "Die hydraulische Rückfallebene greift: Das Pedal wirkt direkt auf den Hauptzylinder, mit mehr Pedalkraft.", "antwort_tr": "Hidrolik yedek seviye devreye giriyor: Pedal doğrudan ana silindire etki ediyor, daha fazla pedal kuvvetiyle."}
+  ]
+}

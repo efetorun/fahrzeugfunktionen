@@ -1,0 +1,111 @@
+{
+  "id": "DT-07",
+  "titel_de": "Elektrischer Antrieb: E-Maschine und Leistungselektronik",
+  "titel_tr": "Elektrikli tahrik: elektrik motoru ve güç elektroniği",
+  "gelernt_am": "2026-12-21",
+  "kurz": {
+    "de": "Der elektrische Antrieb besteht aus E-Maschine, Leistungselektronik (Inverter) und Getriebe. Der Inverter wandelt den Gleichstrom der Batterie in Drehstrom für den Motor. Audi nutzt zwei Motortypen: Asynchronmaschinen (ASM) und permanenterregte Synchronmaschinen (PSM). Beim Bremsen arbeitet der Motor als Generator.",
+    "tr": "Elektrikli tahrik; elektrik motoru, güç elektroniği (invertör) ve şanzımandan oluşuyor. İnvertör bataryanın doğru akımını motor için üç fazlı akıma çeviriyor. Audi iki motor tipi kullanıyor: asenkron motorlar (ASM) ve sabit mıknatıslı senkron motorlar (PSM). Frenlemede motor jeneratör olarak çalışıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht der elektrische Antrieb?",
+      "titel_tr": "Elektrikli tahrik ne yapar?",
+      "de": [
+        "Die E-Maschine erzeugt Drehmoment aus elektrischer Energie. Ihr großer Vorteil: Das maximale Drehmoment steht schon ab Stillstand zur Verfügung. Deshalb reicht meist ein einstufiges Getriebe.",
+        "Der Wirkungsgrad liegt laut Audi bei 93–97 % über einen breiten Drehzahlbereich – deutlich höher als bei einem Verbrennungsmotor.",
+        "Ein Motor pro Achse ergibt elektrischen Allradantrieb (quattro). Das SQ8 e-tron hat drei Motoren (zwei hinten) und kann damit Drehmoment zwischen den Hinterrädern verteilen (elektrisches Torque Vectoring).",
+        "Beim Verzögern dreht sich das Prinzip um: Der Motor wird zum Generator und lädt die Batterie (siehe Rekuperation)."
+      ],
+      "tr": [
+        "Elektrik motoru elektrik enerjisinden tork üretiyor. Büyük avantajı: maksimum tork daha duruştan itibaren hazır. Bu yüzden genelde tek kademeli bir şanzıman yetiyor.",
+        "Audi'ye göre verim geniş bir devir aralığında %93–97 – içten yanmalı motordan çok daha yüksek.",
+        "Her aksa bir motor elektrikli dört çeker (quattro) sağlıyor. SQ8 e-tron'da üç motor var (ikisi arkada); böylece torku arka tekerlekler arasında dağıtabiliyor (elektrikli tork vektörleme).",
+        "Yavaşlarken prensip tersine dönüyor: Motor jeneratör oluyor ve bataryayı şarj ediyor (bkz. Rejenerasyon)."
+      ]
+    },
+    {
+      "titel_de": "ASM und PSM: die zwei Motortypen",
+      "titel_tr": "ASM ve PSM: iki motor tipi",
+      "de": [
+        "Asynchronmaschine (ASM): Der Rotor hat keine Magnete. Das Drehfeld des Stators induziert Ströme im Rotor, die ihn mitziehen – der Rotor dreht sich etwas langsamer als das Feld (Schlupf). Vorteile: robust, keine Seltenen Erden, und ohne Strom praktisch kein Schleppverlust. Audi e-tron und Q8 e-tron nutzen ASM; beim Q8 e-tron hat der Heckmotor 14 statt 12 Spulen für mehr Drehmoment und Effizienz.",
+        "Permanenterregte Synchronmaschine (PSM): Der Rotor trägt Permanentmagnete und dreht sich genau synchron mit dem Feld. Vorteile: höhere Leistungsdichte und sehr guter Wirkungsgrad, besonders im Teillastbereich. Beispiele: Q4 e-tron (Heck, bis 250 kW im neuen Antrieb), e-tron GT (ein PSM pro Achse) und die Hybridmodelle.",
+        "Typische Kombination: PSM als Hauptantrieb für Effizienz, ASM an der zweiten Achse, die bei geringer Last praktisch verlustfrei mitläuft.",
+        "Alle Audi-E-Maschinen sind flüssigkeitsgekühlt; die maximale Betriebstemperatur liegt bei etwa 180 °C. Beim e-tron fließt das Kühlmittel sogar durch die Rotorwelle."
+      ],
+      "tr": [
+        "Asenkron motor (ASM): Rotorda mıknatıs yok. Statorun döner alanı rotorda akımlar indükliyor ve bunlar rotoru beraberinde çekiyor – rotor alandan biraz yavaş dönüyor (kayma). Avantajlar: dayanıklı, nadir toprak elementi yok ve akım olmadan neredeyse hiç sürükleme kaybı yok. Audi e-tron ve Q8 e-tron ASM kullanıyor; Q8 e-tron'da arka motor daha fazla tork ve verim için 12 yerine 14 bobine sahip.",
+        "Sabit mıknatıslı senkron motor (PSM): Rotorda sabit mıknatıslar var ve alanla tam senkron dönüyor. Avantajlar: daha yüksek güç yoğunluğu ve özellikle kısmi yükte çok iyi verim. Örnekler: Q4 e-tron (arka, yeni tahrikte 250 kW'a kadar), e-tron GT (her aksta bir PSM) ve hibrit modeller.",
+        "Tipik kombinasyon: verim için ana tahrik olarak PSM, ikinci aksta düşük yükte neredeyse kayıpsız boşta dönen ASM.",
+        "Tüm Audi elektrik motorları sıvı soğutmalı; maksimum çalışma sıcaklığı yaklaşık 180 °C. e-tron'da soğutma sıvısı rotor milinin içinden bile geçiyor."
+      ]
+    },
+    {
+      "titel_de": "Leistungselektronik (Inverter)",
+      "titel_tr": "Güç elektroniği (invertör)",
+      "de": [
+        "Der Pulswechselrichter wandelt die Gleichspannung der Batterie in eine dreiphasige Wechselspannung. Über Frequenz und Amplitude regelt er Drehzahl und Drehmoment des Motors.",
+        "Kern sind Leistungshalbleiter (IGBTs oder bei neueren Antrieben Siliziumkarbid-MOSFETs), die tausende Male pro Sekunde schalten. Schon beim Q5 hybrid (2011) waren es bis zu 40 kW bei 264 V.",
+        "Die Leistungselektronik wird flüssigkeitsgekühlt, weil innen über 100 °C entstehen können. Oft ist auch der DC/DC-Wandler für das 12-V-Bordnetz integriert.",
+        "Die Motorsteuerung (Feldorientierte Regelung) braucht genaue Rückmeldung: Rotorlagesensor (Resolver), Phasenströme und Temperaturen.",
+        "Beim e-tron GT bilden Motor, Leistungselektronik und Getriebe auf jeder Achse einen kompakten Block; hinten gibt es ein Zweiganggetriebe."
+      ],
+      "tr": [
+        "Darbe genişlik invertörü bataryanın doğru gerilimini üç fazlı alternatif gerilime çeviriyor. Frekans ve genlik üzerinden motorun devrini ve torkunu ayarlıyor.",
+        "Merkezinde saniyede binlerce kez anahtarlama yapan güç yarı iletkenleri var (IGBT'ler veya yeni tahriklerde silisyum karbür MOSFET'ler). Q5 hybrid'de (2011) bile 264 V'ta 40 kW'a kadar çıkıyordu.",
+        "Güç elektroniği sıvı soğutmalı, çünkü içinde 100 °C'nin üzerinde sıcaklık oluşabiliyor. 12 V araç ağı için DC/DC dönüştürücü de çoğu zaman entegre.",
+        "Motor kontrolü (alan yönlendirmeli kontrol) hassas geri bildirime ihtiyaç duyuyor: rotor konum sensörü (resolver), faz akımları ve sıcaklıklar.",
+        "e-tron GT'de motor, güç elektroniği ve şanzıman her aksta kompakt bir blok oluşturuyor; arkada iki vitesli bir şanzıman var."
+      ]
+    },
+    {
+      "titel_de": "Was merkt der Fahrer?",
+      "titel_tr": "Sürücü ne fark eder?",
+      "de": [
+        "Sehr direktes Ansprechen und kräftige Beschleunigung aus dem Stand; beim e-tron GT gibt es per Launch Control kurzzeitig eine Boost-Leistung (z. B. 475 kW beim RS e-tron GT für etwa 2,5 s).",
+        "Leistungsanzeige im Kombiinstrument: verfügbare Leistung kann bei heißem Antrieb oder kalter/leerer Batterie reduziert sein.",
+        "Fast keine Geräusche – deshalb gibt es bei niedriger Geschwindigkeit ein künstliches Fahrgeräusch (AVAS) zum Schutz von Fußgängern."
+      ],
+      "tr": [
+        "Çok doğrudan tepki ve duruştan güçlü hızlanma; e-tron GT'de launch control ile kısa süreli boost gücü var (ör. RS e-tron GT'de yaklaşık 2,5 s boyunca 475 kW).",
+        "Gösterge panelinde güç göstergesi: tahrik sıcakken veya batarya soğuk/boşken kullanılabilir güç azalabilir.",
+        "Neredeyse hiç ses yok – bu yüzden düşük hızda yayaları korumak için yapay bir sürüş sesi (AVAS) var."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Am HiL wird die E-Maschine meist als Echtzeitmodell (auf FPGA) simuliert, oder der echte Inverter läuft an einem elektrischen Motoremulator.",
+        "Momentenanforderung: Fahrpedal-Profile vorgeben und prüfen, ob angefordertes und geliefertes Drehmoment passen; Rampen und Lastwechsel.",
+        "Derating: Übertemperatur an Motor oder Inverter simulieren – die Leistung muss stufenweise reduziert und dem Fahrer angezeigt werden.",
+        "Sensorfehler: Resolver-Signal, Phasenstrommessung oder Temperatursensor stören; das System muss in einen sicheren Zustand gehen (z. B. aktiver Kurzschluss oder Freilauf, abhängig von Drehzahl).",
+        "Allrad: Momentenverteilung zwischen den Achsen bei verschiedenen Reibwerten und Fahrsituationen prüfen."
+      ],
+      "tr": [
+        "HiL'de elektrik motoru genelde gerçek zamanlı bir model olarak (FPGA üzerinde) simüle ediliyor veya gerçek invertör elektriksel bir motor emülatöründe çalışıyor.",
+        "Tork talebi: gaz pedalı profilleri vermek ve istenen ile verilen torkun uyumlu olup olmadığını kontrol etmek; rampalar ve yük değişimleri.",
+        "Derating: motor veya invertörde aşırı sıcaklık simüle etmek – güç kademeli olarak düşürülmeli ve sürücüye gösterilmeli.",
+        "Sensör hataları: resolver sinyalini, faz akımı ölçümünü veya sıcaklık sensörünü bozmak; sistem güvenli bir duruma geçmeli (ör. devire bağlı olarak aktif kısa devre veya serbest dönüş).",
+        "Dört çeker: farklı sürtünme katsayılarında ve sürüş durumlarında akslar arası tork dağılımını kontrol etmek."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Asynchronmaschine (ASM)", "tr": "Asenkron motor", "erklaerung_tr": "Rotorunda mıknatıs olmayan, kaymayla çalışan sağlam motor tipi."},
+    {"de": "Permanenterregte Synchronmaschine (PSM)", "tr": "Sabit mıknatıslı senkron motor", "erklaerung_tr": "Rotorunda mıknatıs olan, yüksek verimli motor tipi."},
+    {"de": "Pulswechselrichter (Inverter)", "tr": "İnvertör", "erklaerung_tr": "Batarya DC'sini motor için üç fazlı AC'ye çeviren güç elektroniği."},
+    {"de": "IGBT / SiC-MOSFET", "tr": "Güç yarı iletkeni", "erklaerung_tr": "İnvertörde yüksek akımları hızla açıp kapatan elektronik anahtarlar."},
+    {"de": "Resolver", "tr": "Rotor konum sensörü", "erklaerung_tr": "Rotorun açısını ölçen sensör; motor kontrolü için gerekli."},
+    {"de": "DC/DC-Wandler", "tr": "DC/DC dönüştürücü", "erklaerung_tr": "Yüksek voltajdan 12 V araç ağını besleyen dönüştürücü."},
+    {"de": "Derating", "tr": "Güç düşürme", "erklaerung_tr": "Aşırı sıcaklık gibi durumlarda korumak için gücü azaltmak."},
+    {"de": "Torque Vectoring", "tr": "Tork vektörleme", "erklaerung_tr": "Torku tekerlekler arasında hedefli dağıtarak virajı iyileştirmek."}
+  ],
+  "quiz": [
+    {"frage_de": "Was ist der wichtigste Unterschied zwischen ASM und PSM?", "frage_tr": "ASM ile PSM arasındaki en önemli fark ne?", "antwort_de": "Die PSM hat Permanentmagnete im Rotor und dreht synchron; die ASM hat keine Magnete und arbeitet mit Schlupf.", "antwort_tr": "PSM'nin rotorunda sabit mıknatıslar var ve senkron dönüyor; ASM'de mıknatıs yok ve kaymayla çalışıyor."},
+    {"frage_de": "Warum nutzt man gern eine ASM an der Sekundärachse?", "frage_tr": "İkincil aksta neden tercihen ASM kullanılıyor?", "antwort_de": "Weil sie ohne Strom fast keine Schleppverluste hat und dann praktisch verlustfrei mitläuft.", "antwort_tr": "Çünkü akım yokken neredeyse hiç sürükleme kaybı olmuyor ve kayıpsız boşta dönüyor."},
+    {"frage_de": "Was macht der Inverter?", "frage_tr": "İnvertör ne yapıyor?", "antwort_de": "Er wandelt Batterie-Gleichspannung in dreiphasigen Wechselstrom und regelt so Drehzahl und Drehmoment.", "antwort_tr": "Batarya doğru gerilimini üç fazlı alternatif akıma çeviriyor ve böylece devir ve torku ayarlıyor."},
+    {"frage_de": "Warum reicht bei E-Autos meist ein einstufiges Getriebe?", "frage_tr": "Elektrikli araçlarda neden genelde tek kademeli şanzıman yetiyor?", "antwort_de": "Weil die E-Maschine ab Stillstand volles Drehmoment hat und einen sehr breiten Drehzahlbereich abdeckt.", "antwort_tr": "Çünkü elektrik motoru duruştan itibaren tam torka sahip ve çok geniş bir devir aralığını kapsıyor."},
+    {"frage_de": "Was ist Derating?", "frage_tr": "Derating nedir?", "antwort_de": "Gezielte Leistungsreduzierung, z. B. bei Übertemperatur, um Bauteile zu schützen.", "antwort_tr": "Parçaları korumak için ör. aşırı sıcaklıkta gücün bilinçli olarak düşürülmesi."}
+  ]
+}

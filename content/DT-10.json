@@ -1,0 +1,113 @@
+{
+  "id": "DT-10",
+  "titel_de": "Plug-in-Hybrid: Betriebsstrategie und Fahrmodi",
+  "titel_tr": "Plug-in hibrit: işletim stratejisi ve sürüş modları",
+  "gelernt_am": "2026-12-21",
+  "kurz": {
+    "de": "Ein Plug-in-Hybrid (PHEV) hat Verbrennungsmotor, E-Maschine und eine ladbare Batterie. Die Betriebsstrategie entscheidet ständig, welcher Antrieb arbeitet. Der Fahrer kann Modi wählen – EV, Auto/Hybrid, Hold und Charge. Mit aktiver Navigation plant die prädiktive Strategie den Batterieeinsatz über die ganze Route, damit Stadt und Stau elektrisch gefahren werden.",
+    "tr": "Plug-in hibritte (PHEV) içten yanmalı motor, elektrik motoru ve şarj edilebilir bir batarya var. İşletim stratejisi sürekli hangi tahrikin çalışacağına karar veriyor. Sürücü modlar seçebiliyor – EV, Auto/Hybrid, Hold ve Charge. Navigasyon aktifken öngörülü strateji bataryanın kullanımını tüm rota boyunca planlıyor; böylece şehir ve trafik elektrikli sürülüyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Aufbau eines Audi-PHEV",
+      "titel_tr": "Bir Audi PHEV'in yapısı",
+      "de": [
+        "Die E-Maschine (PSM) sitzt zwischen Motor und Getriebe, oft im Getriebegehäuse integriert. Zusammen mit einer Trennkupplung bildet sie das ‚Hybridmodul‘. Ist die Kupplung offen, fährt das Auto rein elektrisch, ohne den Verbrenner mitzuschleppen.",
+        "Beispiel Q8 TFSI e (2020): 3.0 TFSI V6 mit 250 kW, E-Maschine mit 100 kW, Batterie mit 17,9 kWh unter dem Kofferraum. Eine elektrische Ölpumpe versorgt das Getriebe, wenn der Verbrenner aus ist.",
+        "Neuere Modelle haben deutlich größere Batterien: Der A5/A6 e-hybrid (2025) hat 25,9 kWh brutto / 20,7 kWh netto und eine E-Maschine mit 105 kW im 7-Gang-S-tronic.",
+        "Die Batterie wird an der Steckdose oder Wallbox geladen (AC, je nach Modell auch DC) und während der Fahrt durch Rekuperation oder den Verbrenner."
+      ],
+      "tr": [
+        "Elektrik motoru (PSM) motor ile şanzıman arasında duruyor, çoğu zaman şanzıman gövdesine entegre. Bir ayırma kavramasıyla birlikte 'hibrit modülü' oluşturuyor. Kavrama açıkken araç içten yanmalı motoru sürüklemeden tamamen elektrikli gidiyor.",
+        "Örnek Q8 TFSI e (2020): 250 kW'lık 3.0 TFSI V6, 100 kW'lık elektrik motoru, bagajın altında 17,9 kWh batarya. Elektrikli bir yağ pompası, içten yanmalı motor kapalıyken şanzımanı besliyor.",
+        "Yeni modellerde bataryalar çok daha büyük: A5/A6 e-hybrid (2025) 25,9 kWh brüt / 20,7 kWh net bataryaya ve 7 vitesli S tronic içinde 105 kW'lık elektrik motoruna sahip.",
+        "Batarya prizde veya wallbox'ta şarj ediliyor (AC, modele göre DC de) ve sürüş sırasında rejenerasyon veya içten yanmalı motorla."
+      ]
+    },
+    {
+      "titel_de": "Die Fahrmodi",
+      "titel_tr": "Sürüş modları",
+      "de": [
+        "EV: rein elektrisch, Standardmodus beim Start (bei vielen Modellen). Der Verbrenner startet nur, wenn der Fahrer das Fahrpedal über einen spürbaren Druckpunkt hinaus tritt (Kickdown), die Batterie leer ist oder eine Grenze erreicht wird (z. B. 140 km/h beim A5 e-hybrid).",
+        "Hybrid/Auto: Das System wählt selbst – bei niedriger Geschwindigkeit eher elektrisch, auf der Autobahn eher Verbrenner, oft beides zusammen.",
+        "Hold: hält den aktuellen Ladezustand, um Strom für später aufzusparen (z. B. für die Stadt am Ziel).",
+        "Charge: Der Verbrenner lädt die Batterie während der Fahrt, die E-Maschine arbeitet als Generator. Effizient ist das nicht, aber manchmal praktisch.",
+        "Neuere Modelle ersetzen Hold/Charge durch einen Schieberegler für den Ziel-Ladezustand: liegt das Ziel unter dem aktuellen SoC, wird entladen; gleich – gehalten; darüber – geladen."
+      ],
+      "tr": [
+        "EV: tamamen elektrikli, birçok modelde açılıştaki varsayılan mod. İçten yanmalı motor sadece sürücü gaz pedalına hissedilir bir basınç noktasının ötesine bastığında (kickdown), batarya boşaldığında veya bir sınıra ulaşıldığında (ör. A5 e-hybrid'de 140 km/s) çalışıyor.",
+        "Hybrid/Auto: Sistem kendisi seçiyor – düşük hızda daha çok elektrikli, otoyolda daha çok içten yanmalı, çoğu zaman ikisi birlikte.",
+        "Hold: mevcut şarj durumunu koruyor, elektriği sonraya saklamak için (ör. varış noktasındaki şehir için).",
+        "Charge: İçten yanmalı motor sürüş sırasında bataryayı şarj ediyor, elektrik motoru jeneratör olarak çalışıyor. Verimli değil ama bazen pratik.",
+        "Yeni modeller Hold/Charge yerine hedef şarj durumu için bir kaydırıcı kullanıyor: hedef mevcut SoC'nin altındaysa deşarj; eşitse koruma; üstündeyse şarj."
+      ]
+    },
+    {
+      "titel_de": "Prädiktive Betriebsstrategie",
+      "titel_tr": "Öngörülü işletim stratejisi",
+      "de": [
+        "Ist eine Route in der Navigation aktiv, erstellt das System einen Plan für die ganze Strecke. Es nutzt Entfernung, Höhenprofil, Straßentypen, Tempolimits, Live-Verkehrsdaten und Sensordaten.",
+        "Ziel: Abschnitte mit niedrigem Tempo (Stadt, Stau) elektrisch fahren, schnelle Abschnitte mit dem Verbrenner – und mit fast leerer Batterie am Ziel ankommen.",
+        "Der Plan wird während der Fahrt ständig neu berechnet. Er kann manuelle Einstellungen wie den Ziel-SoC übersteuern.",
+        "Dazu kommt der prädiktive Effizienzassistent: Beim Lösen des Fahrpedals entscheidet er, ob der Verbrenner aus geht und das Auto segelt oder ob rekuperiert wird. Er gibt Hinweise über das aktive Fahrpedal (haptischer Impuls) und Symbole im Kombiinstrument.",
+        "Sportliche Modi halten Reserve: Beim RS 5 PHEV fällt die Batterie im Modus dynamic nicht unter 20 %, in ‚RS sport‘ sogar nicht unter 90 % – damit die volle Boost-Leistung verfügbar bleibt."
+      ],
+      "tr": [
+        "Navigasyonda bir rota aktifse, sistem tüm yol için bir plan oluşturuyor. Mesafe, yükseklik profili, yol türleri, hız sınırları, canlı trafik verileri ve sensör verilerini kullanıyor.",
+        "Amaç: düşük hızlı bölümleri (şehir, trafik) elektrikli, hızlı bölümleri içten yanmalı motorla sürmek – ve varış noktasına neredeyse boş bataryayla ulaşmak.",
+        "Plan sürüş sırasında sürekli yeniden hesaplanıyor. Hedef SoC gibi manuel ayarları geçersiz kılabiliyor.",
+        "Buna öngörülü verimlilik asistanı ekleniyor: Gaz pedalı bırakıldığında içten yanmalı motorun kapanıp aracın süzüleceğine mi yoksa rejenerasyon yapılacağına mı karar veriyor. Aktif gaz pedalı (dokunsal titreşim) ve gösterge panelindeki simgelerle uyarılar veriyor.",
+        "Sportif modlar rezerv tutuyor: RS 5 PHEV'de dynamic modda batarya %20'nin, 'RS sport'ta ise %90'ın altına düşmüyor – böylece tam boost gücü hazır kalıyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanım",
+      "de": [
+        "Modus-Taste oder Menü im MMI: EV, Hybrid (Auto/Hold/Charge) bzw. Ziel-SoC-Schieberegler.",
+        "Audi drive select: Profile wie efficiency, comfort, dynamic beeinflussen die Strategie; in dynamic/S gibt die E-Maschine zusätzlich Boost.",
+        "Kombiinstrument: Energiefluss, elektrische Reichweite, Leistungsanzeige mit Markierung, ab wann der Verbrenner startet."
+      ],
+      "tr": [
+        "Mod tuşu veya MMI menüsü: EV, Hybrid (Auto/Hold/Charge) veya hedef SoC kaydırıcısı.",
+        "Audi drive select: efficiency, comfort, dynamic gibi profiller stratejiyi etkiliyor; dynamic/S'de elektrik motoru ek boost veriyor.",
+        "Gösterge paneli: enerji akışı, elektrikli menzil, içten yanmalı motorun hangi noktadan sonra çalışacağını gösteren işaretli güç göstergesi."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Moduswechsel: alle Modi bei verschiedenen SoC und Geschwindigkeiten anwählen; prüfen, ob der Verbrenner nur unter den erwarteten Bedingungen startet.",
+        "Grenzen: Höchstgeschwindigkeit im EV-Modus, Kickdown, leere Batterie, sehr niedrige Temperaturen – jeweils Motorstart und Meldung.",
+        "Prädiktiv: Route mit Stadt–Autobahn–Stadt simulieren und den geplanten SoC-Verlauf mit dem tatsächlichen vergleichen.",
+        "Ziel-SoC: Ziel unter, gleich und über dem aktuellen SoC einstellen; Verhalten (Entladen, Halten, Laden) prüfen.",
+        "Übergänge: Motorstart und Kupplungsschließen während der Fahrt ohne spürbaren Ruck (Momentenabgleich)."
+      ],
+      "tr": [
+        "Mod değişimi: tüm modları farklı SoC ve hızlarda seçmek; içten yanmalı motorun sadece beklenen koşullarda çalıştığını kontrol etmek.",
+        "Sınırlar: EV modunda azami hız, kickdown, boş batarya, çok düşük sıcaklıklar – her seferinde motor çalışması ve mesaj.",
+        "Öngörülü: şehir–otoyol–şehir rotası simüle edip planlanan SoC seyrini gerçekleşenle karşılaştırmak.",
+        "Hedef SoC: hedefi mevcut SoC'nin altına, eşitine ve üstüne ayarlamak; davranışı (deşarj, koruma, şarj) kontrol etmek.",
+        "Geçişler: sürüş sırasında motorun çalışması ve kavramanın kapanması hissedilir bir sarsıntı olmadan (tork eşleştirme)."
+      ]
+    }
+  ],
+  "begriffe": [
+    {"de": "Plug-in-Hybrid (PHEV)", "tr": "Şarj edilebilir hibrit", "erklaerung_tr": "Prizden şarj edilebilen bataryalı, içten yanmalı motor + elektrik motorlu araç."},
+    {"de": "Betriebsstrategie", "tr": "İşletim stratejisi", "erklaerung_tr": "Hangi tahrikin ne zaman çalışacağına karar veren yazılım mantığı."},
+    {"de": "Hybridmodul", "tr": "Hibrit modülü", "erklaerung_tr": "Motor ile şanzıman arasındaki elektrik motoru ve ayırma kavraması birimi."},
+    {"de": "Trennkupplung", "tr": "Ayırma kavraması", "erklaerung_tr": "İçten yanmalı motoru tahrik hattından ayıran kavrama."},
+    {"de": "Hold-Modus", "tr": "Koruma modu", "erklaerung_tr": "Bataryanın mevcut şarj durumunu sabit tutan mod."},
+    {"de": "Charge-Modus", "tr": "Şarj modu", "erklaerung_tr": "İçten yanmalı motorun sürüş sırasında bataryayı şarj ettiği mod."},
+    {"de": "Aktives Fahrpedal", "tr": "Aktif gaz pedalı", "erklaerung_tr": "Basınç noktası ve titreşimle sürücüye geri bildirim veren pedal."},
+    {"de": "Prädiktive Betriebsstrategie", "tr": "Öngörülü işletim stratejisi", "erklaerung_tr": "Rota verisiyle batarya kullanımını önceden planlama."}
+  ],
+  "quiz": [
+    {"frage_de": "Was macht der Hold-Modus?", "frage_tr": "Hold modu ne yapıyor?", "antwort_de": "Er hält den aktuellen Ladezustand, um elektrische Energie für später aufzusparen.", "antwort_tr": "Elektrik enerjisini sonraya saklamak için mevcut şarj durumunu koruyor."},
+    {"frage_de": "Welches Ziel verfolgt die prädiktive Betriebsstrategie?", "frage_tr": "Öngörülü işletim stratejisinin amacı ne?", "antwort_de": "Langsame Abschnitte (Stadt, Stau) elektrisch fahren und mit fast leerer Batterie am Ziel ankommen.", "antwort_tr": "Yavaş bölümleri (şehir, trafik) elektrikli sürmek ve varış noktasına neredeyse boş bataryayla ulaşmak."},
+    {"frage_de": "Wie startet der Fahrer im EV-Modus bewusst den Verbrenner?", "frage_tr": "Sürücü EV modunda içten yanmalı motoru bilerek nasıl çalıştırır?", "antwort_de": "Durch Treten des Fahrpedals über den Druckpunkt (Kickdown).", "antwort_tr": "Gaz pedalına basınç noktasının ötesine basarak (kickdown)."},
+    {"frage_de": "Was passiert beim Ziel-SoC-Regler, wenn das Ziel über dem aktuellen SoC liegt?", "frage_tr": "Hedef SoC kaydırıcısında hedef mevcut SoC'nin üstündeyse ne olur?", "antwort_de": "Der Verbrenner lädt die Batterie während der Fahrt.", "antwort_tr": "İçten yanmalı motor sürüş sırasında bataryayı şarj ediyor."},
+    {"frage_de": "Warum hält der RS 5 PHEV im Modus RS sport mindestens 90 % SoC?", "frage_tr": "RS 5 PHEV neden RS sport modunda en az %90 SoC tutuyor?", "antwort_de": "Damit die volle elektrische Boost-Leistung für sportliches Fahren verfügbar bleibt.", "antwort_tr": "Sportif sürüş için tam elektrikli boost gücü hazır kalsın diye."}
+  ]
+}
