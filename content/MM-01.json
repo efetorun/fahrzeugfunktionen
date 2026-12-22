@@ -1,0 +1,165 @@
+{
+  "id": "MM-01",
+  "titel_de": "Navigation (inkl. Online-Verkehrsinfo)",
+  "titel_tr": "Navigasyon (çevrimiçi trafik bilgisi dahil)",
+  "gelernt_am": "2026-12-22",
+  "kurz": {
+    "de": "Die Navigation bestimmt die Position des Autos, ordnet sie der Karte zu und berechnet die beste Route. Mit Online-Daten bezieht sie Staus und typische Verkehrsmuster ein. Bricht die Verbindung ab, etwa im Tunnel, übernimmt die parallel laufende Routenberechnung im Auto.",
+    "tr": "Navigasyon aracın konumunu belirliyor, haritaya oturtuyor ve en iyi rotayı hesaplıyor. Çevrimiçi verilerle trafik sıkışıklığını ve tipik trafik düzenlerini hesaba katıyor. Bağlantı koparsa, ör. tünelde, araçta paralel çalışan rota hesabı devralıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Kernaufgaben: Wo bin ich? Wohin will ich? Welcher Weg ist jetzt der beste? Wie sage ich es dem Fahrer rechtzeitig?",
+        "2011 lagen Karten, 3D-Städte und bis zu 4.000 Musiktitel auf einer 60-GB-Festplatte, Verkehr kam meist über Rundfunk (TMC). Heute rechnet ein Server mit, Karten werden online aktualisiert.",
+        "Seit dem A3 (2020) nutzt die Navigation Fahrgewohnheiten, Statistik nach Tageszeit und Echtzeitdaten. Sie kann häufige Ziele von selbst vorschlagen.",
+        "Sie ist nicht nur für den Fahrer da: Effizienzassistent, ACC, Licht und Reichweitenprognose nutzen dieselben Streckendaten."
+      ],
+      "tr": [
+        "Temel görevler: Neredeyim? Nereye gidiyorum? Şu an en iyi yol hangisi? Sürücüye bunu zamanında nasıl söylerim?",
+        "2011'de haritalar, 3D şehirler ve 4.000'e kadar şarkı 60 GB'lık sabit diskteydi, trafik bilgisi çoğunlukla radyo yayınından (TMC) geliyordu. Bugün bir sunucu da hesaplıyor, haritalar çevrimiçi güncelleniyor.",
+        "A3'ten (2020) beri navigasyon sürüş alışkanlıklarını, günün saatine göre istatistikleri ve gerçek zamanlı verileri kullanıyor. Sık gidilen hedefleri kendisi önerebiliyor.",
+        "Sadece sürücü için değil: Verimlilik asistanı, ACC, ışık ve menzil tahmini de aynı yol verisini kullanıyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Ortung: Satelliten (GPS, Galileo u. a.) liefern die Position auf einige Meter genau. In Tunneln oder Häuserschluchten hilft Koppelnavigation: Raddrehzahl, Drehrate und Lenkwinkel führen die letzte Position fort.",
+        "Map Matching: Die gemessene Position wird der wahrscheinlichsten Straße zugeordnet. Sonst würde das Auto auf der Karte neben der Straße fahren.",
+        "Routing: Das Straßennetz ist ein Graph aus Knoten und Kanten. Jede Kante hat Kosten, meist Zeit. Suchverfahren wie Dijkstra oder A* finden den günstigsten Weg.",
+        "Verkehrsdaten: Viele Fahrzeuge und Telefone melden anonym Position und Tempo (Floating Car Data). Der Server erkennt daraus Staus und färbt die Karte: grün frei, gelb dicht, orange zäh, rot Stau.",
+        "Hybrid: Online- und Onboard-Berechnung laufen parallel. Ohne Netz geht es nahtlos im Auto weiter, nur ohne frische Verkehrsdaten."
+      ],
+      "tr": [
+        "Konumlama: Uydular (GPS, Galileo vb.) konumu birkaç metre doğrulukla veriyor. Tünelde veya yüksek binalar arasında ataletsel devam (dead reckoning) yardım ediyor: tekerlek hızı, dönme oranı ve direksiyon açısı son konumu ilerletiyor.",
+        "Harita eşleme: Ölçülen konum en olası yola oturtuluyor. Yoksa araç haritada yolun yanında giderdi.",
+        "Rota hesabı: Yol ağı düğüm ve kenarlardan oluşan bir graf. Her kenarın bir maliyeti var, çoğunlukla zaman. Dijkstra veya A* gibi arama yöntemleri en uygun yolu buluyor.",
+        "Trafik verisi: Çok sayıda araç ve telefon anonim olarak konum ve hız bildiriyor (floating car data). Sunucu buradan sıkışıklığı anlıyor ve haritayı renklendiriyor: yeşil açık, sarı yoğun, turuncu yavaş, kırmızı duran trafik.",
+        "Hibrit: Çevrimiçi ve araç içi hesap paralel çalışıyor. Şebeke yoksa araçta kesintisiz sürüyor, sadece güncel trafik verisi olmuyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanım",
+      "de": [
+        "Zieleingabe per Sprache, Touch, Handschrift oder vorab in der myAudi App, die das Ziel ans Auto schickt.",
+        "Führung im Virtual Cockpit, im Head-up-Display und per Ansage. Je nach Ausstattung Satellitenbilder und 3D-Städte.",
+        "Dienste rund um die Route: Parkplätze, Tankstellen, Ladesäulen, Wetter am Ziel, in ausgewählten Städten Ampelinfo.",
+        "Grenzen: neue Straßen fehlen in alten Karten, Online-Dienste haben eine Laufzeit, Verkehrsdaten sind immer etwas verzögert."
+      ],
+      "tr": [
+        "Hedef girişi sesle, dokunmatikle, el yazısıyla veya önceden hedefi araca gönderen myAudi uygulamasıyla.",
+        "Yönlendirme Virtual Cockpit'te, head-up display'de ve sesle. Donanıma göre uydu görüntüleri ve 3D şehirler.",
+        "Rota çevresi servisler: park yerleri, benzin istasyonları, şarj noktaları, hedefte hava, seçili şehirlerde trafik ışığı bilgisi.",
+        "Sınırlar: yeni yollar eski haritada yok, çevrimiçi servislerin süresi var, trafik verisi her zaman biraz gecikmeli."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Infotainment-Rechner: Karte, Routenberechnung, Sprachbedienung.",
+        "Antenne und Mobilfunkmodul: Satellitensignal und Online-Daten.",
+        "ESC und Lenkung: Raddrehzahl, Drehrate, Lenkwinkel für die Koppelnavigation.",
+        "Kombiinstrument, Head-up-Display, Lautsprecher: Ausgabe."
+      ],
+      "tr": [
+        "Infotainment bilgisayarı: harita, rota hesabı, sesli kontrol.",
+        "Anten ve mobil ağ modülü: uydu sinyali ve çevrimiçi veri.",
+        "ESC ve direksiyon: dead reckoning için tekerlek hızı, dönme oranı, direksiyon açısı.",
+        "Gösterge paneli, head-up display, hoparlörler: çıktı."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Position simulieren: Ein GNSS-Simulator oder eingespielte Positionsdaten lassen das Auto eine Strecke fahren. Raddrehzahl und Drehrate müssen genau dazu passen.",
+        "Tunnel: Satellitensignal abschalten, Fahrt fortsetzen, Positionsfehler am Tunnelende messen.",
+        "Falsch abbiegen: Zeit bis zur neuen Route und erste korrekte Ansage prüfen.",
+        "Netz weg: Mobilfunk während der Zielführung trennen. Die Führung muss weiterlaufen; nach Rückkehr werden Verkehrsdaten wieder aktuell.",
+        "Weitergabe: Stimmen Pfeil und Entfernung in MMI, Kombiinstrument und HUD überein?"
+      ],
+      "tr": [
+        "Konum simülasyonu: GNSS simülatörü veya beslenen konum verisi aracı bir rotada sürdürüyor. Tekerlek hızı ve dönme oranı buna tam uymalı.",
+        "Tünel: uydu sinyali kapatılıyor, sürüş sürüyor, tünel çıkışında konum hatası ölçülüyor.",
+        "Yanlış dönme: yeni rotaya ve ilk doğru talimata kadar geçen süre kontrol ediliyor.",
+        "Şebeke yok: yönlendirme sırasında mobil ağ kesiliyor. Yönlendirme sürmeli; ağ gelince trafik verisi yeniden güncellenmeli.",
+        "Aktarım: MMI, gösterge paneli ve HUD'daki ok ve mesafe aynı mı?"
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "GNSS",
+      "tr": "Uydu konumlama sistemi",
+      "erklaerung_tr": "GPS, Galileo gibi uydu sistemlerinin genel adı."
+    },
+    {
+      "de": "Koppelnavigation",
+      "tr": "Dead reckoning / parakete hesabı",
+      "erklaerung_tr": "Uydu yokken hız ve yönden konumu ilerletme."
+    },
+    {
+      "de": "Map Matching",
+      "tr": "Harita eşleme",
+      "erklaerung_tr": "Ölçülen konumu haritadaki doğru yola oturtma."
+    },
+    {
+      "de": "Routing",
+      "tr": "Rota hesaplama",
+      "erklaerung_tr": "Yol ağında en uygun yolu bulma."
+    },
+    {
+      "de": "Floating Car Data",
+      "tr": "Hareketli araç verisi",
+      "erklaerung_tr": "Trafikteki araçlardan toplanan anonim hız ve konum bilgisi."
+    },
+    {
+      "de": "TMC",
+      "tr": "Radyo trafik mesaj kanalı",
+      "erklaerung_tr": "Trafik haberlerini radyo yayınıyla ileten eski sistem."
+    },
+    {
+      "de": "Schwarmintelligenz",
+      "tr": "Sürü zekâsı",
+      "erklaerung_tr": "Çok sayıda aracın verisinden ortak bilgi üretme."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Was passiert mit der Navigation im Tunnel?",
+      "frage_tr": "Tünelde navigasyona ne oluyor?",
+      "antwort_de": "Koppelnavigation führt die Position weiter, die Onboard-Route ersetzt die Online-Route.",
+      "antwort_tr": "Dead reckoning konumu ilerletiyor, araç içi rota çevrimiçi rotanın yerini alıyor."
+    },
+    {
+      "frage_de": "Was bedeutet Map Matching?",
+      "frage_tr": "Harita eşleme ne demek?",
+      "antwort_de": "Die gemessene Position wird der wahrscheinlichsten Straße zugeordnet.",
+      "antwort_tr": "Ölçülen konum en olası yola oturtuluyor."
+    },
+    {
+      "frage_de": "Woher weiß der Server, wo Stau ist?",
+      "frage_tr": "Sunucu sıkışıklığın yerini nereden biliyor?",
+      "antwort_de": "Aus anonymen Positions- und Tempodaten vieler Fahrzeuge und aus Verkehrsmeldungen.",
+      "antwort_tr": "Çok sayıda aracın anonim konum ve hız verisinden ve trafik bildirimlerinden."
+    },
+    {
+      "frage_de": "Was zeigt Rot auf der Verkehrskarte?",
+      "frage_tr": "Trafik haritasında kırmızı neyi gösteriyor?",
+      "antwort_de": "Stehenden Verkehr, also Stau.",
+      "antwort_tr": "Duran trafiği, yani tıkanıklığı."
+    },
+    {
+      "frage_de": "Welche anderen Funktionen nutzen Streckendaten?",
+      "frage_tr": "Yol verisini başka hangi fonksiyonlar kullanıyor?",
+      "antwort_de": "Effizienzassistent, ACC, Licht und Reichweitenprognose.",
+      "antwort_tr": "Verimlilik asistanı, ACC, ışık ve menzil tahmini."
+    }
+  ]
+}

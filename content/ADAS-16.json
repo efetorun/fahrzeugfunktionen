@@ -1,0 +1,182 @@
+{
+  "id": "ADAS-16",
+  "titel_de": "Einparkhilfe / Parklenkassistent (Ultraschall)",
+  "titel_tr": "Park sensörü / direksiyonlu park asistanı (ultrasonik)",
+  "gelernt_am": "2026-12-22",
+  "kurz": {
+    "de": "Die Einparkhilfe misst mit Ultraschall den Abstand zu Hindernissen und warnt mit Tönen und Balken. Der Parklenkassistent geht weiter: Er vermisst Parklücken im Vorbeifahren und lenkt selbst hinein. Gas, Bremse und Gangwahl bleiben beim Fahrer.",
+    "tr": "Park sensörü ultrasonikle engellere olan mesafeyi ölçüyor, sesle ve çubuklarla uyarıyor. Direksiyonlu park asistanı bir adım ileri gidiyor: Yanından geçerken park yerini ölçüyor ve direksiyonu kendisi çeviriyor. Gaz, fren ve vites sürücüde kalıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Es gibt drei Ausbaustufen. Einparkhilfe hinten: Töne beim Rückwärtsfahren. Einparkhilfe plus: Sensoren vorne und hinten, dazu eine Anzeige im MMI. Parklenkassistent: Das Auto lenkt.",
+        "Der Parklenkassistent kann rückwärts in Längs- und Querlücken einparken. Seit etwa 2016 (z. B. Q2) kann er auch vorwärts in Querlücken fahren und aus Längslücken ausparken.",
+        "Für Längslücken nennt Audi rund 0,8 m mehr als die Fahrzeuglänge. Beim Ausparken darf die Lücke etwas kleiner sein.",
+        "Der wichtige Unterschied zum Parkassistent plus (ADAS-17): Hier übernimmt das System nur die Querführung, also das Lenken."
+      ],
+      "tr": [
+        "Üç kademe var. Arka park sensörü: geri giderken ses. Park sensörü plus: önde ve arkada sensör, ek olarak MMI'da gösterge. Direksiyonlu park asistanı: direksiyonu araç çeviriyor.",
+        "Park asistanı paralel ve dik yerlere geri geri park edebiliyor. Yaklaşık 2016'dan beri (ör. Q2) dik yerlere ileri doğru da girebiliyor ve paralel yerden çıkabiliyor.",
+        "Paralel park için Audi, araç boyundan yaklaşık 0,8 m daha uzun bir boşluk belirtiyor. Çıkarken boşluk biraz daha küçük olabiliyor.",
+        "Park asistanı plus'tan (ADAS-17) önemli farkı: Burada sistem sadece enine kontrolü, yani direksiyonu üstleniyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Ultraschall: Der Sensor sendet einen kurzen, unhörbaren Schallimpuls und misst die Zeit bis zum Echo. Abstand = Schallgeschwindigkeit × Laufzeit ÷ 2. Bei 1 m Abstand dauert das rund 5,8 ms.",
+        "Die Schallgeschwindigkeit hängt von der Temperatur ab: etwa 331 m/s bei 0 °C und 343 m/s bei 20 °C. Deshalb rechnet das System die Außentemperatur mit ein.",
+        "Trilateration: Mehrere Sensoren hören dasselbe Echo. Aus den unterschiedlichen Laufzeiten ergibt sich nicht nur der Abstand, sondern auch die Lage des Hindernisses.",
+        "Lückensuche: Zwei seitlich blickende Sensoren tasten beim Vorbeifahren die Autoreihe ab. Mit den Raddrehzahlen wird aus vielen Messpunkten ein Profil der Lücke. Laut Audi klappt das bis 30 km/h bei Längs- und bis 20 km/h bei Querlücken.",
+        "Einparken: Das Steuergerät berechnet eine Bahn, die elektromechanische Lenkung (EPS) dreht das Rad. Der Fahrer gibt vorsichtig Gas, bremst und schaltet; die Anzeige sagt, wann. Das Tempo ist dabei auf rund 7 km/h begrenzt."
+      ],
+      "tr": [
+        "Ultrasonik: Sensör duyulmayan kısa bir ses darbesi gönderiyor ve yankıya kadar geçen süreyi ölçüyor. Mesafe = ses hızı × süre ÷ 2. 1 m mesafede bu yaklaşık 5,8 ms sürüyor.",
+        "Ses hızı sıcaklığa bağlı: 0 °C'de yaklaşık 331 m/s, 20 °C'de 343 m/s. Bu yüzden sistem dış sıcaklığı hesaba katıyor.",
+        "Trilaterasyon: Birkaç sensör aynı yankıyı duyuyor. Farklı sürelerden sadece mesafe değil, engelin konumu da çıkıyor.",
+        "Yer arama: Yana bakan iki sensör geçerken araç sırasını tarıyor. Tekerlek hızlarıyla birlikte çok sayıda ölçüm noktasından boşluğun profili çıkıyor. Audi'ye göre bu, paralel yerlerde 30 km/s'ye, dik yerlerde 20 km/s'ye kadar çalışıyor.",
+        "Park etme: Kontrol ünitesi bir yörünge hesaplıyor, elektromekanik direksiyon (EPS) direksiyonu çeviriyor. Sürücü hafifçe gaz veriyor, fren yapıyor ve vites değiştiriyor; zamanını ekran söylüyor. Hız yaklaşık 7 km/s ile sınırlı."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Parktaste drücken, langsam an den Lücken vorbeifahren, für die Fahrerseite blinken. Lücke erscheint in der Anzeige, dann anhalten, Rückwärtsgang einlegen, Lenkrad loslassen.",
+        "Greift der Fahrer ins Lenkrad oder fährt er zu schnell, bricht die Funktion ab.",
+        "Ultraschall sieht nicht alles: dünne Pfosten, sehr niedrige oder überhängende Objekte und schallschluckende Materialien wie Kleidung. Schmutz, Eis und fremde Ultraschallquellen stören ebenfalls.",
+        "Eine Längslücke wird an den Nachbarautos und wenn möglich am Bordstein ausgerichtet. Stehen die Nachbarn schief, kann auch das eigene Auto schief stehen."
+      ],
+      "tr": [
+        "Park tuşuna basılıyor, boşlukların yanından yavaşça geçiliyor, sürücü tarafı için sinyal veriliyor. Boşluk ekranda çıkınca duruluyor, geri vites takılıyor, direksiyon bırakılıyor.",
+        "Sürücü direksiyonu tutarsa veya fazla hızlı giderse fonksiyon iptal oluyor.",
+        "Ultrasonik her şeyi görmüyor: ince direkler, çok alçak veya sarkan nesneler ve kıyafet gibi sesi yutan malzemeler. Kir, buz ve yabancı ultrason kaynakları da bozuyor.",
+        "Paralel yerde hizalama komşu araçlara ve mümkünse kaldırıma göre yapılıyor. Komşular çarpık duruyorsa kendi aracınız da çarpık durabiliyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Ultraschallsensoren in den Stoßfängern vorne, hinten und seitlich, typischerweise bis zu zwölf.",
+        "Parksteuergerät bzw. Assistenzsteuergerät: Abstände, Lückensuche, Bahn.",
+        "Elektromechanische Lenkung: dreht das Lenkrad auf Anforderung.",
+        "Raddrehzahlen, Lenkwinkel, Außentemperatur: Wegmessung und Schallkorrektur.",
+        "MMI und Lautsprecher: Anzeige und Töne."
+      ],
+      "tr": [
+        "Ön, arka ve yan tamponlardaki ultrasonik sensörler, tipik olarak on ikiye kadar.",
+        "Park veya asistan kontrol ünitesi: mesafeler, yer arama, yörünge.",
+        "Elektromekanik direksiyon: istek üzerine direksiyonu çeviriyor.",
+        "Tekerlek hızları, direksiyon açısı, dış sıcaklık: yol ölçümü ve ses düzeltmesi.",
+        "MMI ve hoparlörler: gösterim ve sesler."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Echos simulieren: Statt echter Sensoren liefert die Simulation Laufzeiten oder fertige Abstandswerte, passend zu einer virtuellen Parkszene.",
+        "Lückengröße variieren: knapp zu klein, genau an der Grenze, deutlich größer. Die Lücke darf nur angeboten werden, wenn sie passt.",
+        "Suchgeschwindigkeit an der Grenze testen, jeweils für Längs- und Querlücken, links und rechts.",
+        "Warntöne: Abstand langsam verkleinern und prüfen, ob die Tonfolge schneller wird und zuletzt in einen Dauerton übergeht.",
+        "Abbruch: Handmoment am Lenkrad, zu hohes Tempo, Sensorausfall, ESC-Eingriff. Lenkung muss sauber an den Fahrer zurückgehen."
+      ],
+      "tr": [
+        "Yankı simülasyonu: Gerçek sensörler yerine simülasyon, sanal park sahnesine uygun süreler veya hazır mesafe değerleri veriyor.",
+        "Boşluk boyutunu değiştirme: biraz küçük, tam sınırda, belirgin büyük. Boşluk sadece uygunsa önerilmeli.",
+        "Arama hızını sınırda test etme; paralel ve dik, sol ve sağ için ayrı ayrı.",
+        "Uyarı sesleri: Mesafeyi yavaşça azaltıp seslerin sıklaştığını ve sonunda sürekli sese geçtiğini kontrol etme.",
+        "İptal: direksiyona el momenti, fazla hız, sensör arızası, ESC müdahalesi. Direksiyon temiz şekilde sürücüye geri dönmeli."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Ultraschallsensor",
+      "tr": "Ultrasonik sensör",
+      "erklaerung_tr": "Duyulmayan ses darbesi gönderip yankı süresinden mesafe ölçen sensör."
+    },
+    {
+      "de": "Laufzeitmessung",
+      "tr": "Uçuş süresi ölçümü",
+      "erklaerung_tr": "Sinyalin gidip dönme süresinden mesafe hesaplama."
+    },
+    {
+      "de": "Trilateration",
+      "tr": "Trilaterasyon",
+      "erklaerung_tr": "Birkaç mesafe ölçümünden bir noktanın konumunu bulma."
+    },
+    {
+      "de": "Längsparklücke",
+      "tr": "Paralel park yeri",
+      "erklaerung_tr": "Araçların yola paralel dizildiği park yeri."
+    },
+    {
+      "de": "Querparklücke",
+      "tr": "Dik park yeri",
+      "erklaerung_tr": "Araçların yola dik dizildiği park yeri."
+    },
+    {
+      "de": "Querführung",
+      "tr": "Enine kontrol",
+      "erklaerung_tr": "Aracın direksiyonla yanal yönlendirilmesi."
+    },
+    {
+      "de": "EPS",
+      "tr": "Elektromekanik direksiyon",
+      "erklaerung_tr": "Direksiyonu bir elektrik motoruyla destekleyen, gerektiğinde kendisi çevirebilen sistem."
+    },
+    {
+      "de": "Dauerton",
+      "tr": "Sürekli ses",
+      "erklaerung_tr": "Engele çok yaklaşıldığını bildiren kesintisiz uyarı sesi."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Was macht der Fahrer beim Parklenkassistenten selbst?",
+      "frage_tr": "Direksiyonlu park asistanında sürücü neyi kendisi yapıyor?",
+      "antwort_de": "Gas, Bremse und Gangwahl; nur das Lenken übernimmt das System.",
+      "antwort_tr": "Gaz, fren ve vites; sistem sadece direksiyonu üstleniyor."
+    },
+    {
+      "frage_de": "Wie wird aus der Laufzeit ein Abstand?",
+      "frage_tr": "Süreden mesafe nasıl hesaplanıyor?",
+      "antwort_de": "Schallgeschwindigkeit mal Laufzeit geteilt durch zwei, weil der Schall hin und zurück läuft.",
+      "antwort_tr": "Ses hızı çarpı süre bölü iki, çünkü ses gidip geri dönüyor."
+    },
+    {
+      "frage_de": "Warum braucht das System die Außentemperatur?",
+      "frage_tr": "Sistem neden dış sıcaklığa ihtiyaç duyuyor?",
+      "antwort_de": "Weil die Schallgeschwindigkeit von der Temperatur abhängt.",
+      "antwort_tr": "Çünkü ses hızı sıcaklığa bağlı."
+    },
+    {
+      "frage_de": "Bis zu welchem Tempo werden Lücken laut Audi erkannt?",
+      "frage_tr": "Audi'ye göre boşluklar hangi hıza kadar algılanıyor?",
+      "antwort_de": "Längslücken bis 30 km/h, Querlücken bis 20 km/h.",
+      "antwort_tr": "Paralel yerler 30 km/s'ye, dik yerler 20 km/s'ye kadar."
+    },
+    {
+      "frage_de": "Nenne zwei schwierige Hindernisse für Ultraschall.",
+      "frage_tr": "Ultrasonik için zor iki engel say.",
+      "antwort_de": "Dünne Pfosten und schallschluckende oder sehr niedrige Objekte.",
+      "antwort_tr": "İnce direkler ve sesi yutan veya çok alçak nesneler."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi Technology Lexicon – Assistance systems",
+      "url": "https://www.audi.com/en/audi-technology-lexicon-7180/assistance-systems-16941?set_locale=true"
+    },
+    {
+      "title": "Audi Q8 e-tron – Assistance systems",
+      "url": "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069/prepared-for-any-everyday-situation-assistance-systems-and-digitalization-15085"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": "LIGHT-02",
+  "titel_de": "Digital Matrix LED / Micro-LED (Spurlicht, Orientierungslicht, Projektionen)",
+  "titel_tr": "Digital Matrix LED / mikro LED (şerit ışığı, yönelim ışığı, projeksiyonlar)",
+  "gelernt_am": "2026-12-22",
+  "kurz": {
+    "de": "Digitale Matrix-Scheinwerfer arbeiten wie ein Videoprojektor: Zehntausende bis über eine Million Bildpunkte formen das Licht. So können sie den Gegenverkehr präzise ausblenden und Zeichen auf die Straße werfen, etwa Spurlicht, Orientierungslicht oder ein Eissymbol. Früher erledigte das ein Chip mit Mikrospiegeln, seit dem Q3 (2025) auch ein Modul mit 25.600 Micro-LEDs.",
+    "tr": "Dijital matrix farlar video projektörü gibi çalışıyor: On binlerce ila bir milyondan fazla ışık noktası ışığı biçimlendiriyor. Böylece karşıdan geleni hassas şekilde maskeliyor ve yola işaret yansıtabiliyorlar, ör. şerit ışığı, yönelim ışığı veya buz simgesi. Önceden bunu mikro aynalı bir çip yapıyordu, Q3'ten (2025) beri 25.600 mikro LED'li bir modül de yapıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Normales Matrix-Licht (siehe LIGHT-01) schaltet einige Dutzend Segmente. Digitales Matrix-Licht hat so viele Bildpunkte, dass es scharfe Formen und Symbole zeichnen kann.",
+        "Spurlicht: ein heller Lichtteppich auf der eigenen Autobahnspur. Beim Spurwechsel wandert er mit; je nach Modell blinkt der Rand in Richtung des Wechsels.",
+        "Orientierungslicht: Markierungen auf der Straße zeigen die Position des Autos in der Spur. Das hilft in engen Baustellen.",
+        "Markierungslicht: Hebt Personen am Straßenrand hervor, beim e-tron Sportback zusammen mit dem Nachtsichtassistenten.",
+        "Warnsymbole: ein Warndreieck bei Unfall- oder Pannenmeldung, ein Eiskristall bei möglicher Glätte, jeweils für etwa drei Sekunden. Beim Q3 erscheint außerdem eine Warnung im Spurlicht, wenn beim Blinken ein Auto im toten Winkel ist."
+      ],
+      "tr": [
+        "Normal matrix ışık (bkz. LIGHT-01) birkaç düzine bölümü açıp kapatıyor. Dijital matrix ışıkta o kadar çok ışık noktası var ki keskin şekiller ve simgeler çizebiliyor.",
+        "Şerit ışığı: otoyolda kendi şeridinde parlak bir ışık halısı. Şerit değiştirirken birlikte kayıyor; modele göre değişim yönündeki kenar yanıp sönüyor.",
+        "Yönelim ışığı: yoldaki işaretler aracın şerit içindeki konumunu gösteriyor. Dar yol çalışmalarında yardımcı oluyor.",
+        "İşaretleme ışığı: yol kenarındaki kişileri vurguluyor, e-tron Sportback'te gece görüş asistanıyla birlikte.",
+        "Uyarı simgeleri: kaza veya arıza bildirimi varsa uyarı üçgeni, buzlanma ihtimalinde buz kristali, her biri yaklaşık üç saniye. Q3'te ayrıca sinyal verirken kör noktada araç varsa şerit ışığında uyarı çıkıyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "DMD (Digital Micromirror Device): LEDs beleuchten einen Chip mit rund 1 Million (e-tron Sportback, 2019) bzw. 1,3 Millionen (A8, 2021) winzigen Spiegeln. Jeder kippt bis zu 5.000-mal pro Sekunde und lenkt sein Licht auf die Straße oder in einen Absorber.",
+        "Graustufen: Ein Spiegel kann nur an oder aus. Weil er sehr schnell kippt, sieht das Auge aber Zwischenwerte (Pulsweitenmodulation).",
+        "Micro-LED: Hier leuchtet jeder Bildpunkt selbst. Das Modul ist etwa 13 mm breit, jede LED rund 40 µm groß. Vorteil: Was dunkel sein soll, ist einfach aus; es wird kein Licht weggeworfen. Das bringt Kontrast, spart Platz und Energie.",
+        "Rechnen: Die Kamera erkennt Spuren und Fahrzeuge. Das Lichtsteuergerät berechnet laufend ein Bild und verzerrt es so vor, dass es auf der schrägen Straße richtig aussieht.",
+        "Weniger Bildpunkte heißt nicht schlechter: Entscheidend sind auch Helligkeit, Kontrast und Optik."
+      ],
+      "tr": [
+        "DMD (dijital mikro ayna cihazı): LED'ler, yaklaşık 1 milyon (e-tron Sportback, 2019) veya 1,3 milyon (A8, 2021) minik aynalı bir çipi aydınlatıyor. Her ayna saniyede 5.000 defaya kadar eğilip ışığını yola veya bir emiciye yönlendiriyor.",
+        "Gri tonlar: Ayna sadece açık veya kapalı olabiliyor. Ama çok hızlı eğildiği için göz ara değerler görüyor (darbe genişlik modülasyonu).",
+        "Mikro LED: Burada her nokta kendisi ışık veriyor. Modül yaklaşık 13 mm geniş, her LED yaklaşık 40 µm. Avantajı: Karanlık olması gereken nokta kapalı; ışık boşa atılmıyor. Kontrast artıyor, yer ve enerji azalıyor.",
+        "Hesaplama: Kamera şeritleri ve araçları tanıyor. Işık kontrol ünitesi sürekli bir görüntü hesaplıyor ve eğik düşen yolda doğru görünsün diye önceden bozuyor.",
+        "Daha az nokta daha kötü demek değil: Parlaklık, kontrast ve optik de belirleyici."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Lichtschalter auf AUTO, Fernlichtassistent an. Einzelne Projektionen lassen sich je nach Modell im MMI wählen, ebenso die Begrüßungsanimation beim Auf- und Abschließen.",
+        "Spurlicht und Orientierungslicht sind an Straßenart und Tempo gebunden. Welche Projektion erlaubt ist, unterscheidet sich je nach Land.",
+        "Grenzen: helle Umgebung, nasse oder verschneite Straße und fehlende Spurmarkierungen machen Projektionen schlecht sichtbar oder schalten sie ab."
+      ],
+      "tr": [
+        "Far anahtarı AUTO, uzun far asistanı açık. Projeksiyonlar modele göre MMI'dan tek tek seçilebiliyor, kilit açma kapamadaki karşılama animasyonu da.",
+        "Şerit ve yönelim ışığı yol tipine ve hıza bağlı. Hangi projeksiyona izin verildiği ülkeye göre değişiyor.",
+        "Sınırlar: aydınlık ortam, ıslak veya karlı yol ve eksik şerit çizgileri projeksiyonu zor görünür yapıyor veya kapatıyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Scheinwerfer mit DMD- oder Micro-LED-Modul und Lichtsteuergerät.",
+        "Frontkamera: Spuren, Fahrzeuge, Umgebungslicht.",
+        "Heckradar (toter Winkel), Nachtsicht, Navigation und Online-Dienste: Anlass für Warnungen.",
+        "Außentemperatur, Blinker, Tempo und Lenkwinkel."
+      ],
+      "tr": [
+        "DMD veya mikro LED modüllü farlar ve ışık kontrol ünitesi.",
+        "Ön kamera: şeritler, araçlar, ortam ışığı.",
+        "Arka radar (kör nokta), gece görüş, navigasyon ve çevrimiçi servisler: uyarı nedeni.",
+        "Dış sıcaklık, sinyal, hız ve direksiyon açısı."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Lichtbild prüfen: Scheinwerfer auf eine Wand richten und mit einer Kamera auswerten, oder die berechneten Bilddaten vor dem Modul auslesen.",
+        "Spurlicht: virtuelle Autobahn, Spurwechsel mit und ohne Blinker; das Licht muss gleichmäßig folgen.",
+        "Einschaltbedingungen: Autobahn gegen Landstraße, Tempo an der Grenze, Tag und Nacht.",
+        "Warnsymbole: Temperatur senken, Gefahrenmeldung einspielen; Dauer und Häufigkeit messen, da ein Symbol nicht ständig wiederkommen soll.",
+        "Vorrang: Blendfreiheit geht immer vor. Kommt ein Auto entgegen, muss die Ausblendung auch während einer Projektion stimmen."
+      ],
+      "tr": [
+        "Işık görüntüsünü kontrol: far bir duvara tutulup kamerayla değerlendiriliyor veya modülden önce hesaplanan görüntü verisi okunuyor.",
+        "Şerit ışığı: sanal otoyol, sinyalli ve sinyalsiz şerit değişimi; ışık düzgün takip etmeli.",
+        "Açılma koşulları: otoyol ve şehirler arası yol, sınırda hız, gündüz ve gece.",
+        "Uyarı simgeleri: sıcaklık düşürülüyor, tehlike bildirimi veriliyor; süre ve sıklık ölçülüyor, çünkü simge sürekli tekrar etmemeli.",
+        "Öncelik: Kamaştırmama her zaman önde. Karşıdan araç gelirse maskeleme projeksiyon sırasında da doğru olmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "DMD",
+      "tr": "Dijital mikro ayna cihazı",
+      "erklaerung_tr": "Işığı yönlendiren çok sayıda minik ayna taşıyan çip."
+    },
+    {
+      "de": "Micro-LED",
+      "tr": "Mikro LED",
+      "erklaerung_tr": "Her biri ayrı kontrol edilen, mikrometre boyutunda LED."
+    },
+    {
+      "de": "Spurlicht",
+      "tr": "Şerit ışığı",
+      "erklaerung_tr": "Kendi şeridini aydınlatan ışık halısı."
+    },
+    {
+      "de": "Orientierungslicht",
+      "tr": "Yönelim ışığı",
+      "erklaerung_tr": "Aracın şeritteki konumunu gösteren ışık işaretleri."
+    },
+    {
+      "de": "Markierungslicht",
+      "tr": "İşaretleme ışığı",
+      "erklaerung_tr": "Yayaları ışıkla vurgulayan fonksiyon."
+    },
+    {
+      "de": "Pulsweitenmodulation (PWM)",
+      "tr": "Darbe genişlik modülasyonu",
+      "erklaerung_tr": "Çok hızlı açıp kapatarak ara parlaklık üretme."
+    },
+    {
+      "de": "Vorverzerrung",
+      "tr": "Ön bozma",
+      "erklaerung_tr": "Eğik yüzeyde doğru görünsün diye görüntünün önceden bozulması."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Wie viele Micro-LEDs hat das Modul im Q3?",
+      "frage_tr": "Q3'teki modülde kaç mikro LED var?",
+      "antwort_de": "25.600, jede etwa 40 µm groß.",
+      "antwort_tr": "25.600, her biri yaklaşık 40 µm."
+    },
+    {
+      "frage_de": "Was ist der Vorteil gegenüber DMD?",
+      "frage_tr": "DMD'ye göre avantajı ne?",
+      "antwort_de": "Dunkle Bildpunkte sind einfach aus; das spart Energie und erhöht den Kontrast.",
+      "antwort_tr": "Karanlık noktalar kapalı; enerji tasarrufu ve daha yüksek kontrast sağlıyor."
+    },
+    {
+      "frage_de": "Was zeigt das Orientierungslicht?",
+      "frage_tr": "Yönelim ışığı neyi gösteriyor?",
+      "antwort_de": "Die Position des Autos innerhalb der Spur.",
+      "antwort_tr": "Aracın şerit içindeki konumunu."
+    },
+    {
+      "frage_de": "Wie erzeugt ein Spiegel, der nur an oder aus kann, Graustufen?",
+      "frage_tr": "Sadece açık veya kapalı olabilen ayna gri tonu nasıl üretiyor?",
+      "antwort_de": "Durch sehr schnelles Kippen; das Auge mittelt.",
+      "antwort_tr": "Çok hızlı eğilerek; göz ortalamasını alıyor."
+    },
+    {
+      "frage_de": "Was hat Vorrang vor jeder Projektion?",
+      "frage_tr": "Her projeksiyondan önce ne geliyor?",
+      "antwort_de": "Andere Verkehrsteilnehmer nicht zu blenden.",
+      "antwort_tr": "Diğer yol kullanıcılarını kamaştırmamak."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi Q3 SUV – Lighting technology",
+      "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-q3-suv-lighting-technology-en"
+    },
+    {
+      "title": "Audi Technology Lexicon – Lighting",
+      "url": "https://www.audi.com/en/technology-lexicon-7180/lighting-7187"
+    },
+    {
+      "title": "Audi – Digital lighting provides added safety",
+      "url": "https://www.audi.com/en/press-releases/digital-lighting-provides-added-safety-16878"
+    }
+  ]
+}

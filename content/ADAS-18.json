@@ -1,0 +1,175 @@
+{
+  "id": "ADAS-18",
+  "titel_de": "Remote-Parkassistent / Garagenparken per Smartphone",
+  "titel_tr": "Uzaktan park asistanı / telefonla garaja park",
+  "gelernt_am": "2026-12-22",
+  "kurz": {
+    "de": "Beim ferngesteuerten Parken steht der Fahrer neben dem Auto und startet das Manöver in der myAudi App. Solange er die Taste in der App hält und nah genug bleibt, fährt das Auto selbst in die Lücke oder Garage. Lässt er los, hält es an.",
+    "tr": "Uzaktan parkta sürücü aracın yanında duruyor ve manevrayı myAudi uygulamasından başlatıyor. Uygulamadaki tuşu basılı tuttuğu ve yeterince yakın kaldığı sürece araç kendisi park yerine veya garaja giriyor. Bırakınca duruyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Sie löst ein Alltagsproblem: Die Lücke oder Garage ist breit genug für das Auto, aber nicht zum Aussteigen. Also steigt man vorher aus und lässt das Auto allein hineinfahren.",
+        "Technisch ist es der Parkassistent plus (ADAS-17) mit einer anderen Bedienung: Statt der Taste im Auto gibt das Smartphone die Freigabe.",
+        "Audi stellte das ferngesteuerte Parken mit dem A8 (2017) vor, mit eigenem Garagenpiloten. Später gab es den Remote-Parkassistent plus unter anderem in A7, A8 und Q8 e-tron.",
+        "Bei neueren Modellen mit Parkassistent pro geht Garagenparken per Smartphone, ohne dass man vorher an der Lücke vorbeifahren muss."
+      ],
+      "tr": [
+        "Günlük bir sorunu çözüyor: Yer veya garaj araç için yeterince geniş, ama inmek için değil. O yüzden önce iniliyor, araç tek başına giriyor.",
+        "Teknik olarak bu, farklı kullanımlı park asistanı plus (ADAS-17): Onayı araçtaki tuş yerine telefon veriyor.",
+        "Audi uzaktan parkı A8 (2017) ile, ayrı bir garaj pilotuyla tanıttı. Sonra uzaktan park asistanı plus başka modellerin yanında A7, A8 ve Q8 e-tron'da da sunuldu.",
+        "Park asistanı pro'lu yeni modellerde telefonla garaja park, önceden yerin yanından geçmeden yapılabiliyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Verbindung: Smartphone und Auto sprechen direkt über Bluetooth. Anders als bei den Online-Diensten läuft der Befehl nicht über einen Server; das wäre für ein fahrendes Auto zu langsam und zu unsicher.",
+        "Totmannprinzip: Die App-Taste muss dauernd gehalten werden. Das Auto erwartet ein ständiges ‚Ja, weiter‘. Bleibt es aus, wird gebremst – egal ob losgelassen, Akku leer oder Funk weg.",
+        "Nähe prüfen: Laut Anleitung müssen Fahrzeugschlüssel und Smartphone im Umkreis von etwa 6 m bleiben. So ist sichergestellt, dass der Fahrer das Auto sieht.",
+        "Umfeld: Ultraschall und Kameras überwachen den Weg; der frühere Garagenpilot nutzte zusätzlich den Laserscanner. Ist die Garage zu eng, lehnt das System ab.",
+        "Tempo: beim A8-Parkpiloten höchstens 6 km/h. In der Praxis ist es Schritttempo oder weniger."
+      ],
+      "tr": [
+        "Bağlantı: Telefon ve araç doğrudan Bluetooth ile konuşuyor. Çevrimiçi servislerden farklı olarak komut bir sunucudan geçmiyor; hareket eden bir araç için bu çok yavaş ve güvensiz olurdu.",
+        "Ölü adam prensibi: Uygulama tuşu sürekli basılı tutulmalı. Araç sürekli 'evet, devam' bekliyor. Gelmezse fren yapıyor – tuş bırakılmış, pil bitmiş veya bağlantı kopmuş olsun, fark etmiyor.",
+        "Yakınlık kontrolü: Kılavuza göre araç anahtarı ve telefon yaklaşık 6 m içinde kalmalı. Böylece sürücünün aracı görmesi sağlanıyor.",
+        "Çevre: Ultrasonik ve kameralar yolu izliyor; eski garaj pilotu ek olarak lazer tarayıcıyı kullanıyordu. Garaj çok darsa sistem reddediyor.",
+        "Hız: A8 park pilotunda en fazla 6 km/s. Pratikte yürüme hızı veya daha az."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Bedingungen",
+      "titel_tr": "Kullanım ve koşullar",
+      "de": [
+        "Vorher einmalig: im Auto mit dem myAudi Konto anmelden, Funktion einrichten, Bluetooth an beiden Geräten einschalten.",
+        "Lücke suchen, Variante wählen, ‚ferngesteuert‘ bestätigen. Bei laufendem Antrieb aussteigen, Schlüssel mitnehmen, alle Türen und die Gepäckraumklappe schließen.",
+        "App zügig öffnen, Taste halten, Auto beobachten. Danach schaltet das Auto den Antrieb aus, aktiviert die Parkbremse und verriegelt.",
+        "Verfügbarkeit hängt vom Markt ab, weil nicht jedes Land fahrerloses Rangieren gleich regelt."
+      ],
+      "tr": [
+        "Önceden bir kez: araçta myAudi hesabıyla giriş, fonksiyon kurulumu, iki cihazda Bluetooth açma.",
+        "Yer aranıyor, seçenek belirleniyor, 'uzaktan' onaylanıyor. Tahrik açıkken iniliyor, anahtar alınıyor, tüm kapılar ve bagaj kapatılıyor.",
+        "Uygulama gecikmeden açılıyor, tuş basılı tutuluyor, araç izleniyor. Sonra araç tahriki kapatıyor, park frenini çekiyor ve kilitleniyor.",
+        "Sunulması pazara bağlı, çünkü her ülke sürücüsüz manevrayı aynı şekilde düzenlemiyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "myAudi App und Bluetooth-Steuergerät: Freigabe und Status.",
+        "Zugangssystem: Ortung des Schlüssels, Türstatus, Verriegelung.",
+        "Parksteuerung im Assistenzsteuergerät: Umfeld, Bahn, Regelung.",
+        "Lenkung, Antrieb, Bremse, Getriebe, elektrische Parkbremse: Ausführung."
+      ],
+      "tr": [
+        "myAudi uygulaması ve Bluetooth kontrol ünitesi: onay ve durum.",
+        "Erişim sistemi: anahtar konumu, kapı durumu, kilitleme.",
+        "Asistan kontrol ünitesindeki park kontrolü: çevre, yörünge, regülasyon.",
+        "Direksiyon, tahrik, fren, şanzıman, elektrikli park freni: uygulama."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Verbindungsabbruch ist der wichtigste Testfall: Bluetooth während der Fahrt trennen und die Zeit bis zum Stillstand messen.",
+        "Freigabe: Taste loslassen, App in den Hintergrund, Anruf auf dem Telefon. Das Auto muss jedes Mal anhalten.",
+        "Entfernung: Schlüssel simuliert innerhalb und außerhalb der Reichweite; Übergang während des Manövers.",
+        "Vorbedingungen einzeln verletzen: Tür offen, ESC aus, nicht angemeldet, Person noch im Sitz. Start muss mit klarer Meldung verweigert werden.",
+        "Wiederaufnahme: Nach einer Pause muss der restliche Weg von der aktuellen Position neu berechnet werden."
+      ],
+      "tr": [
+        "Bağlantı kopması en önemli test: Hareket sırasında Bluetooth kesiliyor ve duruşa kadar geçen süre ölçülüyor.",
+        "Onay: tuşu bırakma, uygulamayı arka plana alma, telefona arama gelmesi. Araç her seferinde durmalı.",
+        "Mesafe: anahtar simülasyonda menzil içinde ve dışında; manevra sırasında geçiş.",
+        "Ön koşulları tek tek bozma: kapı açık, ESC kapalı, oturum yok, koltukta hâlâ biri var. Başlatma net bir mesajla reddedilmeli.",
+        "Devam etme: Duraklamadan sonra kalan yol o anki konumdan yeniden hesaplanmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Totmannschaltung",
+      "tr": "Ölü adam anahtarı",
+      "erklaerung_tr": "Sadece basılı tutulduğu sürece hareket izni veren düzen."
+    },
+    {
+      "de": "Remote Parking",
+      "tr": "Uzaktan park",
+      "erklaerung_tr": "Sürücü dışarıdayken yapılan park manevrası."
+    },
+    {
+      "de": "Garagenpilot",
+      "tr": "Garaj pilotu",
+      "erklaerung_tr": "Aracı garaja kendi başına sokan fonksiyon."
+    },
+    {
+      "de": "Kopplung (Pairing)",
+      "tr": "Eşleştirme",
+      "erklaerung_tr": "Telefon ve aracın Bluetooth üzerinden bir kez tanıştırılması."
+    },
+    {
+      "de": "Schlüsselortung",
+      "tr": "Anahtar konumlama",
+      "erklaerung_tr": "Anahtarın aracın yakınında olup olmadığının ölçülmesi."
+    },
+    {
+      "de": "Verbindungsabbruch",
+      "tr": "Bağlantı kopması",
+      "erklaerung_tr": "Telefonla araç arasındaki iletişimin aniden kesilmesi."
+    },
+    {
+      "de": "Vorbedingung",
+      "tr": "Ön koşul",
+      "erklaerung_tr": "Fonksiyon başlamadan önce sağlanması gereken durum."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Warum muss man die App-Taste gedrückt halten?",
+      "frage_tr": "Uygulama tuşu neden basılı tutulmalı?",
+      "antwort_de": "Das ist die Totmannschaltung: Ohne ständige Freigabe hält das Auto an.",
+      "antwort_tr": "Bu ölü adam anahtarı: Sürekli onay gelmezse araç duruyor."
+    },
+    {
+      "frage_de": "Wie weit darf der Fahrer entfernt sein?",
+      "frage_tr": "Sürücü ne kadar uzakta olabilir?",
+      "antwort_de": "Etwa 6 m, mit Schlüssel und Smartphone.",
+      "antwort_tr": "Yaklaşık 6 m, anahtar ve telefonla birlikte."
+    },
+    {
+      "frage_de": "Warum Bluetooth statt Mobilfunk?",
+      "frage_tr": "Neden mobil ağ yerine Bluetooth?",
+      "antwort_de": "Es ist direkt, schnell und funktioniert auch in der Tiefgarage ohne Netz.",
+      "antwort_tr": "Doğrudan, hızlı ve şebekesiz kapalı otoparkta da çalışıyor."
+    },
+    {
+      "frage_de": "Wann ist die Funktion besonders praktisch?",
+      "frage_tr": "Fonksiyon en çok ne zaman işe yarıyor?",
+      "antwort_de": "In engen Lücken und Garagen, in denen man die Tür nicht öffnen kann.",
+      "antwort_tr": "Kapının açılamadığı dar yerlerde ve garajlarda."
+    },
+    {
+      "frage_de": "Was ist der wichtigste Fehlertest?",
+      "frage_tr": "En önemli hata testi hangisi?",
+      "antwort_de": "Der Verbindungsabbruch während der Fahrt: Das Auto muss sofort sicher anhalten.",
+      "antwort_tr": "Hareket sırasında bağlantı kopması: Araç hemen güvenle durmalı."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi Technology Lexicon – Assistance systems",
+      "url": "https://www.audi.com/en/audi-technology-lexicon-7180/assistance-systems-16941?set_locale=true"
+    },
+    {
+      "title": "Audi A7 Owner's Manual 2023 – Remote park assist plus",
+      "url": "https://www.manualslib.com/manual/3308123/Audi-A7-2023.html?page=175"
+    }
+  ]
+}

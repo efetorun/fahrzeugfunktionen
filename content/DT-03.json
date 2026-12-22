@@ -1,0 +1,174 @@
+{
+  "id": "DT-03",
+  "titel_de": "DC-Schnellladen (800 V, Ladeleistung, Ladekurve)",
+  "titel_tr": "DC hızlı şarj (800 V, şarj gücü, şarj eğrisi)",
+  "gelernt_am": "2026-12-22",
+  "kurz": {
+    "de": "Beim DC-Laden wandelt die Säule den Strom um und speist ihn direkt in die Batterie. Der Q6 e-tron lädt mit 800 V und bis zu 270 kW, von 10 auf 80 % in etwa 21 Minuten. Entscheidend ist nicht nur der Spitzenwert, sondern die Ladekurve – und eine richtig temperierte Batterie.",
+    "tr": "DC şarjda istasyon akımı dönüştürüp doğrudan bataryaya veriyor. Q6 e-tron 800 V ve 270 kW'a kadar şarj oluyor, %10'dan %80'e yaklaşık 21 dakikada. Belirleyici olan sadece tepe değer değil, şarj eğrisi – ve doğru sıcaklıktaki batarya."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Eine Batterie braucht Gleichstrom, das Netz liefert Wechselstrom. Beim AC-Laden wandelt das Ladegerät im Auto um, beim Q6 e-tron mit 11 kW. Beim DC-Laden steckt der große Umrichter in der Säule, darum geht viel mehr Leistung.",
+        "Q6 e-tron (100 kWh brutto, 94,9 kWh netto): bis 270 kW, unter idealen Bedingungen bis zu 255 km in zehn Minuten.",
+        "Auch Plug-in-Hybride können DC: Der Q3 e-hybrid lädt seine 25,7-kWh-Batterie (19,7 kWh netto) mit bis zu 50 kW, von 10 auf 80 % in unter 30 Minuten.",
+        "Rechnung zum Q6: 70 % von 94,9 kWh sind rund 66 kWh. In 21 Minuten entspricht das im Mittel etwa 190 kW – deutlich weniger als die Spitze von 270 kW."
+      ],
+      "tr": [
+        "Batarya doğru akım istiyor, şebeke alternatif akım veriyor. AC şarjda dönüşümü araçtaki şarj cihazı yapıyor, Q6 e-tron'da 11 kW ile. DC şarjda büyük dönüştürücü istasyonda, bu yüzden çok daha fazla güç mümkün.",
+        "Q6 e-tron (brüt 100 kWh, net 94,9 kWh): 270 kW'a kadar, ideal koşullarda on dakikada 255 km'ye kadar.",
+        "Plug-in hibritler de DC yapabiliyor: Q3 e-hybrid 25,7 kWh'lik (net 19,7 kWh) bataryasını 50 kW'a kadar şarj ediyor, %10'dan %80'e 30 dakikadan kısa sürede.",
+        "Q6 için hesap: 94,9 kWh'nin %70'i yaklaşık 66 kWh. 21 dakikada bu ortalama yaklaşık 190 kW demek – 270 kW'lık tepeden belirgin düşük."
+      ]
+    },
+    {
+      "titel_de": "Warum 800 Volt?",
+      "titel_tr": "Neden 800 volt?",
+      "de": [
+        "Leistung = Spannung × Strom. Für 270 kW braucht man bei 800 V rund 340 A, bei 400 V das Doppelte.",
+        "Verlustwärme in Kabeln wächst mit dem Quadrat des Stroms. Halber Strom bedeutet also nur ein Viertel der Wärme, dünnere Leitungen und weniger Kühlung.",
+        "An 400-V-Säulen teilt der Q6 e-tron seine Batterie per Schalter in zwei Hälften mit je 400 V und lädt sie parallel mit bis zu 135 kW (Bankladen). Vorher werden beide Hälften falls nötig auf gleichen Ladezustand gebracht."
+      ],
+      "tr": [
+        "Güç = gerilim × akım. 270 kW için 800 V'ta yaklaşık 340 A gerekiyor, 400 V'ta iki katı.",
+        "Kablolardaki kayıp ısı akımın karesiyle artıyor. Yarı akım, ısının sadece dörtte biri, daha ince kablolar ve daha az soğutma demek.",
+        "400 V istasyonlarda Q6 e-tron bataryasını anahtarlarla 400 V'luk iki yarıya bölüp paralel olarak 135 kW'a kadar şarj ediyor (banka şarjı). Gerekirse iki yarı önce aynı şarj durumuna getiriliyor."
+      ]
+    },
+    {
+      "titel_de": "Wie läuft das Laden ab?",
+      "titel_tr": "Şarj nasıl ilerliyor?",
+      "de": [
+        "Einstecken: CCS-Stecker rastet ein und wird verriegelt. Auto und Säule sprechen über die Steuerleitung miteinander (Powerline-Kommunikation).",
+        "Freigabe: per Karte, App oder Plug & Charge. Bei Plug & Charge weist sich das Auto selbst verschlüsselt aus.",
+        "Prüfen: Isolationstest des Kabels, danach gleicht die Säule ihre Spannung an die Batterie an (Vorladen). Erst dann schließen die Schütze.",
+        "Laden: Das Auto führt. Es fordert laufend Strom und Spannung an, die Säule liefert höchstens das.",
+        "Beenden: Strom auf null, Schütze öffnen, Spannung abbauen, dann erst Stecker entriegeln."
+      ],
+      "tr": [
+        "Takma: CCS fişi oturuyor ve kilitleniyor. Araç ve istasyon kontrol hattı üzerinden konuşuyor (powerline iletişimi).",
+        "Yetkilendirme: kart, uygulama veya Plug & Charge ile. Plug & Charge'da araç kendini şifreli olarak tanıtıyor.",
+        "Kontrol: kablonun yalıtım testi, sonra istasyon gerilimini bataryaya eşitliyor (ön şarj). Kontaktörler ancak o zaman kapanıyor.",
+        "Şarj: Yöneten araç. Sürekli akım ve gerilim istiyor, istasyon en fazla bunu veriyor.",
+        "Bitirme: akım sıfıra iniyor, kontaktörler açılıyor, gerilim düşürülüyor, fiş ancak ondan sonra serbest kalıyor."
+      ]
+    },
+    {
+      "titel_de": "Ladekurve und Temperatur",
+      "titel_tr": "Şarj eğrisi ve sıcaklık",
+      "de": [
+        "Die Ladekurve zeigt die Leistung über dem Ladezustand. Sie ist unten hoch und fällt nach oben ab, weil volle Zellen ihre Spannungsgrenze erreichen und sonst schneller altern.",
+        "Darum lädt man unterwegs meist nur bis 80 %. Die letzten 20 % können ähnlich lange dauern wie der ganze Rest.",
+        "Kalte Zellen vertragen keinen hohen Strom: Lithium kann sich als Metall ablagern (Lithium-Plating). Deshalb temperiert das Auto die Batterie vor, wenn eine Schnellladesäule als Ziel im Routenplaner steht.",
+        "Weitere Bremsen: schwache Säule, geteilte Leistung mit dem Nachbarn, heißer Stecker."
+      ],
+      "tr": [
+        "Şarj eğrisi gücü şarj durumuna göre gösteriyor. Altta yüksek, yukarı doğru düşüyor, çünkü dolan hücreler gerilim sınırına ulaşıyor ve yoksa daha hızlı yaşlanıyor.",
+        "Bu yüzden yolda genelde sadece %80'e kadar şarj ediliyor. Son %20 neredeyse geri kalanın tamamı kadar sürebiliyor.",
+        "Soğuk hücreler yüksek akımı kaldırmıyor: lityum metal olarak çökelebiliyor (lityum kaplanması). Bu yüzden rota planlayıcıda hedef hızlı şarj istasyonuysa araç bataryayı önceden uygun sıcaklığa getiriyor.",
+        "Diğer yavaşlatıcılar: zayıf istasyon, komşuyla paylaşılan güç, ısınan fiş."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Säule und Batterie simulieren: Ein Ladesäulen-Emulator spricht das CCS-Protokoll, ein Batteriemodell liefert Zellspannungen und Temperaturen.",
+        "Ladekurve abfahren: Ladezustand von niedrig bis hoch, bei verschiedenen Temperaturen. Der angeforderte Strom muss innerhalb der Zellgrenzen bleiben.",
+        "800-V- und 400-V-Säule: richtige Betriebsart, Umschalten auf Bankladen, vorher Ausgleich der Hälften.",
+        "Fehlerfälle: Kommunikation bricht ab, Isolationsfehler, Not-Stopp, Übertemperatur am Stecker. Erwartet wird: Strom schnell herunter, Schütze auf, verständliche Meldung.",
+        "Reihenfolge am Ende: Der Stecker darf erst frei sein, wenn keine gefährliche Spannung mehr anliegt."
+      ],
+      "tr": [
+        "İstasyon ve batarya simülasyonu: Bir şarj istasyonu emülatörü CCS protokolünü konuşuyor, bir batarya modeli hücre gerilimlerini ve sıcaklıkları veriyor.",
+        "Şarj eğrisini tarama: düşükten yükseğe şarj durumu, farklı sıcaklıklarda. İstenen akım hücre sınırları içinde kalmalı.",
+        "800 V ve 400 V istasyon: doğru çalışma modu, banka şarjına geçiş, öncesinde yarıların dengelenmesi.",
+        "Arıza durumları: iletişim kopması, yalıtım hatası, acil durdurma, fişte aşırı sıcaklık. Beklenen: akım hızla iniyor, kontaktörler açılıyor, anlaşılır mesaj.",
+        "Bitişte sıra: Fiş ancak tehlikeli gerilim kalmayınca serbest olmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "CCS",
+      "tr": "Kombine şarj sistemi",
+      "erklaerung_tr": "Avrupa'da AC ve DC şarj için standart priz ve protokol."
+    },
+    {
+      "de": "Ladekurve",
+      "tr": "Şarj eğrisi",
+      "erklaerung_tr": "Şarj gücünün şarj durumuna göre değişimi."
+    },
+    {
+      "de": "Bankladen",
+      "tr": "Banka şarjı",
+      "erklaerung_tr": "800 V bataryayı iki 400 V yarıya bölüp paralel şarj etme."
+    },
+    {
+      "de": "Vorkonditionierung",
+      "tr": "Ön koşullandırma",
+      "erklaerung_tr": "Hızlı şarjdan önce bataryayı uygun sıcaklığa getirme."
+    },
+    {
+      "de": "Schütz",
+      "tr": "Kontaktör",
+      "erklaerung_tr": "Yüksek voltaj devresini açıp kapatan büyük elektrikli anahtar."
+    },
+    {
+      "de": "Vorladen",
+      "tr": "Ön şarj",
+      "erklaerung_tr": "Kontaktör kapanmadan önce gerilimleri eşitleme."
+    },
+    {
+      "de": "Lithium-Plating",
+      "tr": "Lityum kaplanması",
+      "erklaerung_tr": "Soğukta hızlı şarjda lityumun metal olarak çökelmesi; hücreye zarar veriyor."
+    },
+    {
+      "de": "Plug & Charge",
+      "tr": "Tak ve şarj et",
+      "erklaerung_tr": "Kart veya uygulama olmadan otomatik tanınma ve ödeme."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Was ist der Hauptvorteil von 800 V?",
+      "frage_tr": "800 V'un ana avantajı ne?",
+      "antwort_de": "Für dieselbe Leistung reicht der halbe Strom; das bedeutet weniger Wärme und dünnere Kabel.",
+      "antwort_tr": "Aynı güç için yarı akım yetiyor; daha az ısı ve daha ince kablo demek."
+    },
+    {
+      "frage_de": "Was macht der Q6 e-tron an einer 400-V-Säule?",
+      "frage_tr": "Q6 e-tron 400 V istasyonda ne yapıyor?",
+      "antwort_de": "Er teilt die Batterie in zwei Hälften und lädt sie parallel mit bis zu 135 kW.",
+      "antwort_tr": "Bataryayı iki yarıya bölüp paralel olarak 135 kW'a kadar şarj ediyor."
+    },
+    {
+      "frage_de": "Wer bestimmt den Ladestrom?",
+      "frage_tr": "Şarj akımını kim belirliyor?",
+      "antwort_de": "Das Auto fordert ihn an; die Säule liefert höchstens so viel.",
+      "antwort_tr": "Araç istiyor; istasyon en fazla o kadarını veriyor."
+    },
+    {
+      "frage_de": "Warum lädt man unterwegs meist nur bis 80 %?",
+      "frage_tr": "Yolda neden genelde sadece %80'e kadar şarj ediliyor?",
+      "antwort_de": "Darüber sinkt die Leistung stark, und das Warten lohnt sich kaum.",
+      "antwort_tr": "Üstünde güç çok düşüyor ve beklemeye pek değmiyor."
+    },
+    {
+      "frage_de": "Wozu wird die Batterie vor dem Laden temperiert?",
+      "frage_tr": "Batarya şarjdan önce neden ısıl olarak hazırlanıyor?",
+      "antwort_de": "Warme Zellen vertragen mehr Strom, kalte könnten durch Lithium-Plating Schaden nehmen.",
+      "antwort_tr": "Ilık hücreler daha fazla akım kaldırıyor, soğuklar lityum kaplanmasıyla zarar görebilir."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi – Charging performance, Premium Platform Electric",
+      "url": "https://www.audi.com/en/press-releases/focus-on-charging-performance-the-new-premium-platform-electric-ppe-15927"
+    }
+  ]
+}

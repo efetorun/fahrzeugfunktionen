@@ -1,0 +1,186 @@
+{
+  "id": "ADAS-21",
+  "titel_de": "Umgebungs- und Rückfahrkameras (Top View)",
+  "titel_tr": "Çevre ve geri görüş kameraları (Top View)",
+  "gelernt_am": "2026-12-22",
+  "kurz": {
+    "de": "Vier Weitwinkelkameras an Front, Heck und beiden Außenspiegeln zeigen die direkte Umgebung des Autos. Ein Steuergerät entzerrt die Bilder und setzt sie zu einer virtuellen Ansicht von oben zusammen. Dazu kommen Rückfahrkamera mit Hilfslinien, fast 180° breite Front- und Heckansichten und je nach Modell eine 3D-Ansicht.",
+    "tr": "Önde, arkada ve iki yan aynada bulunan dört geniş açılı kamera aracın yakın çevresini gösteriyor. Bir kontrol ünitesi görüntülerin bozulmasını düzeltip sanal bir kuş bakışı görüntüde birleştiriyor. Ayrıca kılavuz çizgili geri görüş kamerası, neredeyse 180° geniş ön ve arka görünüm ve modele göre 3D görünüm var."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Rund ums Auto gibt es tote Bereiche, die man aus dem Sitz nicht sieht: Poller, Bordsteine, Kinder hinter dem Heck. Die Kameras machen sie sichtbar.",
+        "Rückfahrkamera: Bild nach hinten mit Hilfslinien. Die dynamischen Linien biegen sich mit dem Lenkeinschlag und zeigen, wohin das Auto fährt.",
+        "Top View: virtuelle Ansicht von oben. Sie zeigt auf einen Blick, wie das Auto zwischen den Linien steht.",
+        "Front- und Heckpanorama mit fast 180°: hilft an engen Ausfahrten, weil man quasi um die Ecke sieht. Beim Q6 e-tron lassen sich die Kamerabilder beim Kreuzungsassistenten aufrufen.",
+        "3D- und Radansicht (je nach Modell): Das Auto lässt sich auf dem Touchscreen drehen und zoomen; die Radansicht schützt Felgen am Bordstein."
+      ],
+      "tr": [
+        "Aracın etrafında koltuktan görünmeyen kör bölgeler var: babalar, kaldırımlar, aracın arkasındaki çocuklar. Kameralar bunları görünür kılıyor.",
+        "Geri görüş kamerası: kılavuz çizgili arka görüntü. Dinamik çizgiler direksiyon açısıyla bükülüyor ve aracın nereye gideceğini gösteriyor.",
+        "Top View: sanal kuş bakışı. Aracın çizgilerin arasında nasıl durduğunu bir bakışta gösteriyor.",
+        "Neredeyse 180° ön ve arka panorama: dar çıkışlarda yardımcı, çünkü adeta köşenin arkası görülüyor. Q6 e-tron'da kamera görüntüleri kavşak asistanı sırasında açılabiliyor.",
+        "3D ve tekerlek görünümü (modele göre): Araç dokunmatik ekranda döndürülüp yakınlaştırılabiliyor; tekerlek görünümü jantları kaldırımdan koruyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Kameras: eine im Kühlergrill, je eine in den Außenspiegeln, eine an der Heckklappe. Fischaugen-Objektive decken je rund 190° ab (Beispielwert Bosch), damit sich die Bilder überlappen.",
+        "Entzerren: Fischaugen verbiegen gerade Linien. Mit den bekannten Linsendaten rechnet das Steuergerät das Bild gerade.",
+        "Projektion auf den Boden: Jeder Bildpunkt wird so umgerechnet, als läge er auf einer ebenen Straße. Deshalb stimmen Linien am Boden, während hohe Objekte wie andere Autos verzerrt nach außen ‚kippen‘.",
+        "Stitching: Die vier Bilder werden an den Rändern verschmolzen, Helligkeit und Farbe angeglichen. Das Auto in der Mitte ist nur eine Grafik; keine Kamera sieht es wirklich.",
+        "3D: Das Bild wird auf eine Art Schüssel statt auf eine Ebene projiziert. Mit Abstandsdaten kann sich deren Form an die Umgebung anpassen."
+      ],
+      "tr": [
+        "Kameralar: biri ızgarada, birer tane yan aynalarda, biri bagaj kapağında. Balık gözü objektifler yaklaşık 190° kapsıyor (örnek değer: Bosch), böylece görüntüler üst üste biniyor.",
+        "Düzeltme: Balık gözü düz çizgileri büküyor. Kontrol ünitesi bilinen mercek verileriyle görüntüyü düzeltiyor.",
+        "Zemine izdüşüm: Her piksel düz bir yolda duruyormuş gibi dönüştürülüyor. Bu yüzden yerdeki çizgiler doğru görünürken başka araçlar gibi yüksek nesneler dışa doğru 'devrilmiş' ve bozuk görünüyor.",
+        "Birleştirme (stitching): Dört görüntü kenarlardan kaynaştırılıyor, parlaklık ve renk eşitleniyor. Ortadaki araç sadece bir grafik; hiçbir kamera onu gerçekten görmüyor.",
+        "3D: Görüntü düzlem yerine bir tür kâseye yansıtılıyor. Mesafe verisiyle bu şekil çevreye uyarlanabiliyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Automatisch beim Einlegen von R oder per Parktaste; Ansichten im MMI umschaltbar. Bei höherem Tempo schaltet das Bild ab.",
+        "Grenzen: verschmutzte Linse, Regen, Gegenlicht, Dunkelheit. Entfernungen wirken durch das Weitwinkel größer, als sie sind.",
+        "Offene Türen, eingeklappte Spiegel oder starke Beladung verändern die Kameraposition; dann passen die Bilder an den Nähten nicht mehr.",
+        "Nach Tausch einer Kamera oder eines Spiegels ist eine Kalibrierung nötig."
+      ],
+      "tr": [
+        "R takılınca otomatik veya park tuşuyla; görünümler MMI'da değiştirilebiliyor. Hız artınca görüntü kapanıyor.",
+        "Sınırlar: kirli mercek, yağmur, karşıdan ışık, karanlık. Geniş açı yüzünden mesafeler olduğundan büyük görünüyor.",
+        "Açık kapılar, katlanmış aynalar veya ağır yük kamera konumunu değiştiriyor; o zaman görüntüler birleşim yerlerinde uymuyor.",
+        "Kamera veya ayna değişiminden sonra kalibrasyon gerekiyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Vier Kameras und ein Kamera- bzw. Assistenzsteuergerät.",
+        "Infotainment: Anzeige und Bedienung.",
+        "Lenkwinkel, Gang und Raddrehzahl: Hilfslinien, Ein- und Ausschalten.",
+        "Einparkhilfe: farbige Abstandsfelder im selben Bild. Parkassistent: nutzt die Kameras zur Linienerkennung."
+      ],
+      "tr": [
+        "Dört kamera ve bir kamera veya asistan kontrol ünitesi.",
+        "Infotainment: gösterim ve kullanım.",
+        "Direksiyon açısı, vites ve tekerlek hızı: kılavuz çizgiler, açılıp kapanma.",
+        "Park sensörü: aynı görüntüde renkli mesafe alanları. Park asistanı: çizgi tanıma için kameraları kullanıyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Videodaten einspeisen: vier synchrone Bildströme aus einer virtuellen Szene, mit dem richtigen Linsenmodell.",
+        "Zeit bis zum Bild: R einlegen und messen, wann die Rückansicht erscheint, auch direkt nach dem Fahrzeugstart. In den USA schreibt die Norm FMVSS 111 dafür höchstens 2 Sekunden vor.",
+        "Hilfslinien: Lenkwinkel in Stufen ändern und die Kurve im Bild mit der berechneten Bahn vergleichen.",
+        "Umschaltlogik: Wechsel zwischen R, D, Taste und Tempo; die richtige Ansicht muss ohne Flackern folgen.",
+        "Fehler: eine Kamera ausfallen lassen oder das Bild einfrieren. Ein eingefrorenes Bild ist gefährlicher als gar keines und muss erkannt werden."
+      ],
+      "tr": [
+        "Video verisi besleme: sanal bir sahneden doğru mercek modeliyle dört senkron görüntü akışı.",
+        "Görüntüye kadar süre: R takılıyor ve arka görüntünün ne zaman çıktığı ölçülüyor, araç yeni açılmışken de. ABD'de FMVSS 111 standardı bunun için en fazla 2 saniye öngörüyor.",
+        "Kılavuz çizgiler: Direksiyon açısı kademeli değiştirilip görüntüdeki eğri hesaplanan yolla karşılaştırılıyor.",
+        "Geçiş mantığı: R, D, tuş ve hız arasında değişim; doğru görünüm titreme olmadan gelmeli.",
+        "Arıza: bir kamerayı devre dışı bırakma veya görüntüyü dondurma. Donmuş görüntü hiç görüntü olmamasından daha tehlikeli ve algılanmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Top View",
+      "tr": "Kuş bakışı",
+      "erklaerung_tr": "Kameralardan hesaplanan, yukarıdan bakıyormuş gibi görünen görüntü."
+    },
+    {
+      "de": "Weitwinkel / Fischauge",
+      "tr": "Geniş açı / balık gözü",
+      "erklaerung_tr": "Çok geniş alan gören ama kenarları büken objektif."
+    },
+    {
+      "de": "Entzerrung",
+      "tr": "Bozulma düzeltme",
+      "erklaerung_tr": "Merceğin büktüğü görüntünün hesapla düzeltilmesi."
+    },
+    {
+      "de": "Stitching",
+      "tr": "Görüntü birleştirme",
+      "erklaerung_tr": "Birden fazla görüntünün tek görüntüde kaynaştırılması."
+    },
+    {
+      "de": "Hilfslinien",
+      "tr": "Kılavuz çizgiler",
+      "erklaerung_tr": "Aracın gideceği yolu gösteren çizgiler."
+    },
+    {
+      "de": "Kalibrierung",
+      "tr": "Kalibrasyon",
+      "erklaerung_tr": "Kameranın konum ve açısının sisteme öğretilmesi."
+    },
+    {
+      "de": "Toter Winkel",
+      "tr": "Kör nokta",
+      "erklaerung_tr": "Sürücünün doğrudan veya aynayla göremediği bölge."
+    },
+    {
+      "de": "Eingefrorenes Bild",
+      "tr": "Donmuş görüntü",
+      "erklaerung_tr": "Güncellenmeyen, canlıymış gibi duran hatalı görüntü."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Wo sitzen die vier Kameras?",
+      "frage_tr": "Dört kamera nerede?",
+      "antwort_de": "Im Kühlergrill, in beiden Außenspiegeln und an der Heckklappe.",
+      "antwort_tr": "Izgarada, iki yan aynada ve bagaj kapağında."
+    },
+    {
+      "frage_de": "Warum sehen Nachbarautos in der Top View verzerrt aus?",
+      "frage_tr": "Komşu araçlar Top View'da neden bozuk görünüyor?",
+      "antwort_de": "Weil alle Bildpunkte auf eine flache Straße projiziert werden; hohe Objekte passen nicht dazu.",
+      "antwort_tr": "Çünkü tüm pikseller düz bir yola yansıtılıyor; yüksek nesneler buna uymuyor."
+    },
+    {
+      "frage_de": "Was zeigen dynamische Hilfslinien?",
+      "frage_tr": "Dinamik kılavuz çizgiler ne gösteriyor?",
+      "antwort_de": "Den Fahrweg beim aktuellen Lenkeinschlag.",
+      "antwort_tr": "O anki direksiyon açısıyla gidilecek yolu."
+    },
+    {
+      "frage_de": "Sieht eine Kamera das eigene Auto von oben?",
+      "frage_tr": "Bir kamera kendi aracınızı yukarıdan görüyor mu?",
+      "antwort_de": "Nein, das Auto in der Mitte ist eine Grafik.",
+      "antwort_tr": "Hayır, ortadaki araç bir grafik."
+    },
+    {
+      "frage_de": "Welcher Kamerafehler ist besonders gefährlich?",
+      "frage_tr": "Hangi kamera hatası özellikle tehlikeli?",
+      "antwort_de": "Ein eingefrorenes Bild, weil es wie ein echtes Livebild aussieht.",
+      "antwort_tr": "Donmuş görüntü, çünkü gerçek canlı görüntü gibi duruyor."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi Technology Lexicon – Assistance systems",
+      "url": "https://www.audi.com/en/audi-technology-lexicon-7180/assistance-systems-16941?set_locale=true"
+    },
+    {
+      "title": "Audi A6 e-tron – 360° cameras",
+      "url": "https://electrichasgoneaudi.net/models/a6-e-tron/technology/drivingassistance/360camera"
+    },
+    {
+      "title": "Bosch Mobility – 360-degree surround view",
+      "url": "https://bosch-mobility.com/en/solutions/assistance-systems/360-degree-surround-view/"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": "ADAS-17",
+  "titel_de": "Parkassistent plus (Längs- und Querführung)",
+  "titel_tr": "Park asistanı plus (boyuna ve enine kontrol)",
+  "gelernt_am": "2026-12-22",
+  "kurz": {
+    "de": "Der Parkassistent plus übernimmt beim Ein- und Ausparken alles: Lenken, Beschleunigen, Bremsen und Gangwechsel. Der Fahrer hält je nach Modell eine Taste gedrückt, überwacht das Manöver und bleibt verantwortlich. Am Ende legt das Auto P ein und zieht die Parkbremse an.",
+    "tr": "Park asistanı plus park ederken ve çıkarken her şeyi üstleniyor: direksiyon, hızlanma, fren ve vites değişimi. Sürücü modele göre bir tuşu basılı tutuyor, manevrayı izliyor ve sorumlu kalıyor. Sonunda araç P'ye geçiyor ve park frenini çekiyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Im Vergleich zum Parklenkassistenten kommt die Längsführung dazu: Das System gibt selbst Gas, bremst und wechselt zwischen D und R. Der Fahrer steuert nichts mehr, muss aber aufpassen.",
+        "Er fährt vorwärts oder rückwärts in Längs- und Querlücken und auch wieder heraus, wenn nötig in mehreren Zügen.",
+        "Beim Q6 e-tron schaltet das System am Ende sogar den Antrieb ab. Dort startet man den Assistenten über das MMI.",
+        "Neuere Ausbaustufe Parkassistent pro (ab 2025 in einigen Modellreihen): Rückfahrassistent für die letzten 50 m und trainiertes Parken mit bis zu fünf gespeicherten Manövern von je bis zu 200 m auf Privatgelände."
+      ],
+      "tr": [
+        "Direksiyonlu park asistanına göre boyuna kontrol ekleniyor: Sistem kendisi gaz veriyor, fren yapıyor ve D ile R arasında geçiş yapıyor. Sürücü artık bir şey kullanmıyor ama dikkat etmek zorunda.",
+        "Paralel ve dik yerlere ileri veya geri giriyor ve tekrar çıkıyor, gerekirse birkaç hamlede.",
+        "Q6 e-tron'da sistem sonunda tahriki bile kapatıyor. Orada asistan MMI üzerinden başlatılıyor.",
+        "Daha yeni kademe park asistanı pro (ör. 2025'ten itibaren bazı model serileri): son 50 m için geri gidiş asistanı ve özel arazide her biri 200 m'ye kadar, en fazla beş kayıtlı manevrayla eğitilmiş park."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Umfeld erfassen: Ultraschallsensoren rundum (beim Q8 e-tron bis zu zwölf), je nach Modell ergänzt um Umgebungskameras, die Parklinien erkennen.",
+        "Karte bauen: Aus Messpunkten und Radbewegung entsteht eine kleine Umfeldkarte mit freien und belegten Flächen.",
+        "Bahn planen: Der Algorithmus sucht eine Folge aus Kurven und Geraden, die mit dem Wendekreis des Autos machbar ist und Sicherheitsabstände einhält. Reicht ein Zug nicht, wird ein weiterer geplant.",
+        "Regeln: Lenkwinkel an die EPS, Moment an den Antrieb, Bremsdruck an die Bremse, Gangwunsch an das Getriebe. Während der Fahrt wird die Bahn laufend mit neuen Messwerten korrigiert.",
+        "Absichern: Taucht ein Hindernis auf, bremst das Auto innerhalb der Systemgrenzen. Danach kann das Manöver fortgesetzt oder abgebrochen werden."
+      ],
+      "tr": [
+        "Çevreyi algılama: her yönde ultrasonik sensörler (Q8 e-tron'da on ikiye kadar), modele göre park çizgilerini tanıyan çevre kameralarıyla destekleniyor.",
+        "Harita oluşturma: Ölçüm noktaları ve tekerlek hareketinden boş ve dolu alanları gösteren küçük bir çevre haritası oluşuyor.",
+        "Yörünge planlama: Algoritma, aracın dönüş çapıyla yapılabilen ve güvenlik mesafelerini koruyan viraj ve düz çizgi dizisini arıyor. Tek hamle yetmezse bir tane daha planlanıyor.",
+        "Kontrol: EPS'ye direksiyon açısı, tahrike tork, frene basınç, şanzımana vites isteği. Hareket sırasında yörünge yeni ölçümlerle sürekli düzeltiliyor.",
+        "Güvenceye alma: Engel çıkarsa araç sistem sınırları içinde fren yapıyor. Sonra manevra devam ettirilebiliyor veya iptal ediliyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanım",
+      "de": [
+        "Parktaste drücken und langsam an den Lücken entlangfahren, etwa einen Meter Abstand. Standardmäßig sucht das System auf der Beifahrerseite; Blinker links sucht auf der Fahrerseite.",
+        "Lücke auswählen, anhalten, Lenkrad loslassen, Taste gedrückt halten und Bremse lösen. Loslassen der Taste pausiert, erneutes Drücken setzt fort.",
+        "Am Ziel: Fahrstufe P, elektrische Parkbremse an. Das Verhalten unterscheidet sich je nach Modell und Markt.",
+        "Grenzen: ESC muss eingeschaltet sein, ein ESC-Eingriff bricht ab. Steile Rampen, Schmutz oder Schnee auf Sensoren und niedrige Objekte können stören."
+      ],
+      "tr": [
+        "Park tuşuna basılıyor ve boşluklar boyunca yaklaşık bir metre mesafeyle yavaşça gidiliyor. Sistem normalde yolcu tarafında arıyor; sol sinyal sürücü tarafında aratıyor.",
+        "Boşluk seçiliyor, duruluyor, direksiyon bırakılıyor, tuş basılı tutuluyor ve fren bırakılıyor. Tuşu bırakmak duraklatıyor, tekrar basmak devam ettiriyor.",
+        "Hedefte: P konumu, elektrikli park freni devrede. Davranış modele ve pazara göre değişiyor.",
+        "Sınırlar: ESC açık olmalı, ESC müdahalesi iptal ettiriyor. Dik rampalar, sensörlerde kir veya kar ve alçak nesneler sorun çıkarabiliyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Ultraschallsensoren und Umgebungskameras: freie Flächen, Hindernisse, Linien.",
+        "Assistenzsteuergerät: Umfeldkarte, Bahnplanung, Ablaufsteuerung.",
+        "Lenkung, Antrieb, Bremse/ESC, Getriebe, elektrische Parkbremse: Ausführung.",
+        "Tür-, Gurt- und Tastensignale: erkennen, ob der Fahrer noch dabei ist."
+      ],
+      "tr": [
+        "Ultrasonik sensörler ve çevre kameraları: boş alanlar, engeller, çizgiler.",
+        "Asistan kontrol ünitesi: çevre haritası, yörünge planlama, akış kontrolü.",
+        "Direksiyon, tahrik, fren/ESC, şanzıman, elektrikli park freni: uygulama.",
+        "Kapı, kemer ve tuş sinyalleri: sürücünün hâlâ başında olup olmadığını anlama."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Geschlossener Regelkreis: Umfeldmodell, Fahrdynamik und Sensorsimulation müssen zusammenspielen, denn das Auto bewegt sich durch seine eigenen Befehle.",
+        "Kompletter Ablauf als Zustandsfolge: Suche, Lücke gefunden, bereit, aktiv, pausiert, fertig, abgebrochen. Jeden Übergang gezielt auslösen.",
+        "Messgrößen: Endposition und Winkel in der Lücke, Zahl der Züge, kleinster Abstand zu Hindernissen, Dauer.",
+        "Hindernis im Manöver: Ein Fußgänger tritt in die Bahn. Erwartet wird eine Bremsung vor dem Kontakt und danach ein definierter Zustand.",
+        "Fahrereingriffe: Taste loslassen, bremsen, lenken, Tür öffnen, Gurt lösen – jeweils in mehreren Phasen des Manövers."
+      ],
+      "tr": [
+        "Kapalı çevrim: Çevre modeli, araç dinamiği ve sensör simülasyonu birlikte çalışmalı, çünkü araç kendi komutlarıyla hareket ediyor.",
+        "Tüm akış durum dizisi olarak: arama, yer bulundu, hazır, aktif, duraklatıldı, bitti, iptal. Her geçiş bilinçli olarak tetikleniyor.",
+        "Ölçülen değerler: boşluktaki son konum ve açı, hamle sayısı, engellere en küçük mesafe, süre.",
+        "Manevrada engel: Bir yaya yola giriyor. Beklenen, temastan önce fren ve sonrasında tanımlı bir durum.",
+        "Sürücü müdahaleleri: tuşu bırakma, fren, direksiyon, kapı açma, kemer çözme – her biri manevranın farklı aşamalarında."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Längsführung",
+      "tr": "Boyuna kontrol",
+      "erklaerung_tr": "Hızlanma ve frenle aracın ileri geri kontrolü."
+    },
+    {
+      "de": "Trajektorie",
+      "tr": "Yörünge",
+      "erklaerung_tr": "Aracın izleyeceği planlanmış yol."
+    },
+    {
+      "de": "Umfeldkarte",
+      "tr": "Çevre haritası",
+      "erklaerung_tr": "Sensörlerden oluşturulan, boş ve dolu alanları gösteren harita."
+    },
+    {
+      "de": "Zug (beim Rangieren)",
+      "tr": "Hamle",
+      "erklaerung_tr": "Tek yönde yapılan bir hareket; yön değişince yeni hamle başlıyor."
+    },
+    {
+      "de": "Trainiertes Parken",
+      "tr": "Eğitilmiş park",
+      "erklaerung_tr": "Bir kez gösterilen park yolunun kaydedilip tekrar edilmesi."
+    },
+    {
+      "de": "Rückfahrassistent",
+      "tr": "Geri gidiş asistanı",
+      "erklaerung_tr": "Son gidilen yolu direksiyonla geri izleyen fonksiyon."
+    },
+    {
+      "de": "Elektrische Parkbremse (EPB)",
+      "tr": "Elektrikli park freni",
+      "erklaerung_tr": "Park frenini elektrik motoruyla çeken sistem."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Was kommt gegenüber dem Parklenkassistenten dazu?",
+      "frage_tr": "Direksiyonlu park asistanına göre ne ekleniyor?",
+      "antwort_de": "Die Längsführung: Gas, Bremse und Gangwechsel.",
+      "antwort_tr": "Boyuna kontrol: gaz, fren ve vites değişimi."
+    },
+    {
+      "frage_de": "Wer ist während des Manövers verantwortlich?",
+      "frage_tr": "Manevra sırasında kim sorumlu?",
+      "antwort_de": "Der Fahrer. Er überwacht und kann jederzeit abbrechen.",
+      "antwort_tr": "Sürücü. İzliyor ve her an iptal edebiliyor."
+    },
+    {
+      "frage_de": "Wie sucht man eine Lücke auf der Fahrerseite?",
+      "frage_tr": "Sürücü tarafında yer nasıl aranıyor?",
+      "antwort_de": "Mit eingeschaltetem Blinker zur Fahrerseite.",
+      "antwort_tr": "Sürücü tarafına sinyal vererek."
+    },
+    {
+      "frage_de": "Was speichert das trainierte Parken?",
+      "frage_tr": "Eğitilmiş park neyi kaydediyor?",
+      "antwort_de": "Bis zu fünf Manöver von je bis zu 200 m auf Privatgelände.",
+      "antwort_tr": "Özel arazide her biri 200 m'ye kadar en fazla beş manevra."
+    },
+    {
+      "frage_de": "Warum braucht der HiL-Test einen geschlossenen Regelkreis?",
+      "frage_tr": "HiL testinde neden kapalı çevrim gerekiyor?",
+      "antwort_de": "Weil die Sensorwerte von der Bewegung abhängen, die das System selbst befiehlt.",
+      "antwort_tr": "Çünkü sensör değerleri sistemin kendi komut verdiği harekete bağlı."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi USA – Park assist plus",
+      "url": "https://www.audiusa.com/en/inside-audi/innovation/driver-assistance/park-assist-plus/"
+    },
+    {
+      "title": "Audi Q6 e-tron – Driver assistance systems",
+      "url": "https://www.audi-technology-portal.de/en/electrics-electronics/driver-assistant-systems/audi-q6-e-tron-driver-assistance-systems-en"
+    },
+    {
+      "title": "Audi – Updates for five model series",
+      "url": "https://www.audi.com/en/media-releases/updates-for-five-audi-model-series-more-emotion-comfort-and-features-in-store-16916"
+    }
+  ]
+}

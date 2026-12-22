@@ -1,0 +1,163 @@
+{
+  "id": "MM-06",
+  "titel_de": "Reichweitenprognose (e-tron)",
+  "titel_tr": "Menzil tahmini (e-tron)",
+  "gelernt_am": "2026-12-22",
+  "kurz": {
+    "de": "Die Reichweitenprognose sagt, wie weit der Strom noch reicht. Ohne Navigation rechnet sie mit dem Verbrauch der letzten Zeit. Mit dem e-tron Routenplaner zerlegt sie die Strecke in Abschnitte und berücksichtigt Tempo, Steigungen, Stau und Wetter – und plant bei Bedarf Ladestopps ein.",
+    "tr": "Menzil tahmini elektriğin daha ne kadar yeteceğini söylüyor. Navigasyonsuz, son dönemin tüketimiyle hesaplıyor. e-tron rota planlayıcıyla yolu bölümlere ayırıyor; hız, yokuş, trafik ve havayı hesaba katıyor ve gerekirse şarj molası planlıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Beim Elektroauto schwankt der Verbrauch stark: Autobahntempo, Kälte und Berge können ihn deutlich erhöhen. Eine feste Zahl wie die WLTP-Reichweite hilft unterwegs wenig.",
+        "Variante 1, ohne Routenplaner: Prognose aus dem jüngsten Verbrauch und damit aus dem Fahrstil. Kurze Spitzen wie ein Überholvorgang werden geglättet, damit die Anzeige nicht springt.",
+        "Variante 2, mit Routenplaner: Prognose für genau diese Strecke, inklusive Ladezustand am Ziel und nötiger Ladestopps.",
+        "Schaltet man Klimaanlage oder Heizung ein, ändert sich die Reichweite sofort in der Anzeige."
+      ],
+      "tr": [
+        "Elektrikli araçta tüketim çok değişiyor: otoyol hızı, soğuk ve dağlar onu belirgin artırabiliyor. WLTP menzili gibi sabit bir sayı yolda pek işe yaramıyor.",
+        "1. yol, planlayıcısız: Yakın dönem tüketiminden, yani sürüş tarzından tahmin. Sollama gibi kısa tepe değerleri yumuşatılıyor ki gösterge zıplamasın.",
+        "2. yol, planlayıcıyla: Tam bu rota için tahmin; varıştaki şarj durumu ve gerekli şarj molaları dahil.",
+        "Klima veya ısıtma açılınca menzil göstergede hemen değişiyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Grundformel: Reichweite = nutzbare Energie ÷ erwarteter Verbrauch. Beispiel: 60 kWh ÷ 20 kWh/100 km = 300 km. Bei 25 kWh/100 km sind es nur noch 240 km.",
+        "Energie: Das Batteriemanagement schätzt den Ladezustand. Kälte verringert die abrufbare Energie, Alterung die gesamte Kapazität.",
+        "Verbrauch je Abschnitt: Rollwiderstand, Luftwiderstand (wächst mit dem Quadrat des Tempos), Steigung und Nebenverbraucher. Bergab kommt durch Rekuperation ein Teil zurück.",
+        "Nebenverbraucher zählen pro Stunde, nicht pro Kilometer. Deshalb kostet Heizen im Stau besonders viel Reichweite.",
+        "Gerechnet wird im Auto, in wenigen Millisekunden und ohne Datenverbindung. Online kommen Stau- und Ladesäulendaten dazu, täglich aktualisiert."
+      ],
+      "tr": [
+        "Temel formül: Menzil = kullanılabilir enerji ÷ beklenen tüketim. Örnek: 60 kWh ÷ 20 kWh/100 km = 300 km. 25 kWh/100 km'de sadece 240 km.",
+        "Enerji: Batarya yönetimi şarj durumunu tahmin ediyor. Soğuk alınabilir enerjiyi, yaşlanma toplam kapasiteyi azaltıyor.",
+        "Bölüm başına tüketim: yuvarlanma direnci, hava direnci (hızın karesiyle artıyor), eğim ve yan tüketiciler. Yokuş aşağı rejenerasyonla bir kısmı geri geliyor.",
+        "Yan tüketiciler kilometreye göre değil saate göre harcıyor. Bu yüzden sıkışık trafikte ısıtma menzilden özellikle çok götürüyor.",
+        "Hesap araçta, birkaç milisaniyede ve veri bağlantısı olmadan yapılıyor. Çevrimiçi olarak trafik ve her gün güncellenen şarj noktası verileri ekleniyor."
+      ]
+    },
+    {
+      "titel_de": "Laden mitplanen",
+      "titel_tr": "Şarjı birlikte planlama",
+      "de": [
+        "Der Planer schlägt nur so viele Stopps vor wie nötig und bevorzugt Schnelllader (HPC).",
+        "Zwei kurze Stopps an schnellen Säulen können schneller sein als ein langer an einer langsamen, weil eine leere Batterie mehr Leistung aufnimmt als eine fast volle.",
+        "Ändern sich Verkehr oder Verbrauch, plant das System neu. Planen kann man auch vorab in der myAudi App."
+      ],
+      "tr": [
+        "Planlayıcı sadece gerektiği kadar mola öneriyor ve hızlı şarjı (HPC) tercih ediyor.",
+        "Hızlı istasyonda iki kısa mola, yavaş istasyondaki uzun bir moladan hızlı olabiliyor, çünkü boş batarya neredeyse dolu olandan daha fazla güç alıyor.",
+        "Trafik veya tüketim değişirse sistem yeniden planlıyor. Önceden myAudi uygulamasında da planlanabiliyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Batteriemanagement: Ladezustand, Temperatur, Alterung.",
+        "Antrieb, Klimatisierung und 12-V-Netz: aktuelle Verbräuche.",
+        "Navigation: Strecke, Höhenprofil, Verkehr, Ladesäulen.",
+        "Kombiinstrument, MMI und App: Anzeige."
+      ],
+      "tr": [
+        "Batarya yönetimi: şarj durumu, sıcaklık, yaşlanma.",
+        "Tahrik, klima ve 12 V ağı: anlık tüketimler.",
+        "Navigasyon: rota, yükseklik profili, trafik, şarj noktaları.",
+        "Gösterge paneli, MMI ve uygulama: gösterim."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Plausibilität: Ladezustand und Verbrauch vorgeben und die Anzeige mit der eigenen Rechnung vergleichen.",
+        "Einflüsse einzeln ändern: Außentemperatur, Klimaanlage, Fahrmodus, Höhenprofil. Die Richtung der Änderung muss stimmen.",
+        "Glättung: kurze Verbrauchsspitze simulieren; die Reichweite darf nicht springen. Bei dauerhaft höherem Verbrauch muss sie folgen.",
+        "Ladestopps: Ziel knapp innerhalb und knapp außerhalb der Reichweite; Säule fällt weg oder Stau entsteht unterwegs.",
+        "Gleiche Werte überall: Kombiinstrument, MMI und App müssen zusammenpassen."
+      ],
+      "tr": [
+        "Makullük: şarj durumu ve tüketim veriliyor, gösterge kendi hesabınızla karşılaştırılıyor.",
+        "Etkileri tek tek değiştirme: dış sıcaklık, klima, sürüş modu, yükseklik profili. Değişimin yönü doğru olmalı.",
+        "Yumuşatma: kısa tüketim tepesi simüle ediliyor; menzil zıplamamalı. Tüketim kalıcı yükselirse takip etmeli.",
+        "Şarj molaları: hedef menzilin hemen içinde ve hemen dışında; istasyon devre dışı kalıyor veya yolda trafik oluşuyor.",
+        "Her yerde aynı değer: gösterge paneli, MMI ve uygulama uyuşmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Ladezustand (SoC)",
+      "tr": "Şarj durumu",
+      "erklaerung_tr": "Bataryanın yüzde olarak doluluk oranı."
+    },
+    {
+      "de": "Nutzbare Kapazität (netto)",
+      "tr": "Kullanılabilir kapasite (net)",
+      "erklaerung_tr": "Sürücünün gerçekten kullanabildiği enerji; brüt değerden küçük."
+    },
+    {
+      "de": "Nebenverbraucher",
+      "tr": "Yan tüketiciler",
+      "erklaerung_tr": "Klima, ısıtma, ışık gibi sürüş dışı tüketiciler."
+    },
+    {
+      "de": "Luftwiderstand",
+      "tr": "Hava direnci",
+      "erklaerung_tr": "Hızın karesiyle büyüyen sürüş direnci."
+    },
+    {
+      "de": "Glättung",
+      "tr": "Yumuşatma",
+      "erklaerung_tr": "Kısa dalgalanmaları filtreleyerek sakin bir değer gösterme."
+    },
+    {
+      "de": "HPC",
+      "tr": "Yüksek güçlü şarj",
+      "erklaerung_tr": "Genellikle 150 kW ve üstü hızlı şarj istasyonları."
+    },
+    {
+      "de": "WLTP",
+      "tr": "WLTP çevrimi",
+      "erklaerung_tr": "Tüketim ve menzil için standart laboratuvar testi."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Worauf basiert die Reichweite ohne Routenplaner?",
+      "frage_tr": "Planlayıcı yokken menzil neye dayanıyor?",
+      "antwort_de": "Auf dem Verbrauch der letzten Zeit, also auf dem Fahrstil.",
+      "antwort_tr": "Son dönemin tüketimine, yani sürüş tarzına."
+    },
+    {
+      "frage_de": "50 kWh nutzbar, 20 kWh/100 km – wie weit kommt man?",
+      "frage_tr": "50 kWh kullanılabilir, 20 kWh/100 km – ne kadar gidilir?",
+      "antwort_de": "250 km.",
+      "antwort_tr": "250 km."
+    },
+    {
+      "frage_de": "Warum schadet Heizen im Stau der Reichweite besonders?",
+      "frage_tr": "Trafikte ısıtma menzile neden özellikle zarar veriyor?",
+      "antwort_de": "Die Heizung verbraucht pro Stunde, und im Stau schafft man pro Stunde wenige Kilometer.",
+      "antwort_tr": "Isıtma saat başına harcıyor ve trafikte saatte az kilometre gidiliyor."
+    },
+    {
+      "frage_de": "Braucht die Berechnung eine Internetverbindung?",
+      "frage_tr": "Hesaplama internet bağlantısı istiyor mu?",
+      "antwort_de": "Nein, sie läuft im Auto; online kommen nur aktuelle Daten dazu.",
+      "antwort_tr": "Hayır, araçta çalışıyor; çevrimiçi sadece güncel veriler ekleniyor."
+    },
+    {
+      "frage_de": "Warum sind zwei kurze Ladestopps oft schneller?",
+      "frage_tr": "İki kısa şarj molası neden çoğu zaman daha hızlı?",
+      "antwort_de": "Bei niedrigem Ladezustand ist die Ladeleistung am höchsten.",
+      "antwort_tr": "Düşük şarj durumunda şarj gücü en yüksek."
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "ADAS-15",
+  "titel_de": "Prädiktiver Effizienzassistent (PEA)",
+  "titel_tr": "Öngörülü verimlilik asistanı (PEA)",
+  "gelernt_am": "2026-12-22",
+  "kurz": {
+    "de": "Der prädiktive Effizienzassistent schaut mit Navigationsdaten, Verkehrszeichenerkennung und Radar voraus. Er sagt dem Fahrer, wann er vom Gas gehen sollte, und passt mit aktivem ACC die Geschwindigkeit selbst an Kurven, Kreisverkehre, Ortsschilder und Tempolimits an. Audi nennt für Landstraßen bis zu 10 % weniger Verbrauch.",
+    "tr": "Öngörülü verimlilik asistanı navigasyon verisi, trafik işareti tanıma ve radarla ileriye bakıyor. Sürücüye gazdan ne zaman çekilmesi gerektiğini söylüyor; ACC aktifse hızı virajlara, döner kavşaklara, yerleşim yeri tabelalarına ve hız sınırlarına kendisi uyarlıyor. Audi, şehirler arası yollarda %10'a kadar daha az tüketimden söz ediyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Wer spät bremst, verschwendet Energie: Die Bewegungsenergie wird zu Wärme. Wer früh vom Gas geht und rollt, nutzt sie aus. Der Effizienzassistent hilft, diesen Zeitpunkt zu treffen – oft, bevor der Fahrer den Grund überhaupt sieht.",
+        "Stufe 1, nur Hinweis: Ohne ACC zeigt das Kombiinstrument oder Head-up-Display ein Symbol ‚Fuß vom Gas‘ mit dem Grund, z. B. Kurve oder Ortsschild.",
+        "Stufe 2, mit Regelung: Mit aktivem ACC bzw. adaptivem Fahrassistenten verzögert und beschleunigt das Auto selbst passend zur Strecke. Das nennt man prädiktive Regelung (pACC, beim A7 von 2018 ‚pACA‘).",
+        "Eingeführt wurde die Funktion 2015 mit Q7 und A4, dort im Assistenzpaket Tour. Bei den e-tron-Modellen ist sie eng mit der Rekuperation verbunden."
+      ],
+      "tr": [
+        "Geç fren yapan enerji israf ediyor: Hareket enerjisi ısıya dönüşüyor. Gazdan erken çekilip süzülen ise bu enerjiyi kullanıyor. Verimlilik asistanı bu anı yakalamaya yardım ediyor – çoğu zaman sürücü nedeni daha görmeden.",
+        "1. kademe, sadece öneri: ACC kapalıyken gösterge paneli veya head-up display 'ayağını gazdan çek' simgesini nedeniyle birlikte gösteriyor, ör. viraj veya yerleşim yeri tabelası.",
+        "2. kademe, regülasyonlu: ACC veya adaptif sürüş asistanı aktifken araç yola uygun şekilde kendisi yavaşlıyor ve hızlanıyor. Buna öngörülü regülasyon deniyor (pACC, 2018 A7'de 'pACA').",
+        "Fonksiyon 2015'te Q7 ve A4 ile, Tour asistan paketi içinde geldi. e-tron modellerinde rejenerasyonla (enerji geri kazanımı) sıkı bağlantılı."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Elektronischer Horizont: Die Navigation liefert die vorausliegende Strecke mit Kurvenradien, Steigungen, Kreuzungen, Ortsgrenzen und Tempolimits. Das klappt auch ohne aktive Zielführung; dann wird der wahrscheinlichste Weg angenommen.",
+        "Abgleich: Die Frontkamera liest Verkehrszeichen. Sie korrigiert veraltete Kartendaten, etwa an einer Baustelle. Radar und Kamera liefern vorausfahrende Fahrzeuge.",
+        "Berechnung: Für jedes Ereignis gibt es eine Zielgeschwindigkeit an einem Ort. Aus Tempo, Steigung und Fahrwiderstand folgt der Punkt, ab dem Rollen genau reicht. Ein Rechenbeispiel: Mit angenommenen 0,3 m/s² Rollverzögerung braucht man von 100 auf 50 km/h rund 960 m.",
+        "Verbrenner: Entweder Freilauf (Motor entkoppelt, wenig Widerstand, lange Rollstrecke) oder Schubbetrieb (Motor bremst, kein Kraftstoff). Der Freilauf wird beim A4 nur gewählt, wenn er mindestens fünf Sekunden dauern kann.",
+        "Elektroauto: Der Assistent wählt zwischen Segeln und Rekuperation. Beim ersten e-tron rekuperieren die E-Maschinen bis etwa 0,3 g allein, erst darüber kommt die Radbremse dazu."
+      ],
+      "tr": [
+        "Elektronik ufuk: Navigasyon öndeki yolu viraj yarıçapları, eğimler, kavşaklar, yerleşim sınırları ve hız limitleriyle veriyor. Rota tarifi kapalıyken de çalışıyor; o zaman en olası yol varsayılıyor.",
+        "Karşılaştırma: Ön kamera trafik işaretlerini okuyor. Böylece eski harita verisi düzeltiliyor, ör. yol çalışmasında. Radar ve kamera öndeki araçları bildiriyor.",
+        "Hesaplama: Her olay için belli bir noktada bir hedef hız var. Hız, eğim ve sürüş direncinden, süzülmenin tam yeteceği nokta çıkıyor. Örnek hesap: 0,3 m/s² süzülme yavaşlaması varsayılırsa 100'den 50 km/s'ye inmek için yaklaşık 960 m gerekiyor.",
+        "İçten yanmalı motor: Ya serbest süzülme (motor ayrılıyor, az direnç, uzun yol) ya da motor freni (motor yavaşlatıyor, yakıt kesiliyor). A4'te serbest süzülme sadece en az beş saniye sürebilecekse seçiliyor.",
+        "Elektrikli araç: Asistan süzülme ile rejenerasyon arasında seçim yapıyor. İlk e-tron'da elektrik motorları yaklaşık 0,3 g'ye kadar tek başına yavaşlatıyor, tekerlek freni ancak bunun üstünde devreye giriyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Einstellbar im MMI. Der Hinweis und die automatische Übernahme von Tempolimits bzw. Kurventempo lassen sich je nach Modell getrennt schalten.",
+        "Der Fahrer übersteuert jederzeit: Gaspedal, Bremse oder neue Wunschgeschwindigkeit haben Vorrang.",
+        "Grenzen: veraltete Karten, verdeckte Schilder, Schilder mit Zusatzzeichen (‚bei Nässe‘, Uhrzeit) oder ein falsch vorhergesagter Weg. Die Verantwortung für das Tempo bleibt beim Fahrer."
+      ],
+      "tr": [
+        "MMI'dan ayarlanıyor. Öneri ile hız sınırının veya viraj hızının otomatik alınması modele göre ayrı ayrı açılıp kapatılabiliyor.",
+        "Sürücü her an üstünlüğü alabiliyor: gaz pedalı, fren veya yeni bir hedef hız önceliklidir.",
+        "Sınırlar: eski haritalar, önü kapalı tabelalar, ek levhalı işaretler ('ıslak zeminde', saat aralığı) veya yanlış tahmin edilen yol. Hız sorumluluğu sürücüde kalıyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Navigation/Infotainment: vorausliegende Streckendaten.",
+        "Frontkamera und Frontradar: Schilder, Spuren, Vorausfahrende.",
+        "ACC-Funktion im Assistenzsteuergerät: Entscheidung und Sollbeschleunigung.",
+        "Motor-, Getriebe- bzw. Antriebssteuerung und Bremssystem: Umsetzung als Freilauf, Schub, Rekuperation oder Bremsung.",
+        "Kombiinstrument und Head-up-Display: Hinweis mit Grund."
+      ],
+      "tr": [
+        "Navigasyon/infotainment: öndeki yol verisi.",
+        "Ön kamera ve ön radar: tabelalar, şeritler, öndeki araçlar.",
+        "Asistan kontrol ünitesindeki ACC fonksiyonu: karar ve hedef ivme.",
+        "Motor, şanzıman veya tahrik kontrolü ve fren sistemi: serbest süzülme, motor freni, rejenerasyon veya fren olarak uygulama.",
+        "Gösterge paneli ve head-up display: nedeniyle birlikte öneri."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Man braucht drei Datenquellen, die zueinander passen: simulierte Streckendaten, Verkehrszeichen aus der Kamerasimulation und eine Fahrzeugposition, die sich synchron bewegt.",
+        "Grundfall: Fahrt mit 100 km/h auf ein Limit von 50 km/h. Prüfen, ob der Hinweis rechtzeitig kommt, der richtige Grund angezeigt wird und das Zieltempo am Schild erreicht ist.",
+        "Vergleich mit und ohne ACC: Ohne ACC darf nur ein Hinweis kommen, keine Regelung.",
+        "Widerspruch: Karte sagt 100, Kamera sieht 70. Danach verfolgen, welche Quelle gewinnt und ob das der Spezifikation entspricht.",
+        "Übersteuern und Ausfall: Gasgeben während des Rollens; Streckendaten fallen plötzlich weg. Erwartet wird ein sanfter Rückfall auf normales ACC ohne Ruck."
+      ],
+      "tr": [
+        "Birbiriyle uyumlu üç veri kaynağı gerekiyor: simüle edilmiş yol verisi, kamera simülasyonundan trafik işaretleri ve senkron ilerleyen araç konumu.",
+        "Temel durum: 100 km/s ile 50 km/s sınırına yaklaşma. Öneri zamanında geliyor mu, doğru neden gösteriliyor mu, tabelada hedef hıza ulaşılmış mı kontrol ediliyor.",
+        "ACC'li ve ACC'siz karşılaştırma: ACC kapalıyken sadece öneri gelmeli, regülasyon olmamalı.",
+        "Çelişki: Harita 100 diyor, kamera 70 görüyor. Hangi kaynağın kazandığı ve bunun spesifikasyona uyup uymadığı izleniyor.",
+        "Üstünlük alma ve arıza: süzülürken gaza basma; yol verisinin aniden kesilmesi. Beklenen, sarsıntısız şekilde normal ACC'ye dönüş."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Freilauf / Segeln",
+      "tr": "Serbest süzülme",
+      "erklaerung_tr": "Motorun tekerleklerden ayrılması veya tork üretmemesi; araç az dirençle akıp gidiyor."
+    },
+    {
+      "de": "Schubbetrieb",
+      "tr": "Motor freni",
+      "erklaerung_tr": "Gaza basılmadan motorun aracı yavaşlatması; yakıt kesiliyor."
+    },
+    {
+      "de": "Elektronischer Horizont",
+      "tr": "Elektronik ufuk",
+      "erklaerung_tr": "Harita ve konumdan üretilen, aracın önündeki yolun veri modeli."
+    },
+    {
+      "de": "Verkehrszeichenerkennung",
+      "tr": "Trafik işareti tanıma",
+      "erklaerung_tr": "Kameranın hız sınırı gibi tabelaları okuması."
+    },
+    {
+      "de": "Rekuperation",
+      "tr": "Rejenerasyon / enerji geri kazanımı",
+      "erklaerung_tr": "Yavaşlarken elektrik motorunun jeneratör olarak bataryayı doldurması."
+    },
+    {
+      "de": "Topografie",
+      "tr": "Topoğrafya",
+      "erklaerung_tr": "Yolun yokuş ve inişleri; süzülme mesafesini doğrudan etkiliyor."
+    },
+    {
+      "de": "Wunschgeschwindigkeit",
+      "tr": "Ayarlanan hız",
+      "erklaerung_tr": "Sürücünün ACC'de seçtiği hedef hız."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Funktioniert der Assistent auch ohne aktive Zielführung?",
+      "frage_tr": "Asistan rota tarifi kapalıyken de çalışıyor mu?",
+      "antwort_de": "Ja, er nutzt die Streckendaten und nimmt den wahrscheinlichsten Weg an.",
+      "antwort_tr": "Evet, yol verisini kullanıyor ve en olası yolu varsayıyor."
+    },
+    {
+      "frage_de": "Was ist der Unterschied mit und ohne ACC?",
+      "frage_tr": "ACC'li ve ACC'siz arasındaki fark ne?",
+      "antwort_de": "Ohne ACC gibt es nur den Hinweis, vom Gas zu gehen. Mit ACC regelt das Auto das Tempo selbst.",
+      "antwort_tr": "ACC'siz sadece gazdan çekilme önerisi var. ACC ile araç hızı kendisi ayarlıyor."
+    },
+    {
+      "frage_de": "Wann wählt der A4 den Freilauf?",
+      "frage_tr": "A4 serbest süzülmeyi ne zaman seçiyor?",
+      "antwort_de": "Nur, wenn er mindestens fünf Sekunden dauern kann.",
+      "antwort_tr": "Sadece en az beş saniye sürebilecekse."
+    },
+    {
+      "frage_de": "Warum braucht man zusätzlich zur Karte eine Kamera?",
+      "frage_tr": "Haritaya ek olarak neden kamera gerekiyor?",
+      "antwort_de": "Karten können veraltet sein; die Kamera sieht das aktuelle Schild, z. B. an einer Baustelle.",
+      "antwort_tr": "Haritalar eski olabilir; kamera güncel tabelayı görüyor, ör. yol çalışmasında."
+    },
+    {
+      "frage_de": "Freilauf oder Schub: Wobei rollt man weiter?",
+      "frage_tr": "Serbest süzülme mi motor freni mi: Hangisinde daha uzağa gidiliyor?",
+      "antwort_de": "Im Freilauf, weil das Schleppmoment des Motors fehlt.",
+      "antwort_tr": "Serbest süzülmede, çünkü motorun sürükleme torku yok."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi Technology Lexicon – Assistance systems",
+      "url": "https://www.audi.com/en/audi-technology-lexicon-7180/assistance-systems-16941?set_locale=true"
+    },
+    {
+      "title": "Vision Mobility – Recuperation of the Audi e-tron",
+      "url": "https://vision-mobility.de/en/news/highly-intelligent-the-recuperation-of-the-audi-e-tron-2122.html"
+    }
+  ]
+}

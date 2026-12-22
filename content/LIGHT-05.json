@@ -1,0 +1,167 @@
+{
+  "id": "LIGHT-05",
+  "titel_de": "Digitale OLED-Heckleuchten, Lichtsignaturen, Coming/Leaving Home",
+  "titel_tr": "Dijital OLED arka lambalar, ışık imzaları, coming/leaving home",
+  "gelernt_am": "2026-12-22",
+  "kurz": {
+    "de": "OLEDs sind hauchdünne Leuchtflächen mit sehr gleichmäßigem Licht. Audi teilt sie in viele einzeln steuerbare Segmente, von 18 im Q5 (2020) bis 450 im A6 e-tron (2024). So kann man die Lichtsignatur wählen, sie aktiv bewegen und beim Auf- und Abschließen Animationen zeigen.",
+    "tr": "OLED'ler çok homojen ışık veren incecik ışık yüzeyleri. Audi bunları tek tek kontrol edilen çok sayıda segmente ayırıyor; Q5'te (2020) 18'den A6 e-tron'da (2024) 450'ye. Böylece ışık imzası seçilebiliyor, hareketlendirilebiliyor ve kilit açıp kapatırken animasyon gösterilebiliyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Lichtsignatur: das typische Muster aus Tagfahrlicht und Heckleuchten, an dem man ein Auto nachts erkennt. Früher war es fest in die Leuchte gebaut, heute ist es Software.",
+        "Auswahl: Der Q4 e-tron bot 2021 vier Tagfahrlicht-Signaturen, der A6 e-tron bietet bis zu acht, vorn und hinten passend. Gewählt wird im MMI oder in der App.",
+        "Aktive Signatur: Bei der zweiten OLED-Generation ändern sich Segmente mehrmals pro Sekunde, die Gesamthelligkeit bleibt aber gleich. Das Bild lebt, ohne abzulenken.",
+        "Coming/Leaving Home: Beim Ent- und Verriegeln läuft eine Lichtinszenierung und das Licht beleuchtet kurz den Weg."
+      ],
+      "tr": [
+        "Işık imzası: gündüz farı ve arka lambaların, aracı gece tanıtan tipik deseni. Eskiden lambaya sabit yapılıydı, bugün yazılım.",
+        "Seçim: Q4 e-tron 2021'de dört gündüz farı imzası sunuyordu, A6 e-tron ön ve arka uyumlu sekize kadar sunuyor. MMI'dan veya uygulamadan seçiliyor.",
+        "Aktif imza: İkinci OLED neslinde segmentler saniyede birkaç kez değişiyor ama toplam parlaklık aynı kalıyor. Görüntü canlı ama dikkat dağıtmıyor.",
+        "Coming/leaving home: Kilit açıp kapatırken bir ışık gösterisi oynuyor ve ışık kısa süre yolu aydınlatıyor."
+      ]
+    },
+    {
+      "titel_de": "Vom Glühlicht zur digitalen OLED",
+      "titel_tr": "Ampulden dijital OLED'e",
+      "de": [
+        "2011, LED im A6: Eine LED-Bremsleuchte reagiert etwa 0,2 s schneller als eine Glühlampe. Bei 100 km/h gewinnt der Hintermann dadurch fast 6 m Bremsweg.",
+        "2012, dynamischer Blinker im R8. 2016, erste OLED-Heckleuchten im TT RS mit vier Einheiten je Leuchte.",
+        "2020, erste digitale OLED im Q5: drei Kacheln mit je sechs Segmenten, also 18 Segmente, drei Signaturen.",
+        "2024, zweite Generation: S5 Avant mit 364 Segmenten auf sechs Panels, A6 e-tron mit 450 Segmenten auf zehn Panels."
+      ],
+      "tr": [
+        "2011, A6'da LED: LED fren lambası ampulden yaklaşık 0,2 saniye hızlı tepki veriyor. 100 km/s'de arkadaki araç neredeyse 6 m fren mesafesi kazanıyor.",
+        "2012, R8'de dinamik sinyal. 2016, TT RS'te lamba başına dört birimle ilk OLED arka lambalar.",
+        "2020, Q5'te ilk dijital OLED: altışar segmentli üç karo, yani 18 segment, üç imza.",
+        "2024, ikinci nesil: S5 Avant'ta altı panelde 364 segment, A6 e-tron'da on panelde 450 segment."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "OLED: Zwischen zwei Elektroden liegen organische Schichten, dünner als ein Haar. Fließt Strom, leuchtet die ganze Fläche. Eine LED ist dagegen ein Punkt und braucht Reflektor oder Lichtleiter.",
+        "Digital heißt: Jedes Segment hat eine eigene Adresse und wird über einen Datenbus angesteuert.",
+        "Steuerung: Beim A6 e-tron erzeugt ein Softwaremodul in einem der fünf Domänenrechner das Bild; ein Algorithmus berechnet es mehrmals pro Sekunde neu.",
+        "Gesetz: Schluss- und Bremslicht müssen in jeder Signatur vorgeschriebene Helligkeit und Fläche haben. Design darf das nie unterschreiten. Beim S5 liegt das Bremslicht hinter den OLED-Panels."
+      ],
+      "tr": [
+        "OLED: İki elektrot arasında saç telinden ince organik katmanlar var. Akım geçince tüm yüzey ışıyor. LED ise bir nokta ve reflektör veya ışık kılavuzu istiyor.",
+        "Dijital demek: Her segmentin kendi adresi var ve bir veri yolu üzerinden kontrol ediliyor.",
+        "Kontrol: A6 e-tron'da görüntüyü beş alan bilgisayarından birindeki yazılım modülü üretiyor; bir algoritma onu saniyede birkaç kez yeniden hesaplıyor.",
+        "Yasa: Park ve fren lambası her imzada öngörülen parlaklık ve alana sahip olmalı. Tasarım bunun altına inemiyor. S5'te fren lambası OLED panellerin arkasında."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Signatur im MMI wählen. Beim Q4 e-tron wird die Änderung erst beim nächsten Fahrzeugstart wirksam.",
+        "Beim Q5 aktiviert der Modus ‚dynamic‘ eine eigene, sportlichere Signatur.",
+        "OLEDs vertragen Hitze und Feuchtigkeit schlecht und müssen gut gekapselt sein. Für Blinker und Bremslicht mit viel Helligkeit nutzt man weiter LEDs."
+      ],
+      "tr": [
+        "İmza MMI'dan seçiliyor. Q4 e-tron'da değişiklik ancak aracın bir sonraki açılışında geçerli oluyor.",
+        "Q5'te 'dynamic' modu ayrı, daha sportif bir imza açıyor.",
+        "OLED'ler ısı ve neme dayanıksız, iyi kapatılmaları gerekiyor. Yüksek parlaklık isteyen sinyal ve fren lambasında LED kullanılmaya devam ediyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Bild gegen Vorlage: Eine Kamera filmt die Leuchte und vergleicht jede Signatur Segment für Segment mit dem Sollbild.",
+        "Umschalten: Signatur im MMI wechseln, Fahrzeug aus und an; die Wahl muss gespeichert sein und vorn und hinten zusammenpassen.",
+        "Vorrang: Während einer Animation bremsen oder blinken. Die sicherheitsrelevante Funktion muss sofort sichtbar sein.",
+        "Coming/Leaving Home: Ver- und Entriegeln bei Tag und Nacht, Nachleuchtzeit messen, Abbruch durch sofortiges Losfahren.",
+        "Ausfall: einzelnes Segment oder ein Panel stören. Der Ausfall muss erkannt werden, das gesetzliche Schlusslicht muss erhalten bleiben."
+      ],
+      "tr": [
+        "Görüntü ve şablon: Kamera lambayı çekiyor ve her imzayı segment segment hedef görüntüyle karşılaştırıyor.",
+        "Değiştirme: MMI'da imza değiştiriliyor, araç kapatılıp açılıyor; seçim kayıtlı olmalı ve ön ile arka uyuşmalı.",
+        "Öncelik: animasyon sırasında fren veya sinyal. Güvenlik işlevi hemen görünmeli.",
+        "Coming/leaving home: gündüz ve gece kilitleme ve açma, sönme süresi ölçülüyor, hemen yola çıkınca iptal.",
+        "Arıza: tek segment veya bir panel bozuluyor. Arıza algılanmalı, yasal arka ışık korunmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "OLED",
+      "tr": "Organik ışık yayan diyot",
+      "erklaerung_tr": "Tüm yüzeyi homojen ışıyan çok ince organik ışık kaynağı."
+    },
+    {
+      "de": "Segment",
+      "tr": "Segment",
+      "erklaerung_tr": "Tek başına açılıp kısılabilen ışık alanı."
+    },
+    {
+      "de": "Lichtsignatur",
+      "tr": "Işık imzası",
+      "erklaerung_tr": "Aracı tanıtan karakteristik ışık deseni."
+    },
+    {
+      "de": "Tagfahrlicht",
+      "tr": "Gündüz farı",
+      "erklaerung_tr": "Gündüz görünürlük için sürekli yanan ön ışık."
+    },
+    {
+      "de": "Homogenität",
+      "tr": "Homojenlik",
+      "erklaerung_tr": "Işığın yüzeyde eşit dağılması."
+    },
+    {
+      "de": "Domänenrechner",
+      "tr": "Alan bilgisayarı",
+      "erklaerung_tr": "Bir fonksiyon grubunu toplu yöneten güçlü kontrol ünitesi."
+    },
+    {
+      "de": "Coming / Leaving Home",
+      "tr": "Eve geliş / evden çıkış ışığı",
+      "erklaerung_tr": "Kilitleme ve açmada kısa süre yanan karşılama ışığı."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Was ist der Grundunterschied zwischen LED und OLED?",
+      "frage_tr": "LED ile OLED arasındaki temel fark ne?",
+      "antwort_de": "Eine LED ist eine Punktquelle, eine OLED leuchtet gleichmäßig als Fläche.",
+      "antwort_tr": "LED nokta kaynak, OLED yüzey olarak homojen ışıyor."
+    },
+    {
+      "frage_de": "Warum bringt eine LED-Bremsleuchte Sicherheit?",
+      "frage_tr": "LED fren lambası neden güvenlik sağlıyor?",
+      "antwort_de": "Sie leuchtet etwa 0,2 s früher; bei 100 km/h sind das fast 6 m.",
+      "antwort_tr": "Yaklaşık 0,2 saniye erken yanıyor; 100 km/s'de neredeyse 6 m."
+    },
+    {
+      "frage_de": "Wie viele Segmente hatte die erste digitale OLED im Q5?",
+      "frage_tr": "Q5'teki ilk dijital OLED'de kaç segment vardı?",
+      "antwort_de": "18, verteilt auf drei Kacheln.",
+      "antwort_tr": "18, üç karoya dağılmış."
+    },
+    {
+      "frage_de": "Was bleibt bei der aktiven Signatur konstant?",
+      "frage_tr": "Aktif imzada ne sabit kalıyor?",
+      "antwort_de": "Die Gesamthelligkeit.",
+      "antwort_tr": "Toplam parlaklık."
+    },
+    {
+      "frage_de": "Was muss auch während einer Animation funktionieren?",
+      "frage_tr": "Animasyon sırasında da ne çalışmalı?",
+      "antwort_de": "Bremslicht und Blinker, sofort und in voller Helligkeit.",
+      "antwort_tr": "Fren lambası ve sinyal, hemen ve tam parlaklıkta."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi Technology Lexicon – Lighting",
+      "url": "https://www.audi.com/en/technology-lexicon-7180/lighting-7187"
+    }
+  ]
+}

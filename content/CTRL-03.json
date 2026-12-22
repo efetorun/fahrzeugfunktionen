@@ -1,0 +1,165 @@
+{
+  "id": "CTRL-03",
+  "titel_de": "Head-up-Display inkl. Augmented-Reality-HUD",
+  "titel_tr": "Head-up display ve artırılmış gerçeklikli HUD",
+  "gelernt_am": "2026-12-22",
+  "kurz": {
+    "de": "Das Head-up-Display spiegelt Tempo, Schilder und Navigationspfeile über die Windschutzscheibe ins Blickfeld des Fahrers. Das Augmented-Reality-HUD legt Hinweise zusätzlich passend auf die echte Straße. Beim Q4 e-tron schwebt der AR-Teil etwa 10 m vor dem Fahrer, beim Q6 e-tron wirken Inhalte bis zu 200 m entfernt.",
+    "tr": "Head-up display hız, tabela ve navigasyon oklarını ön cam üzerinden sürücünün görüş alanına yansıtıyor. Artırılmış gerçeklikli HUD ek olarak uyarıları gerçek yolun üzerine oturtuyor. Q4 e-tron'da AR bölümü sürücünün yaklaşık 10 m önünde duruyor, Q6 e-tron'da içerikler 200 m'ye kadar uzakta görünüyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Ein Blick auf den Tacho dauert schnell eine Sekunde. Bei 100 km/h fährt man dabei fast 28 m, ohne auf die Straße zu sehen. Außerdem muss das Auge von fern auf nah umstellen. Das HUD spart beides.",
+        "Klassisches HUD: Tempo, Tempolimit, Navigationspfeile, Assistenzhinweise und Warnungen als flaches Bild. Bei der A6/A7-Generation von 2011 war das Fenster 26 × 9 cm groß und schien rund 2,5 m vor der Scheibe zu stehen.",
+        "AR-HUD (Q4 e-tron, 2021): zwei Ebenen. Der Statusbereich in etwa 3 m Entfernung zeigt Tempo und Schilder. Der AR-Bereich in etwa 10 m oder scheinbar weiter zeigt Abbiegepfeile und Assistenzhinweise direkt auf der Straße. Er entspricht einer Diagonale von rund 70 Zoll.",
+        "Q6 e-tron (2024): eine große, nach vorn geneigte Bildebene mit rund 88 Zoll Diagonale. Durch die Neigung wirken Objekte unten nah und oben weit weg."
+      ],
+      "tr": [
+        "Hız göstergesine bir bakış kolayca bir saniye sürüyor. 100 km/s'de bu sırada yola bakmadan neredeyse 28 m gidiliyor. Ayrıca göz uzaktan yakına odaklanmak zorunda. HUD ikisini de azaltıyor.",
+        "Klasik HUD: hız, hız sınırı, navigasyon okları, asistan bilgileri ve uyarılar düz bir görüntü olarak. 2011 A6/A7 neslinde pencere 26 × 9 cm'ydi ve camın yaklaşık 2,5 m önünde duruyor gibiydi.",
+        "AR-HUD (Q4 e-tron, 2021): iki düzlem. Yaklaşık 3 m'deki durum bölümü hız ve tabelaları gösteriyor. Yaklaşık 10 m'de veya daha uzakta görünen AR bölümü dönüş oklarını ve asistan bilgilerini doğrudan yolun üzerinde gösteriyor. Yaklaşık 70 inç diyagonale denk.",
+        "Q6 e-tron (2024): öne doğru eğik, yaklaşık 88 inç diyagonalli büyük bir görüntü düzlemi. Eğim sayesinde alttaki nesneler yakın, üsttekiler uzak görünüyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Bilderzeugung: In der klassischen Bauart erzeugt ein kleines TFT-Display mit weißer LED-Hinterleuchtung das Bild. Zwei gewölbte (asphärische) Spiegel vergrößern es und lenken es auf die Scheibe.",
+        "Virtuelles Bild: Die Scheibe wirkt wie ein Spiegel. Das Auge sieht das Bild nicht auf der Scheibe, sondern dahinter, so weit weg, wie der Lichtweg lang ist.",
+        "Spezielle Scheibe: Glas reflektiert an Innen- und Außenseite, das ergäbe ein Doppelbild. Deshalb ist die Folie in der Verbundscheibe leicht keilförmig, sodass beide Reflexe aufeinanderfallen.",
+        "AR-Rechnung: Ein AR-Rechner kennt Fahrzeugposition, Karte, Kamera- und Radarobjekte. Er berechnet laufend, wo ein Pfeil im Bild stehen muss, damit er aus Fahrersicht auf der richtigen Straße liegt.",
+        "Bewegung ausgleichen: Nickt das Auto beim Bremsen, würde der Pfeil verrutschen. Fahrdynamikdaten und Vorhersage gleichen das und die Rechenzeit aus."
+      ],
+      "tr": [
+        "Görüntü üretimi: Klasik yapıda beyaz LED arka aydınlatmalı küçük bir TFT ekran görüntüyü üretiyor. İki kavisli (asferik) ayna onu büyütüp cama yönlendiriyor.",
+        "Sanal görüntü: Cam bir ayna gibi davranıyor. Göz görüntüyü camın üstünde değil, ışık yolunun uzunluğuna göre camın arkasında görüyor.",
+        "Özel cam: Cam hem iç hem dış yüzeyden yansıtıyor, bu çift görüntü yapardı. Bu yüzden lamine camın içindeki film hafif kama şeklinde, iki yansıma üst üste geliyor.",
+        "AR hesabı: Bir AR bilgisayarı araç konumunu, haritayı, kamera ve radar nesnelerini biliyor. Okun sürücü açısından doğru yolun üstünde durması için görüntüde nerede olması gerektiğini sürekli hesaplıyor.",
+        "Hareketi dengeleme: Araç frende öne yatarsa ok kayardı. Araç dinamiği verisi ve tahmin, bunu ve hesaplama süresini dengeliyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Höhe, Helligkeit und Inhalte stellt man im MMI ein. Die richtige Höhe ist wichtig: Nur im vorgesehenen Augenbereich (Eyebox) ist das Bild vollständig.",
+        "Polarisierte Sonnenbrillen können das Bild stark abdunkeln, weil das reflektierte Licht polarisiert ist.",
+        "Grelle Sonne, Schnee oder nasse Straßen senken den Kontrast. Ein Lichtsensor regelt die Helligkeit nach.",
+        "Beim Scheibentausch muss eine HUD-taugliche Scheibe eingebaut werden, sonst erscheint ein Doppelbild."
+      ],
+      "tr": [
+        "Yükseklik, parlaklık ve içerik MMI'dan ayarlanıyor. Doğru yükseklik önemli: Görüntü sadece öngörülen göz bölgesinde (eyebox) tam görünüyor.",
+        "Polarize güneş gözlükleri görüntüyü çok karartabiliyor, çünkü yansıyan ışık polarize.",
+        "Parlak güneş, kar veya ıslak yol kontrastı düşürüyor. Bir ışık sensörü parlaklığı ayarlıyor.",
+        "Cam değişiminde HUD uyumlu cam takılmalı, yoksa çift görüntü oluşuyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "HUD-Einheit in der Instrumententafel und spezielle Windschutzscheibe.",
+        "Infotainment- bzw. Anzeigerechner: Inhalte und AR-Darstellung.",
+        "Frontkamera, Radar, Navigation, Fahrdynamik: Daten für die richtige Position.",
+        "Licht-/Regensensor: Helligkeit."
+      ],
+      "tr": [
+        "Ön panelde HUD birimi ve özel ön cam.",
+        "Infotainment veya gösterge bilgisayarı: içerikler ve AR çizimi.",
+        "Ön kamera, radar, navigasyon, araç dinamiği: doğru konum için veri.",
+        "Işık/yağmur sensörü: parlaklık."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Inhalte: Signal vorgeben (Tempo, Limit, Warnung) und das HUD-Bild per Kamera oder über den ausgelesenen Bildspeicher vergleichen.",
+        "Gleichlauf: Tacho und HUD müssen dieselbe Geschwindigkeit zeigen, auch beim starken Bremsen.",
+        "Priorität: Kollisionswarnung während einer Navigationsanzeige; die Warnung muss sofort sichtbar sein.",
+        "AR-Lage: virtuelle Kreuzung in bekannter Entfernung, Abweichung zwischen Pfeil und Straße messen; mit Kurve, Nickbewegung und verzögerten Daten.",
+        "Fehlerfall: Fällt die Positionsinformation aus, darf kein falsch platzierter Pfeil stehen bleiben. Besser ist der Rückfall auf die flache Anzeige."
+      ],
+      "tr": [
+        "İçerik: sinyal veriliyor (hız, sınır, uyarı) ve HUD görüntüsü kamerayla veya okunan görüntü belleğiyle karşılaştırılıyor.",
+        "Eşzamanlılık: Hız göstergesi ve HUD aynı hızı göstermeli, sert frende de.",
+        "Öncelik: navigasyon gösterilirken çarpışma uyarısı; uyarı hemen görünmeli.",
+        "AR konumu: bilinen mesafede sanal kavşak, okla yol arasındaki sapma ölçülüyor; viraj, öne yatma ve geciken veriyle.",
+        "Arıza: Konum bilgisi kesilirse yanlış yerde ok kalmamalı. Düz gösterime dönmek daha iyi."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Head-up-Display (HUD)",
+      "tr": "Ön cam göstergesi",
+      "erklaerung_tr": "Bilgiyi sürücünün görüş alanına yansıtan ekran."
+    },
+    {
+      "de": "Augmented Reality",
+      "tr": "Artırılmış gerçeklik",
+      "erklaerung_tr": "Gerçek görüntünün üstüne konumu uyan dijital bilgi ekleme."
+    },
+    {
+      "de": "Virtuelle Bildweite",
+      "tr": "Sanal görüntü mesafesi",
+      "erklaerung_tr": "Görüntünün göze ne kadar uzakta göründüğü."
+    },
+    {
+      "de": "Eyebox",
+      "tr": "Göz kutusu",
+      "erklaerung_tr": "Görüntünün tam görüldüğü göz konumu bölgesi."
+    },
+    {
+      "de": "Asphärischer Spiegel",
+      "tr": "Asferik ayna",
+      "erklaerung_tr": "Görüntüyü büyüten ve camın bozmasını dengeleyen özel kavisli ayna."
+    },
+    {
+      "de": "Doppelbild",
+      "tr": "Çift görüntü",
+      "erklaerung_tr": "Camın iki yüzeyinden gelen iki kaymış yansıma."
+    },
+    {
+      "de": "Keilfolie",
+      "tr": "Kama film",
+      "erklaerung_tr": "Lamine camda çift görüntüyü önleyen, kalınlığı değişen film."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Warum entlastet ein HUD die Augen?",
+      "frage_tr": "HUD gözleri neden rahatlatıyor?",
+      "antwort_de": "Der Blick bleibt auf der Straße, und das Auge muss kaum von fern auf nah umstellen.",
+      "antwort_tr": "Bakış yolda kalıyor ve göz uzaktan yakına neredeyse hiç odak değiştirmiyor."
+    },
+    {
+      "frage_de": "Welche zwei Ebenen hat das AR-HUD im Q4 e-tron?",
+      "frage_tr": "Q4 e-tron'daki AR-HUD'un iki düzlemi hangileri?",
+      "antwort_de": "Statusbereich in etwa 3 m und AR-Bereich in etwa 10 m scheinbarer Entfernung.",
+      "antwort_tr": "Yaklaşık 3 m'de durum bölümü ve yaklaşık 10 m'de AR bölümü."
+    },
+    {
+      "frage_de": "Wozu dient die Keilfolie?",
+      "frage_tr": "Kama film ne işe yarıyor?",
+      "antwort_de": "Sie verhindert Doppelbilder durch die zwei Glasoberflächen.",
+      "antwort_tr": "Camın iki yüzeyinden oluşan çift görüntüyü önlüyor."
+    },
+    {
+      "frage_de": "Warum braucht AR die Fahrdynamikdaten?",
+      "frage_tr": "AR neden araç dinamiği verisine ihtiyaç duyuyor?",
+      "antwort_de": "Damit Pfeile beim Nicken und in Kurven auf der Straße bleiben.",
+      "antwort_tr": "Araç yatınca ve virajda oklar yolun üstünde kalsın diye."
+    },
+    {
+      "frage_de": "Was soll bei fehlender Position passieren?",
+      "frage_tr": "Konum yoksa ne olmalı?",
+      "antwort_de": "Die AR-Inhalte verschwinden, die normale Anzeige bleibt.",
+      "antwort_tr": "AR içerikleri kayboluyor, normal gösterim kalıyor."
+    }
+  ]
+}

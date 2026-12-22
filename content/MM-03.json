@@ -1,0 +1,178 @@
+{
+  "id": "MM-03",
+  "titel_de": "Audi connect / myAudi Remote-Dienste",
+  "titel_tr": "Audi connect / myAudi uzaktan servisler",
+  "gelernt_am": "2026-12-22",
+  "kurz": {
+    "de": "Mit der myAudi App kann man das Auto aus der Ferne abfragen und steuern: verriegeln, klimatisieren, Ladezustand und Status prüfen, das Auto finden. Der Befehl läuft vom Handy über einen verschlüsselten Server zum Mobilfunkmodul im Auto. Sicherheitskritische Befehle brauchen einen verifizierten Hauptnutzer und eine vierstellige PIN.",
+    "tr": "myAudi uygulamasıyla araç uzaktan sorgulanıp kontrol edilebiliyor: kilitleme, klima, şarj durumu ve araç durumu, aracı bulma. Komut telefondan şifreli bir sunucu üzerinden araçtaki mobil ağ modülüne gidiyor. Güvenlik açısından kritik komutlar için doğrulanmış ana kullanıcı ve dört haneli PIN gerekiyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Abfragen: Sind Türen, Fenster und Licht zu bzw. aus? Wie hoch sind Reichweite, Tankstand oder Ladezustand? Wo steht das Auto? Steht ein Service an?",
+        "Steuern: Ver- und Entriegeln, Standklimatisierung, Laden starten oder planen, Hupen und Blinken zum Wiederfinden. Was geht, hängt von Modell, Baujahr, Markt und Vertrag ab.",
+        "Automatisieren: Routinen lösen Aktionen nach Zeit, Ort oder Fahrzeugstatus aus, etwa Vorklimatisieren vor der Abfahrt.",
+        "2011 bedeutete Audi connect noch etwas anderes: UMTS-Modul mit bis zu 7,2 Mbit/s, WLAN-Hotspot, Google-Dienste und eine eigene SIM-Karte. Heute ist die SIM fest eingebaut."
+      ],
+      "tr": [
+        "Sorgulama: Kapılar ve camlar kapalı mı, ışıklar sönük mü? Menzil, yakıt veya şarj durumu ne? Araç nerede? Bakım zamanı geldi mi?",
+        "Kontrol: kilitleme ve açma, park hâlinde klima, şarj başlatma veya planlama, bulmak için korna ve sinyal. Neyin mümkün olduğu modele, yıla, pazara ve sözleşmeye bağlı.",
+        "Otomatikleştirme: Rutinler zamana, yere veya araç durumuna göre eylem başlatıyor, ör. yola çıkmadan önce ön klimalandırma.",
+        "2011'de Audi connect başka bir şeydi: 7,2 Mbit/s'ye kadar UMTS modülü, WLAN erişim noktası, Google servisleri ve kendi SIM kartınız. Bugün SIM araca sabit takılı."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Weg des Befehls: App → Audi Server → Mobilfunk → Konnektivitätsmodul → Gateway → zuständiges Steuergerät. Die Rückmeldung läuft denselben Weg zurück. Handy und Auto sprechen nie direkt miteinander.",
+        "Aufwecken: Das geparkte Auto schläft, um die Batterie zu schonen. Nur das Mobilfunkmodul hört sparsam mit. Kommt ein Auftrag, weckt es die nötigen Steuergeräte. Darum dauert es ein paar Sekunden.",
+        "Asynchron: Die App zeigt erst ‚wird ausgeführt‘ und dann das Ergebnis. ‚Gesendet‘ heißt nicht ‚erledigt‘.",
+        "Sicherheit: verschlüsselte Übertragung, Anmeldung, Hauptnutzer mit geprüfter Identität und S-PIN für kritische Aktionen.",
+        "Klimatisieren im Stand: Beim Elektroauto läuft das aus der Hochvoltbatterie oder besser aus der Wallbox. So bleibt mehr Reichweite."
+      ],
+      "tr": [
+        "Komutun yolu: uygulama → Audi sunucusu → mobil ağ → bağlantı modülü → gateway → ilgili kontrol ünitesi. Geri bildirim aynı yoldan dönüyor. Telefon ve araç hiçbir zaman doğrudan konuşmuyor.",
+        "Uyandırma: Park hâlindeki araç aküyü korumak için uyuyor. Sadece mobil ağ modülü az enerjiyle dinliyor. Görev gelince gerekli kontrol ünitelerini uyandırıyor. Birkaç saniye sürmesinin nedeni bu.",
+        "Asenkron: Uygulama önce 'yürütülüyor', sonra sonucu gösteriyor. 'Gönderildi', 'tamamlandı' demek değil.",
+        "Güvenlik: şifreli iletim, oturum açma, kimliği doğrulanmış ana kullanıcı ve kritik işlemler için S-PIN.",
+        "Park hâlinde klima: Elektrikli araçta yüksek voltaj bataryasından veya daha iyisi duvar şarj cihazından çalışıyor. Böylece daha fazla menzil kalıyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Einrichten: myAudi Konto, Fahrzeug hinzufügen, zum Hauptnutzer machen, Identität bestätigen, PIN festlegen.",
+        "Im Auto gibt es einen Privatsphäre-Modus. Ist er aktiv, werden keine Daten gesendet und viele Fernfunktionen gehen nicht.",
+        "Grenzen: kein Netz in der Tiefgarage, abgelaufene Dienste, schwache 12-V-Batterie. Nach längerer Standzeit kann das Auto Fernzugriffe einschränken."
+      ],
+      "tr": [
+        "Kurulum: myAudi hesabı, araç ekleme, ana kullanıcı olma, kimlik onayı, PIN belirleme.",
+        "Araçta gizlilik modu var. Açıksa veri gönderilmiyor ve birçok uzaktan fonksiyon çalışmıyor.",
+        "Sınırlar: kapalı otoparkta şebeke yok, süresi dolmuş servisler, zayıf 12 V akü. Uzun süre durunca araç uzaktan erişimi kısıtlayabiliyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "App und Server (Backend): Konto, Rechte, Aufträge.",
+        "Konnektivitätsmodul mit SIM und Antenne.",
+        "Gateway: prüft und verteilt die Nachrichten.",
+        "Türsteuerung, Klimatisierung, Ladesystem, Licht/Hupe: führen aus und melden zurück."
+      ],
+      "tr": [
+        "Uygulama ve sunucu (backend): hesap, yetkiler, görevler.",
+        "SIM ve antenli bağlantı modülü.",
+        "Gateway: mesajları kontrol edip dağıtıyor.",
+        "Kapı kontrolü, klima, şarj sistemi, ışık/korna: uyguluyor ve geri bildiriyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Durchgehende Kette: Befehl per App oder simuliertem Server auslösen, Reaktion am Steuergerät messen und Rückmeldung in der App prüfen.",
+        "Aus dem Schlaf: Bus zur Ruhe kommen lassen, Befehl senden, Weckzeit messen und prüfen, dass danach alles wieder einschläft.",
+        "Bedingungen: Fernverriegeln bei offener Tür, Klimatisieren bei niedrigem Ladezustand, Befehl während der Fahrt. Erwartet wird eine klare Ablehnung.",
+        "Netzprobleme: Verbindung nach dem Senden trennen. Ein alter Befehl darf nicht Stunden später plötzlich ausgeführt werden.",
+        "Rechte: falsche PIN, Nebennutzer, Privatsphäre-Modus aktiv."
+      ],
+      "tr": [
+        "Uçtan uca zincir: Komut uygulama veya simüle sunucuyla veriliyor, kontrol ünitesindeki tepki ölçülüyor, uygulamadaki geri bildirim kontrol ediliyor.",
+        "Uykudan: Veri yolunun uyuması bekleniyor, komut gönderiliyor, uyanma süresi ölçülüyor ve sonra her şeyin yeniden uyuduğu kontrol ediliyor.",
+        "Koşullar: kapı açıkken uzaktan kilitleme, düşük şarjda klima, sürüş sırasında komut. Net bir ret bekleniyor.",
+        "Ağ sorunları: gönderdikten sonra bağlantı kesiliyor. Eski bir komut saatler sonra aniden uygulanmamalı.",
+        "Yetkiler: yanlış PIN, ikinci kullanıcı, gizlilik modu açık."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Backend",
+      "tr": "Arka uç sunucusu",
+      "erklaerung_tr": "Uygulama ile araç arasında görevleri yöneten sunucu."
+    },
+    {
+      "de": "Hauptnutzer",
+      "tr": "Ana kullanıcı",
+      "erklaerung_tr": "Araçla ilgili kritik işlemlere ve yetkilere sahip doğrulanmış kişi."
+    },
+    {
+      "de": "S-PIN",
+      "tr": "Güvenlik PIN'i",
+      "erklaerung_tr": "Kritik uzaktan komutlar için girilen dört haneli kod."
+    },
+    {
+      "de": "Konnektivitätsmodul",
+      "tr": "Bağlantı modülü",
+      "erklaerung_tr": "Aracın mobil ağ bağlantısını sağlayan kontrol ünitesi."
+    },
+    {
+      "de": "Standklimatisierung",
+      "tr": "Park hâlinde klima",
+      "erklaerung_tr": "Araç dururken iç mekânı ısıtma veya soğutma."
+    },
+    {
+      "de": "Aufwecken (Wake-up)",
+      "tr": "Uyandırma",
+      "erklaerung_tr": "Uyuyan kontrol ünitelerini tekrar çalıştırma."
+    },
+    {
+      "de": "Ruhestrom",
+      "tr": "Uyku akımı",
+      "erklaerung_tr": "Araç kapalıyken aküden çekilen küçük akım."
+    },
+    {
+      "de": "Privatsphäre-Modus",
+      "tr": "Gizlilik modu",
+      "erklaerung_tr": "Aracın dışarı veri göndermesini kapatan ayar."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Sprechen Handy und Auto bei Remote-Diensten direkt miteinander?",
+      "frage_tr": "Uzaktan servislerde telefon ve araç doğrudan mı konuşuyor?",
+      "antwort_de": "Nein, alles läuft über einen verschlüsselten Server.",
+      "antwort_tr": "Hayır, her şey şifreli bir sunucudan geçiyor."
+    },
+    {
+      "frage_de": "Warum dauert ein Befehl einige Sekunden?",
+      "frage_tr": "Bir komut neden birkaç saniye sürüyor?",
+      "antwort_de": "Das Auto muss erst geweckt werden, und der Befehl läuft über Server und Mobilfunk.",
+      "antwort_tr": "Aracın önce uyandırılması gerekiyor ve komut sunucu ile mobil ağdan geçiyor."
+    },
+    {
+      "frage_de": "Was schützt vor Missbrauch?",
+      "frage_tr": "Kötüye kullanıma karşı ne koruyor?",
+      "antwort_de": "Verschlüsselung, Anmeldung, geprüfter Hauptnutzer und S-PIN.",
+      "antwort_tr": "Şifreleme, oturum açma, doğrulanmış ana kullanıcı ve S-PIN."
+    },
+    {
+      "frage_de": "Worin unterscheidet sich das vom Remote-Parken?",
+      "frage_tr": "Bunun uzaktan parktan farkı ne?",
+      "antwort_de": "Remote-Parken nutzt Bluetooth direkt am Auto, Remote-Dienste nutzen Mobilfunk über den Server.",
+      "antwort_tr": "Uzaktan park araç yanında doğrudan Bluetooth kullanıyor, uzaktan servisler sunucu üzerinden mobil ağ."
+    },
+    {
+      "frage_de": "Warum ist der Test ‚alter Befehl‘ wichtig?",
+      "frage_tr": "'Eski komut' testi neden önemli?",
+      "antwort_de": "Ein verspätetes Entriegeln oder Klimatisieren wäre unerwartet und unsicher.",
+      "antwort_tr": "Gecikmeli bir kilit açma veya klima beklenmedik ve güvensiz olurdu."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi – myAudi / Audi connect FAQ",
+      "url": "https://audi.de/de/brand/de/neuwagen/master-section/audi-digital-service/good-to-know/faq.html"
+    },
+    {
+      "title": "App Store – myAudi",
+      "url": "https://apps.apple.com/us/app/myaudi/id440464115"
+    }
+  ]
+}

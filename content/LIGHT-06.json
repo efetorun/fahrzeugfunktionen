@@ -1,0 +1,171 @@
+{
+  "id": "LIGHT-06",
+  "titel_de": "Annäherungserkennung und Kommunikationslicht (Warnsymbole im Heck)",
+  "titel_tr": "Yaklaşma algılama ve iletişim ışığı (arkada uyarı simgeleri)",
+  "gelernt_am": "2026-12-22",
+  "kurz": {
+    "de": "Die Heckleuchte wird zum Bildschirm nach außen. Nähert sich dem stehenden Auto jemand auf weniger als zwei Meter, leuchten alle OLED-Segmente auf. Seit der zweiten Generation zeigt das Kommunikationslicht zusätzlich Warnsymbole, wenn vor dem Auto ein Unfall oder eine Panne liegt oder das eigene Auto in Not ist.",
+    "tr": "Arka lamba dışarıya bakan bir ekran oluyor. Duran araca biri iki metreden daha yakına gelirse tüm OLED segmentleri yanıyor. İkinci nesilden beri iletişim ışığı ek olarak, önde kaza veya arıza varsa ya da kendi aracınız zor durumdaysa uyarı simgeleri gösteriyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Annäherungserkennung (seit Q5, 2020): Das Auto steht, etwa an einer Ampel. Kommt von hinten jemand näher als zwei Meter, schalten alle OLED-Segmente ein. Das Auto sagt sozusagen: ‚Achtung, hier stehe ich.‘ Beim Losfahren kehrt die normale Signatur zurück.",
+        "Kommunikationslicht (seit 2024, u. a. Q6 e-tron, A5, A6 e-tron): In kritischen Situationen zeigt das Heck eine ruhige Signatur mit eingebauten Warnsymbolen.",
+        "Typische Anlässe: Unfall oder Panne voraus, eigene Panne, Notbremsung, je nach Modell auch die Warnung vor Radfahrern beim Aussteigen und der Status beim automatischen Parken.",
+        "Der Unterschied zu normalen Leuchten: Schlusslicht sagt ‚hier ist ein Auto‘, Kommunikationslicht sagt ‚hier ist eine Gefahr‘."
+      ],
+      "tr": [
+        "Yaklaşma algılama (Q5'ten beri, 2020): Araç duruyor, ör. ışıkta. Arkadan biri iki metreden daha yakına gelirse tüm OLED segmentleri açılıyor. Araç adeta 'Dikkat, buradayım' diyor. Hareket edince normal imza geri geliyor.",
+        "İletişim ışığı (2024'ten beri, ör. Q6 e-tron, A5, A6 e-tron): Kritik durumlarda arka kısım, içine uyarı simgeleri yerleştirilmiş sabit bir imza gösteriyor.",
+        "Tipik nedenler: önde kaza veya arıza, kendi arızanız, acil fren, modele göre inerken bisikletli uyarısı ve otomatik parkta durum.",
+        "Normal lambalardan farkı: Arka lamba 'burada bir araç var' diyor, iletişim ışığı 'burada bir tehlike var' diyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Abstand erkennen: Sensoren am Heck, die auch die Assistenzsysteme nutzen, melden Objekt und Entfernung. Je nach Modell sind das Heckradare oder Ultraschall.",
+        "Gefahr erkennen: Eigene Sensoren (Crash, Notbremsung, Panne) und Gefahrenmeldungen über Car-to-X bzw. Online-Dienste.",
+        "Entscheiden: Ein Domänenrechner sammelt die Anlässe, wählt den wichtigsten und schickt der Leuchte das passende Bild.",
+        "Zeichnen: Für Symbole braucht man genug Segmente. Mit 18 (erste Generation) ging nur ‚alles an‘. Mit rund 45 bis 60 Segmenten je Panel sind Warnsymbole möglich."
+      ],
+      "tr": [
+        "Mesafeyi algılama: Asistan sistemlerinin de kullandığı arka sensörler nesneyi ve mesafeyi bildiriyor. Modele göre arka radar veya ultrasonik.",
+        "Tehlikeyi tanıma: aracın kendi sensörleri (çarpma, acil fren, arıza) ve Car-to-X veya çevrimiçi servislerden gelen tehlike bildirimleri.",
+        "Karar: Bir alan bilgisayarı nedenleri topluyor, en önemlisini seçiyor ve lambaya uygun görüntüyü gönderiyor.",
+        "Çizme: Simge için yeterli segment gerekiyor. 18 ile (ilk nesil) sadece 'hepsi açık' mümkündü. Panel başına yaklaşık 45–60 segmentle uyarı simgeleri çizilebiliyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Der Fahrer muss nichts tun; die Funktion läuft automatisch im Hintergrund.",
+        "Sie ergänzt Warnblinker und Bremslicht, ersetzt sie aber nicht.",
+        "Was erlaubt ist, hängt vom Land ab. Außerdem müssen andere das Symbol verstehen; darum sind die Zeichen einfach gehalten."
+      ],
+      "tr": [
+        "Sürücünün bir şey yapması gerekmiyor; fonksiyon arka planda otomatik çalışıyor.",
+        "Dörtlüleri ve fren lambasını tamamlıyor ama yerlerine geçmiyor.",
+        "Neye izin verildiği ülkeye bağlı. Ayrıca başkalarının simgeyi anlaması gerekiyor; bu yüzden işaretler basit."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Digitale OLED-Heckleuchten.",
+        "Hecksensorik der Assistenzsysteme.",
+        "Notbremsassistent, Airbag-Steuergerät, Warnblinker, Ausstiegswarnung: liefern Anlässe.",
+        "Konnektivitätsmodul für Meldungen von anderen Fahrzeugen."
+      ],
+      "tr": [
+        "Dijital OLED arka lambalar.",
+        "Asistan sistemlerinin arka sensörleri.",
+        "Acil fren asistanı, hava yastığı kontrol ünitesi, dörtlüler, iniş uyarısı: neden sağlıyor.",
+        "Diğer araçlardan gelen bildirimler için bağlantı modülü."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Abstandsgrenze: Auto steht, Objekt nähert sich von 5 m auf 1 m. Einschaltpunkt bei etwa 2 m prüfen, danach das Entfernen.",
+        "Hysterese: Objekt pendelt um 2 m. Die Leuchte darf nicht flackern.",
+        "Zustand: Bei fahrendem Auto darf die Annäherungserkennung nicht auslösen; beim Losfahren muss sie enden.",
+        "Mehrere Anlässe gleichzeitig: Annäherung und Panne. Die wichtigere Warnung muss gewinnen, Brems- und Blinklicht bleiben immer sichtbar.",
+        "Fehlalarm: Regen, vorbeigehende Fußgänger, Anhänger. Und bei ausgefallenem Sensor: normale Signatur statt Dauerwarnung."
+      ],
+      "tr": [
+        "Mesafe sınırı: Araç duruyor, nesne 5 m'den 1 m'ye yaklaşıyor. Yaklaşık 2 m'de açılma, sonra uzaklaşma kontrol ediliyor.",
+        "Histerezis: Nesne 2 m civarında gidip geliyor. Lamba titrememeli.",
+        "Durum: Araç hareketliyken yaklaşma algılama tetiklenmemeli; harekete geçince bitmeli.",
+        "Aynı anda birkaç neden: yaklaşma ve arıza. Daha önemli uyarı kazanmalı, fren ve sinyal her zaman görünmeli.",
+        "Yanlış alarm: yağmur, geçen yayalar, römork. Sensör bozuksa: sürekli uyarı yerine normal imza."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Annäherungserkennung",
+      "tr": "Yaklaşma algılama",
+      "erklaerung_tr": "Duran araca arkadan yaklaşanı fark edip ışıkla uyarma."
+    },
+    {
+      "de": "Kommunikationslicht",
+      "tr": "İletişim ışığı",
+      "erklaerung_tr": "Diğer yol kullanıcılarına bilgi veya uyarı gösteren ışık."
+    },
+    {
+      "de": "Car-to-X",
+      "tr": "Araçtan her şeye iletişim",
+      "erklaerung_tr": "Aracın diğer araçlar ve altyapıyla veri paylaşması."
+    },
+    {
+      "de": "Warnsymbol",
+      "tr": "Uyarı simgesi",
+      "erklaerung_tr": "Tehlikeyi gösteren basit işaret."
+    },
+    {
+      "de": "Hysterese",
+      "tr": "Histerezis",
+      "erklaerung_tr": "Açma ve kapama eşiklerinin farklı seçilip titremenin önlenmesi."
+    },
+    {
+      "de": "Priorisierung",
+      "tr": "Önceliklendirme",
+      "erklaerung_tr": "Birkaç neden varken en önemlisini seçme."
+    },
+    {
+      "de": "Fehlauslösung",
+      "tr": "Yanlış tetikleme",
+      "erklaerung_tr": "Gerçek neden olmadan fonksiyonun çalışması."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Ab welchem Abstand reagiert die Annäherungserkennung?",
+      "frage_tr": "Yaklaşma algılama hangi mesafeden itibaren tepki veriyor?",
+      "antwort_de": "Ab weniger als etwa zwei Metern, wenn das Auto steht.",
+      "antwort_tr": "Araç dururken yaklaşık iki metreden daha yakında."
+    },
+    {
+      "frage_de": "Warum brauchte es die zweite OLED-Generation für Symbole?",
+      "frage_tr": "Simgeler için neden ikinci OLED nesli gerekti?",
+      "antwort_de": "Erst mit rund 45 bis 60 Segmenten je Panel lassen sich Symbole zeichnen.",
+      "antwort_tr": "Simge ancak panel başına yaklaşık 45–60 segmentle çizilebiliyor."
+    },
+    {
+      "frage_de": "Ersetzt das Kommunikationslicht den Warnblinker?",
+      "frage_tr": "İletişim ışığı dörtlülerin yerine geçiyor mu?",
+      "antwort_de": "Nein, es ergänzt ihn nur.",
+      "antwort_tr": "Hayır, sadece tamamlıyor."
+    },
+    {
+      "frage_de": "Wozu dient die Hysterese?",
+      "frage_tr": "Histerezis ne işe yarıyor?",
+      "antwort_de": "Sie verhindert Flackern, wenn der Abstand um die Grenze pendelt.",
+      "antwort_tr": "Mesafe sınır çevresinde gidip gelince titremeyi önlüyor."
+    },
+    {
+      "frage_de": "Was muss immer Vorrang haben?",
+      "frage_tr": "Her zaman ne öncelikli olmalı?",
+      "antwort_de": "Bremslicht und Blinker sowie die schwerwiegendere Warnung.",
+      "antwort_tr": "Fren lambası, sinyal ve daha ciddi uyarı."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi A6 e-tron – Design and lighting technology",
+      "url": "https://www.audi-technology-portal.de/en/electrics-electronics/lighting-technology/audi-a6-e-tron-design-and-lighting-technology-en"
+    },
+    {
+      "title": "Audi Technology Lexicon – Lighting",
+      "url": "https://www.audi.com/en/technology-lexicon-7180/lighting-7187"
+    }
+  ]
+}

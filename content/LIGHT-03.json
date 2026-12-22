@@ -1,0 +1,176 @@
+{
+  "id": "LIGHT-03",
+  "titel_de": "Adaptive Light: Kurvenlicht, Abbiegelicht, Leuchtweitenregelung, Allwetterlicht",
+  "titel_tr": "Adaptive light: viraj ışığı, dönüş ışığı, far seviye ayarı, her hava ışığı",
+  "gelernt_am": "2026-12-22",
+  "kurz": {
+    "de": "Adaptive Light passt das Licht an die Situation an: Es folgt der Kurve, leuchtet beim Abbiegen zur Seite, hält bei Beladung und Bremsen die richtige Höhe und verringert bei Nebel und Gischt die Eigenblendung. Kamera, Lenkwinkel und Navigationsdaten sagen dem System, welches Licht gleich gebraucht wird.",
+    "tr": "Adaptive light ışığı duruma uyarlıyor: Virajı takip ediyor, dönerken yana ışık veriyor, yükte ve frende doğru yüksekliği koruyor, siste ve su serpintisinde kendi ışığının göz almasını azaltıyor. Kamera, direksiyon açısı ve navigasyon verisi hangi ışığın birazdan gerekeceğini söylüyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Dynamisches Kurvenlicht: Der Lichtkegel folgt der Kurve. Ein starrer Scheinwerfer würde in der Kurve geradeaus in den Wald leuchten.",
+        "Abbiegelicht: Beim langsamen Abbiegen leuchtet eine breite Fläche zur Seite, damit man Fußgänger und Radfahrer an der Ecke sieht.",
+        "Leuchtweitenregelung: Hält die Hell-Dunkel-Grenze auf der richtigen Höhe, auch wenn der Kofferraum voll ist oder das Auto beim Bremsen eintaucht.",
+        "Allwetterlicht: breites, flaches Licht statt Nebelscheinwerfer. Weniger Licht direkt vor dem Auto bedeutet weniger Eigenblendung durch Nebel, Schnee oder Gischt.",
+        "Stadt-, Landstraßen- und Autobahnlicht: breit und kurz in der Stadt, lang und schmal auf der Autobahn."
+      ],
+      "tr": [
+        "Dinamik viraj ışığı: Işık hüzmesi virajı takip ediyor. Sabit far virajda düz ileri, ormana ışık verirdi.",
+        "Dönüş ışığı: Yavaş dönerken yana geniş bir alan aydınlanıyor, köşedeki yaya ve bisikletliler görülsün diye.",
+        "Far seviye ayarı: Bagaj doluyken veya araç frende öne dalarken bile aydınlık-karanlık sınırını doğru yükseklikte tutuyor.",
+        "Her hava ışığı: sis farı yerine geniş, alçak ışık. Aracın hemen önünde daha az ışık, siste, karda veya su serpintisinde kendi ışığının daha az göz alması demek.",
+        "Şehir, şehirler arası ve otoyol ışığı: şehirde geniş ve kısa, otoyolda uzun ve dar."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Mechanisch (Xenon, ab den 2000ern): Stellmotoren schwenken das Linsenmodul seitlich und in der Höhe.",
+        "Elektronisch (Matrix LED): Nichts bewegt sich mehr. Einzelne LEDs werden heller oder dunkler, der hellste Punkt wandert in die Kurve. Das ist schneller und verschleißt nicht.",
+        "Kurve erkennen: Lenkwinkel, Tempo und Drehrate zeigen die aktuelle Kurve. Navigation und Kamera zeigen die kommende, deshalb kann das Licht schon vorher schwenken.",
+        "Neigung messen: Höhensensoren an den Achsen melden, wie das Auto steht. Schon 1° zu hoch verschiebt die Hell-Dunkel-Grenze in 50 m Entfernung um fast 90 cm nach oben und blendet andere.",
+        "Vorausschau mit Navigation: Autobahnlicht schon auf der Auffahrt, Abbiegelicht kurz vor der Kreuzung, Umstellung zwischen Rechts- und Linksverkehr an der Grenze."
+      ],
+      "tr": [
+        "Mekanik (xenon, 2000'lerden itibaren): Servo motorlar mercek modülünü yana ve yukarı aşağı çeviriyor.",
+        "Elektronik (matrix LED): Artık hiçbir şey hareket etmiyor. LED'ler tek tek parlayıp kısılıyor, en parlak nokta viraja kayıyor. Daha hızlı ve aşınma yok.",
+        "Virajı tanıma: direksiyon açısı, hız ve dönme oranı o anki virajı gösteriyor. Navigasyon ve kamera geleni gösteriyor, bu yüzden ışık önceden dönebiliyor.",
+        "Eğimi ölçme: Akslardaki yükseklik sensörleri aracın duruşunu bildiriyor. Sadece 1° fazla yukarı, 50 m mesafede aydınlık sınırını neredeyse 90 cm yükseltiyor ve başkalarını kamaştırıyor.",
+        "Navigasyonla öngörü: otoyol ışığı daha girişteyken, dönüş ışığı kavşaktan hemen önce, sınırda sağ ve sol trafik arasında geçiş."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Lichtschalter auf AUTO genügt. Das Allwetterlicht hat meist eine eigene Taste, einige Einstellungen hängen am gewählten Fahrmodus.",
+        "Das Abbiegelicht reagiert auf Blinker oder starken Lenkeinschlag bei niedrigem Tempo.",
+        "Grenzen: Ohne Kartendaten reagiert das Licht nur auf die aktuelle Kurve. Nach Arbeiten am Fahrwerk müssen die Scheinwerfer neu eingestellt werden."
+      ],
+      "tr": [
+        "Far anahtarını AUTO'ya almak yeterli. Her hava ışığının genelde ayrı tuşu var, bazı ayarlar seçilen sürüş moduna bağlı.",
+        "Dönüş ışığı düşük hızda sinyale veya fazla direksiyon açısına tepki veriyor.",
+        "Sınırlar: Harita verisi yoksa ışık sadece o anki viraja tepki veriyor. Yürüyen aksam işlerinden sonra farlar yeniden ayarlanmalı."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Scheinwerfer und Lichtsteuergerät.",
+        "Höhensensoren, bei Luftfederung aus dem Fahrwerkssteuergerät.",
+        "Lenkwinkel, Raddrehzahlen, Drehrate.",
+        "Frontkamera, Navigation, Regen-/Lichtsensor."
+      ],
+      "tr": [
+        "Farlar ve ışık kontrol ünitesi.",
+        "Yükseklik sensörleri; havalı süspansiyonda yürüyen aksam kontrol ünitesinden.",
+        "Direksiyon açısı, tekerlek hızları, dönme oranı.",
+        "Ön kamera, navigasyon, yağmur/ışık sensörü."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Kurvenlicht: Lenkwinkel und Tempo als Rampe vorgeben; Schwenkwinkel oder LED-Ansteuerung links und rechts messen.",
+        "Abbiegelicht: Blinker links/rechts, Lenkeinschlag, Rückwärtsgang, Tempo knapp unter und über der Grenze. Nur die richtige Seite darf leuchten.",
+        "Leuchtweite: Höhensensoren so verstellen, dass Beladung hinten oder Bremsnicken entsteht; das Licht muss absenken bzw. ausgleichen.",
+        "Vorausschau: Streckendaten mit Kreuzung oder Autobahnauffahrt einspielen; prüfen, dass das Licht vorher umschaltet.",
+        "Fehlerfall: Fällt ein Höhensensor aus, muss das Licht in eine sichere, niedrige Stellung gehen und eine Meldung erscheinen."
+      ],
+      "tr": [
+        "Viraj ışığı: direksiyon açısı ve hız rampa olarak veriliyor; sol ve sağda dönme açısı veya LED kontrolü ölçülüyor.",
+        "Dönüş ışığı: sol/sağ sinyal, direksiyon açısı, geri vites, sınırın hemen altında ve üstünde hız. Sadece doğru taraf yanmalı.",
+        "Far seviyesi: yükseklik sensörleri arka yük veya frende dalma oluşacak şekilde değiştiriliyor; ışık alçalmalı veya dengelemeli.",
+        "Öngörü: kavşak veya otoyol girişi olan yol verisi veriliyor; ışığın önceden geçtiği kontrol ediliyor.",
+        "Arıza: Yükseklik sensörü bozulursa ışık güvenli, alçak konuma geçmeli ve mesaj çıkmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Kurvenlicht",
+      "tr": "Viraj ışığı",
+      "erklaerung_tr": "Işık hüzmesinin virajı takip etmesi."
+    },
+    {
+      "de": "Abbiegelicht",
+      "tr": "Dönüş ışığı",
+      "erklaerung_tr": "Yavaş dönüşte yana verilen ek ışık."
+    },
+    {
+      "de": "Leuchtweitenregelung",
+      "tr": "Far seviye ayarı",
+      "erklaerung_tr": "Far yüksekliğinin yüke ve harekete göre ayarlanması."
+    },
+    {
+      "de": "Hell-Dunkel-Grenze",
+      "tr": "Aydınlık-karanlık sınırı",
+      "erklaerung_tr": "Kısa farın üst kenarındaki keskin çizgi."
+    },
+    {
+      "de": "Allwetterlicht",
+      "tr": "Her hava ışığı",
+      "erklaerung_tr": "Kötü havada göz almasını azaltan geniş ışık."
+    },
+    {
+      "de": "Eigenblendung",
+      "tr": "Kendi ışığıyla kamaşma",
+      "erklaerung_tr": "Sis veya karın kendi far ışığını geri yansıtması."
+    },
+    {
+      "de": "Höhensensor",
+      "tr": "Yükseklik sensörü",
+      "erklaerung_tr": "Aks ile gövde arasındaki mesafeyi ölçen sensör."
+    },
+    {
+      "de": "Gierrate",
+      "tr": "Dönme (yaw) oranı",
+      "erklaerung_tr": "Aracın düşey eksen etrafında dönme hızı."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Was unterscheidet Kurvenlicht und Abbiegelicht?",
+      "frage_tr": "Viraj ışığı ile dönüş ışığının farkı ne?",
+      "antwort_de": "Kurvenlicht folgt der Straße bei Fahrt, Abbiegelicht leuchtet bei langsamem Abbiegen zur Seite.",
+      "antwort_tr": "Viraj ışığı sürüşte yolu takip ediyor, dönüş ışığı yavaş dönüşte yana ışık veriyor."
+    },
+    {
+      "frage_de": "Warum braucht man eine Leuchtweitenregelung?",
+      "frage_tr": "Far seviye ayarı neden gerekli?",
+      "antwort_de": "Damit das Licht bei Beladung oder Bremsen weder blendet noch zu kurz leuchtet.",
+      "antwort_tr": "Yükte veya frende ışık ne kamaştırsın ne de kısa kalsın diye."
+    },
+    {
+      "frage_de": "Wie hilft die Navigation dem Licht?",
+      "frage_tr": "Navigasyon ışığa nasıl yardım ediyor?",
+      "antwort_de": "Sie kündigt Kreuzungen, Kurven, Autobahnen und Linksverkehr vorab an.",
+      "antwort_tr": "Kavşak, viraj, otoyol ve soldan trafiği önceden bildiriyor."
+    },
+    {
+      "frage_de": "Warum hilft im Nebel weniger Licht vor dem Auto?",
+      "frage_tr": "Siste aracın önünde daha az ışık neden iyi?",
+      "antwort_de": "Weil Nebel das Licht zurückwirft und den Fahrer selbst blendet.",
+      "antwort_tr": "Çünkü sis ışığı geri yansıtıp sürücünün gözünü alıyor."
+    },
+    {
+      "frage_de": "Was macht Matrix LED beim Kurvenlicht anders?",
+      "frage_tr": "Matrix LED viraj ışığını nasıl farklı yapıyor?",
+      "antwort_de": "Es bewegt nichts mechanisch, sondern verschiebt die Helligkeit zwischen den LEDs.",
+      "antwort_tr": "Mekanik hareket yok, parlaklık LED'ler arasında kaydırılıyor."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi Technology Lexicon – Lighting",
+      "url": "https://www.audi.com/en/technology-lexicon-7180/lighting-7187"
+    }
+  ]
+}

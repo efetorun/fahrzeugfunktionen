@@ -1,0 +1,174 @@
+{
+  "id": "SAFE-02",
+  "titel_de": "Adaptives Rückhaltesystem (Airbags, Gurtstraffer, Sitzbelegung)",
+  "titel_tr": "Adaptif tutma sistemi (hava yastıkları, kemer gergileri, koltuk doluluğu)",
+  "gelernt_am": "2026-12-22",
+  "kurz": {
+    "de": "Gurte, Airbags und Kopfstützen arbeiten im Unfall als ein System. Sensoren messen Stärke und Richtung des Aufpralls und wer wie sitzt. Danach wählt das Airbag-Steuergerät in Millisekunden, welche Gurtstraffer und Airbags auslösen, wie hart der Airbag ist und wie viel Kraft der Gurt überträgt.",
+    "tr": "Kemerler, hava yastıkları ve koltuk başlıkları kazada tek bir sistem gibi çalışıyor. Sensörler çarpmanın şiddetini, yönünü ve kimin nasıl oturduğunu ölçüyor. Hava yastığı kontrol ünitesi buna göre milisaniyeler içinde hangi gergi ve yastıkların açılacağını, yastığın sertliğini ve kemerin ne kadar kuvvet ileteceğini seçiyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Ziel ist, den Körper auf möglichst langem Weg gleichmäßig abzubremsen. Je länger der Weg, desto kleiner die Kraft auf Brust und Kopf.",
+        "Früher war der Schutz für einen Durchschnittsmenschen ausgelegt. Adaptiv heißt: Eine kleine Person nah am Lenkrad und eine große weit hinten bekommen unterschiedliche Airbag- und Gurtkräfte.",
+        "Bausteine: Dreipunktgurt mit Gurtstraffer und Kraftbegrenzer, Frontairbags, Seitenairbags, Kopfairbag, Kopfstützen, Isofix; je nach Modell Knieairbag und Mittelairbag zwischen den Vordersitzen.",
+        "Der Gurt ist die Grundlage. Der Airbag ergänzt ihn und ist ohne Gurt deutlich weniger wirksam, im schlimmsten Fall sogar gefährlich."
+      ],
+      "tr": [
+        "Amaç vücudu mümkün olduğunca uzun bir yolda dengeli yavaşlatmak. Yol uzadıkça göğse ve başa binen kuvvet azalıyor.",
+        "Eskiden koruma ortalama bir insana göre tasarlanıyordu. Adaptif demek: Direksiyona yakın oturan küçük bir kişi ile geride oturan büyük bir kişi farklı yastık ve kemer kuvveti alıyor.",
+        "Yapı taşları: gergili ve kuvvet sınırlayıcılı üç noktalı kemer, ön yastıklar, yan yastıklar, perde yastık, başlıklar, Isofix; modele göre diz yastığı ve ön koltuklar arasında orta yastık.",
+        "Temel olan kemer. Hava yastığı onu tamamlıyor; kemersiz çok daha az etkili, en kötü durumda tehlikeli bile olabiliyor."
+      ]
+    },
+    {
+      "titel_de": "Was passiert in den ersten Millisekunden?",
+      "titel_tr": "İlk milisaniyelerde ne oluyor?",
+      "de": [
+        "Die Zeiten sind typische Größenordnungen für einen Frontaufprall und hängen von Auto und Unfall ab.",
+        "Erkennen (etwa 10–20 ms): Beschleunigungssensoren vorne und im Steuergerät melden den Stoß; an den Türen helfen Drucksensoren.",
+        "Straffen: Eine kleine Treibladung zieht den Gurt in wenigen Millisekunden fest. Mit pre sense kann ein Elektromotor den Gurt schon vor dem Aufprall straffen; laut Audi spart das einige Zentimeter Vorverlagerung.",
+        "Füllen: Der Airbag ist etwa 50 ms nach dem Aufprall gefüllt und fällt danach sofort wieder zusammen. Er ist also kein Kissen, das bleibt.",
+        "Nachgeben: Der Gurtkraftbegrenzer lässt kontrolliert Band nach, damit die Brust nicht überlastet wird. Sitzt jemand nah am Airbag, öffnen Ventile früher und machen ihn weicher."
+      ],
+      "tr": [
+        "Süreler önden çarpma için tipik büyüklükler; araca ve kazaya göre değişiyor.",
+        "Algılama (yaklaşık 10–20 ms): Öndeki ve kontrol ünitesindeki ivme sensörleri darbeyi bildiriyor; kapılarda basınç sensörleri yardım ediyor.",
+        "Germe: Küçük bir piroteknik yük kemeri birkaç milisaniyede geriyor. pre sense ile bir elektrik motoru kemeri daha çarpmadan gerebiliyor; Audi'ye göre bu öne savrulmayı birkaç santimetre azaltıyor.",
+        "Dolma: Hava yastığı çarpmadan yaklaşık 50 ms sonra dolu ve hemen ardından sönüyor. Yani kalıcı bir yastık değil.",
+        "Esneme: Kemer kuvvet sınırlayıcı kontrollü olarak kemeri bırakıyor ki göğüs aşırı yüklenmesin. Biri yastığa yakın oturuyorsa valfler daha erken açılıp onu yumuşatıyor."
+      ]
+    },
+    {
+      "titel_de": "Sitzposition, Sitzbelegung und Kinder",
+      "titel_tr": "Oturma konumu, koltuk doluluğu ve çocuklar",
+      "de": [
+        "Sensoren an den Sitzschienen melden, wie weit vorn der Sitz steht. Daraus schätzt das Steuergerät den Abstand zum Airbag.",
+        "Die Sitzbelegungserkennung prüft, ob jemand sitzt. Sie steuert die Gurtwarnung und je nach Markt auch den Beifahrerairbag. In den USA muss das System Kinder auf dem Beifahrersitz automatisch erkennen.",
+        "In Europa wird der Beifahrerairbag meist per Schlüsselschalter abgeschaltet. Das ist Pflicht, wenn dort ein rückwärtsgerichteter Kindersitz steht; eine Leuchte zeigt den Zustand.",
+        "Heckaufprall: Dabei wird die Lehne in etwa 0,1 s auf 7 bis 25 km/h beschleunigt. Eine richtig eingestellte Kopfstütze verringert das Schleudertrauma."
+      ],
+      "tr": [
+        "Koltuk raylarındaki sensörler koltuğun ne kadar önde olduğunu bildiriyor. Kontrol ünitesi buradan yastığa mesafeyi tahmin ediyor.",
+        "Koltuk doluluk algılama birinin oturup oturmadığına bakıyor. Kemer uyarısını ve pazara göre yolcu yastığını yönetiyor. ABD'de sistem yolcu koltuğundaki çocukları otomatik tanımak zorunda.",
+        "Avrupa'da yolcu yastığı genelde anahtarlı bir düğmeyle kapatılıyor. Orada arkaya bakan çocuk koltuğu varsa bu zorunlu; bir lamba durumu gösteriyor.",
+        "Arkadan çarpma: Sırtlık yaklaşık 0,1 saniyede 7–25 km/s'ye hızlanıyor. Doğru ayarlanmış başlık boyun incinmesini azaltıyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Airbag-Steuergerät: Auslöseentscheidung, Selbstdiagnose, Energiereserve, falls die Batterie beim Unfall abreißt, und Speicherung der Unfalldaten.",
+        "Crashsensoren, Gurtschloss-, Sitzpositions- und Belegungssensoren.",
+        "Folgeaktionen: Hochvoltsystem oder Kraftstoff abschalten, Türen entriegeln, Warnblinker und Innenlicht an, Notruf eCall."
+      ],
+      "tr": [
+        "Hava yastığı kontrol ünitesi: ateşleme kararı, öz tanı, kazada akü koparsa diye enerji rezervi ve kaza verisinin kaydı.",
+        "Çarpma sensörleri, kemer tokası, koltuk konumu ve doluluk sensörleri.",
+        "Sonraki eylemler: yüksek voltaj veya yakıtın kesilmesi, kapıların açılması, dörtlüler ve iç ışık, eCall acil çağrısı."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Am HiL werden keine echten Zündkapseln angeschlossen, sondern Ersatzlasten. Gemessen wird der Zündstrom und sein Zeitpunkt.",
+        "Crashpulse einspielen: typische Unfallkurven für Front, Seite und Heck. Es dürfen nur die passenden Rückhaltemittel auslösen.",
+        "Nicht auslösen: Schlagloch, Bordstein, Türzuschlagen, starke Bremsung.",
+        "Varianten: angeschnallt oder nicht, Sitz vorn oder hinten, Beifahrerairbag aus, Sitz leer.",
+        "Diagnose und Folgekette: Leitungsunterbrechung oder Kurzschluss muss die Airbagleuchte einschalten. Nach dem Crash prüfen, ob Hochvoltabschaltung, Entriegelung und eCall ausgelöst werden."
+      ],
+      "tr": [
+        "HiL'de gerçek ateşleyiciler değil, yerine geçen yükler bağlanıyor. Ateşleme akımı ve zamanı ölçülüyor.",
+        "Çarpma sinyali verme: önden, yandan ve arkadan tipik kaza eğrileri. Sadece uygun tutma elemanları ateşlenmeli.",
+        "Ateşlememe: çukur, kaldırım, kapı çarpma, sert fren.",
+        "Varyantlar: kemerli veya kemersiz, koltuk önde veya arkada, yolcu yastığı kapalı, koltuk boş.",
+        "Tanı ve sonraki zincir: kablo kopması veya kısa devre yastık lambasını yakmalı. Çarpmadan sonra yüksek voltaj kesme, kilit açma ve eCall'ın tetiklendiği kontrol ediliyor."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Rückhaltesystem",
+      "tr": "Tutma sistemi",
+      "erklaerung_tr": "Kemer, hava yastığı ve başlık gibi, kazada kişiyi tutan her şey."
+    },
+    {
+      "de": "Gurtstraffer",
+      "tr": "Kemer gergisi",
+      "erklaerung_tr": "Çarpma anında kemerin boşluğunu alan düzen."
+    },
+    {
+      "de": "Gurtkraftbegrenzer",
+      "tr": "Kemer kuvvet sınırlayıcı",
+      "erklaerung_tr": "Göğse fazla yük binmesin diye kemeri kontrollü bırakan parça."
+    },
+    {
+      "de": "Sitzbelegungserkennung",
+      "tr": "Koltuk doluluk algılama",
+      "erklaerung_tr": "Koltukta biri olup olmadığını algılayan sensör."
+    },
+    {
+      "de": "Zündkapsel",
+      "tr": "Ateşleyici",
+      "erklaerung_tr": "Elektrik akımıyla yastığı veya gergiyi başlatan küçük piroteknik parça."
+    },
+    {
+      "de": "Crashpuls",
+      "tr": "Çarpma darbesi",
+      "erklaerung_tr": "Çarpma sırasında ivmenin zamana göre eğrisi."
+    },
+    {
+      "de": "Kopfairbag",
+      "tr": "Perde hava yastığı",
+      "erklaerung_tr": "Tavandan perde gibi inen, başı yandan koruyan yastık."
+    },
+    {
+      "de": "Schleudertrauma",
+      "tr": "Boyun incinmesi (whiplash)",
+      "erklaerung_tr": "Arkadan çarpmada boynun ani hareketiyle oluşan yaralanma."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Was bedeutet ‚adaptiv‘ hier?",
+      "frage_tr": "Burada 'adaptif' ne demek?",
+      "antwort_de": "Airbaghärte und Gurtkraft passen sich an Sitzposition, Person und Unfallschwere an.",
+      "antwort_tr": "Yastık sertliği ve kemer kuvveti oturma konumuna, kişiye ve kaza şiddetine uyuyor."
+    },
+    {
+      "frage_de": "Wie lange dauert es etwa, bis der Airbag gefüllt ist?",
+      "frage_tr": "Hava yastığının dolması yaklaşık ne kadar sürüyor?",
+      "antwort_de": "Rund 50 ms nach dem Aufprall.",
+      "antwort_tr": "Çarpmadan yaklaşık 50 ms sonra."
+    },
+    {
+      "frage_de": "Warum gibt der Gurt nach dem Straffen wieder nach?",
+      "frage_tr": "Kemer gerildikten sonra neden biraz bırakıyor?",
+      "antwort_de": "Damit die Kraft auf die Brust begrenzt bleibt.",
+      "antwort_tr": "Göğse binen kuvvet sınırlı kalsın diye."
+    },
+    {
+      "frage_de": "Wann muss der Beifahrerairbag aus sein?",
+      "frage_tr": "Yolcu hava yastığı ne zaman kapalı olmalı?",
+      "antwort_de": "Bei einem rückwärtsgerichteten Kindersitz auf dem Beifahrersitz.",
+      "antwort_tr": "Yolcu koltuğunda arkaya bakan çocuk koltuğu varsa."
+    },
+    {
+      "frage_de": "Warum hat das Airbag-Steuergerät eine Energiereserve?",
+      "frage_tr": "Hava yastığı kontrol ünitesinin neden enerji rezervi var?",
+      "antwort_de": "Damit es auch dann noch auslösen kann, wenn die Batterie beim Unfall ausfällt.",
+      "antwort_tr": "Kazada akü devre dışı kalsa bile ateşleyebilsin diye."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Clemson University – Airbag deployment systems",
+      "url": "https://cecas.clemson.edu/cvel/auto/systems/airbag_deployment.html"
+    }
+  ]
+}
