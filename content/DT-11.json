@@ -1,0 +1,169 @@
+{
+  "id": "DT-11",
+  "titel_de": "Mild-Hybrid MHEV und MHEV plus (48 V)",
+  "titel_tr": "Hafif hibrit MHEV ve MHEV plus (48 V)",
+  "gelernt_am": "2026-12-24",
+  "kurz": {
+    "de": "Ein Mild-Hybrid unterstützt den Verbrennungsmotor mit einem 48-Volt-System. Der klassische MHEV startet den Motor sanft, gewinnt Bremsenergie zurück und lässt das Auto mit ausgeschaltetem Motor rollen. MHEV plus hat zusätzlich einen Triebstranggenerator am Getriebeausgang. Damit kann das Auto kurze Strecken elektrisch rangieren und spürbar anschieben.",
+    "tr": "Hafif hibrit, içten yanmalı motoru 48 voltluk bir sistemle destekliyor. Klasik MHEV motoru yumuşakça çalıştırıyor, fren enerjisini geri kazanıyor ve aracın motor kapalıyken süzülmesini sağlıyor. MHEV plus'ta ayrıca şanzıman çıkışında bir güç aktarma jeneratörü var. Böylece araç kısa mesafede elektrikle manevra yapabiliyor ve hissedilir şekilde destek veriyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Warum 48 Volt?",
+      "titel_tr": "Neden 48 volt?",
+      "de": [
+        "Leistung ist Spannung mal Strom. Bei 12 V bräuchte man für 12 kW rund 1.000 A, bei 48 V nur 250 A. Die Kabel bleiben dünn genug.",
+        "48 V liegt unter der Grenze von 60 V Gleichspannung, ab der strenge Hochvolt-Schutzmaßnahmen nötig sind. Das macht das System einfacher als einen Vollhybrid.",
+        "Das 12-V-Netz bleibt für Licht, Steuergeräte und Komfort. Ein DC/DC-Wandler verbindet beide Netze."
+      ],
+      "tr": [
+        "Güç, gerilim çarpı akım demek. 12 V'ta 12 kW için yaklaşık 1.000 A gerekirdi, 48 V'ta sadece 250 A. Kablolar yeterince ince kalıyor.",
+        "48 V, sıkı yüksek gerilim önlemlerinin gerektiği 60 V doğru akım sınırının altında. Bu, sistemi tam hibritten daha basit yapıyor.",
+        "12 V şebekesi ışık, kontrol üniteleri ve konfor için kalıyor. İki şebekeyi bir DC/DC dönüştürücü bağlıyor."
+      ]
+    },
+    {
+      "titel_de": "Der klassische MHEV",
+      "titel_tr": "Klasik MHEV",
+      "de": [
+        "Kern ist der Riemen-Startergenerator (RSG). Er hängt über einen Riemen an der Kurbelwelle und ist Anlasser, Generator und kleiner Hilfsmotor zugleich.",
+        "Zahlen vom A8 (2017): 48-V-Batterie mit 10 Ah, bis zu 12 kW Rekuperation, Start-Stopp ab 22 km/h.",
+        "Segeln: Zwischen 55 und 160 km/h rollt der A8 bis zu 40 Sekunden mit ausgeschaltetem Motor. Gibt der Fahrer Gas, startet der RSG den Motor kaum spürbar.",
+        "Audi nannte für den A8 bis zu 0,7 Liter Ersparnis pro 100 km im realen Fahrbetrieb."
+      ],
+      "tr": [
+        "Kalbi kayışlı marş jeneratörü (RSG). Kayışla krank miline bağlı; aynı anda marş motoru, jeneratör ve küçük yardımcı motor.",
+        "A8 (2017) verileri: 10 Ah'lik 48 V batarya, 12 kW'a kadar geri kazanım, 22 km/s'den itibaren start-stop.",
+        "Süzülme: A8, 55 ile 160 km/s arasında motor kapalıyken 40 saniyeye kadar süzülüyor. Sürücü gaza basınca RSG motoru neredeyse hissettirmeden çalıştırıyor.",
+        "Audi, A8 için gerçek sürüşte 100 km'de 0,7 litreye kadar tasarruf açıkladı."
+      ]
+    },
+    {
+      "titel_de": "MHEV plus: der Triebstranggenerator",
+      "titel_tr": "MHEV plus: güç aktarma jeneratörü",
+      "de": [
+        "Der Triebstranggenerator (TSG) sitzt direkt am Getriebeausgang. Das ist der entscheidende Unterschied: Er treibt die Räder an, ohne dass der Verbrenner mitdrehen muss.",
+        "Er liefert bis zu 230 Nm am Getriebeausgang und bis zu 18 kW, beim Verzögern gewinnt er bis zu 25 kW zurück. Er wiegt rund 21 kg.",
+        "Eine Klauenkupplung trennt ihn bei etwa 140 km/h vom Antrieb. Im Modus D kann er bei ruhiger Fahrt schon ab 85 km/h abkoppeln, um Verluste zu sparen.",
+        "Die Batterie nutzt Lithium-Eisenphosphat (LFP) mit knapp 1,7 kWh und ist flüssigkeitsgekühlt. Im Modus D hält das System rund 50 bis 55 % Ladung, im Modus S rund 70 %, damit mehr Schub bereitsteht.",
+        "Der elektrische Klimakompressor kühlt weiter, auch wenn der Motor an der Ampel aus ist."
+      ],
+      "tr": [
+        "Güç aktarma jeneratörü (TSG) doğrudan şanzıman çıkışında. Asıl fark bu: İçten yanmalı motorun dönmesi gerekmeden tekerlekleri tahrik ediyor.",
+        "Şanzıman çıkışında 230 Nm'ye ve 18 kW'a kadar destek veriyor, yavaşlarken 25 kW'a kadar geri kazanıyor. Ağırlığı yaklaşık 21 kg.",
+        "Bir dişli kavrama onu yaklaşık 140 km/s'de tahrikten ayırıyor. D modunda sakin sürüşte kayıpları azaltmak için 85 km/s'den itibaren ayrılabiliyor.",
+        "Batarya yaklaşık 1,7 kWh'lik lityum demir fosfat (LFP) ve sıvı soğutmalı. Sistem D modunda şarjı yaklaşık %50 ile 55, S modunda daha fazla destek hazır olsun diye yaklaşık %70'te tutuyor.",
+        "Elektrikli klima kompresörü, ışıkta motor kapalıyken de soğutmaya devam ediyor."
+      ]
+    },
+    {
+      "titel_de": "Was merkt der Fahrer?",
+      "titel_tr": "Sürücü ne fark ediyor?",
+      "de": [
+        "Leises Rangieren und langsames Rollen im Stau, oft ohne Verbrenner. Wie lange das geht, hängt von Ladestand und Leistungswunsch ab.",
+        "Schnelleres Ansprechen beim Anfahren, weil der E-Motor die Zeit überbrückt, bis der Turbolader Druck aufbaut.",
+        "Beim Bremsen arbeitet meist zuerst der Generator. Beim A5 mischt das integrierte Bremssystem die Radbremse unauffällig dazu.",
+        "Kein Stecker: Die Energie kommt immer aus Kraftstoff oder Rekuperation. Längere Strecken rein elektrisch schafft nur ein Plug-in-Hybrid."
+      ],
+      "tr": [
+        "Sessiz manevra ve trafikte yavaş ilerleme, çoğu zaman yanmalı motor olmadan. Ne kadar süreceği şarj durumuna ve istenen güce bağlı.",
+        "Kalkışta daha hızlı tepki, çünkü elektrik motoru turbonun basınç oluşturmasına kadar geçen süreyi kapatıyor.",
+        "Frenlemede çoğunlukla önce jeneratör çalışıyor. A5'te entegre fren sistemi tekerlek frenini fark ettirmeden ekliyor.",
+        "Fiş yok: Enerji her zaman yakıttan veya geri kazanımdan geliyor. Uzun mesafeyi sadece elektrikle ancak plug-in hibrit gidebiliyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Betriebszustände durchfahren: Motor aus im Stand, elektrisches Rollen, Zuschalten des Verbrenners, Boost, Rekuperation und Segeln. Jeder Übergang muss ohne Momentensprung ablaufen.",
+        "Ladestand variieren: Bei leerer Batterie darf es kein elektrisches Fahren geben, bei voller Batterie keine starke Rekuperation. Die Bremswirkung muss trotzdem gleich bleiben.",
+        "Grenzgeschwindigkeiten: langsam über 140 km/h und wieder zurück, An- und Abkoppeln des TSG beobachten.",
+        "Start-Stopp-Bedingungen: Gurt offen, Tür offen, Innenraum zu warm, Motor kalt. Jede Bedingung einzeln prüfen, dann in Kombination.",
+        "Fehlerfall: Das 48-V-Netz fällt aus. Das 12-V-Netz muss weiter versorgt sein oder rechtzeitig warnen, und das Auto muss kontrollierbar bleiben."
+      ],
+      "tr": [
+        "Çalışma durumları tek tek geçiliyor: dururken motor kapalı, elektrikle ilerleme, yanmalı motorun devreye girmesi, boost, geri kazanım ve süzülme. Her geçiş tork sıçraması olmadan gerçekleşmeli.",
+        "Şarj durumunu değiştirme: Batarya boşken elektrikli sürüş, doluyken güçlü geri kazanım olmamalı. Fren etkisi yine de aynı kalmalı.",
+        "Sınır hızlar: yavaşça 140 km/s üstüne çıkıp geri dönerken TSG'nin ayrılıp bağlanması izleniyor.",
+        "Start-stop koşulları: kemer açık, kapı açık, kabin çok sıcak, motor soğuk. Her koşul önce tek tek, sonra birlikte kontrol ediliyor.",
+        "Arıza: 48 V şebekesi devre dışı kalıyor. 12 V şebekesi beslenmeye devam etmeli veya zamanında uyarı verilmeli, araç kontrol edilebilir kalmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Riemen-Startergenerator (RSG)",
+      "tr": "Kayışlı marş jeneratörü",
+      "erklaerung_tr": "Kayışla motora bağlı, hem çalıştıran hem elektrik üreten makine."
+    },
+    {
+      "de": "Triebstranggenerator (TSG)",
+      "tr": "Güç aktarma jeneratörü",
+      "erklaerung_tr": "MHEV plus'ta şanzıman çıkışına bağlı, tekerleği doğrudan tahrik edebilen elektrik makinesi."
+    },
+    {
+      "de": "Klauenkupplung",
+      "tr": "Dişli kavrama",
+      "erklaerung_tr": "Kayma olmadan şekil bağıyla kilitlenen, açılınca tamamen ayıran kavrama."
+    },
+    {
+      "de": "Lithium-Eisenphosphat (LFP)",
+      "tr": "Lityum demir fosfat",
+      "erklaerung_tr": "Kobaltsız, dayanıklı ve termal olarak kararlı batarya kimyası."
+    },
+    {
+      "de": "Segeln",
+      "tr": "Süzülme",
+      "erklaerung_tr": "Motor kapalı veya ayrıkken aracın akıp gitmesi."
+    },
+    {
+      "de": "Boost",
+      "tr": "Destek itişi",
+      "erklaerung_tr": "Elektrik motorunun kısa süreli ek tork vermesi."
+    },
+    {
+      "de": "DC/DC-Wandler",
+      "tr": "DC/DC dönüştürücü",
+      "erklaerung_tr": "48 V ile 12 V şebekesi arasında enerji aktaran elektronik."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Was kann MHEV plus, was der klassische MHEV nicht kann?",
+      "frage_tr": "MHEV plus'un klasik MHEV'den farklı yapabildiği ne?",
+      "antwort_de": "Die Räder elektrisch antreiben, ohne dass der Verbrenner mitläuft, also z. B. elektrisch rangieren.",
+      "antwort_tr": "Yanmalı motor dönmeden tekerlekleri elektrikle tahrik etmek, ör. elektrikle manevra."
+    },
+    {
+      "frage_de": "Warum 48 V und nicht 12 V?",
+      "frage_tr": "Neden 12 V değil de 48 V?",
+      "antwort_de": "Bei gleicher Leistung fließt nur ein Viertel des Stroms.",
+      "antwort_tr": "Aynı güçte akımın sadece dörtte biri akıyor."
+    },
+    {
+      "frage_de": "Wo sitzt der Triebstranggenerator?",
+      "frage_tr": "Güç aktarma jeneratörü nerede?",
+      "antwort_de": "Am Getriebeausgang.",
+      "antwort_tr": "Şanzıman çıkışında."
+    },
+    {
+      "frage_de": "Warum koppelt er bei hohem Tempo ab?",
+      "frage_tr": "Yüksek hızda neden ayrılıyor?",
+      "antwort_de": "Oberhalb seines Drehzahlbereichs und bei ruhiger Fahrt würde er nur Verluste verursachen.",
+      "antwort_tr": "Devir aralığının üstünde ve sakin sürüşte sadece kayba yol açardı."
+    },
+    {
+      "frage_de": "Muss man einen MHEV plus an die Steckdose anschließen?",
+      "frage_tr": "MHEV plus prize takılıyor mu?",
+      "antwort_de": "Nein, er lädt nur über Rekuperation und den Verbrennungsmotor.",
+      "antwort_tr": "Hayır, sadece geri kazanım ve yanmalı motor üzerinden şarj oluyor."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi – MHEV plus (Pressemitteilung)",
+      "url": "https://www.audi.com/en/press-releases/mhev-plus-the-next-generation-of-hybridization-at-audi-16470"
+    }
+  ]
+}

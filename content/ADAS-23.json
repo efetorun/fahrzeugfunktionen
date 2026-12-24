@@ -1,0 +1,171 @@
+{
+  "id": "ADAS-23",
+  "titel_de": "Bergabfahrassistent (Hill Descent Control)",
+  "titel_tr": "Yokuş iniş asistanı (Hill Descent Control)",
+  "gelernt_am": "2026-12-24",
+  "kurz": {
+    "de": "Der Bergabfahrassistent hält auf steilen, rutschigen Gefällen ein langsames, gleichmäßiges Tempo. Er bremst jedes Rad einzeln, sodass der Fahrer sich nur auf das Lenken konzentrieren kann. Beim A6 allroad quattro liegt das Tempo zwischen 2 und 30 km/h.",
+    "tr": "Yokuş iniş asistanı dik ve kaygan inişlerde yavaş ve sabit bir hız tutuyor. Her tekerleği ayrı ayrı frenliyor, böylece sürücü sadece direksiyona odaklanabiliyor. A6 allroad quattro'da hız 2 ile 30 km/s arasında."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Auf losem Untergrund ist Bremsen bergab heikel. Blockieren die Räder, rutscht das Auto und lässt sich nicht mehr lenken.",
+        "Der Assistent dosiert die Bremse viel feiner, als ein Fuß es könnte, und zwar für jedes Rad getrennt.",
+        "Er wirkt vorwärts und je nach Modell auch rückwärts, etwa wenn eine Auffahrt nicht geschafft wurde.",
+        "Vergleichbar ist ein Geländetempomat, der nur bremst und nicht beschleunigt."
+      ],
+      "tr": [
+        "Gevşek zeminde yokuş aşağı fren hassas bir iş. Tekerlekler kilitlenirse araç kayıyor ve yönlendirilemiyor.",
+        "Asistan freni bir ayağın yapabileceğinden çok daha hassas ayarlıyor, hem de her tekerlek için ayrı.",
+        "İleri yönde, modele göre geri yönde de etkili, ör. bir yokuş çıkılamadığında.",
+        "Sadece frenleyen, hızlandırmayan bir arazi hız sabitleyicisine benziyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Bedingungen: Die Funktion ist eingeschaltet, das Gefälle steil genug und das Tempo niedrig. Beim Q8 greift sie ab etwa 6 % Gefälle ein und regelt bis 30 km/h.",
+        "Gefälle erkennen: Ein Längsbeschleunigungssensor im ESC misst die Neigung. Raddrehzahlen liefern das Tempo.",
+        "Regeln: Die ESC-Hydraulik baut Bremsdruck auf, ohne dass der Fahrer das Pedal tritt. Dreht ein Rad langsamer als die anderen, wird dort der Druck gesenkt.",
+        "Lockerer Boden: Im Offroad-Modus darf ein Rad kurz stärker blockieren. Vor dem Reifen schiebt sich ein Keil aus Schotter oder Schnee auf, der zusätzlich bremst.",
+        "Elektroautos können einen Teil der Bremsung über Rekuperation leisten. Das schont die Bremsen auf langen Abfahrten."
+      ],
+      "tr": [
+        "Koşullar: Fonksiyon açık, eğim yeterince dik ve hız düşük olmalı. Q8'de yaklaşık %6 eğimden itibaren devreye giriyor ve 30 km/s'ye kadar çalışıyor.",
+        "Eğimi algılama: ESC'deki boylamasına ivme sensörü eğimi ölçüyor. Tekerlek hızları aracın hızını veriyor.",
+        "Kontrol: ESC hidroliği, sürücü pedala basmadan fren basıncı oluşturuyor. Bir tekerlek diğerlerinden yavaş dönerse orada basınç düşürülüyor.",
+        "Gevşek zemin: Offroad modunda bir tekerleğin kısa süre daha fazla kilitlenmesine izin veriliyor. Lastiğin önünde çakıl veya kardan bir takoz oluşuyor ve ek fren etkisi yapıyor.",
+        "Elektrikli araçlar frenlemenin bir kısmını geri kazanımla yapabiliyor. Bu, uzun inişlerde frenleri koruyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Eingeschaltet wird meist per Taste oder über den Offroad-Modus in Audi drive select. Ein Symbol zeigt Bereitschaft und Eingriff.",
+        "Das Tempo passt der Fahrer mit Gas oder Bremse an. Das zuletzt gefahrene Tempo gilt dann als neuer Sollwert.",
+        "Neigungsanzeige: Der A6 allroad zeigt Längs- und Querneigung im MMI und warnt, wenn das Auto umzukippen droht.",
+        "Grenze: Auf Eis reicht die Haftung vielleicht für keinen Bremseingriff. Heiß gewordene Bremsen können die Funktion ebenfalls abschalten."
+      ],
+      "tr": [
+        "Çoğunlukla tuşla veya Audi drive select'teki offroad moduyla açılıyor. Bir simge hazır olmayı ve müdahaleyi gösteriyor.",
+        "Hızı sürücü gaz veya frenle ayarlıyor. Son gidilen hız yeni hedef değer oluyor.",
+        "Eğim göstergesi: A6 allroad boylamasına ve enine eğimi MMI'da gösteriyor ve devrilme riski varsa uyarıyor.",
+        "Sınır: Buzda tutunma hiçbir fren müdahalesine yetmeyebiliyor. Aşırı ısınan frenler de fonksiyonu kapatabiliyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "ESC mit Hydraulikeinheit: Kern der Funktion.",
+        "Raddrehzahl- und Beschleunigungssensoren: Tempo, Schlupf und Neigung.",
+        "Audi drive select und Kombiinstrument: Modus und Anzeige.",
+        "Motor und Getriebe bzw. E-Maschine: Schleppmoment als zusätzliche Bremse."
+      ],
+      "tr": [
+        "Hidrolik üniteli ESC: fonksiyonun kalbi.",
+        "Tekerlek hızı ve ivme sensörleri: hız, kayma ve eğim.",
+        "Audi drive select ve gösterge paneli: mod ve gösterim.",
+        "Motor ve şanzıman veya elektrik motoru: ek fren olarak sürükleme torku."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Straßenmodell mit einstellbarem Gefälle: 5, 10 und 30 % bei trockenem und losem Untergrund. Prüfen, ab wann die Funktion eingreift und wie genau sie das Tempo hält.",
+        "Tempo ändern: mit Gas von 5 auf 15 km/h, dann loslassen. Das neue Tempo muss gehalten werden.",
+        "Obere Grenze: Über 30 km/h muss sich die Regelung abschalten oder in Bereitschaft gehen, mit klarer Anzeige.",
+        "Unterschiedliche Haftung: links Eis, rechts Schotter. Das Auto darf nicht quer rutschen.",
+        "Fehlerfall: Raddrehzahlsensor ausgefallen oder Bremse zu heiß. Die Bremse darf nicht schlagartig loslassen, sondern muss langsam auslaufen und den Fahrer warnen."
+      ],
+      "tr": [
+        "Ayarlanabilir eğimli yol modeli: kuru ve gevşek zeminde %5, 10 ve 30. Fonksiyonun ne zaman devreye girdiği ve hızı ne kadar doğru tuttuğu kontrol ediliyor.",
+        "Hız değiştirme: gazla 5'ten 15 km/s'ye çıkılıyor, sonra bırakılıyor. Yeni hız korunmalı.",
+        "Üst sınır: 30 km/s'nin üstünde kontrol kapanmalı veya beklemeye geçmeli, net göstergeyle.",
+        "Farklı tutunma: solda buz, sağda çakıl. Araç yan kaymamalı.",
+        "Arıza: Tekerlek hız sensörü bozuk veya fren çok sıcak. Fren aniden bırakmamalı; yavaşça azalmalı ve sürücüyü uyarmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Gefälle",
+      "tr": "İniş eğimi",
+      "erklaerung_tr": "Yolun aşağı doğru eğimi, yüzde olarak."
+    },
+    {
+      "de": "Bremsdruck",
+      "tr": "Fren basıncı",
+      "erklaerung_tr": "Fren hidroliğindeki, tekerleği yavaşlatan basınç."
+    },
+    {
+      "de": "Haftung",
+      "tr": "Tutunma",
+      "erklaerung_tr": "Lastiğin yola tutunma gücü."
+    },
+    {
+      "de": "Bremskeil",
+      "tr": "Fren takozu",
+      "erklaerung_tr": "Kilitlenen tekerleğin önünde biriken gevşek zemin."
+    },
+    {
+      "de": "Neigungssensor",
+      "tr": "Eğim sensörü",
+      "erklaerung_tr": "Aracın boylamasına ve enine yatıklığını ölçen sensör."
+    },
+    {
+      "de": "Schleppmoment",
+      "tr": "Sürükleme torku",
+      "erklaerung_tr": "Motorun gazsızken yarattığı frenleme etkisi."
+    },
+    {
+      "de": "Sollgeschwindigkeit",
+      "tr": "Hedef hız",
+      "erklaerung_tr": "Sistemin tutmaya çalıştığı hız."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Was macht der Bergabfahrassistent?",
+      "frage_tr": "Yokuş iniş asistanı ne yapıyor?",
+      "antwort_de": "Er hält bergab ein langsames Tempo, indem er die Räder einzeln bremst.",
+      "antwort_tr": "Tekerlekleri tek tek frenleyerek yokuş aşağı yavaş bir hız tutuyor."
+    },
+    {
+      "frage_de": "In welchem Bereich regelt er beim A6 allroad quattro?",
+      "frage_tr": "A6 allroad quattro'da hangi aralıkta çalışıyor?",
+      "antwort_de": "Zwischen 2 und 30 km/h.",
+      "antwort_tr": "2 ile 30 km/s arasında."
+    },
+    {
+      "frage_de": "Warum darf ein Rad auf Schotter kurz blockieren?",
+      "frage_tr": "Çakılda bir tekerleğin kısa süre kilitlenmesine neden izin veriliyor?",
+      "antwort_de": "Vor dem Reifen entsteht ein Keil, der zusätzlich bremst.",
+      "antwort_tr": "Lastiğin önünde ek fren yapan bir takoz oluşuyor."
+    },
+    {
+      "frage_de": "Wie ändert der Fahrer das Tempo?",
+      "frage_tr": "Sürücü hızı nasıl değiştiriyor?",
+      "antwort_de": "Mit Gas oder Bremse, danach hält das System das neue Tempo.",
+      "antwort_tr": "Gaz veya frenle; sistem sonra yeni hızı tutuyor."
+    },
+    {
+      "frage_de": "Wie muss sich die Funktion bei einem Fehler verhalten?",
+      "frage_tr": "Fonksiyon arızada nasıl davranmalı?",
+      "antwort_de": "Langsam auslaufen und warnen, nicht schlagartig loslassen.",
+      "antwort_tr": "Yavaşça sona ermeli ve uyarmalı, aniden bırakmamalı."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi – Q8 Suspension (Portal)",
+      "url": "https://www.audi-technology-portal.de/en/chassis/suspension-control-systems/audi-q8-suspension"
+    }
+  ]
+}

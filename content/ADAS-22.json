@@ -1,0 +1,169 @@
+{
+  "id": "ADAS-22",
+  "titel_de": "Anhängerassistent (Rangieren mit Anhänger)",
+  "titel_tr": "Römork asistanı (römorkla manevra)",
+  "gelernt_am": "2026-12-24",
+  "kurz": {
+    "de": "Rückwärtsfahren mit Anhänger ist schwierig, weil er immer in die Gegenrichtung lenkt. Der Anhängerassistent dreht das um: Der Fahrer gibt nur die gewünschte Richtung des Anhängers vor, das Auto lenkt selbst passend. Gas und Bremse bleiben beim Fahrer, maximal sind 10 km/h möglich.",
+    "tr": "Römorkla geri gitmek zor, çünkü römork her zaman ters yöne dönüyor. Römork asistanı bunu tersine çeviriyor: Sürücü sadece römorkun gitmesini istediği yönü veriyor, araç direksiyonu uygun şekilde kendisi çeviriyor. Gaz ve fren sürücüde kalıyor, en fazla 10 km/s mümkün."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Das Problem: Lenkt man rückwärts nach links, schwenkt der Anhänger nach rechts. Dazu ist das Gespann instabil, der Winkel wird von allein immer größer.",
+        "Wird der Winkel zu groß, hilft Gegenlenken nicht mehr. Der Anhänger klappt ein und kann das Auto beschädigen (Jackknife).",
+        "Der Assistent regelt den Winkel ständig nach. Der Fahrer denkt nur noch an das Ziel.",
+        "Eingeführt wurde er bei Audi 2015 mit dem Q7, später folgten Modelle wie A4 allroad, A6 Avant und Q8."
+      ],
+      "tr": [
+        "Sorun: Geri giderken direksiyon sola çevrilince römork sağa kayıyor. Ayrıca bu ikili dengesiz, açı kendiliğinden giderek büyüyor.",
+        "Açı çok büyürse ters direksiyon artık işe yaramıyor. Römork katlanıyor ve araca zarar verebiliyor (jackknife).",
+        "Asistan açıyı sürekli düzeltiyor. Sürücü sadece hedefi düşünüyor.",
+        "Audi'de 2015'te Q7 ile geldi; sonra A4 allroad, A6 Avant ve Q8 gibi modeller izledi."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Knickwinkel messen: Beim Q7 von 2015 sitzt ein drehbarer Sensor im Kugelkopf der Anhängerkupplung. Neuere Systeme wie im A6 Avant werten die Rückfahrkamera aus.",
+        "Anlernen: Der Fahrer fährt zuerst einige Meter vorwärts. Dabei lernt das System den Anhänger kennen, vor allem seine Länge, denn kurze Anhänger reagieren viel schneller als lange.",
+        "Regeln: Aus dem Zielwinkel und dem gemessenen Winkel berechnet das Steuergerät den Lenkwinkel. Die elektromechanische Lenkung stellt ihn ein.",
+        "Schutz: Wird der Winkel zu groß, warnt das System und bremst im Notfall."
+      ],
+      "tr": [
+        "Kırılma açısını ölçme: 2015 Q7'de çeki topuzunun içinde dönebilen bir sensör var. A6 Avant gibi yeni sistemler geri görüş kamerasını değerlendiriyor.",
+        "Öğrenme: Sürücü önce birkaç metre ileri gidiyor. Sistem bu sırada römorku, özellikle uzunluğunu tanıyor, çünkü kısa römorklar uzunlardan çok daha hızlı tepki veriyor.",
+        "Kontrol: Kontrol ünitesi hedef açı ile ölçülen açıdan direksiyon açısını hesaplıyor. Elektromekanik direksiyon bunu uyguluyor.",
+        "Koruma: Açı çok büyürse sistem uyarıyor ve acil durumda fren yapıyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanım",
+      "de": [
+        "Rückwärtsgang einlegen und die Funktion aktivieren, danach das Lenkrad loslassen.",
+        "Richtung vorgeben: beim Q7 mit dem Dreh-/Drücksteller, beim Q8 durch Wischen auf dem unteren MMI-Display. Einmal drücken bedeutet beim Q7 wieder geradeaus.",
+        "Das Kamerabild zeigt aktuellen und gewünschten Winkel als Hilfslinien.",
+        "Der Fahrer gibt Gas, bremst und schaut in die Spiegel. Greift er ins Lenkrad, übernimmt er wieder selbst."
+      ],
+      "tr": [
+        "Geri vitese takıp fonksiyonu etkinleştirmek, sonra direksiyonu bırakmak gerekiyor.",
+        "Yön verme: Q7'de döner düğmeyle, Q8'de alt MMI ekranında kaydırarak. Q7'de bir kez basmak yeniden düz gitmek demek.",
+        "Kamera görüntüsü mevcut ve istenen açıyı yardımcı çizgilerle gösteriyor.",
+        "Sürücü gaz ve freni kullanıyor, aynalara bakıyor. Direksiyona müdahale ederse kontrolü geri alıyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Winkelsensor in der Kupplung oder Rückfahrkamera.",
+        "Anhängersteuergerät: erkennt den angesteckten Anhänger und steuert dessen Licht.",
+        "Elektromechanische Lenkung und Bremse: Ausführung und Notbremsung.",
+        "MMI: Vorgabe der Richtung und Anzeige."
+      ],
+      "tr": [
+        "Çeki kancasındaki açı sensörü veya geri görüş kamerası.",
+        "Römork kontrol ünitesi: takılı römorku algılıyor ve ışıklarını yönetiyor.",
+        "Elektromekanik direksiyon ve fren: uygulama ve acil fren.",
+        "MMI: yön girişi ve gösterim."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Fahrdynamikmodell mit Anhänger: Knickwinkel, Achsabstand und Zahl der Achsen müssen einstellbar sein.",
+        "Zielwinkel verfolgen: 0, 15 und 30 Grad vorgeben und Überschwingen sowie Einregelzeit messen. Mit kurzem und langem Anhänger wiederholen.",
+        "Tempo: langsam über 10 km/h gehen. Die Funktion muss warnen und sich kontrolliert beenden, ohne das Lenkrad plötzlich freizugeben.",
+        "Kritischer Winkel: künstlich großen Knickwinkel einspeisen, z. B. durch rutschigen Untergrund. Warnung und Bremsung müssen vor dem Einklappen kommen.",
+        "Fehlerfall: Winkelsensor liefert einen festen Wert oder die Kamera ist verdeckt. Das System darf nicht weiterlenken."
+      ],
+      "tr": [
+        "Römorklu araç dinamiği modeli: kırılma açısı, aks mesafesi ve aks sayısı ayarlanabilir olmalı.",
+        "Hedef açıyı izleme: 0, 15 ve 30 derece veriliyor, aşım ve oturma süresi ölçülüyor. Kısa ve uzun römorkla tekrarlanıyor.",
+        "Hız: yavaşça 10 km/s üstüne çıkılıyor. Fonksiyon uyarmalı ve direksiyonu aniden bırakmadan kontrollü bitmeli.",
+        "Kritik açı: Yapay olarak büyük kırılma açısı veriliyor, ör. kaygan zeminle. Uyarı ve fren, katlanmadan önce gelmeli.",
+        "Arıza: Açı sensörü sabit değer veriyor veya kamera kapanıyor. Sistem direksiyon çevirmeye devam etmemeli."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Knickwinkel",
+      "tr": "Kırılma açısı",
+      "erklaerung_tr": "Çekici araç ile römork arasındaki açı."
+    },
+    {
+      "de": "Gespann",
+      "tr": "Çekici ve römork",
+      "erklaerung_tr": "Araç ile römorkun birlikte oluşturduğu bütün."
+    },
+    {
+      "de": "Einklappen (Jackknife)",
+      "tr": "Katlanma",
+      "erklaerung_tr": "Römorkun araca doğru kontrolsüz kapanması."
+    },
+    {
+      "de": "Anhängerkupplung",
+      "tr": "Çeki kancası",
+      "erklaerung_tr": "Römorkun araca bağlandığı parça."
+    },
+    {
+      "de": "Zugfahrzeug",
+      "tr": "Çekici araç",
+      "erklaerung_tr": "Römorku çeken araç."
+    },
+    {
+      "de": "Überschwingen",
+      "tr": "Aşım",
+      "erklaerung_tr": "Kontrolün hedef değeri kısa süre geçmesi."
+    },
+    {
+      "de": "Dreh-/Drücksteller",
+      "tr": "Döner-basmalı düğme",
+      "erklaerung_tr": "MMI'da çevrilen ve basılan kumanda düğmesi."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Warum ist Rückwärtsfahren mit Anhänger so schwierig?",
+      "frage_tr": "Römorkla geri gitmek neden bu kadar zor?",
+      "antwort_de": "Der Anhänger schwenkt in die Gegenrichtung, und der Winkel wächst von allein.",
+      "antwort_tr": "Römork ters yöne dönüyor ve açı kendiliğinden büyüyor."
+    },
+    {
+      "frage_de": "Was steuert der Fahrer noch selbst?",
+      "frage_tr": "Sürücü hâlâ neyi kendisi kontrol ediyor?",
+      "antwort_de": "Gas, Bremse und die gewünschte Richtung.",
+      "antwort_tr": "Gaz, fren ve istenen yön."
+    },
+    {
+      "frage_de": "Wie wird der Knickwinkel gemessen?",
+      "frage_tr": "Kırılma açısı nasıl ölçülüyor?",
+      "antwort_de": "Mit einem Sensor in der Kupplung oder mit der Rückfahrkamera.",
+      "antwort_tr": "Çeki kancasındaki sensörle veya geri görüş kamerasıyla."
+    },
+    {
+      "frage_de": "Warum muss man zuerst ein Stück vorwärts fahren?",
+      "frage_tr": "Neden önce biraz ileri gitmek gerekiyor?",
+      "antwort_de": "Das System lernt den Anhänger kennen, vor allem seine Länge.",
+      "antwort_tr": "Sistem römorku, özellikle uzunluğunu öğreniyor."
+    },
+    {
+      "frage_de": "Bis zu welchem Tempo arbeitet die Funktion?",
+      "frage_tr": "Fonksiyon hangi hıza kadar çalışıyor?",
+      "antwort_de": "Bis 10 km/h.",
+      "antwort_tr": "10 km/s'ye kadar."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi Technology Lexicon – Assistance systems",
+      "url": "https://www.audi.com/en/audi-technology-lexicon-7180/assistance-systems-16941?set_locale=true"
+    }
+  ]
+}

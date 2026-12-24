@@ -1,0 +1,161 @@
+{
+  "id": "DT-09",
+  "titel_de": "Elektrischer quattro und elektrisches Torque Vectoring",
+  "titel_tr": "Elektrikli quattro ve elektrikli tork dağıtımı (torque vectoring)",
+  "gelernt_am": "2026-12-24",
+  "kurz": {
+    "de": "Beim elektrischen quattro treibt je eine E-Maschine die Vorder- und die Hinterachse an. Eine Kardanwelle gibt es nicht, die Verteilung der Kraft ist reine Software und passiert in Millisekunden. Modelle mit zwei E-Maschinen an der Hinterachse verteilen die Kraft zusätzlich zwischen linkem und rechtem Rad.",
+    "tr": "Elektrikli quattro'da ön ve arka aksı ayrı elektrik motorları tahrik ediyor. Kardan mili yok; gücün dağılımı tamamen yazılım işi ve milisaniyeler içinde oluyor. Arka aksında iki elektrik motoru olan modeller gücü ayrıca sol ve sağ tekerlek arasında da paylaştırıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Mechanischer quattro: ein Motor, dazu Mittendifferenzial oder Kupplung und eine Welle nach hinten. Elektrischer quattro: zwei oder drei unabhängige Motoren, verbunden nur durch Kabel und Software.",
+        "Tempo: Beim ersten e-tron vergehen etwa 30 Millisekunden vom Erkennen der Fahrsituation bis zum Drehmoment. Beim e-tron GT nennt Audi eine rund fünfmal schnellere Verteilung als beim mechanischen quattro.",
+        "Effizienz: Bei ruhiger Fahrt reicht eine Achse. Die zweite wird erst zugeschaltet, wenn mehr Kraft oder Traktion nötig ist.",
+        "Beim Verzögern arbeitet der Antrieb umgekehrt: Beide Achsen können Strom zurückgewinnen. Der e-tron GT rekuperiert mit bis zu 265 kW."
+      ],
+      "tr": [
+        "Mekanik quattro: tek motor, merkezi diferansiyel veya kavrama ve arkaya giden bir mil. Elektrikli quattro: sadece kablo ve yazılımla bağlı iki veya üç bağımsız motor.",
+        "Hız: İlk e-tron'da sürüş durumunun algılanmasından torkun gelmesine kadar yaklaşık 30 milisaniye geçiyor. e-tron GT için Audi, mekanik quattro'dan yaklaşık beş kat hızlı dağılımdan söz ediyor.",
+        "Verimlilik: Sakin sürüşte tek aks yetiyor. İkincisi ancak daha fazla güç veya çekiş gerektiğinde devreye giriyor.",
+        "Yavaşlarken tahrik ters çalışıyor: İki aks da elektrik geri kazanabiliyor. e-tron GT 265 kW'a kadar geri kazanım yapıyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Welche Achse wann? Oft sitzt hinten eine permanent erregte Synchronmaschine (PSM), vorn eine Asynchronmaschine (ASM). Die ASM läuft stromlos fast ohne Verluste mit und eignet sich deshalb als Zusatzantrieb. So machen es Q4 e-tron quattro und die PPE-Modelle.",
+        "Zuschalten: Beim Q4 e-tron ist die vordere Maschine in wenigen Hundertstelsekunden aktiv, etwa bei Kickdown, Glätte oder schneller Kurvenfahrt, möglichst schon bevor ein Rad durchdreht.",
+        "Schlupfregelung: Sie sitzt nahe an der Leistungselektronik und wirkt direkt auf das Motormoment. Der Umweg über Bremsdruck entfällt meist.",
+        "Radselektiv: Dreht ein einzelnes Rad durch, bremst das ESC es kurz ab. Das offene Differenzial leitet dann mehr Kraft zum anderen Rad."
+      ],
+      "tr": [
+        "Hangi aks ne zaman? Çoğu zaman arkada kalıcı mıknatıslı senkron motor (PSM), önde asenkron motor (ASM) var. ASM akımsızken neredeyse kayıpsız dönüyor, bu yüzden yardımcı tahrik olarak uygun. Q4 e-tron quattro ve PPE modelleri böyle.",
+        "Devreye girme: Q4 e-tron'da öndeki motor saniyenin birkaç yüzde biri içinde aktif oluyor, ör. tam gazda, kaygan zeminde veya hızlı virajda; mümkünse tekerlek patinaja düşmeden önce.",
+        "Patinaj kontrolü: Güç elektroniğine yakın çalışıyor ve doğrudan motor torkuna etki ediyor. Fren basıncı üzerinden dolaylı yola çoğu zaman gerek kalmıyor.",
+        "Tekerlek bazında: Tek bir tekerlek patinaja düşerse ESC onu kısaca frenliyor. Açık diferansiyel böylece diğer tekerleğe daha fazla güç aktarıyor."
+      ]
+    },
+    {
+      "titel_de": "Torque Vectoring mit drei Motoren",
+      "titel_tr": "Üç motorla torque vectoring",
+      "de": [
+        "Beim e-tron S und SQ8 e-tron sitzen zwei E-Maschinen an der Hinterachse, je eine pro Rad. Ein mechanisches Differenzial gibt es dort nicht.",
+        "In der Kurve bekommt das äußere Hinterrad mehr Moment, das innere weniger. Das erzeugt ein Drehmoment um die Hochachse: Das Auto dreht williger ein und schiebt weniger über die Vorderräder.",
+        "Im Extremfall treibt ein Rad an, während das andere rekuperiert.",
+        "Leistungsdaten des e-tron S Sportback: bis zu 370 kW und 973 Nm im Boost für acht Sekunden, sonst 320 kW und 808 Nm."
+      ],
+      "tr": [
+        "e-tron S ve SQ8 e-tron'da arka aksta her tekerlek için bir tane olmak üzere iki elektrik motoru var. Orada mekanik diferansiyel yok.",
+        "Virajda dıştaki arka tekerlek daha fazla, içteki daha az tork alıyor. Bu, dikey eksen etrafında bir dönme momenti yaratıyor: Araç viraja daha istekli giriyor ve önden daha az kayıyor.",
+        "Uç durumda bir tekerlek çekerken diğeri enerji geri kazanıyor.",
+        "e-tron S Sportback verileri: boost'ta sekiz saniye boyunca 370 kW ve 973 Nm, normalde 320 kW ve 808 Nm."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanım",
+      "de": [
+        "Der Fahrer muss nichts einschalten. Über Audi drive select ändert sich, wie hecklastig und wie frei das Auto fährt.",
+        "Rekuperation über Schaltwippen: Beim Q4 e-tron sind manuell Stufen von 0,06 g, 0,10 g und 0,15 g wählbar.",
+        "Lässt man das ESC auf Sport, sind größere Schwimmwinkel erlaubt. Die physikalische Grenze der Reifen bleibt gleich."
+      ],
+      "tr": [
+        "Sürücünün bir şey açması gerekmiyor. Audi drive select ile aracın ne kadar arkadan itişli ve serbest davrandığı değişiyor.",
+        "Direksiyon kulakçıklarıyla geri kazanım: Q4 e-tron'da elle 0,06 g, 0,10 g ve 0,15 g kademeleri seçilebiliyor.",
+        "ESC Sport ayarında daha büyük kayma açılarına izin veriliyor. Lastiklerin fiziksel sınırı ise aynı kalıyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Nötig ist ein Fahrdynamikmodell mit einzelnen Rädern und einstellbarem Reibwert, gekoppelt mit Modellen der E-Maschinen.",
+        "Anfahren auf Glätte: Reibwert auf Eisniveau setzen und prüfen, wie schnell das Moment auf die andere Achse wandert und wie viel Schlupf entsteht.",
+        "Reibwertsprung: Während der Fahrt wechselt der Belag von trocken auf glatt. Gemessen wird die Reaktionszeit vom Ereignis bis zum geänderten Sollmoment.",
+        "Summe prüfen: Die Momente aller Achsen zusammen müssen dem Fahrerwunsch entsprechen, auch beim Zu- und Abschalten der zweiten Maschine. Ein Ruck wäre ein Fehler.",
+        "Fehlerfall: Eine E-Maschine fällt aus. Das Auto muss stabil bleiben, besonders wenn links und rechts plötzlich ungleich angetrieben werden."
+      ],
+      "tr": [
+        "Tek tek tekerlekleri ve ayarlanabilir sürtünme katsayısı olan bir araç dinamiği modeli ile elektrik motoru modelleri gerekiyor.",
+        "Kaygan zeminde kalkış: Sürtünme buz seviyesine getiriliyor; torkun diğer aksa ne kadar hızlı geçtiği ve ne kadar kayma oluştuğu kontrol ediliyor.",
+        "Sürtünme sıçraması: Sürüş sırasında zemin kurudan kaygana geçiyor. Olaydan hedef torkun değişmesine kadar geçen süre ölçülüyor.",
+        "Toplam kontrolü: Bütün aksların torku birlikte sürücünün isteğine uymalı, ikinci motor girip çıkarken de. Sarsıntı bir hata olurdu.",
+        "Arıza: Bir elektrik motoru devre dışı kalıyor. Araç dengeli kalmalı, özellikle sol ve sağ aniden eşitsiz tahrik edilirse."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Torque Vectoring",
+      "tr": "Tork vektörleme",
+      "erklaerung_tr": "Torkun sol ve sağ tekerlek arasında bilerek farklı dağıtılması."
+    },
+    {
+      "de": "Asynchronmaschine (ASM)",
+      "tr": "Asenkron motor",
+      "erklaerung_tr": "Mıknatıssız elektrik motoru; akımsızken neredeyse sürükleme yapmıyor."
+    },
+    {
+      "de": "Permanent erregte Synchronmaschine (PSM)",
+      "tr": "Kalıcı mıknatıslı senkron motor",
+      "erklaerung_tr": "Çok verimli ama akımsızken de mıknatıslar yüzünden hafif direnç yaratan motor."
+    },
+    {
+      "de": "Giermoment",
+      "tr": "Savrulma momenti",
+      "erklaerung_tr": "Aracı dikey ekseni etrafında döndüren moment."
+    },
+    {
+      "de": "Schlupf",
+      "tr": "Kayma / patinaj",
+      "erklaerung_tr": "Tekerlek hızı ile gerçek araç hızı arasındaki fark."
+    },
+    {
+      "de": "Untersteuern",
+      "tr": "Önden kayma",
+      "erklaerung_tr": "Aracın direksiyon açısından daha geniş bir yay çizmesi."
+    },
+    {
+      "de": "Kardanwelle",
+      "tr": "Kardan mili",
+      "erklaerung_tr": "Mekanik dört çekerde gücü arka aksa taşıyan mil."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Warum braucht der elektrische quattro keine Kardanwelle?",
+      "frage_tr": "Elektrikli quattro'nun neden kardan miline ihtiyacı yok?",
+      "antwort_de": "Jede Achse hat ihre eigene E-Maschine.",
+      "antwort_tr": "Her aksın kendi elektrik motoru var."
+    },
+    {
+      "frage_de": "Warum ist eine ASM als Zusatzantrieb geeignet?",
+      "frage_tr": "ASM neden yardımcı tahrik olarak uygun?",
+      "antwort_de": "Ohne Strom läuft sie fast verlustfrei mit.",
+      "antwort_tr": "Akım verilmediğinde neredeyse kayıpsız dönüyor."
+    },
+    {
+      "frage_de": "Welches Rad bekommt beim Torque Vectoring in der Kurve mehr Moment?",
+      "frage_tr": "Torque vectoring'de virajda hangi tekerlek daha fazla tork alıyor?",
+      "antwort_de": "Das kurvenäußere Hinterrad.",
+      "antwort_tr": "Virajın dışındaki arka tekerlek."
+    },
+    {
+      "frage_de": "Wie lange dauert es beim ersten e-tron bis zum Drehmoment?",
+      "frage_tr": "İlk e-tron'da torkun gelmesi ne kadar sürüyor?",
+      "antwort_de": "Etwa 30 Millisekunden.",
+      "antwort_tr": "Yaklaşık 30 milisaniye."
+    },
+    {
+      "frage_de": "Was ist beim Ausfall einer Maschine besonders kritisch?",
+      "frage_tr": "Bir motor arızalandığında özellikle ne kritik?",
+      "antwort_de": "Ungleiche Kräfte links und rechts können das Auto ungewollt drehen.",
+      "antwort_tr": "Sol ve sağdaki eşit olmayan kuvvetler aracı istemeden döndürebilir."
+    }
+  ]
+}

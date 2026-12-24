@@ -1,0 +1,163 @@
+{
+  "id": "CH-06",
+  "titel_de": "Elektromechanische Servolenkung, Progressiv- und Dynamiklenkung",
+  "titel_tr": "Elektromekanik direksiyon, progresif ve dinamik direksiyon",
+  "gelernt_am": "2026-12-24",
+  "kurz": {
+    "de": "Die elektromechanische Servolenkung unterstützt den Fahrer mit einem Elektromotor statt mit Hydraulik. Bei der Progressivlenkung wird die Lenkung mit größerem Einschlag direkter, rein durch die Form der Zahnstange. Die Dynamiklenkung kann die Übersetzung zusätzlich je nach Tempo verändern.",
+    "tr": "Elektromekanik direksiyon, sürücüye hidrolik yerine elektrik motoruyla destek veriyor. Progresif direksiyonda açı büyüdükçe direksiyon daha direkt oluyor; bunu sadece kremayerin şekli sağlıyor. Dinamik direksiyon ise oranı ayrıca hıza göre değiştirebiliyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Ohne Hilfe wäre das Lenken im Stand sehr schwer, denn auf jedem Vorderrad lastet oft mehr als eine halbe Tonne. Die Servolenkung liefert den größten Teil der Kraft.",
+        "Beim Parken gibt es viel Unterstützung, bei hohem Tempo wenig. So bleibt das Auto auf der Autobahn ruhig und in der Stadt leichtgängig.",
+        "Energie: Die alte Hydraulikpumpe lief ständig mit. Der Elektromotor braucht bei Geradeausfahrt fast keine Energie. Audi nannte bis zu 0,3 Liter weniger Verbrauch pro 100 km.",
+        "Grundlage für Assistenz: Nur weil ein Motor selbst lenken kann, sind Spurhalten, automatisches Einparken und Ausweichhilfe möglich."
+      ],
+      "tr": [
+        "Destek olmasa dururken direksiyon çevirmek çok zor olurdu, çünkü her ön tekerlekte çoğu zaman yarım tondan fazla yük var. Servo direksiyon kuvvetin büyük kısmını sağlıyor.",
+        "Park ederken çok, yüksek hızda az destek var. Araç böylece otoyolda sakin, şehirde hafif kalıyor.",
+        "Enerji: Eski hidrolik pompa sürekli dönüyordu. Elektrik motoru düz giderken neredeyse hiç enerji harcamıyor. Audi 100 km'de 0,3 litreye kadar daha az tüketimden söz etti.",
+        "Asistanların temeli: Şeritte tutma, otomatik park ve kaçınma desteği ancak bir motor kendisi direksiyon çevirebildiği için mümkün."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert die Servolenkung?",
+      "titel_tr": "Servo direksiyon nasıl çalışır?",
+      "de": [
+        "Ein Drehmomentsensor misst, wie stark der Fahrer am Lenkrad dreht. Dazu verdreht sich ein dünner Stab (Drehstab) um wenige Grad.",
+        "Das Steuergerät berechnet aus Handmoment, Tempo und Lenkwinkel die Unterstützung. Der Elektromotor drückt die Zahnstange über ein Getriebe nach links oder rechts.",
+        "Aktive Rückstellung: Nach der Kurve hilft der Motor, das Lenkrad sauber in die Mitte zu bringen.",
+        "Zusammenspiel mit dem ESC: Bremst das Auto auf einseitig glatter Straße, gibt die Lenkung einen spürbaren Impuls in die richtige Richtung. Die Entscheidung bleibt beim Fahrer."
+      ],
+      "tr": [
+        "Bir tork sensörü sürücünün direksiyonu ne kadar kuvvetli çevirdiğini ölçüyor. Bunun için ince bir çubuk (burulma çubuğu) birkaç derece burkuluyor.",
+        "Kontrol ünitesi el torku, hız ve direksiyon açısından desteği hesaplıyor. Elektrik motoru kremayeri bir dişli üzerinden sola veya sağa itiyor.",
+        "Aktif geri toplama: Viraj sonrası motor direksiyonun düzgünce ortaya gelmesine yardım ediyor.",
+        "ESC ile iş birliği: Bir tarafı kaygan yolda fren yapılırsa direksiyon doğru yöne hissedilir bir dürtü veriyor. Karar sürücüde kalıyor."
+      ]
+    },
+    {
+      "titel_de": "Progressiv und dynamisch",
+      "titel_tr": "Progresif ve dinamik",
+      "de": [
+        "Progressivlenkung: Die Zähne der Zahnstange stehen in der Mitte anders als außen. Kleine Lenkwinkel wirken ruhig, große sehr direkt. Das spart Kurbeln beim Rangieren.",
+        "Diese Kennlinie ist fest eingebaut und braucht keine Elektronik.",
+        "Dynamiklenkung: Ein Überlagerungsgetriebe in der Lenksäule addiert einen Winkel zum Lenkradwinkel oder zieht ihn ab. Ein Elektromotor treibt dieses Wellgetriebe (Harmonic Drive) an.",
+        "Die Übersetzung ändert sich dabei um fast 100 %. Bei langsamer Fahrt genügen etwa zwei Lenkradumdrehungen von Anschlag zu Anschlag.",
+        "Im Grenzbereich kann die Dynamiklenkung kurz gegenlenken und das ESC unterstützen, oft bevor eine Bremse eingreifen muss."
+      ],
+      "tr": [
+        "Progresif direksiyon: Kremayerin dişleri ortada ve kenarlarda farklı aralıkta. Küçük açılar sakin, büyük açılar çok direkt etki ediyor. Manevrada daha az çevirmek yetiyor.",
+        "Bu özellik mekanik olarak sabit, elektroniğe ihtiyaç duymuyor.",
+        "Dinamik direksiyon: Direksiyon kolonundaki bir bindirme dişlisi, direksiyon açısına bir açı ekliyor veya çıkarıyor. Bu harmonik dişliyi (harmonic drive) bir elektrik motoru çeviriyor.",
+        "Oran böylece neredeyse %100 değişiyor. Yavaş sürüşte bir uçtan diğerine yaklaşık iki tur yetiyor.",
+        "Sınır durumda dinamik direksiyon kısa süre ters yöne çevirip ESC'ye yardım edebiliyor, çoğu zaman fren müdahalesine gerek kalmadan."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanım",
+      "de": [
+        "Über Audi drive select: comfort lenkt leichter, dynamic straffer und mit Dynamiklenkung auch direkter.",
+        "Fällt die Unterstützung aus, leuchtet ein Lenkradsymbol. Lenken geht weiterhin mechanisch, aber mit deutlich mehr Kraft.",
+        "Gelb bedeutet meist reduzierte Unterstützung, Rot bedeutet sofort sicher anhalten."
+      ],
+      "tr": [
+        "Audi drive select ile: comfort daha hafif, dynamic daha sert, dinamik direksiyonla birlikte daha da direkt.",
+        "Destek kesilirse direksiyon simgesi yanıyor. Mekanik olarak direksiyon hâlâ çevriliyor ama çok daha fazla kuvvet gerekiyor.",
+        "Sarı çoğunlukla azalmış destek, kırmızı hemen güvenle durma anlamına geliyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Ein Zahnstangenmodell liefert die Gegenkraft abhängig von Tempo, Querbeschleunigung und Reibwert. Manche Prüfstände nutzen dafür einen echten Motor, der gegen die Lenkung drückt.",
+        "Unterstützungskennlinie: gleiches Handmoment bei 0, 50 und 130 km/h vorgeben und die Unterstützung vergleichen. Sie muss mit dem Tempo sinken.",
+        "Fremdanforderung: Spurhalteassistent oder Parkassistent fordert ein Moment an. Dabei prüfen, ob die Begrenzung greift und der Fahrer jederzeit übersteuern kann.",
+        "Unterspannung: Bordnetzspannung absenken, z. B. beim Motorstart. Die Unterstützung soll sanft abnehmen und sanft zurückkehren.",
+        "Sicherheitsfall: ungewolltes Lenkmoment ist einer der kritischsten Fehler überhaupt (oft ASIL D). Fehlerhafte Sensorsignale müssen in Millisekunden erkannt werden."
+      ],
+      "tr": [
+        "Kremayer modeli hız, yanal ivme ve sürtünmeye göre karşı kuvveti veriyor. Bazı test düzenekleri bunun için direksiyona karşı iten gerçek bir motor kullanıyor.",
+        "Destek eğrisi: 0, 50 ve 130 km/s'de aynı el torku veriliyor ve destek karşılaştırılıyor. Hız arttıkça azalmalı.",
+        "Dış istek: Şerit veya park asistanı tork istiyor. Sınırlama çalışıyor mu ve sürücü her an üstünlüğü alabiliyor mu kontrol ediliyor.",
+        "Düşük gerilim: Şebeke gerilimi düşürülüyor, ör. motor çalışırken. Destek yumuşakça azalıp yumuşakça geri gelmeli.",
+        "Güvenlik durumu: İstenmeyen direksiyon torku en kritik hatalardan biri (çoğu zaman ASIL D). Hatalı sensör sinyalleri milisaniyeler içinde fark edilmeli."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Zahnstange",
+      "tr": "Kremayer",
+      "erklaerung_tr": "Direksiyonun dönüşünü tekerlekler için sağa sola harekete çeviren dişli çubuk."
+    },
+    {
+      "de": "Lenkübersetzung",
+      "tr": "Direksiyon oranı",
+      "erklaerung_tr": "Direksiyon açısının tekerlek açısına oranı."
+    },
+    {
+      "de": "Handmoment",
+      "tr": "El torku",
+      "erklaerung_tr": "Sürücünün direksiyona uyguladığı tork."
+    },
+    {
+      "de": "Überlagerungslenkung",
+      "tr": "Bindirmeli direksiyon",
+      "erklaerung_tr": "Sürücünün açısına ek açı bindiren sistem."
+    },
+    {
+      "de": "Wellgetriebe (Harmonic Drive)",
+      "tr": "Harmonik dişli",
+      "erklaerung_tr": "Esnek bir halkayla çalışan, küçük, boşluksuz ve yüksek oranlı dişli."
+    },
+    {
+      "de": "Rückstellung",
+      "tr": "Geri toplama",
+      "erklaerung_tr": "Direksiyonun viraj sonrası ortaya dönmesi."
+    },
+    {
+      "de": "ASIL",
+      "tr": "ASIL",
+      "erklaerung_tr": "ISO 26262'ye göre güvenlik seviyesi; D en yüksek."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Warum spart die elektromechanische Lenkung Energie?",
+      "frage_tr": "Elektromekanik direksiyon neden enerji tasarrufu sağlıyor?",
+      "antwort_de": "Der Motor arbeitet nur beim Lenken, eine Hydraulikpumpe läuft ständig mit.",
+      "antwort_tr": "Motor sadece direksiyon çevrilirken çalışıyor, hidrolik pompa ise sürekli dönüyor."
+    },
+    {
+      "frage_de": "Was unterscheidet Progressiv- und Dynamiklenkung?",
+      "frage_tr": "Progresif ve dinamik direksiyonun farkı ne?",
+      "antwort_de": "Die Progressivlenkung hat eine feste, mechanische Kennlinie. Die Dynamiklenkung ändert die Übersetzung elektronisch je nach Tempo.",
+      "antwort_tr": "Progresifte sabit, mekanik bir karakteristik var. Dinamik direksiyon oranı hıza göre elektronik olarak değiştiriyor."
+    },
+    {
+      "frage_de": "Was misst der Drehmomentsensor?",
+      "frage_tr": "Tork sensörü ne ölçüyor?",
+      "antwort_de": "Wie stark der Fahrer am Lenkrad dreht.",
+      "antwort_tr": "Sürücünün direksiyonu ne kadar kuvvetli çevirdiğini."
+    },
+    {
+      "frage_de": "Kann man bei Ausfall der Servolenkung noch lenken?",
+      "frage_tr": "Servo arızalanınca hâlâ direksiyon çevrilebiliyor mu?",
+      "antwort_de": "Ja, mechanisch, aber mit deutlich mehr Kraft.",
+      "antwort_tr": "Evet, mekanik olarak, ama çok daha fazla kuvvetle."
+    },
+    {
+      "frage_de": "Welche Assistenten brauchen eine elektrische Lenkung?",
+      "frage_tr": "Hangi asistanlar elektrikli direksiyona ihtiyaç duyuyor?",
+      "antwort_de": "Zum Beispiel Spurhalteassistent, Parkassistent und Ausweichassistent.",
+      "antwort_tr": "Örneğin şerit takip asistanı, park asistanı ve kaçınma asistanı."
+    }
+  ]
+}

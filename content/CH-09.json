@@ -1,0 +1,165 @@
+{
+  "id": "CH-09",
+  "titel_de": "Zentraler Fahrdynamikregler und Fahrdynamik-Koordination",
+  "titel_tr": "Merkezi sürüş dinamiği kontrolü ve koordinasyonu",
+  "gelernt_am": "2026-12-24",
+  "kurz": {
+    "de": "Lenkung, Bremse, Dämpfer, Allradantrieb und Hinterachslenkung beeinflussen alle, wie ein Auto fährt. Früher regelte jedes System für sich. Ein zentraler Fahrdynamikregler verteilt die Aufgabe so, dass alle zusammenarbeiten und sich nicht gegenseitig stören.",
+    "tr": "Direksiyon, fren, amortisör, dört çeker ve arka aks yönlendirmesi, aracın nasıl gittiğini birlikte etkiliyor. Eskiden her sistem kendi başına çalışıyordu. Merkezi sürüş dinamiği kontrolü görevi öyle paylaştırıyor ki hepsi birlikte çalışıyor ve birbirini bozmuyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Ein Beispiel: In einer schnellen Kurve will das ESC ein Rad bremsen, der Allrad mehr Kraft nach hinten geben und der Dämpfer straffer werden. Ohne Absprache heben sich die Eingriffe teilweise auf.",
+        "Der zentrale Regler berechnet zuerst, wie sich das Auto bewegen soll. Erst danach entscheidet er, welches System welchen Teil übernimmt.",
+        "Der Fahrer merkt davon ein Auto, das sich aus einem Guss anfühlt: Es lenkt genauer ein und braucht weniger harte ESC-Eingriffe."
+      ],
+      "tr": [
+        "Bir örnek: Hızlı bir virajda ESC bir tekerleği frenlemek, dört çeker arkaya daha fazla güç vermek, amortisör sertleşmek istiyor. Anlaşma olmazsa müdahaleler birbirini kısmen yok ediyor.",
+        "Merkezi kontrol önce aracın nasıl hareket etmesi gerektiğini hesaplıyor. Ancak ondan sonra hangi sistemin hangi kısmı üstleneceğine karar veriyor.",
+        "Sürücü bunu bütünlüklü bir araç olarak hissediyor: Viraja daha net giriyor ve daha az sert ESC müdahalesi gerekiyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Schritt 1, Fahrerwunsch: Aus Lenkwinkel, Gaspedal, Bremse und Tempo berechnet ein einfaches Fahrzeugmodell die gewünschte Gierrate und Beschleunigung.",
+        "Schritt 2, Ist-Zustand: Gierrate, Querbeschleunigung und Raddrehzahlen zeigen, was das Auto wirklich tut. Der Reibwert wird geschätzt.",
+        "Schritt 3, Verteilung: Die Abweichung wird auf die Aktoren aufgeteilt. Sanfte, effiziente Eingriffe wie Momentenverteilung oder Hinterachslenkung kommen zuerst, Bremseingriffe zuletzt.",
+        "Vorausschau: Schon das Einlenken verrät, dass gleich eine Kurve kommt. Dämpfer und Allradkupplung können sich vorbereiten, bevor Querkräfte entstehen."
+      ],
+      "tr": [
+        "1. adım, sürücü isteği: Basit bir araç modeli direksiyon açısı, gaz, fren ve hızdan istenen savrulma hızını ve ivmeyi hesaplıyor.",
+        "2. adım, gerçek durum: Savrulma hızı, yanal ivme ve tekerlek hızları aracın gerçekte ne yaptığını gösteriyor. Sürtünme katsayısı tahmin ediliyor.",
+        "3. adım, dağıtım: Sapma aktüatörlere paylaştırılıyor. Önce tork dağıtımı veya arka aks yönlendirmesi gibi yumuşak ve verimli müdahaleler, en son fren geliyor.",
+        "Öngörü: Direksiyonun çevrilmeye başlaması birazdan viraj geleceğini belli ediyor. Amortisör ve dört çeker kavraması yanal kuvvet oluşmadan hazırlanabiliyor."
+      ]
+    },
+    {
+      "titel_de": "Entwicklung bei Audi",
+      "titel_tr": "Audi'de gelişimi",
+      "de": [
+        "2015, Audi Q7: Die elektronische Fahrwerkplattform (ECP) vernetzt erstmals mehrere Fahrwerksysteme in einem Steuergerät, rund 20 Teilnehmer.",
+        "2020, A3 und S3: Die modulare Fahrdynamikregelung verbindet Allradkupplung, ESC und adaptive Dämpfer auch in der Kompaktklasse.",
+        "2020, Vision: Audi beschreibt einen zentralen Fahrdynamikrechner, der etwa zehnmal so schnell rechnet und bis zu 90 Teilnehmer steuern kann, für Verbrenner, Hybride und Elektroautos.",
+        "E³-Architektur: Der Domänenrechner HCP1 ist für Antrieb und Fahrwerk zuständig. Damit liegen Antrieb, Rekuperation und Fahrwerk in einer Hand."
+      ],
+      "tr": [
+        "2015, Audi Q7: Elektronik şasi platformu (ECP) ilk kez birden çok şasi sistemini tek kontrol ünitesinde bağlıyor, yaklaşık 20 katılımcı.",
+        "2020, A3 ve S3: Modüler sürüş dinamiği kontrolü dört çeker kavramasını, ESC'yi ve adaptif amortisörleri kompakt sınıfta da birleştiriyor.",
+        "2020, vizyon: Audi, yaklaşık on kat hızlı hesaplayan ve 90'a kadar katılımcıyı yönetebilen merkezi bir sürüş dinamiği bilgisayarı anlatıyor; yanmalı, hibrit ve elektrikli araçlar için.",
+        "E³ mimarisi: HCP1 alan bilgisayarı tahrik ve şasiden sorumlu. Böylece tahrik, geri kazanım ve şasi tek elde."
+      ]
+    },
+    {
+      "titel_de": "Was merkt der Fahrer?",
+      "titel_tr": "Sürücü ne fark ediyor?",
+      "de": [
+        "Audi drive select verändert mehrere Systeme gleichzeitig und passend zueinander, nicht nur das Gaspedal.",
+        "Radselektive Momentensteuerung: Verliert das kurveninnere Vorderrad Halt, wird es leicht gebremst. Das Auto bleibt auf der Linie, oft ohne dass eine Kontrollleuchte blinkt.",
+        "Neuere Modelle wie S5 und S6 e-tron bieten einen Modus dynamic plus, der mehr Heckdynamik erlaubt."
+      ],
+      "tr": [
+        "Audi drive select sadece gaz pedalını değil, birden fazla sistemi aynı anda ve birbirine uygun şekilde değiştiriyor.",
+        "Tekerlek bazlı tork kontrolü: Virajın içindeki ön tekerlek tutunmayı kaybederse hafifçe frenleniyor. Araç çizgisinde kalıyor, çoğu zaman uyarı lambası bile yanmadan.",
+        "S5 ve S6 e-tron gibi yeni modellerde, arkanın daha hareketli olmasına izin veren dynamic plus modu var."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Hier lohnt ein Verbund-HiL: Fahrwerk-, Brems-, Lenk- und Antriebssteuergeräte laufen gemeinsam an einem Fahrdynamikmodell. Einzeltests zeigen die Wechselwirkungen nicht.",
+        "Standardmanöver fahren: doppelter Spurwechsel, stationäre Kreisfahrt und Lenkwinkelsprung. Verglichen werden Gierrate, Schwimmwinkel und Querbeschleunigung.",
+        "Reihenfolge der Eingriffe: Bei leichter Abweichung darf nur das sanfte Mittel arbeiten, die Bremse erst bei großer Abweichung.",
+        "Ausfall eines Aktors: z. B. die Hinterachslenkung wird abgeschaltet. Der Regler muss die Aufgabe auf die übrigen Systeme verteilen und das Auto stabil halten.",
+        "Zeitverhalten: Buslaufzeiten künstlich verlängern und prüfen, ab wann die Regelung zu schwingen beginnt."
+      ],
+      "tr": [
+        "Burada bütünleşik HiL değerli: Şasi, fren, direksiyon ve tahrik üniteleri tek bir araç dinamiği modelinde birlikte çalışıyor. Tekil testler etkileşimleri göstermiyor.",
+        "Standart manevralar: çift şerit değiştirme, sabit daire sürüşü ve ani direksiyon açısı. Savrulma hızı, kayma açısı ve yanal ivme karşılaştırılıyor.",
+        "Müdahale sırası: Küçük sapmada sadece yumuşak araç çalışmalı, fren ancak büyük sapmada.",
+        "Bir aktüatörün arızası: ör. arka aks yönlendirmesi kapatılıyor. Kontrol, görevi kalan sistemlere paylaştırmalı ve aracı dengede tutmalı.",
+        "Zamanlama: Veri yolu gecikmesi yapay olarak uzatılıyor ve kontrolün ne zaman salınmaya başladığı inceleniyor."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Gierrate",
+      "tr": "Savrulma hızı",
+      "erklaerung_tr": "Aracın dikey ekseni etrafında ne kadar hızlı döndüğü."
+    },
+    {
+      "de": "Querbeschleunigung",
+      "tr": "Yanal ivme",
+      "erklaerung_tr": "Virajda yana doğru etkiyen ivme."
+    },
+    {
+      "de": "Schwimmwinkel",
+      "tr": "Kayma açısı",
+      "erklaerung_tr": "Aracın baktığı yön ile gittiği yön arasındaki açı."
+    },
+    {
+      "de": "Aktor",
+      "tr": "Aktüatör",
+      "erklaerung_tr": "Kontrol komutunu harekete çeviren parça, ör. fren veya motor."
+    },
+    {
+      "de": "Reibwert",
+      "tr": "Sürtünme katsayısı",
+      "erklaerung_tr": "Lastik ile yol arasındaki tutunmanın ölçüsü."
+    },
+    {
+      "de": "Vernetzte Regelung",
+      "tr": "Ağ bağlantılı kontrol",
+      "erklaerung_tr": "Birden çok sistemin ortak hedefe göre birlikte ayarlanması."
+    },
+    {
+      "de": "Verbund-HiL",
+      "tr": "Bütünleşik HiL",
+      "erklaerung_tr": "Birden çok gerçek kontrol ünitesinin birlikte test edildiği HiL."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Welches Problem löst ein zentraler Fahrdynamikregler?",
+      "frage_tr": "Merkezi sürüş dinamiği kontrolü hangi sorunu çözüyor?",
+      "antwort_de": "Einzelne Systeme arbeiten sonst nebeneinander und stören sich teilweise.",
+      "antwort_tr": "Aksi halde tek tek sistemler yan yana çalışıp birbirini kısmen bozuyor."
+    },
+    {
+      "frage_de": "Warum kommt die Bremse zuletzt?",
+      "frage_tr": "Fren neden en son geliyor?",
+      "antwort_de": "Sie kostet Tempo und Energie und ist deutlicher spürbar als Momentenverteilung.",
+      "antwort_tr": "Hız ve enerji kaybettiriyor, tork dağıtımından daha belirgin hissediliyor."
+    },
+    {
+      "frage_de": "Was war die ECP?",
+      "frage_tr": "ECP neydi?",
+      "antwort_de": "Die elektronische Fahrwerkplattform, 2015 im Q7 eingeführt.",
+      "antwort_tr": "2015'te Q7 ile gelen elektronik şasi platformu."
+    },
+    {
+      "frage_de": "Wie kann der Regler vorausschauen?",
+      "frage_tr": "Kontrol nasıl öngörüde bulunabiliyor?",
+      "antwort_de": "Er wertet schon die Lenkbewegung aus, bevor Querkräfte entstehen.",
+      "antwort_tr": "Yanal kuvvet oluşmadan direksiyon hareketini değerlendiriyor."
+    },
+    {
+      "frage_de": "Warum braucht man dafür einen Verbund-HiL?",
+      "frage_tr": "Bunun için neden bütünleşik HiL gerekiyor?",
+      "antwort_de": "Nur dort sieht man, wie mehrere Steuergeräte aufeinander reagieren.",
+      "antwort_tr": "Birden çok kontrol ünitesinin birbirine nasıl tepki verdiği ancak orada görülüyor."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi – A3 Sportback: Fahrwerk (Pressemitteilung)",
+      "url": "https://www.audi.com/en/more-dynamic-than-ever-the-new-audi-a3-sportback-2020-12699/suspension-12706"
+    }
+  ]
+}

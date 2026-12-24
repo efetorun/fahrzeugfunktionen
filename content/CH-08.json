@@ -1,0 +1,167 @@
+{
+  "id": "CH-08",
+  "titel_de": "Reifendruckkontrolle",
+  "titel_tr": "Lastik basıncı kontrolü",
+  "gelernt_am": "2026-12-24",
+  "kurz": {
+    "de": "Die Reifendruckkontrolle warnt, wenn ein Reifen Luft verliert. Das indirekte System rechnet das aus den Raddrehzahlen der ABS-Sensoren aus, ganz ohne Sensor im Reifen. Das direkte System misst Druck und Temperatur mit einem Funksensor in jedem Rad.",
+    "tr": "Lastik basıncı kontrolü, bir lastik hava kaybedince uyarıyor. Dolaylı sistem bunu lastikte hiç sensör olmadan ABS sensörlerinin tekerlek hızlarından hesaplıyor. Doğrudan sistem ise her tekerlekteki telsiz sensörle basınç ve sıcaklığı ölçüyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Warum ist das wichtig?",
+      "titel_tr": "Bu neden önemli?",
+      "de": [
+        "Zu wenig Druck verformt den Reifen stärker. Er wird heiß, nutzt sich außen ab und kann im Extremfall platzen.",
+        "Auch der Verbrauch steigt, weil der Rollwiderstand zunimmt. Beim Elektroauto kostet das direkt Reichweite.",
+        "Schleichender Druckverlust fällt mit bloßem Auge kaum auf. Ein moderner Reifen sieht auch mit 0,5 bar zu wenig noch normal aus.",
+        "In der EU ist ein Reifendrucksystem für neue Pkw seit 2014 Pflicht. Die Anforderungen stehen in der UN-Regelung Nr. 141."
+      ],
+      "tr": [
+        "Düşük basınç lastiği daha fazla eziyor. Lastik ısınıyor, kenarlardan aşınıyor ve uç durumda patlayabiliyor.",
+        "Yuvarlanma direnci arttığı için tüketim de yükseliyor. Elektrikli araçta bu doğrudan menzil kaybı.",
+        "Yavaş hava kaybı gözle zor fark ediliyor. Modern bir lastik 0,5 bar eksikken bile normal görünüyor.",
+        "AB'de yeni binek araçlarda lastik basıncı sistemi 2014'ten beri zorunlu. Gereklilikler 141 sayılı BM düzenlemesinde yer alıyor."
+      ]
+    },
+    {
+      "titel_de": "Indirektes System",
+      "titel_tr": "Dolaylı sistem",
+      "de": [
+        "Prinzip 1, Abrollumfang: Ein Reifen mit weniger Luft hat einen etwas kleineren wirksamen Radius. Das Rad dreht sich bei gleichem Tempo etwas schneller. Die Software vergleicht alle vier Räder.",
+        "Prinzip 2, Schwingung: Jeder Reifen schwingt beim Rollen mit einer eigenen Frequenz. Sinkt der Druck, ändern sich Frequenz und Stärke. So erkennt das System auch, wenn alle vier Reifen gleichmäßig Luft verlieren.",
+        "Vorteile: keine Sensoren im Rad, kein Zusatzgewicht, keine Batterie, keine Mehrkosten bei Winterreifen.",
+        "Nachteile: Es zeigt keinen Druckwert in bar, braucht Fahrzeit zum Lernen und muss nach jeder Druckänderung neu gespeichert werden."
+      ],
+      "tr": [
+        "1. ilke, yuvarlanma çevresi: Havası azalan lastiğin etkin yarıçapı biraz küçülüyor. Aynı hızda tekerlek biraz daha hızlı dönüyor. Yazılım dört tekerleği karşılaştırıyor.",
+        "2. ilke, titreşim: Her lastik dönerken kendine özgü bir frekansta titreşiyor. Basınç düşünce frekans ve şiddet değişiyor. Sistem böylece dört lastik birlikte hava kaybettiğinde de bunu fark ediyor.",
+        "Avantajları: tekerlekte sensör yok, ek ağırlık yok, pil yok, kış lastiğinde ek masraf yok.",
+        "Dezavantajları: Basıncı bar olarak göstermiyor, öğrenmek için sürüş süresi istiyor ve her basınç değişikliğinden sonra yeniden kaydedilmesi gerekiyor."
+      ]
+    },
+    {
+      "titel_de": "Direktes System",
+      "titel_tr": "Doğrudan sistem",
+      "de": [
+        "In jedem Rad sitzt am Ventil eine kleine Elektronik mit Druck- und Temperatursensor, Batterie und Funksender (in Europa 433 MHz).",
+        "Das Auto zeigt echte Werte für jedes Rad und warnt schneller, auch kurz nach dem Losfahren.",
+        "Temperatur zählt mit: Pro 10 °C ändert sich der Druck um etwa 0,1 bar. Das System rechnet das heraus, damit ein heißer Reifen nicht fälschlich als gut gefüllt gilt.",
+        "Nachteile: Kosten für einen zweiten Radsatz, und die Batterie hält typischerweise fünf bis zehn Jahre."
+      ],
+      "tr": [
+        "Her tekerlekte sibopta basınç ve sıcaklık sensörlü, pilli ve telsiz vericili (Avrupa'da 433 MHz) küçük bir elektronik var.",
+        "Araç her tekerlek için gerçek değerleri gösteriyor ve yola çıktıktan kısa süre sonra bile daha hızlı uyarıyor.",
+        "Sıcaklık da önemli: Her 10 °C'de basınç yaklaşık 0,1 bar değişiyor. Sistem bunu hesaba katıyor ki sıcak lastik yanlışlıkla dolu sayılmasın.",
+        "Dezavantajları: ikinci tekerlek takımı için masraf var ve pil genellikle beş ile on yıl dayanıyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanım",
+      "de": [
+        "Die gelbe Warnleuchte (Reifen mit Ausrufezeichen) bedeutet: bald anhalten, Reifen ansehen, Druck prüfen.",
+        "Nach Aufpumpen, Reifen- oder Radwechsel speichert man im MMI die neuen Drücke. Sonst vergleicht das System mit alten Werten.",
+        "Wichtig: Speichern darf man nur bei korrektem Druck. Wer einen platten Reifen bestätigt, macht ihn für das System zum Normalfall."
+      ],
+      "tr": [
+        "Sarı uyarı lambası (ünlemli lastik) şu demek: yakında dur, lastiklere bak, basıncı ölç.",
+        "Hava basma, lastik veya tekerlek değişiminden sonra yeni basınçlar MMI'dan kaydediliyor. Yoksa sistem eski değerlerle karşılaştırıyor.",
+        "Önemli: Sadece basınç doğruyken kaydedilmeli. İnik lastiği onaylayan, bunu sistem için normal hale getiriyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Indirekt: Raddrehzahlsignale einzeln verändern. Schon wenige Promille Unterschied stehen für Druckverlust. Schwingungsanteile werden dem Signal überlagert.",
+        "Zeitvorgaben: Nach UN R141 muss ein einzelner Druckverlust von 20 % innerhalb von zehn Minuten Fahrzeit gemeldet werden, ein gleichmäßiger Verlust an allen Rädern innerhalb von 60 Minuten.",
+        "Fehlwarnungen: Kurvenfahrt, starke Beschleunigung, Schneeketten oder ungleiche Beladung simulieren. Hier darf keine Warnung kommen.",
+        "Direkt: Funktelegramme der vier Sensoren simulieren, auch mit fremden Kennungen vom Nachbarauto. Diese müssen ignoriert werden.",
+        "Fehlerfall: Sensor sendet nicht oder ABS-Signal fehlt. Dann erscheint eine Systemstörung, nicht die Meldung für zu wenig Druck."
+      ],
+      "tr": [
+        "Dolaylı: Tekerlek hız sinyalleri tek tek değiştiriliyor. Binde birkaç fark bile basınç kaybını temsil ediyor. Sinyale titreşim bileşenleri de ekleniyor.",
+        "Süre şartları: UN R141'e göre tek lastikteki %20 kayıp on dakikalık sürüş içinde, bütün lastiklerdeki eşit kayıp 60 dakika içinde bildirilmeli.",
+        "Yanlış uyarı: Viraj, güçlü hızlanma, kar zinciri veya dengesiz yük simüle ediliyor. Burada uyarı gelmemeli.",
+        "Doğrudan: Dört sensörün telsiz mesajları simüle ediliyor, yandaki araca ait yabancı kimliklerle birlikte. Bunlar yok sayılmalı.",
+        "Arıza: Sensör göndermiyor veya ABS sinyali yok. O zaman düşük basınç değil, sistem arızası mesajı çıkmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Indirekte Messung",
+      "tr": "Dolaylı ölçüm",
+      "erklaerung_tr": "Basıncın sensör olmadan tekerlek hızından çıkarılması."
+    },
+    {
+      "de": "Abrollumfang",
+      "tr": "Yuvarlanma çevresi",
+      "erklaerung_tr": "Tekerleğin bir turda aldığı yol."
+    },
+    {
+      "de": "Eigenfrequenz",
+      "tr": "Doğal frekans",
+      "erklaerung_tr": "Bir cismin kendiliğinden titreştiği frekans."
+    },
+    {
+      "de": "Rollwiderstand",
+      "tr": "Yuvarlanma direnci",
+      "erklaerung_tr": "Lastiğin ezilmesinden doğan sürüş direnci."
+    },
+    {
+      "de": "Fülldruck",
+      "tr": "Lastik basıncı",
+      "erklaerung_tr": "Lastiğin içindeki hava basıncı, bar olarak."
+    },
+    {
+      "de": "Schleichender Plattfuß",
+      "tr": "Yavaş inen lastik",
+      "erklaerung_tr": "Fark edilmeden azar azar hava kaçıran lastik."
+    },
+    {
+      "de": "Anlernen / Speichern",
+      "tr": "Öğretme / kaydetme",
+      "erklaerung_tr": "Doğru basıncın sisteme referans olarak tanıtılması."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Wie erkennt das indirekte System einen Druckverlust?",
+      "frage_tr": "Dolaylı sistem basınç kaybını nasıl anlıyor?",
+      "antwort_de": "Das betroffene Rad dreht sich etwas schneller, und sein Schwingungsverhalten ändert sich.",
+      "antwort_tr": "İlgili tekerlek biraz daha hızlı dönüyor ve titreşim davranışı değişiyor."
+    },
+    {
+      "frage_de": "Warum reicht der Drehzahlvergleich allein nicht?",
+      "frage_tr": "Neden sadece hız karşılaştırması yetmiyor?",
+      "antwort_de": "Verlieren alle vier Reifen gleich viel Luft, gibt es keinen Unterschied. Dafür braucht man die Schwingungsanalyse.",
+      "antwort_tr": "Dört lastik de eşit hava kaybederse fark oluşmuyor. Bunun için titreşim analizi gerekiyor."
+    },
+    {
+      "frage_de": "Was muss man nach dem Aufpumpen tun?",
+      "frage_tr": "Hava bastıktan sonra ne yapılmalı?",
+      "antwort_de": "Die Reifendrücke im MMI neu speichern.",
+      "antwort_tr": "Lastik basınçlarını MMI'dan yeniden kaydetmek."
+    },
+    {
+      "frage_de": "Was zeigt das direkte System zusätzlich?",
+      "frage_tr": "Doğrudan sistem ek olarak ne gösteriyor?",
+      "antwort_de": "Den tatsächlichen Druck pro Rad.",
+      "antwort_tr": "Her tekerleğin gerçek basıncını."
+    },
+    {
+      "frage_de": "Wie viel ändert sich der Druck pro 10 °C?",
+      "frage_tr": "Her 10 °C'de basınç ne kadar değişiyor?",
+      "antwort_de": "Etwa 0,1 bar.",
+      "antwort_tr": "Yaklaşık 0,1 bar."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "EUR-Lex – UN-Regelung Nr. 141 (Reifendrucküberwachung)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2018/1593/oj"
+    }
+  ]
+}

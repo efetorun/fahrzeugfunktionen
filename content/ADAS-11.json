@@ -1,0 +1,171 @@
+{
+  "id": "ADAS-11",
+  "titel_de": "Ausweichassistent",
+  "titel_tr": "Kaçınma asistanı",
+  "gelernt_am": "2026-12-24",
+  "kurz": {
+    "de": "Der Ausweichassistent hilft, wenn Bremsen allein nicht mehr reicht. Lenkt der Fahrer nach einer Warnung um ein Hindernis herum, berechnet das Auto eine passende Spur und unterstützt mit leichtem Lenkmoment. Er arbeitet je nach Modell zwischen etwa 30 und 150 km/h und lenkt nie ohne den Fahrer.",
+    "tr": "Kaçınma asistanı, sadece fren yetmediğinde yardım ediyor. Sürücü uyarıdan sonra engelin etrafından dolaşmak için direksiyonu çevirirse araç uygun bir yol hesaplıyor ve hafif direksiyon torkuyla destekliyor. Modele göre yaklaşık 30 ile 150 km/s arasında çalışıyor ve sürücü olmadan asla direksiyon çevirmiyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Bei hohem Tempo ist Ausweichen oft später möglich als Bremsen. Der Bremsweg wächst mit dem Quadrat der Geschwindigkeit, der Weg zum Ausweichen nur etwa im gleichen Maß wie das Tempo.",
+        "Rechenbeispiel: Bei 100 km/h und 9 m/s² Verzögerung braucht man rund 43 m zum Anhalten. Für 2 m seitlichen Versatz mit 5 m/s² reichen rund 35 m, vereinfacht gerechnet.",
+        "Viele Fahrer lenken im Schreck zu wenig oder reißen das Lenkrad herum. Genau hier hilft die Funktion, eine saubere Linie zu fahren.",
+        "Er gehört zu Audi pre sense front und ergänzt den Notbremsassistenten."
+      ],
+      "tr": [
+        "Yüksek hızda kaçınma çoğu zaman frenden daha geç bir anda bile mümkün. Fren mesafesi hızın karesiyle, kaçınma için gereken yol ise yaklaşık hızla aynı oranda büyüyor.",
+        "Örnek hesap: 100 km/s'de 9 m/s² yavaşlamayla durmak için yaklaşık 43 m gerekiyor. 5 m/s² ile 2 m yana kaymak için, basitleştirilmiş hesapla, yaklaşık 35 m yetiyor.",
+        "Birçok sürücü korkuyla ya çok az çeviriyor ya da direksiyonu birden kırıyor. Fonksiyon tam burada düzgün bir çizgi izlemeye yardım ediyor.",
+        "Audi pre sense front'un parçası ve acil fren asistanını tamamlıyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Schritt 1, erkennen: Radar und Frontkamera, bei einigen Modellen auch der Laserscanner, messen Abstand, Breite und Versatz des Hindernisses.",
+        "Schritt 2, warnen: Erst kommen Anzeige und Ton, dann ein kurzer Bremsruck als Akutwarnung. Vorher greift der Ausweichassistent nicht ein.",
+        "Schritt 3, Spur berechnen: Das System ermittelt eine Ausweichbahn links oder rechts am Hindernis vorbei.",
+        "Schritt 4, unterstützen: Sobald der Fahrer aktiv lenkt, gibt die Servolenkung ein kleines zusätzliches Moment in Richtung der berechneten Bahn. Bei einigen Modellen werden dazu einzelne Räder gebremst.",
+        "Schritt 5, zurücklenken: Auch das Stabilisieren hinter dem Hindernis wird unterstützt. Dort geraten viele Autos ins Schleudern."
+      ],
+      "tr": [
+        "1. adım, algılama: Radar ve ön kamera, bazı modellerde lazer tarayıcı da, engelin mesafesini, genişliğini ve yana kayıklığını ölçüyor.",
+        "2. adım, uyarma: Önce gösterge ve ses, sonra akut uyarı olarak kısa bir fren darbesi geliyor. Bundan önce kaçınma asistanı müdahale etmiyor.",
+        "3. adım, yol hesaplama: Sistem engelin solundan veya sağından geçen bir kaçınma yolu buluyor.",
+        "4. adım, destekleme: Sürücü aktif olarak direksiyonu çevirince servo, hesaplanan yola doğru küçük bir ek tork veriyor. Bazı modellerde ayrıca tek tek tekerlekler frenleniyor.",
+        "5. adım, geri toplama: Engelden sonra dengelenme de destekleniyor. Birçok araç tam orada savruluyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Es gibt keinen eigenen Schalter für die Notsituation. Die Funktion ist Teil der pre sense Einstellungen im MMI.",
+        "Ohne aktives Lenken des Fahrers passiert nichts. Ist der letzte mögliche Ausweichpunkt vorbei, gibt es ebenfalls keine Hilfe.",
+        "Das System garantiert nicht, dass die Nachbarspur frei ist. Diese Entscheidung trifft der Fahrer.",
+        "Glätte, starker Regen oder verschmutzte Sensoren verringern die Wirkung. Physik lässt sich nicht überlisten."
+      ],
+      "tr": [
+        "Acil durum için ayrı bir düğme yok. Fonksiyon MMI'daki pre sense ayarlarının parçası.",
+        "Sürücü aktif olarak çevirmezse hiçbir şey olmuyor. Son mümkün kaçınma noktası geçildiyse yine yardım yok.",
+        "Sistem yan şeridin boş olduğunu garanti etmiyor. Bu kararı sürücü veriyor.",
+        "Kaygan zemin, şiddetli yağmur veya kirli sensörler etkisini azaltıyor. Fizik kandırılamıyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Frontradar, Frontkamera, je nach Modell Laserscanner: Objekt und Abstand.",
+        "Assistenzsteuergerät: Kritikalität und Ausweichbahn.",
+        "Elektromechanische Lenkung: Zusatzmoment, begrenzt und jederzeit überstimmbar.",
+        "ESC: Stabilisierung und radselektive Bremsung."
+      ],
+      "tr": [
+        "Ön radar, ön kamera, modele göre lazer tarayıcı: nesne ve mesafe.",
+        "Asistan kontrol ünitesi: tehlike derecesi ve kaçınma yolu.",
+        "Elektromekanik direksiyon: sınırlı ve her an aşılabilen ek tork.",
+        "ESC: dengeleme ve tek tekerlek freni."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Grundszenario: stehendes oder langsames Auto voraus, Fahrzeug nähert sich mit 80 km/h, nach der Akutwarnung lenkt ein Fahrermodell aus. Gemessen werden Zusatzmoment und Bahnabweichung.",
+        "Der wichtigste Negativtest: Der Fahrer lenkt nicht. Dann darf kein Lenkmoment kommen, sondern nur Warnung und gegebenenfalls Bremsung.",
+        "Fahrervarianten: zu schwach, passend und zu stark lenken. Die Hilfe muss sich unterschiedlich verhalten und bei zu starkem Lenken eher dämpfen.",
+        "Geschwindigkeitsgrenzen: knapp unter und über der unteren und oberen Grenze testen.",
+        "Geschlossener Regelkreis nötig: Lenkmoment, Zahnstange und Fahrdynamik müssen zusammen simuliert werden, sonst ist die Bahn nicht aussagekräftig."
+      ],
+      "tr": [
+        "Temel senaryo: önde duran veya yavaş araç, 80 km/s ile yaklaşma, akut uyarıdan sonra sürücü modeli direksiyonu çeviriyor. Ek tork ve yoldan sapma ölçülüyor.",
+        "En önemli negatif test: Sürücü direksiyonu çevirmiyor. O zaman direksiyon torku gelmemeli, sadece uyarı ve gerekirse fren olmalı.",
+        "Sürücü çeşitleri: çok zayıf, uygun ve çok sert çevirme. Yardım farklı davranmalı ve çok sert çevirmede daha çok yumuşatmalı.",
+        "Hız sınırları: alt ve üst sınırın hemen altında ve üstünde test ediliyor.",
+        "Kapalı çevrim gerekiyor: direksiyon torku, kremayer ve araç dinamiği birlikte simüle edilmeli, yoksa yol sonucu anlamlı olmuyor."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Ausweichbahn",
+      "tr": "Kaçınma yolu",
+      "erklaerung_tr": "Engelin yanından geçmek için hesaplanan çizgi."
+    },
+    {
+      "de": "Akutwarnung",
+      "tr": "Akut uyarı",
+      "erklaerung_tr": "Kısa fren darbesiyle verilen son uyarı."
+    },
+    {
+      "de": "Lenkmoment",
+      "tr": "Direksiyon torku",
+      "erklaerung_tr": "Direksiyona uygulanan döndürme kuvveti."
+    },
+    {
+      "de": "Seitlicher Versatz",
+      "tr": "Yana kayma",
+      "erklaerung_tr": "Aracın yana doğru aldığı mesafe."
+    },
+    {
+      "de": "Kritikalität",
+      "tr": "Tehlike derecesi",
+      "erklaerung_tr": "Çarpışmanın ne kadar yakın olduğunun ölçüsü, ör. çarpışmaya kalan süre."
+    },
+    {
+      "de": "Übersteuern durch den Fahrer",
+      "tr": "Sürücünün üstünlük alması",
+      "erklaerung_tr": "Sürücünün sistemin müdahalesini her an geçersiz kılabilmesi."
+    },
+    {
+      "de": "Fahrermodell",
+      "tr": "Sürücü modeli",
+      "erklaerung_tr": "Testte gerçek sürücünün yerine direksiyon ve pedalı kullanan simülasyon."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Lenkt der Ausweichassistent selbst um das Hindernis?",
+      "frage_tr": "Kaçınma asistanı engelin etrafından kendisi mi dolaşıyor?",
+      "antwort_de": "Nein, der Fahrer muss aktiv lenken. Das System unterstützt nur.",
+      "antwort_tr": "Hayır, sürücünün aktif çevirmesi gerekiyor. Sistem sadece destekliyor."
+    },
+    {
+      "frage_de": "Warum hilft Ausweichen gerade bei hohem Tempo?",
+      "frage_tr": "Kaçınma neden özellikle yüksek hızda işe yarıyor?",
+      "antwort_de": "Der Bremsweg wächst quadratisch mit dem Tempo, der Ausweichweg nur etwa linear.",
+      "antwort_tr": "Fren mesafesi hızın karesiyle, kaçınma yolu ise yaklaşık doğrusal büyüyor."
+    },
+    {
+      "frage_de": "In welchem Bereich arbeitet die Funktion?",
+      "frage_tr": "Fonksiyon hangi hız aralığında çalışıyor?",
+      "antwort_de": "Je nach Modell etwa zwischen 30 und 150 km/h.",
+      "antwort_tr": "Modele göre yaklaşık 30 ile 150 km/s arasında."
+    },
+    {
+      "frage_de": "Was passiert vor der Lenkhilfe immer?",
+      "frage_tr": "Direksiyon desteğinden önce her zaman ne oluyor?",
+      "antwort_de": "Eine Warnung, zuletzt als Bremsruck.",
+      "antwort_tr": "Bir uyarı, en son fren darbesi olarak."
+    },
+    {
+      "frage_de": "Welcher Test ist besonders wichtig?",
+      "frage_tr": "Hangi test özellikle önemli?",
+      "antwort_de": "Dass ohne Lenken des Fahrers kein Lenkmoment entsteht.",
+      "antwort_tr": "Sürücü çevirmeden direksiyon torku oluşmadığı."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi Technology Lexicon – Assistance systems",
+      "url": "https://www.audi.com/en/audi-technology-lexicon-7180/assistance-systems-16941?set_locale=true"
+    }
+  ]
+}

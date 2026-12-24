@@ -1,0 +1,171 @@
+{
+  "id": "FUT-02",
+  "titel_de": "Premium Platform Electric (PPE)",
+  "titel_tr": "Premium Platform Electric (PPE) platformu",
+  "gelernt_am": "2026-12-24",
+  "kurz": {
+    "de": "Die PPE ist die Elektroplattform für die Mittel- und Oberklasse, gemeinsam entwickelt von Audi und Porsche. Sie bringt 800-Volt-Technik, Schnellladen mit bis zu 270 kW, neue E-Maschinen und die Elektronikarchitektur E³ 1.2 mit. Darauf stehen bei Audi der Q6 e-tron und der A6 e-tron.",
+    "tr": "PPE, Audi ve Porsche'nin birlikte geliştirdiği, orta ve üst sınıf için elektrikli araç platformu. 800 volt teknolojisini, 270 kW'a kadar hızlı şarjı, yeni elektrik motorlarını ve E³ 1.2 elektronik mimarisini getiriyor. Audi'de Q6 e-tron ve A6 e-tron bu platformda."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was ist eine Plattform?",
+      "titel_tr": "Platform nedir?",
+      "de": [
+        "Eine Plattform ist ein technischer Baukasten: Batterie, Antrieb, Achsen, Elektronik und Bodengruppe sind so entworfen, dass verschiedene Autos daraus entstehen.",
+        "Der Vorteil: Teure Entwicklung verteilt sich auf viele Modelle, und trotzdem sind hohe SUV und flache Limousinen möglich.",
+        "Einordnung bei Audi: MEB für kompakte Elektroautos (Q4 e-tron), J1 für den e-tron GT, PPE für Q6 e-tron und A6 e-tron. Die PPC ist das Gegenstück für Verbrenner, etwa A5 und Q5."
+      ],
+      "tr": [
+        "Platform teknik bir yapı seti: Batarya, tahrik, akslar, elektronik ve taban, farklı araçlar üretilebilecek şekilde tasarlanıyor.",
+        "Avantajı: Pahalı geliştirme birçok modele dağılıyor, yine de hem yüksek SUV hem alçak sedan yapılabiliyor.",
+        "Audi'deki yeri: MEB kompakt elektrikliler (Q4 e-tron), J1 e-tron GT, PPE ise Q6 e-tron ve A6 e-tron için. PPC de yanmalı motorlular için karşılığı, ör. A5 ve Q5."
+      ]
+    },
+    {
+      "titel_de": "Batterie und Laden",
+      "titel_tr": "Batarya ve şarj",
+      "de": [
+        "Die große Batterie hat 100 kWh brutto (94,9 kWh netto) und besteht aus nur 12 Modulen mit zusammen 180 prismatischen Zellen. Eine kleinere Version mit 83 kWh nutzt 10 Module.",
+        "Laden mit bis zu 270 kW: von 10 auf 80 % in rund 21 Minuten unter idealen Bedingungen.",
+        "Bankladen: An einer 400-V-Säule teilt sich die 800-V-Batterie elektrisch in zwei Hälften, die parallel mit bis zu 135 kW laden.",
+        "Die Kühlplatte ist in das Batteriegehäuse integriert und trägt mit. Das spart Bauraum und Gewicht."
+      ],
+      "tr": [
+        "Büyük bataryanın brüt kapasitesi 100 kWh (net 94,9 kWh) ve sadece 12 modülde toplam 180 prizmatik hücreden oluşuyor. 83 kWh'lik küçük sürüm 10 modül kullanıyor.",
+        "270 kW'a kadar şarj: ideal koşullarda %10'dan 80'e yaklaşık 21 dakika.",
+        "Bank şarjı: 400 V'luk istasyonda 800 V'luk batarya elektriksel olarak iki yarıya ayrılıyor ve bunlar paralel olarak 135 kW'a kadar şarj oluyor.",
+        "Soğutma plakası batarya gövdesine entegre ve taşıyıcı görevi de var. Bu yer ve ağırlık kazandırıyor."
+      ]
+    },
+    {
+      "titel_de": "Antrieb und Elektronik",
+      "titel_tr": "Tahrik ve elektronik",
+      "de": [
+        "Hinten arbeitet eine permanent erregte Synchronmaschine, bei quattro-Modellen vorn zusätzlich eine Asynchronmaschine, die ohne Strom fast verlustfrei mitläuft.",
+        "Die neuen Maschinen brauchen rund 30 % weniger Bauraum und wiegen rund 20 % weniger als die der ersten e-tron-Generation.",
+        "Leistungselektronik mit Siliziumkarbid (SiC) schaltet mit weniger Verlusten. Audi nennt dafür rund 20 km mehr Reichweite.",
+        "Rund 95 % der alltäglichen Bremsungen übernimmt die Rekuperation. Die Radbremsen kommen nur selten zum Einsatz.",
+        "E³ 1.2: Fünf Hochleistungsrechner (HCP) teilen sich die Aufgaben im Auto. Updates kommen über Funk."
+      ],
+      "tr": [
+        "Arkada kalıcı mıknatıslı senkron motor çalışıyor; quattro modellerinde önde ayrıca akımsızken neredeyse kayıpsız dönen bir asenkron motor var.",
+        "Yeni motorlar ilk e-tron nesline göre yaklaşık %30 daha az yer kaplıyor ve yaklaşık %20 daha hafif.",
+        "Silisyum karbürlü (SiC) güç elektroniği daha az kayıpla anahtarlıyor. Audi bunun için yaklaşık 20 km ek menzil veriyor.",
+        "Günlük frenlemelerin yaklaşık %95'ini geri kazanım üstleniyor. Tekerlek frenleri nadiren kullanılıyor.",
+        "E³ 1.2: Beş yüksek performanslı bilgisayar (HCP) araçtaki görevleri paylaşıyor. Güncellemeler kablosuz geliyor."
+      ]
+    },
+    {
+      "titel_de": "Was merkt der Fahrer?",
+      "titel_tr": "Sürücü ne fark ediyor?",
+      "de": [
+        "Kurze Ladestopps: rund zehn Minuten bringen je nach Modell und Bedingungen bis zu 255 km.",
+        "Mehr Platz: Es gibt keinen Mitteltunnel für Getriebe oder Kardanwelle, und viele Modelle haben zusätzlich einen vorderen Stauraum (Frunk).",
+        "Laden an beiden Seiten: Der Q6 e-tron hat links und rechts einen AC-Anschluss, DC auf einer Seite (je nach Markt)."
+      ],
+      "tr": [
+        "Kısa şarj molaları: yaklaşık on dakika, modele ve koşullara göre 255 km'ye kadar menzil sağlıyor.",
+        "Daha çok yer: Şanzıman veya kardan mili için orta tünel yok; birçok modelde ayrıca önde bir bagaj (frunk) var.",
+        "İki taraftan şarj: Q6 e-tron'da solda ve sağda AC girişi, DC ise tek tarafta (pazara göre değişiyor)."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Eine Plattform testet man einmal gründlich und dann für jede Variante gezielt: Batteriegröße, Heck- oder Allradantrieb, Karosserieform und Markt.",
+        "Variantencodierung: Dasselbe Steuergerät mit unterschiedlicher Codierung starten und prüfen, ob nur die passenden Funktionen aktiv sind.",
+        "800 V am HiL: Meist wird nur die Signalebene simuliert (Spannungs- und Stromwerte, Zellmodell). Echte Hochspannung braucht besondere Schutzmaßnahmen.",
+        "Bankladen: Ladesäule mit 400 V simulieren und den Wechsel der Schaltschütze sowie die Balance beider Hälften beobachten.",
+        "Verbundtest: Fünf HCP-Rechner starten gemeinsam. Startreihenfolge, Netzwerk-Aufwachen und Einschlafen gehören zu den wichtigsten Grundtests."
+      ],
+      "tr": [
+        "Platform bir kez kapsamlı, sonra her varyant için hedefli test ediliyor: batarya boyutu, arkadan itiş veya dört çeker, gövde tipi ve pazar.",
+        "Varyant kodlaması: Aynı kontrol ünitesi farklı kodlamayla başlatılıyor ve sadece uygun fonksiyonların aktif olup olmadığına bakılıyor.",
+        "HiL'de 800 V: Çoğunlukla sadece sinyal seviyesi simüle ediliyor (gerilim ve akım değerleri, hücre modeli). Gerçek yüksek gerilim özel koruma gerektiriyor.",
+        "Bank şarjı: 400 V'luk istasyon simüle ediliyor; kontaktörlerin geçişi ve iki yarının dengesi izleniyor.",
+        "Bütünleşik test: Beş HCP bilgisayarı birlikte açılıyor. Açılış sırası, ağın uyanması ve uykuya geçmesi en önemli temel testlerden."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Plattform",
+      "tr": "Platform",
+      "erklaerung_tr": "Farklı modellerin üretildiği ortak teknik temel."
+    },
+    {
+      "de": "800-Volt-Architektur",
+      "tr": "800 volt mimarisi",
+      "erklaerung_tr": "Daha düşük akımla yüksek şarj gücü sağlayan yüksek gerilim sistemi."
+    },
+    {
+      "de": "Bankladen",
+      "tr": "Bank şarjı",
+      "erklaerung_tr": "800 V bataryanın iki yarıya bölünüp 400 V'ta paralel şarj edilmesi."
+    },
+    {
+      "de": "Siliziumkarbid (SiC)",
+      "tr": "Silisyum karbür",
+      "erklaerung_tr": "Az kayıpla hızlı anahtarlayan yarı iletken malzeme."
+    },
+    {
+      "de": "Prismatische Zelle",
+      "tr": "Prizmatik hücre",
+      "erklaerung_tr": "Dikdörtgen kutu biçimli batarya hücresi."
+    },
+    {
+      "de": "Schaltschütz",
+      "tr": "Kontaktör",
+      "erklaerung_tr": "Yüksek gerilim devresini açıp kapatan büyük elektrikli anahtar."
+    },
+    {
+      "de": "Variantencodierung",
+      "tr": "Varyant kodlaması",
+      "erklaerung_tr": "Kontrol ünitesine aracın donanımını bildiren ayar."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Wer hat die PPE entwickelt?",
+      "frage_tr": "PPE'yi kim geliştirdi?",
+      "antwort_de": "Audi und Porsche gemeinsam.",
+      "antwort_tr": "Audi ve Porsche birlikte."
+    },
+    {
+      "frage_de": "Was passiert beim Bankladen?",
+      "frage_tr": "Bank şarjında ne oluyor?",
+      "antwort_de": "Die 800-V-Batterie teilt sich in zwei 400-V-Hälften, die parallel laden.",
+      "antwort_tr": "800 V batarya iki 400 V yarıya ayrılıyor ve bunlar paralel şarj oluyor."
+    },
+    {
+      "frage_de": "Was bringt Siliziumkarbid?",
+      "frage_tr": "Silisyum karbür ne kazandırıyor?",
+      "antwort_de": "Weniger Schaltverluste und damit mehr Reichweite.",
+      "antwort_tr": "Daha az anahtarlama kaybı ve dolayısıyla daha fazla menzil."
+    },
+    {
+      "frage_de": "Aus wie vielen Modulen besteht die große Batterie?",
+      "frage_tr": "Büyük batarya kaç modülden oluşuyor?",
+      "antwort_de": "Aus 12 Modulen mit 180 Zellen.",
+      "antwort_tr": "180 hücreli 12 modülden."
+    },
+    {
+      "frage_de": "Welche Audi-Modelle stehen auf der PPE?",
+      "frage_tr": "Hangi Audi modelleri PPE'de?",
+      "antwort_de": "Q6 e-tron und A6 e-tron mit ihren Varianten.",
+      "antwort_tr": "Q6 e-tron ve A6 e-tron, varyantlarıyla birlikte."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi – Premium Platform Electric (Pressemitteilung)",
+      "url": "https://www.audi.com/en/media-releases/premium-platform-electric-ppe-a-technological-leap-for-the-next-generation-of-fully-electric-premium-mobility-from-audi-16021"
+    },
+    {
+      "title": "Audi – Hochvoltbatterie der PPE (Pressemitteilung)",
+      "url": "https://www.audi.com/en/press-releases/high-performance-compact-and-intelligent-the-high-voltage-battery-for-the-premium-platform-electric-15926"
+    }
+  ]
+}

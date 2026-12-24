@@ -1,0 +1,175 @@
+{
+  "id": "DT-06",
+  "titel_de": "Thermomanagement (Batterie, E-Maschine, Motor, Innenraum, Wärmepumpe)",
+  "titel_tr": "Termal yönetim (batarya, elektrik motoru, içten yanmalı motor, kabin, ısı pompası)",
+  "gelernt_am": "2026-12-24",
+  "kurz": {
+    "de": "Das Thermomanagement sorgt dafür, dass jedes Bauteil im Auto die passende Temperatur hat. Es kühlt, heizt und verschiebt Wärme dorthin, wo sie gebraucht wird. Beim Elektroauto bestimmt es Reichweite, Ladezeit und Batterielebensdauer mit, beim Verbrenner vor allem den Verbrauch nach dem Kaltstart.",
+    "tr": "Termal yönetim, araçtaki her parçanın uygun sıcaklıkta kalmasını sağlıyor. Soğutuyor, ısıtıyor ve ısıyı ihtiyaç olan yere taşıyor. Elektrikli araçta menzili, şarj süresini ve batarya ömrünü etkiliyor; içten yanmalı motorda ise özellikle soğuk çalıştırma sonrası tüketimi."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Jedes Bauteil hat seinen Wohlfühlbereich. Eine Lithium-Ionen-Batterie arbeitet grob zwischen 20 und 40 °C am besten, Motoröl zwischen 80 und 120 °C, der Mensch bei etwa 22 °C. Das System muss alle Wünsche gleichzeitig erfüllen.",
+        "Zu kalt: Die Batterie nimmt weniger Ladeleistung an und gibt weniger Leistung ab. Zu heiß: Sie altert schneller, und das Auto muss die Leistung begrenzen.",
+        "Der Unterschied zum Verbrenner: Ein Verbrennungsmotor erzeugt sehr viel Abwärme, das Heizen ist fast kostenlos. Ein E-Antrieb ist so effizient, dass im Winter Wärme fehlt. Elektrisches Heizen kostet direkt Reichweite.",
+        "Deshalb wird Wärme heute wie ein Rohstoff behandelt: sammeln, speichern, verschieben und erst zuletzt an die Umgebung abgeben."
+      ],
+      "tr": [
+        "Her parçanın rahat ettiği bir aralık var. Lityum iyon batarya kabaca 20 ile 40 °C arasında, motor yağı 80 ile 120 °C arasında, insan ise yaklaşık 22 °C'de en iyi durumda. Sistem bütün bu istekleri aynı anda karşılamak zorunda.",
+        "Çok soğuksa: Batarya daha az şarj gücü kabul ediyor ve daha az güç veriyor. Çok sıcaksa: Daha hızlı yaşlanıyor ve araç gücü sınırlamak zorunda kalıyor.",
+        "İçten yanmalıdan farkı: Yanmalı motor çok fazla atık ısı üretiyor, ısıtma neredeyse bedava. Elektrikli tahrik o kadar verimli ki kışın ısı eksik kalıyor. Elektrikle ısıtma doğrudan menzilden yiyor.",
+        "Bu yüzden ısı bugün bir hammadde gibi görülüyor: topla, depola, taşı ve ancak en son dışarı at."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es im Elektroauto?",
+      "titel_tr": "Elektrikli araçta nasıl çalışır?",
+      "de": [
+        "Mehrere Kreisläufe: Der RS e-tron GT hat vier getrennte Kühlmittelkreise mit eigenem Temperaturniveau. Ventile verbinden sie nach Bedarf. Bei wiederholter hoher Leistung wird der Batteriekreis mit dem Kältekreis der Klimaanlage gekoppelt.",
+        "Chiller: Das ist der Wärmetauscher zwischen Kühlmittel und Kältemittel. Er kann die Batterie auch dann kühlen, wenn die Außenluft wärmer ist als die Batterie sein soll.",
+        "Wärmepumpe: Sie hebt Abwärme aus E-Maschine, Leistungselektronik und Batterie auf ein nutzbares Niveau und heizt damit den Innenraum. Aus 1 kWh Strom werden so je nach Bedingungen etwa 2 bis 3 kWh Wärme. Bei der PPE nutzt sie neben dem Wasserkreis auch die Umgebungsluft.",
+        "PTC-Heizer: ein elektrisches Heizelement als Ergänzung. Bei der PPE arbeitet ein Luft-PTC direkt mit 800 V und erwärmt die Innenraumluft ohne Umweg.",
+        "Gleichmäßigkeit: Bei der PPE-Batterie strömt das Kühlmittel in U-Form unter den Modulen. 48 Temperatursensoren überwachen, dass keine Zelle deutlich wärmer ist als die andere."
+      ],
+      "tr": [
+        "Birden fazla devre: RS e-tron GT'de her biri kendi sıcaklık seviyesinde dört ayrı soğutma suyu devresi var. Vanalar bunları gerektiğinde birbirine bağlıyor. Art arda yüksek güç istendiğinde batarya devresi klimanın soğutucu gaz devresine bağlanıyor.",
+        "Chiller: Soğutma suyu ile soğutucu gaz arasındaki ısı değiştirici. Dış hava, bataryanın olması gereken sıcaklıktan daha sıcak olsa bile bataryayı soğutabiliyor.",
+        "Isı pompası: Elektrik motoru, güç elektroniği ve bataryanın atık ısısını kullanılabilir seviyeye çıkarıp kabini ısıtıyor. Böylece 1 kWh elektrikten şartlara göre yaklaşık 2 ile 3 kWh ısı elde ediliyor. PPE'de su devresinin yanında dış havayı da kullanıyor.",
+        "PTC ısıtıcı: destek olarak çalışan elektrikli ısıtma elemanı. PPE'de hava tipi PTC doğrudan 800 V ile çalışıyor ve kabin havasını dolaylı yol olmadan ısıtıyor.",
+        "Eşit dağılım: PPE bataryasında soğutma suyu modüllerin altında U şeklinde akıyor. 48 sıcaklık sensörü, hiçbir hücrenin diğerinden belirgin şekilde sıcak olmamasını denetliyor."
+      ]
+    },
+    {
+      "titel_de": "Vorausschauend regeln",
+      "titel_tr": "Öngörülü regülasyon",
+      "de": [
+        "Das prädiktive Thermomanagement der PPE nutzt Navigationsroute, Abfahrtstimer und Nutzungsverhalten. Es handelt, bevor die Temperatur wegläuft.",
+        "Beispiel Schnellladen: Liegt eine Ladesäule auf der Route, wird die Batterie vorher erwärmt oder gekühlt. Beim RS e-tron GT kann sie während des Schnellladens bis zu 50 °C warm werden.",
+        "Beispiel Steigung: Vor einem langen Anstieg wird rechtzeitig stärker gekühlt.",
+        "Fahrmodus: Im Modus efficiency wird später konditioniert, um Energie zu sparen. Im Modus dynamic hat die Leistung Vorrang.",
+        "Nachkonditionierung: Auch im Stand überwacht das System die Batterie, etwa nach einer heißen Fahrt im Sommer."
+      ],
+      "tr": [
+        "PPE'nin öngörülü termal yönetimi navigasyon rotasını, kalkış zamanlayıcısını ve kullanım alışkanlığını kullanıyor. Sıcaklık kaçmadan önce harekete geçiyor.",
+        "Hızlı şarj örneği: Rotada bir şarj istasyonu varsa batarya önceden ısıtılıyor veya soğutuluyor. RS e-tron GT'de hızlı şarj sırasında batarya 50 °C'ye kadar ısınabiliyor.",
+        "Yokuş örneği: Uzun bir tırmanıştan önce soğutma zamanında artırılıyor.",
+        "Sürüş modu: efficiency modunda enerji tasarrufu için şartlandırma geciktiriliyor. dynamic modunda performans öncelikli.",
+        "Sürüş sonrası şartlandırma: Sistem araç park halindeyken de bataryayı izliyor, ör. yazın sıcak bir sürüşten sonra."
+      ]
+    },
+    {
+      "titel_de": "Und beim Verbrenner?",
+      "titel_tr": "Peki içten yanmalıda?",
+      "de": [
+        "Nach dem Kaltstart ist das Öl zäh, die Reibung hoch. Deshalb lässt man das Kühlmittel zunächst stehen: Der Motor wird schneller warm. Audi nennt bis zu 3 % weniger Verbrauch.",
+        "Möglich machen das abschaltbare Wasserpumpen oder Kugelventile. Beim 3.0 TDI haben Motorblock und Zylinderköpfe getrennte Kreise.",
+        "Ein Softwaremodul verteilt die Wärme zwischen Motor, Getriebe und Innenraum. Warmes Getriebeöl läuft ebenfalls leichter."
+      ],
+      "tr": [
+        "Soğuk çalıştırmadan sonra yağ koyu, sürtünme yüksek. Bu yüzden soğutma suyu önce dolaştırılmıyor: Motor daha çabuk ısınıyor. Audi %3'e kadar daha az tüketimden söz ediyor.",
+        "Bunu devreden çıkarılabilen su pompaları veya küresel vanalar sağlıyor. 3.0 TDI'da motor bloğu ile silindir kapaklarının ayrı devreleri var.",
+        "Bir yazılım modülü ısıyı motor, şanzıman ve kabin arasında paylaştırıyor. Sıcak şanzıman yağı da daha kolay akıyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Grundlage ist ein thermisches Streckenmodell: Batterie, E-Maschine, Kühlmittel, Kältemittel, Innenraum und Umgebung als Wärmespeicher mit Wärmeströmen dazwischen.",
+        "Temperaturen ändern sich langsam. Tests startet man deshalb direkt mit passenden Anfangswerten, z. B. Batterie bei −10 °C oder 45 °C, statt stundenlang zu warten.",
+        "Ventilstellungen prüfen: Für jeden Betriebszustand müssen Pumpen und Ventile die erwartete Kombination einnehmen, z. B. Heizen mit Abwärme oder Kühlen über den Chiller.",
+        "Vorausschau: Schnellladestopp auf der Route setzen und prüfen, ob die Vorkonditionierung rechtzeitig startet und beim Löschen des Ziels wieder endet.",
+        "Fehlerfall: Pumpe meldet Stillstand oder ein Temperatursensor liefert unplausible Werte. Erwartet werden Leistungsbegrenzung und eine passende Warnung, bevor es kritisch wird."
+      ],
+      "tr": [
+        "Temel, termal bir model: batarya, elektrik motoru, soğutma suyu, soğutucu gaz, kabin ve çevre, aralarında ısı akışı olan ısı depoları olarak modelleniyor.",
+        "Sıcaklıklar yavaş değişiyor. Bu yüzden testler saatlerce beklemek yerine doğrudan uygun başlangıç değeriyle başlatılıyor, ör. batarya −10 °C veya 45 °C.",
+        "Vana konumları: Her çalışma durumunda pompalar ve vanalar beklenen kombinasyona geçmeli, ör. atık ısıyla ısıtma veya chiller üzerinden soğutma.",
+        "Öngörü: Rotaya hızlı şarj durağı ekleniyor; ön şartlandırma zamanında başlıyor mu ve hedef silinince bitiyor mu kontrol ediliyor.",
+        "Arıza: Pompa durdu bilgisi geliyor veya bir sıcaklık sensörü mantıksız değer veriyor. Beklenen, durum kritikleşmeden güç sınırlaması ve uygun uyarı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Wärmepumpe",
+      "tr": "Isı pompası",
+      "erklaerung_tr": "Düşük sıcaklıktaki ısıyı elektrikle daha yüksek seviyeye taşıyan sistem; klimanın ters çalışması gibi."
+    },
+    {
+      "de": "Chiller",
+      "tr": "Chiller (soğutucu ısı değiştirici)",
+      "erklaerung_tr": "Soğutma suyunu klimanın soğutucu gazıyla soğutan parça."
+    },
+    {
+      "de": "Abwärme",
+      "tr": "Atık ısı",
+      "erklaerung_tr": "Bir parçanın çalışırken istemeden ürettiği ısı."
+    },
+    {
+      "de": "Vorkonditionierung",
+      "tr": "Ön şartlandırma",
+      "erklaerung_tr": "Bataryayı veya kabini kullanımdan önce uygun sıcaklığa getirme."
+    },
+    {
+      "de": "PTC-Heizer",
+      "tr": "PTC ısıtıcı",
+      "erklaerung_tr": "Isındıkça direnci artan, kendini sınırlayan elektrikli ısıtıcı."
+    },
+    {
+      "de": "Kühlmittelkreislauf",
+      "tr": "Soğutma suyu devresi",
+      "erklaerung_tr": "Su-glikol karışımının pompayla dolaştığı kapalı devre."
+    },
+    {
+      "de": "Leistungsbegrenzung (Derating)",
+      "tr": "Güç sınırlama",
+      "erklaerung_tr": "Aşırı ısınmayı önlemek için gücün bilerek düşürülmesi."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Warum ist Heizen im Elektroauto ein Thema für die Reichweite?",
+      "frage_tr": "Elektrikli araçta ısıtma neden menzili etkiliyor?",
+      "antwort_de": "Der Antrieb erzeugt nur wenig Abwärme. Die fehlende Wärme muss aus der Batterie kommen.",
+      "antwort_tr": "Tahrik çok az atık ısı üretiyor. Eksik ısının bataryadan gelmesi gerekiyor."
+    },
+    {
+      "frage_de": "Was macht der Chiller?",
+      "frage_tr": "Chiller ne yapıyor?",
+      "antwort_de": "Er kühlt das Kühlmittel mit dem Kältemittel der Klimaanlage und damit auch die Batterie.",
+      "antwort_tr": "Soğutma suyunu klimanın soğutucu gazıyla, dolayısıyla bataryayı da soğutuyor."
+    },
+    {
+      "frage_de": "Warum spart eine Wärmepumpe Strom?",
+      "frage_tr": "Isı pompası neden elektrik tasarrufu sağlıyor?",
+      "antwort_de": "Sie erzeugt die Wärme nicht, sondern verschiebt vorhandene Wärme. Aus 1 kWh Strom werden etwa 2 bis 3 kWh Wärme.",
+      "antwort_tr": "Isıyı üretmiyor, var olan ısıyı taşıyor. 1 kWh elektrikten yaklaşık 2 ile 3 kWh ısı çıkıyor."
+    },
+    {
+      "frage_de": "Welche Daten nutzt das prädiktive Thermomanagement?",
+      "frage_tr": "Öngörülü termal yönetim hangi verileri kullanıyor?",
+      "antwort_de": "Navigationsroute, Abfahrtstimer und Nutzungsverhalten.",
+      "antwort_tr": "Navigasyon rotası, kalkış zamanlayıcısı ve kullanım alışkanlığı."
+    },
+    {
+      "frage_de": "Warum lässt man beim Kaltstart das Kühlmittel stehen?",
+      "frage_tr": "Soğuk çalıştırmada soğutma suyu neden bekletiliyor?",
+      "antwort_de": "Der Motor und das Öl werden schneller warm, die Reibung sinkt früher.",
+      "antwort_tr": "Motor ve yağ daha çabuk ısınıyor, sürtünme daha erken düşüyor."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi – Hochvoltbatterie der PPE (Pressemitteilung)",
+      "url": "https://www.audi.com/en/press-releases/high-performance-compact-and-intelligent-the-high-voltage-battery-for-the-premium-platform-electric-15926"
+    },
+    {
+      "title": "Audi – Premium Platform Electric (Pressemitteilung)",
+      "url": "https://www.audi.com/en/media-releases/premium-platform-electric-ppe-a-technological-leap-for-the-next-generation-of-fully-electric-premium-mobility-from-audi-16021"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "ADAS-19",
+  "titel_de": "Trainiertes Parken, Rückfahrassistent und Rangierassistent",
+  "titel_tr": "Öğretilmiş park, geri gidiş asistanı ve manevra asistanı",
+  "gelernt_am": "2026-12-24",
+  "kurz": {
+    "de": "Diese drei Funktionen gehören zum Parkassistent pro der neuen Modelle mit E³-Architektur. Beim trainierten Parken lernt das Auto einen Weg von bis zu 200 m und fährt ihn später selbst. Der Rückfahrassistent lenkt die letzten 50 m rückwärts zurück. Der Rangierassistent schützt vor Remplern in engen Situationen.",
+    "tr": "Bu üç fonksiyon, E³ mimarili yeni modellerdeki park asistanı pro'ya ait. Öğretilmiş parkta araç 200 m'ye kadar bir yolu öğreniyor ve sonra kendisi gidiyor. Geri gidiş asistanı son 50 m'yi geri vitesle aynen geri sürüyor. Manevra asistanı dar yerlerde sürtmeleri önlemeye yardım ediyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was machen die Funktionen?",
+      "titel_tr": "Fonksiyonlar ne yapar?",
+      "de": [
+        "Trainiertes Parken: Der Fahrer zeigt dem Auto einmal den Weg, z. B. von der Einfahrt in den Carport. Danach wiederholt das Auto Lenken, Gas und Bremse selbst. Bis zu fünf Manöver mit je bis zu 200 m sind speicherbar.",
+        "Audi nennt das trainierte Parken ausdrücklich für Privatgelände, etwa den eigenen Hof oder die eigene Einfahrt.",
+        "Rückfahrassistent: Kommt in einer engen Straße ein Auto entgegen, fährt man rückwärts. Das Auto hat die letzten 50 m gemerkt und übernimmt dabei das Lenken.",
+        "Rangierassistent: Er hilft beim engen Manövrieren und soll Schäden vermeiden, zum Beispiel an einem Pfosten neben der Tür."
+      ],
+      "tr": [
+        "Öğretilmiş park: Sürücü araca yolu bir kez gösteriyor, ör. bahçe girişinden garaja. Sonra araç direksiyon, gaz ve freni kendisi tekrarlıyor. Her biri 200 m'ye kadar beş manevra kaydedilebiliyor.",
+        "Audi, öğretilmiş parkı açıkça özel alan için belirtiyor, ör. kendi avlun veya kendi girişin.",
+        "Geri gidiş asistanı: Dar sokakta karşıdan araç gelirse geri gidiliyor. Araç son 50 m'yi hatırlıyor ve direksiyonu üstleniyor.",
+        "Manevra asistanı: Dar yerde manevrada yardım ediyor ve hasarı önlemeyi amaçlıyor, ör. kapının yanındaki bir direkte."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Aufzeichnen: Das Auto speichert den gefahrenen Weg aus Raddrehzahlen, Lenkwinkel und Drehrate. Das nennt man Odometrie.",
+        "Wiedererkennen: Odometrie allein driftet mit der Strecke. Für gespeicherte Wege braucht das Auto deshalb Merkmale der Umgebung, die Kameras und Ultraschall wiederfinden, etwa Kanten, Pfosten oder Markierungen.",
+        "Abspielen: Das Auto vergleicht laufend Soll- und Istposition und korrigiert mit der Lenkung.",
+        "Hindernisse: Steht etwas Neues im Weg, etwa eine Mülltonne, hält das Auto an. Je nach System wartet es oder bricht ab."
+      ],
+      "tr": [
+        "Kaydetme: Araç gidilen yolu tekerlek hızı, direksiyon açısı ve dönüş hızından kaydediyor. Buna odometri deniyor.",
+        "Tanıma: Odometri tek başına mesafe arttıkça sapıyor. Bu yüzden kayıtlı yollar için araç, kameraların ve ultrasonik sensörlerin tekrar bulabileceği çevre özelliklerine ihtiyaç duyuyor, ör. kenarlar, direkler veya çizgiler.",
+        "Tekrarlama: Araç hedef ve gerçek konumu sürekli karşılaştırıp direksiyonla düzeltiyor.",
+        "Engeller: Yolda yeni bir şey varsa, ör. çöp kutusu, araç duruyor. Sisteme göre bekliyor veya iptal ediyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanım",
+      "de": [
+        "Der Start läuft über das Parkmenü im MMI. Beim Lernen fährt der Fahrer möglichst langsam und gleichmäßig.",
+        "Beim Rückfahrassistenten kontrolliert der Fahrer Tempo und Umgebung, das Auto lenkt.",
+        "Der Fahrer bleibt immer verantwortlich. Lenken, Bremsen oder Loslassen der nötigen Bedienung beendet das Manöver.",
+        "Zum Parkassistent pro gehört auf Wunsch auch die Bedienung per Smartphone. Eine Garage kann das Auto dann anfahren, ohne vorher daran vorbeizufahren."
+      ],
+      "tr": [
+        "Başlatma MMI'daki park menüsünden yapılıyor. Öğretirken sürücü mümkün olduğunca yavaş ve düzgün gidiyor.",
+        "Geri gidiş asistanında hız ve çevre kontrolü sürücüde, direksiyon araçta.",
+        "Sorumluluk her zaman sürücüde. Direksiyona müdahale, fren veya gerekli kumandayı bırakmak manevrayı bitiriyor.",
+        "Park asistanı pro'ya istenirse akıllı telefonla kullanım da dahil. Araç o zaman önceden önünden geçmeden garaja girebiliyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Ultraschallsensoren und Umgebungskameras: Hindernisse und Merkmale der Umgebung.",
+        "Raddrehzahl-, Lenkwinkel- und Drehratensensor: Eigenbewegung.",
+        "Zentralrechner der E³-Architektur: Lernen, Speichern und Bahnregelung.",
+        "Lenkung, Bremse, Antrieb und Getriebe: Ausführung."
+      ],
+      "tr": [
+        "Ultrasonik sensörler ve çevre kameraları: engeller ve çevre özellikleri.",
+        "Tekerlek hızı, direksiyon açısı ve dönüş hızı sensörleri: aracın kendi hareketi.",
+        "E³ mimarisinin merkezi bilgisayarı: öğrenme, kaydetme ve yol kontrolü.",
+        "Direksiyon, fren, tahrik ve şanzıman: uygulama."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Lernfahrt simulieren, speichern, das Steuergerät neu starten und das Manöver abrufen. Der gespeicherte Weg muss den Neustart überleben.",
+        "Grenzen: 199 m und 201 m aufzeichnen, das sechste Manöver speichern. Erwartet wird eine klare Meldung statt eines stillen Abbruchs.",
+        "Startposition verändern: beim Abrufen 0,5 m seitlich versetzt beginnen und beobachten, ob das Auto auf den Weg zurückfindet oder sauber ablehnt.",
+        "Neues Hindernis: Ein Kind oder eine Tonne erscheint auf dem gelernten Weg. Das Auto muss rechtzeitig anhalten.",
+        "Rückfahrassistent: nach Vorwärtsfahrt mit Kurven 50 m rückwärts, Querabweichung am Ende messen. Danach mit Schlupf an einem Rad wiederholen."
+      ],
+      "tr": [
+        "Öğrenme sürüşü simüle ediliyor, kaydediliyor, kontrol ünitesi yeniden başlatılıyor ve manevra çağrılıyor. Kayıtlı yol yeniden başlatmadan sonra da durmalı.",
+        "Sınırlar: 199 m ve 201 m kaydediliyor, altıncı manevra kaydedilmeye çalışılıyor. Sessiz iptal değil, net bir mesaj beklenir.",
+        "Başlangıç konumu: Çağırırken 0,5 m yandan başlanıyor; araç yola geri dönüyor mu yoksa düzgünce reddediyor mu izleniyor.",
+        "Yeni engel: Öğrenilmiş yolda bir çocuk veya çöp kutusu beliriyor. Araç zamanında durmalı.",
+        "Geri gidiş asistanı: virajlı ileri sürüşten sonra 50 m geri, sonunda yanal sapma ölçülüyor. Sonra bir tekerlekte patinajla tekrarlanıyor."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Trainiertes Parken",
+      "tr": "Öğretilmiş park",
+      "erklaerung_tr": "Aracın sürücünün gösterdiği park yolunu kaydedip tekrarlaması."
+    },
+    {
+      "de": "Odometrie",
+      "tr": "Odometri",
+      "erklaerung_tr": "Aracın konumunu kendi hareket sensörlerinden hesaplama."
+    },
+    {
+      "de": "Drift",
+      "tr": "Sapma birikmesi",
+      "erklaerung_tr": "Küçük ölçüm hatalarının mesafeyle büyümesi."
+    },
+    {
+      "de": "Merkmal (Landmarke)",
+      "tr": "Referans noktası",
+      "erklaerung_tr": "Çevrede tekrar tanınabilen nokta veya kenar."
+    },
+    {
+      "de": "Bahnregelung",
+      "tr": "Yol kontrolü",
+      "erklaerung_tr": "Aracı hedef çizgide tutan sürekli düzeltme."
+    },
+    {
+      "de": "Privatgelände",
+      "tr": "Özel alan",
+      "erklaerung_tr": "Genel trafiğe kapalı kişisel arazi."
+    },
+    {
+      "de": "Rangieren",
+      "tr": "Manevra yapma",
+      "erklaerung_tr": "Dar yerde yavaşça ileri geri hareket etme."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Wie viele Parkmanöver kann das Auto speichern?",
+      "frage_tr": "Araç kaç park manevrası kaydedebiliyor?",
+      "antwort_de": "Bis zu fünf, jeweils bis zu 200 m lang.",
+      "antwort_tr": "En fazla beş, her biri 200 m'ye kadar."
+    },
+    {
+      "frage_de": "Wofür ist der Rückfahrassistent gedacht?",
+      "frage_tr": "Geri gidiş asistanı ne için?",
+      "antwort_de": "Um auf engem Weg die letzten 50 m rückwärts zurückzufahren. Das Auto lenkt dabei.",
+      "antwort_tr": "Dar yolda son 50 m'yi geri gitmek için. Direksiyonu araç çeviriyor."
+    },
+    {
+      "frage_de": "Warum reicht Odometrie allein nicht aus?",
+      "frage_tr": "Odometri neden tek başına yetmiyor?",
+      "antwort_de": "Kleine Fehler summieren sich mit der Strecke. Merkmale der Umgebung korrigieren das.",
+      "antwort_tr": "Küçük hatalar mesafeyle birikiyor. Çevredeki referans noktaları bunu düzeltiyor."
+    },
+    {
+      "frage_de": "Wo darf man trainiertes Parken nutzen?",
+      "frage_tr": "Öğretilmiş park nerede kullanılabiliyor?",
+      "antwort_de": "Laut Audi auf Privatgelände.",
+      "antwort_tr": "Audi'ye göre özel alanda."
+    },
+    {
+      "frage_de": "Was muss bei einem neuen Hindernis passieren?",
+      "frage_tr": "Yeni bir engelde ne olmalı?",
+      "antwort_de": "Das Auto hält rechtzeitig an.",
+      "antwort_tr": "Araç zamanında duruyor."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi – Updates für fünf Baureihen (Pressemitteilung)",
+      "url": "https://www.audi.com/en/media-releases/updates-for-five-audi-model-series-more-emotion-comfort-and-features-in-store-16916"
+    }
+  ]
+}

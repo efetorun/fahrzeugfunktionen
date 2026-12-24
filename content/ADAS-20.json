@@ -1,0 +1,169 @@
+{
+  "id": "ADAS-20",
+  "titel_de": "AI Parkpilot und Garagenpilot (pilotiertes Parken)",
+  "titel_tr": "AI park pilotu ve garaj pilotu (pilotlu park)",
+  "gelernt_am": "2026-12-24",
+  "kurz": {
+    "de": "Audi AI Parkpilot und Garagenpilot wurden mit A8 und A7 (2017/2018) vorgestellt. Der Fahrer hält eine Taste im Auto oder in der App gedrückt, und das Auto fährt selbst in die Lücke oder Garage und wieder heraus. Er darf dabei draußen stehen und überwacht das Manöver.",
+    "tr": "Audi AI park pilotu ve garaj pilotu A8 ve A7 ile (2017/2018) tanıtıldı. Sürücü araçtaki veya uygulamadaki bir tuşu basılı tutuyor, araç park yerine veya garaja kendisi girip çıkıyor. Sürücü bu sırada dışarıda durabiliyor ve manevrayı denetliyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Der Parkpilot fährt in Längs- und Querlücken und wieder heraus. Der Garagenpilot fährt gerade in eine enge Garage hinein und wieder heraus.",
+        "Das Auto übernimmt Lenkung, Gas, Bremse und Gangwechsel. Der Fahrer überwacht und kann jederzeit stoppen.",
+        "Der Nutzen zeigt sich in engen Garagen: Alle steigen vorher aus, niemand muss sich durch die halb offene Tür zwängen.",
+        "Neuere Modelle führen die Idee als Remote-Parkassistent und Parkassistent pro weiter."
+      ],
+      "tr": [
+        "Park pilotu paralel ve dik park yerlerine girip çıkıyor. Garaj pilotu dar bir garaja düz girip çıkıyor.",
+        "Araç direksiyon, gaz, fren ve vites değişimini üstleniyor. Sürücü denetliyor ve her an durdurabiliyor.",
+        "Faydası dar garajlarda belli oluyor: Herkes önceden iniyor, kimse yarı açık kapıdan sıkışarak çıkmıyor.",
+        "Yeni modeller bu fikri uzaktan park asistanı ve park asistanı pro olarak sürdürüyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Lücke messen: Beim Vorbeifahren erfasst Ultraschall die Länge und Tiefe. Längslücken misst das Auto laut Audi bis etwa 30 km/h, Querlücken bis etwa 20 km/h.",
+        "Umgebungsmodell: Ultraschall liefert Abstände, die vier Kameras der 360-Grad-Ansicht liefern Linien und Objekte. Der zentrale Assistenzrechner setzt das zusammen.",
+        "Weg planen: Der Rechner berechnet einen Pfad mit möglichst wenigen Zügen und passt ihn an, wenn ein Hindernis auftaucht.",
+        "Tempo: Das Auto bleibt langsam, bei allen Parkmanövern höchstens 7 km/h, mit Fernbedienung bis etwa 6 km/h."
+      ],
+      "tr": [
+        "Yeri ölçme: Yanından geçerken ultrason uzunluk ve derinliği algılıyor. Audi'ye göre araç paralel yerleri yaklaşık 30 km/s'ye, dik yerleri yaklaşık 20 km/s'ye kadar ölçüyor.",
+        "Çevre modeli: Ultrason mesafeleri, 360 derece görüntünün dört kamerası çizgileri ve nesneleri veriyor. Merkezi asistan bilgisayarı bunları birleştiriyor.",
+        "Yol planlama: Bilgisayar mümkün olduğunca az hamleli bir yol hesaplıyor ve engel çıkınca bunu uyarlıyor.",
+        "Hız: Araç yavaş kalıyor; bütün park manevralarında en fazla 7 km/s, uzaktan kumandayla yaklaşık 6 km/s'ye kadar."
+      ]
+    },
+    {
+      "titel_de": "Der Totmannschalter",
+      "titel_tr": "Ölü adam anahtarı",
+      "de": [
+        "Die Taste muss während des ganzen Vorgangs gedrückt bleiben. Lässt der Fahrer los, bremst das Auto sofort bis zum Stillstand.",
+        "So bleibt immer ein Mensch in der Verantwortung, der die Umgebung sieht.",
+        "Der Fahrer muss nah am Auto sein, höchstens etwa sechs Meter entfernt. Eine schwache Funkverbindung führt ebenfalls zum Anhalten.",
+        "Danach sichert das Auto sich selbst: Parkstufe ein, Motor aus, verriegeln."
+      ],
+      "tr": [
+        "Tuş bütün işlem boyunca basılı kalmalı. Sürücü bırakırsa araç hemen tamamen duruyor.",
+        "Böylece çevreyi gören bir insan her zaman sorumlu kalıyor.",
+        "Sürücü araca yakın olmalı, en fazla yaklaşık altı metre uzakta. Zayıf telsiz bağlantısı da aracı durduruyor.",
+        "Sonra araç kendini emniyete alıyor: park konumu, motor kapalı, kilitli."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Start im Auto über die Taste auf der Mittelkonsole oder außen über die myAudi App.",
+        "Die Verfügbarkeit hängt von Land, Modell und Zulassung ab. Nicht jede angekündigte Funktion kam in jedem Markt.",
+        "Schwierig sind dünne Pfosten, Ketten, hängende Gegenstände und sehr niedrige Bordsteine. Ultraschall erkennt sie schlecht.",
+        "Kinder und Tiere können plötzlich ins Bild laufen. Deshalb muss der Fahrer die ganze Zeit hinschauen."
+      ],
+      "tr": [
+        "Başlatma araçta orta konsoldaki tuşla veya dışarıda myAudi uygulamasıyla.",
+        "Kullanılabilirlik ülkeye, modele ve onaya bağlı. Duyurulan her fonksiyon her pazara gelmedi.",
+        "İnce direkler, zincirler, asılı nesneler ve çok alçak kaldırımlar zor. Ultrason bunları kötü algılıyor.",
+        "Çocuklar ve hayvanlar aniden çıkabiliyor. Bu yüzden sürücü bütün süre boyunca bakmak zorunda."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Totmannschalter: Taste in jeder Phase loslassen, also vorwärts, rückwärts und beim Gangwechsel. Gemessen werden Reaktionszeit und Anhalteweg.",
+        "Funkverbindung: Reichweite überschreiten, Verbindung kurz unterbrechen, Handyakku leer. In jedem Fall muss das Auto anhalten.",
+        "Garage: Breite schrittweise verringern, bis das System ablehnt. Die Grenze muss in beiden Richtungen gleich sein.",
+        "Hindernis: Ein simuliertes Kind läuft hinter das Auto. Prüfen, ob Kamera- und Ultraschallsimulation dasselbe Objekt an derselben Stelle zeigen, sonst ist das Ergebnis wertlos.",
+        "Abschluss: Nach dem Parken kontrollieren, ob Parkstufe, Parkbremse, Zündung aus und Verriegelung wirklich gesetzt sind."
+      ],
+      "tr": [
+        "Ölü adam anahtarı: Tuş her aşamada bırakılıyor; ileri, geri ve vites değişiminde. Tepki süresi ve durma mesafesi ölçülüyor.",
+        "Telsiz bağlantısı: Menzil aşılıyor, bağlantı kısa süre kesiliyor, telefonun pili bitiyor. Her durumda araç durmalı.",
+        "Garaj: Genişlik adım adım azaltılıyor, sistem reddedene kadar. Sınır iki yönde de aynı olmalı.",
+        "Engel: Simüle edilen bir çocuk aracın arkasına koşuyor. Kamera ve ultrason simülasyonu aynı nesneyi aynı yerde göstermeli, yoksa sonuç değersiz.",
+        "Bitiş: Park sonrası park konumu, el freni, kontak kapalı ve kilit gerçekten yapılmış mı kontrol ediliyor."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Pilotiertes Parken",
+      "tr": "Pilotlu park",
+      "erklaerung_tr": "Aracın direksiyon, gaz, fren ve vitesi üstlendiği, sürücünün denetlediği park."
+    },
+    {
+      "de": "Totmannschalter",
+      "tr": "Ölü adam anahtarı",
+      "erklaerung_tr": "Bırakılınca sistemi hemen durduran, sürekli basılı tutulan tuş."
+    },
+    {
+      "de": "Längsparklücke",
+      "tr": "Paralel park yeri",
+      "erklaerung_tr": "Yol yönüne paralel park alanı."
+    },
+    {
+      "de": "Querparklücke",
+      "tr": "Dik park yeri",
+      "erklaerung_tr": "Yola dik açılı park alanı."
+    },
+    {
+      "de": "Pfadplanung",
+      "tr": "Yol planlama",
+      "erklaerung_tr": "Park için gereken hareketlerin hesaplanması."
+    },
+    {
+      "de": "Umgebungsmodell",
+      "tr": "Çevre modeli",
+      "erklaerung_tr": "Sensör verilerinden oluşturulan çevrenin dijital resmi."
+    },
+    {
+      "de": "Zulassung",
+      "tr": "Onay / tip onayı",
+      "erklaerung_tr": "Bir fonksiyonun yasal olarak kullanılmasına verilen izin."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Was passiert, wenn der Fahrer die Taste loslässt?",
+      "frage_tr": "Sürücü tuşu bırakırsa ne oluyor?",
+      "antwort_de": "Das Auto hält sofort an.",
+      "antwort_tr": "Araç hemen duruyor."
+    },
+    {
+      "frage_de": "Was ist der Unterschied zwischen Parkpilot und Garagenpilot?",
+      "frage_tr": "Park pilotu ile garaj pilotu arasındaki fark ne?",
+      "antwort_de": "Der Parkpilot nutzt Längs- und Querlücken, der Garagenpilot fährt in enge Garagen.",
+      "antwort_tr": "Park pilotu paralel ve dik yerleri kullanıyor, garaj pilotu dar garajlara giriyor."
+    },
+    {
+      "frage_de": "Warum muss der Fahrer in der Nähe bleiben?",
+      "frage_tr": "Sürücü neden yakında kalmak zorunda?",
+      "antwort_de": "Er überwacht das Manöver und trägt die Verantwortung.",
+      "antwort_tr": "Manevrayı denetliyor ve sorumluluğu taşıyor."
+    },
+    {
+      "frage_de": "Wie schnell fährt das Auto beim Parken höchstens?",
+      "frage_tr": "Araç park ederken en fazla kaç km/s gidiyor?",
+      "antwort_de": "Etwa 7 km/h, mit Fernbedienung bis etwa 6 km/h.",
+      "antwort_tr": "Yaklaşık 7 km/s, uzaktan kumandayla yaklaşık 6 km/s'ye kadar."
+    },
+    {
+      "frage_de": "Welche Hindernisse erkennt Ultraschall schlecht?",
+      "frage_tr": "Ultrason hangi engelleri kötü algılıyor?",
+      "antwort_de": "Dünne Pfosten, Ketten und hängende Gegenstände.",
+      "antwort_tr": "İnce direkler, zincirler ve asılı nesneler."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi Technology Lexicon – Assistance systems",
+      "url": "https://www.audi.com/en/audi-technology-lexicon-7180/assistance-systems-16941?set_locale=true"
+    }
+  ]
+}

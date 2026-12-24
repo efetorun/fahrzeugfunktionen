@@ -1,0 +1,165 @@
+{
+  "id": "CH-01",
+  "titel_de": "Adaptive Luftfederung und Niveauregulierung",
+  "titel_tr": "Adaptif havalı süspansiyon ve yükseklik ayarı",
+  "gelernt_am": "2026-12-24",
+  "kurz": {
+    "de": "Bei der Luftfederung tragen Luftbälge statt Stahlfedern das Auto. Das Steuergerät hält die Höhe konstant, egal wie schwer das Auto beladen ist, senkt es bei hohem Tempo ab und hebt es im Gelände an. Regelbare Dämpfer passen dazu in Millisekunden an, wie straff oder komfortabel es fährt.",
+    "tr": "Havalı süspansiyonda aracı çelik yaylar yerine hava körükleri taşıyor. Kontrol ünitesi, araç ne kadar yüklü olursa olsun yüksekliği sabit tutuyor, yüksek hızda alçaltıyor ve arazide yükseltiyor. Ayarlanabilir amortisörler de sürüşün ne kadar sert veya konforlu olacağını milisaniyeler içinde uyarlıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Konstante Höhe: Fünf Personen und Gepäck drücken ein Auto mit Stahlfedern hinten sichtbar nach unten. Die Luftfeder erhöht einfach den Druck, das Auto bleibt waagerecht.",
+        "Weniger Luftwiderstand: Der A6 (PPC) senkt sich in den Modi balanced und efficiency oberhalb von 120 km/h ab. Der S6 e-tron liegt im Modus efficiency je nach Tempo bis zu 20 mm tiefer. Das bringt Reichweite.",
+        "Mehr Bodenfreiheit: Mit der Lift-Funktion steht der A6 20 mm höher, bis 85 km/h. Der Q8 kann sich bei langsamer Fahrt um bis zu 50 mm heben.",
+        "Leichteres Beladen: Beim Q8 lässt sich das geparkte Auto um 65 mm absenken."
+      ],
+      "tr": [
+        "Sabit yükseklik: Beş kişi ve bagaj, çelik yaylı aracı arkadan gözle görülür şekilde çökertiyor. Havalı yay basıncı artırıyor, araç yatay kalıyor.",
+        "Daha az hava direnci: A6 (PPC), balanced ve efficiency modlarında 120 km/s üstünde alçalıyor. S6 e-tron efficiency modunda hıza göre 20 mm'ye kadar alçalıyor. Bu menzil kazandırıyor.",
+        "Daha fazla yerden yükseklik: Lift fonksiyonuyla A6 85 km/s'ye kadar 20 mm daha yüksek duruyor. Q8 yavaş sürüşte 50 mm'ye kadar yükselebiliyor.",
+        "Kolay yükleme: Q8'de park halindeki araç 65 mm alçaltılabiliyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Luftfeder: Ein Gummibalg rollt sich an einem Kolben ab. Mehr Luft hebt das Auto, weniger Luft senkt es.",
+        "Kompressor und Druckspeicher: Der Kompressor füllt einen Speicher, beim A6 allroad von 2012 waren es 5,8 Liter bei 18 bar. Aus dem Speicher hebt sich das Auto schnell und leise, ohne dass der Kompressor sofort anlaufen muss.",
+        "Höhensensoren an den Rädern messen ständig den Abstand zwischen Achse und Karosserie. Ventile lassen Luft in jeden Balg hinein oder heraus.",
+        "Dreikammer-Luftfeder: Beim e-tron GT kann die Feder Kammern zu- oder abschalten. Wenig Volumen macht sie hart, viel Volumen weich.",
+        "Dämpferregelung: Magnetventile verändern den Ölfluss im Dämpfer für jedes Rad einzeln, im Millisekundentakt."
+      ],
+      "tr": [
+        "Havalı yay: Bir kauçuk körük pistonun üzerinde yuvarlanıyor. Daha çok hava aracı kaldırıyor, daha az hava indiriyor.",
+        "Kompresör ve basınç deposu: Kompresör bir depoyu dolduruyor; 2012 A6 allroad'da 18 bar'da 5,8 litreydi. Araç depodan hızlı ve sessiz yükseliyor, kompresörün hemen çalışması gerekmiyor.",
+        "Tekerleklerdeki yükseklik sensörleri aks ile gövde arasındaki mesafeyi sürekli ölçüyor. Vanalar her körüğe hava veriyor veya boşaltıyor.",
+        "Üç odalı havalı yay: e-tron GT'de yay, odalarını devreye alıp çıkarabiliyor. Az hacim sert, çok hacim yumuşak yapıyor.",
+        "Amortisör kontrolü: Manyetik valfler amortisördeki yağ akışını her tekerlek için ayrı ayrı ve milisaniyelik aralıklarla değiştiriyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung im Fahrzeug",
+      "titel_tr": "Araçta kullanım",
+      "de": [
+        "Die Höhe folgt dem gewählten Modus in Audi drive select. comfort, dynamic, allroad oder offroad haben je nach Modell eigene Niveaus.",
+        "Beim Q8 umfasst die Verstellung insgesamt bis zu 90 mm, beim Q8 e-tron 76 mm.",
+        "Hohe Niveaus sind nur bei niedrigem Tempo erlaubt. Fährt man schneller, senkt sich das Auto von selbst.",
+        "Vor dem Radwechsel oder dem Anheben in der Werkstatt muss die Regelung im MMI abgeschaltet werden (Wagenhebermodus)."
+      ],
+      "tr": [
+        "Yükseklik, Audi drive select'te seçilen modu takip ediyor. comfort, dynamic, allroad veya offroad modele göre kendi seviyesine sahip.",
+        "Q8'de toplam ayar aralığı 90 mm'ye kadar, Q8 e-tron'da 76 mm.",
+        "Yüksek seviyelere sadece düşük hızda izin veriliyor. Daha hızlı gidilince araç kendiliğinden alçalıyor.",
+        "Tekerlek değişiminden veya serviste kaldırmadan önce ayarın MMI'dan kapatılması gerekiyor (kriko modu)."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Fahrwerkssteuergerät: berechnet Höhe und Dämpfung. Ab dem Q7 von 2015 bündelt die elektronische Fahrwerkplattform (ECP) mehrere Fahrwerksregler.",
+        "Audi drive select: gewünschter Modus.",
+        "ESC und Lenkung: Tempo, Lenkwinkel und Querbeschleunigung.",
+        "Scheinwerfer und Assistenzkameras: Ändert sich die Höhe, müssen Leuchtweite und Kameralage mitgerechnet werden."
+      ],
+      "tr": [
+        "Şasi kontrol ünitesi: yüksekliği ve sönümlemeyi hesaplıyor. 2015 Q7'den itibaren elektronik şasi platformu (ECP) birden çok şasi kontrolünü bir araya getiriyor.",
+        "Audi drive select: istenen mod.",
+        "ESC ve direksiyon: hız, direksiyon açısı ve yanal ivme.",
+        "Farlar ve asistan kameraları: Yükseklik değişince far menzili ve kamera konumu da buna göre hesaplanmalı."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Modell mit vier Luftfedern: Luftmasse, Druck, Volumen und Radlast. Das Steuergerät schaltet echte oder simulierte Ventile und den Kompressor.",
+        "Beladung: hinten 300 kg zugeben. Das Heck sinkt kurz und kehrt innerhalb der erlaubten Zeit auf Sollhöhe zurück.",
+        "Tempo-Schwellen: mit angehobenem Fahrwerk langsam beschleunigen und prüfen, ob es an der richtigen Schwelle absenkt. Knapp um die Schwelle pendeln, es darf nicht ständig hoch und runter regeln (Hysterese).",
+        "Schutz des Kompressors: viele Höhenwechsel hintereinander. Der Kompressor muss bei Überhitzung pausieren und der Fahrer einen Hinweis bekommen.",
+        "Fehlerfall: Ein Höhensensor fällt aus oder ein Balg verliert Luft. Das Auto darf nicht schief regeln, sondern muss warnen und die Regelung einfrieren."
+      ],
+      "tr": [
+        "Dört havalı yaylı model: hava kütlesi, basınç, hacim ve tekerlek yükü. Kontrol ünitesi gerçek veya simüle edilmiş vanaları ve kompresörü çalıştırıyor.",
+        "Yükleme: arkaya 300 kg ekleniyor. Arka kısım kısa süre çöküyor ve izin verilen sürede hedef yüksekliğe dönüyor.",
+        "Hız eşikleri: Yükseltilmiş araçla yavaşça hızlanılıyor, doğru eşikte alçalıyor mu bakılıyor. Eşiğin çevresinde gidip gelinirken sürekli inip kalkmamalı (histerezis).",
+        "Kompresör koruması: Art arda çok sayıda yükseklik değişimi. Kompresör aşırı ısınınca ara vermeli, sürücü bilgilendirilmeli.",
+        "Arıza: Bir yükseklik sensörü bozuluyor veya bir körük hava kaçırıyor. Araç yamuk ayar yapmamalı; uyarıp ayarı dondurmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Luftfeder",
+      "tr": "Havalı yay",
+      "erklaerung_tr": "Aracı sıkıştırılmış havayla taşıyan kauçuk körük."
+    },
+    {
+      "de": "Niveauregulierung",
+      "tr": "Yükseklik ayarı",
+      "erklaerung_tr": "Gövdenin yerden yüksekliğinin otomatik tutulması."
+    },
+    {
+      "de": "Druckspeicher",
+      "tr": "Basınç deposu",
+      "erklaerung_tr": "Hızlı yükselme için hazır basınçlı hava tutan tank."
+    },
+    {
+      "de": "Dämpferregelung (CDC)",
+      "tr": "Amortisör kontrolü",
+      "erklaerung_tr": "Sönümlemenin valflerle sürekli ayarlanması."
+    },
+    {
+      "de": "Bodenfreiheit",
+      "tr": "Yerden yükseklik",
+      "erklaerung_tr": "Aracın en alçak noktası ile yol arasındaki mesafe."
+    },
+    {
+      "de": "Hysterese",
+      "tr": "Histerezis",
+      "erklaerung_tr": "Açma ve kapama eşiğinin farklı seçilmesi; sistemin gidip gelmesini önlüyor."
+    },
+    {
+      "de": "Radlast",
+      "tr": "Tekerlek yükü",
+      "erklaerung_tr": "Bir tekerleğe binen ağırlık kuvveti."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Warum bleibt ein Auto mit Luftfederung bei Beladung waagerecht?",
+      "frage_tr": "Havalı süspansiyonlu araç yüklenince neden yatay kalıyor?",
+      "antwort_de": "Das System erhöht den Luftdruck in den betroffenen Federn.",
+      "antwort_tr": "Sistem ilgili yaylardaki hava basıncını artırıyor."
+    },
+    {
+      "frage_de": "Warum senkt sich das Auto bei hohem Tempo?",
+      "frage_tr": "Araç yüksek hızda neden alçalıyor?",
+      "antwort_de": "Das verringert den Luftwiderstand und macht es stabiler.",
+      "antwort_tr": "Bu, hava direncini azaltıyor ve aracı daha dengeli yapıyor."
+    },
+    {
+      "frage_de": "Wozu dient der Druckspeicher?",
+      "frage_tr": "Basınç deposu ne işe yarıyor?",
+      "antwort_de": "Das Auto kann schnell und leise angehoben werden, ohne dass der Kompressor sofort läuft.",
+      "antwort_tr": "Araç, kompresör hemen çalışmadan hızlı ve sessizce yükselebiliyor."
+    },
+    {
+      "frage_de": "Wie macht eine Mehrkammer-Luftfeder die Federung härter?",
+      "frage_tr": "Çok odalı havalı yay süspansiyonu nasıl sertleştiriyor?",
+      "antwort_de": "Sie schaltet Kammern ab und verkleinert damit das Luftvolumen.",
+      "antwort_tr": "Odaları devreden çıkarıp hava hacmini küçültüyor."
+    },
+    {
+      "frage_de": "Was muss vor einem Radwechsel passieren?",
+      "frage_tr": "Tekerlek değişiminden önce ne yapılmalı?",
+      "antwort_de": "Die Regelung im MMI abschalten, damit das Auto beim Anheben nicht nachregelt.",
+      "antwort_tr": "Araç kaldırılırken ayar yapmasın diye MMI'dan kapatılmalı."
+    }
+  ]
+}

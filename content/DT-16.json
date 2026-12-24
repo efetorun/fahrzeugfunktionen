@@ -1,0 +1,161 @@
+{
+  "id": "DT-16",
+  "titel_de": "Automatikgetriebe (S tronic, tiptronic, multitronic) und Shift-by-Wire",
+  "titel_tr": "Otomatik şanzıman (S tronic, tiptronic, multitronic) ve shift-by-wire",
+  "gelernt_am": "2026-12-24",
+  "kurz": {
+    "de": "Die Getriebesteuerung wählt den passenden Gang und schaltet ihn ohne Zutun des Fahrers. Audi nutzt vor allem zwei Bauarten: S tronic mit zwei Kupplungen und tiptronic mit Drehmomentwandler. Die stufenlose multitronic war die dritte. Der Wählhebel ist heute meist nur noch ein elektrischer Schalter.",
+    "tr": "Şanzıman kontrolü uygun vitesi seçiyor ve sürücü bir şey yapmadan geçiriyor. Audi özellikle iki yapı kullanıyor: iki kavramalı S tronic ve tork konvertörlü tiptronic. Kademesiz multitronic üçüncüsüydü. Vites kolu bugün çoğunlukla sadece elektrikli bir şalter."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Ein Verbrennungsmotor hat nur in einem begrenzten Drehzahlbereich viel Kraft und wenig Verbrauch. Das Getriebe übersetzt so, dass er möglichst oft dort läuft.",
+        "Das Steuergerät entscheidet anhand von Tempo, Gaspedal, Steigung, Fahrmodus und teils auch Navigationsdaten, welcher Gang passt.",
+        "Elektroautos brauchen meist nur eine feste Übersetzung. Der e-tron GT hat als Ausnahme ein Zweiganggetriebe an der Hinterachse."
+      ],
+      "tr": [
+        "İçten yanmalı motor sadece sınırlı bir devir aralığında güçlü ve tasarruflu. Şanzıman, motorun mümkün olduğunca orada çalışmasını sağlıyor.",
+        "Kontrol ünitesi uygun vitese hız, gaz pedalı, eğim, sürüş modu ve kısmen navigasyon verisine göre karar veriyor.",
+        "Elektrikli araçlara çoğu zaman tek sabit oran yetiyor. Bir istisna olarak e-tron GT'nin arka aksında iki vitesli şanzıman var."
+      ]
+    },
+    {
+      "titel_de": "S tronic: zwei Kupplungen",
+      "titel_tr": "S tronic: iki kavrama",
+      "de": [
+        "Im Grunde sind es zwei Teilgetriebe in einem Gehäuse. Kupplung K1 bedient die Gänge 1, 3, 5 und 7, Kupplung K2 die Gänge 2, 4, 6 und rückwärts.",
+        "Der nächste Gang ist schon eingelegt, während der aktuelle noch arbeitet. Beim Schalten öffnet eine Kupplung, die andere schließt gleichzeitig. Das dauert wenige Hundertstelsekunden, ohne spürbare Zugkraftunterbrechung.",
+        "Nasse Kupplungen laufen in Öl und vertragen viel Drehmoment. Trockene Kupplungen brauchen kein Öl, sind leichter und passen zu kleineren Motoren.",
+        "Schwachpunkt ist langes Kriechen, etwa im Stau am Berg. Dort schleift die Kupplung und wird heiß."
+      ],
+      "tr": [
+        "Aslında tek gövdede iki yarım şanzıman var. K1 kavraması 1, 3, 5 ve 7. viteslere, K2 kavraması 2, 4, 6 ve geri vitese bakıyor.",
+        "Mevcut vites çalışırken bir sonraki zaten takılı. Geçişte bir kavrama açılırken diğeri aynı anda kapanıyor. Bu saniyenin birkaç yüzde birinde, hissedilir çekiş kesintisi olmadan oluyor.",
+        "Islak kavramalar yağ içinde çalışıyor ve yüksek torka dayanıyor. Kuru kavramalar yağ gerektirmiyor, daha hafif ve küçük motorlara uygun.",
+        "Zayıf noktası uzun süre yavaş ilerleme, ör. yokuşta trafikte. Orada kavrama kayıyor ve ısınıyor."
+      ]
+    },
+    {
+      "titel_de": "tiptronic und multitronic",
+      "titel_tr": "tiptronic ve multitronic",
+      "de": [
+        "tiptronic: Ein Drehmomentwandler überträgt die Kraft beim Anfahren über Öl, deshalb rollt das Auto sehr weich an. Danach schließt eine Überbrückungskupplung, damit kein Schlupf Energie kostet.",
+        "Die Gänge entstehen in Planetenradsätzen, die durch Kupplungen und Bremsen unterschiedlich kombiniert werden. Die Achtgang-Version hat eine Spreizung von 7,0.",
+        "Start-Stopp braucht einen Trick: Ohne laufenden Motor fehlt der Öldruck. Ein kleiner Federspeicher mit rund 100 ml Öl füllt die Kupplungen beim Neustart sofort.",
+        "multitronic: Eine Kette läuft zwischen zwei kegelförmigen Scheibenpaaren. Verschiebt man die Scheiben, ändert sich die Übersetzung stufenlos. Audi bietet sie bei Neuwagen nicht mehr an."
+      ],
+      "tr": [
+        "tiptronic: Tork konvertörü kalkışta gücü yağ üzerinden aktarıyor, bu yüzden araç çok yumuşak hareket ediyor. Sonra kayma enerji harcamasın diye bir kilitleme kavraması kapanıyor.",
+        "Vitesler, kavrama ve frenlerle farklı birleştirilen planet dişli takımlarında oluşuyor. Sekiz vitesli sürümün oran aralığı 7,0.",
+        "Start-stop için bir çözüm gerekiyor: Motor çalışmayınca yağ basıncı yok. Yaklaşık 100 ml yağ tutan küçük bir yaylı depo, yeniden çalışmada kavramaları hemen dolduruyor.",
+        "multitronic: Bir zincir iki konik kasnak çifti arasında dönüyor. Kasnaklar kaydırıldığında oran kademesiz değişiyor. Audi bunu yeni araçlarda artık sunmuyor."
+      ]
+    },
+    {
+      "titel_de": "Shift-by-Wire und Bedienung",
+      "titel_tr": "Shift-by-wire ve kullanım",
+      "de": [
+        "Früher zog der Hebel an einem Seil. Heute sendet der Schalter nur einen Wunsch, das Steuergerät prüft ihn. Bei schneller Vorwärtsfahrt wird R zum Beispiel ignoriert.",
+        "Die Parksperre wird elektrisch betätigt. Sie legt sich meist automatisch ein, wenn der Fahrer im Stand den Motor abstellt.",
+        "D ist der Normalmodus, S schaltet später hoch und früher zurück. Mit Schaltwippen am Lenkrad schaltet man selbst.",
+        "Zum Einlegen eines Gangs aus P muss die Bremse getreten sein (Shift-Lock)."
+      ],
+      "tr": [
+        "Eskiden kol bir teli çekiyordu. Bugün şalter sadece bir istek gönderiyor, kontrol ünitesi bunu denetliyor. Örneğin hızlı ileri giderken R yok sayılıyor.",
+        "Park kilidi elektrikle çalışıyor. Sürücü dururken motoru kapatınca çoğunlukla otomatik devreye giriyor.",
+        "D normal mod; S daha geç yükseltip daha erken düşürüyor. Direksiyondaki kulakçıklarla vites elle değiştiriliyor.",
+        "P'den vitese geçmek için frene basılması gerekiyor (shift-lock)."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Ein Antriebsstrangmodell liefert Motordrehzahl, Eingangs- und Ausgangsdrehzahlen, Öltemperatur und Öldruck. Das Getriebesteuergerät regelt dagegen seine Ventile.",
+        "Schaltpunkte prüfen: gleiche Beschleunigung in D und S fahren und vergleichen, bei welcher Drehzahl geschaltet wird.",
+        "Wählhebel-Logik: alle Übergänge P-R-N-D testen, mit und ohne Bremse, im Stand und in Fahrt. Unzulässige Wünsche müssen mit Hinweis abgelehnt werden.",
+        "Parksperre: Tür öffnen bei langsamem Rollen, Motor aus in D. Das Auto darf nicht wegrollen, die Sperre darf aber auch nicht bei zu hohem Tempo einrasten.",
+        "Fehlerfall: Drehzahlsensor oder Buskommunikation fällt aus. Erwartet wird ein Notlauf in einem sicheren Gang statt eines plötzlichen Rückschaltens."
+      ],
+      "tr": [
+        "Aktarma organları modeli motor devrini, giriş ve çıkış devirlerini, yağ sıcaklığını ve basıncını veriyor. Şanzıman kontrol ünitesi buna karşı valflerini ayarlıyor.",
+        "Vites geçiş noktaları: Aynı hızlanma D ve S'de yapılıyor, hangi devirde geçildiği karşılaştırılıyor.",
+        "Vites kolu mantığı: Bütün P-R-N-D geçişleri frenli ve frensiz, dururken ve sürüşte test ediliyor. İzin verilmeyen istekler uyarıyla reddedilmeli.",
+        "Park kilidi: Yavaş ilerlerken kapı açma, D'deyken motoru kapatma. Araç kaçmamalı ama kilit de fazla hızda devreye girmemeli.",
+        "Arıza: Devir sensörü veya veri yolu iletişimi kesiliyor. Beklenen, ani vites düşürme değil güvenli bir viteste acil çalışma."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Doppelkupplungsgetriebe",
+      "tr": "Çift kavramalı şanzıman",
+      "erklaerung_tr": "İki kavramayla bir sonraki vitesi önceden hazır tutan şanzıman."
+    },
+    {
+      "de": "Drehmomentwandler",
+      "tr": "Tork konvertörü",
+      "erklaerung_tr": "Gücü yağ akışıyla aktaran, yumuşak kalkış sağlayan parça."
+    },
+    {
+      "de": "Planetenradsatz",
+      "tr": "Planet dişli takımı",
+      "erklaerung_tr": "Güneş, planet ve çember dişliden oluşan, birden çok oran verebilen düzen."
+    },
+    {
+      "de": "Überbrückungskupplung",
+      "tr": "Kilitleme kavraması",
+      "erklaerung_tr": "Konvertördeki kaymayı ortadan kaldıran kavrama."
+    },
+    {
+      "de": "Spreizung",
+      "tr": "Oran aralığı",
+      "erklaerung_tr": "En düşük ve en yüksek vites oranı arasındaki fark (bölüm)."
+    },
+    {
+      "de": "Shift-by-Wire",
+      "tr": "Elektronik vites seçimi",
+      "erklaerung_tr": "Vites isteğinin mekanik bağlantı yerine sinyalle iletilmesi."
+    },
+    {
+      "de": "Parksperre",
+      "tr": "Park kilidi",
+      "erklaerung_tr": "Şanzımanı mekanik olarak kilitleyen parça."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Warum schaltet die S tronic so schnell?",
+      "frage_tr": "S tronic neden bu kadar hızlı vites değiştiriyor?",
+      "antwort_de": "Der nächste Gang ist schon eingelegt, nur die Kupplungen wechseln.",
+      "antwort_tr": "Sonraki vites zaten takılı, sadece kavramalar değişiyor."
+    },
+    {
+      "frage_de": "Welche Gänge bedient K1?",
+      "frage_tr": "K1 hangi viteslere bakıyor?",
+      "antwort_de": "1, 3, 5 und 7.",
+      "antwort_tr": "1, 3, 5 ve 7."
+    },
+    {
+      "frage_de": "Was ist der Vorteil des Drehmomentwandlers?",
+      "frage_tr": "Tork konvertörünün avantajı ne?",
+      "antwort_de": "Sehr weiches Anfahren, weil die Kraft über Öl übertragen wird.",
+      "antwort_tr": "Güç yağ üzerinden aktarıldığı için çok yumuşak kalkış."
+    },
+    {
+      "frage_de": "Was ist der Sicherheitsvorteil von Shift-by-Wire?",
+      "frage_tr": "Shift-by-wire'ın güvenlik avantajı ne?",
+      "antwort_de": "Das Steuergerät kann unsinnige Wünsche ablehnen, z. B. R bei schneller Fahrt.",
+      "antwort_tr": "Kontrol ünitesi mantıksız istekleri reddedebiliyor, ör. hızlı giderken R."
+    },
+    {
+      "frage_de": "Warum braucht die tiptronic einen Ölspeicher für Start-Stopp?",
+      "frage_tr": "tiptronic start-stop için neden yağ deposuna ihtiyaç duyuyor?",
+      "antwort_de": "Bei stehendem Motor fehlt der Öldruck, der Speicher füllt die Kupplungen sofort.",
+      "antwort_tr": "Motor dururken yağ basıncı yok; depo kavramaları hemen dolduruyor."
+    }
+  ]
+}

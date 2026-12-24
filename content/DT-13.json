@@ -1,0 +1,184 @@
+{
+  "id": "DT-13",
+  "titel_de": "Motorsteuerung und Abgasnachbehandlung (TFSI/TDI)",
+  "titel_tr": "Motor yönetimi ve egzoz arıtma (TFSI/TDI)",
+  "gelernt_am": "2026-12-24",
+  "kurz": {
+    "de": "Die Motorsteuerung berechnet für jede Verbrennung, wie viel Luft und Kraftstoff nötig sind und wann gezündet oder eingespritzt wird. Die Abgasnachbehandlung macht die entstehenden Schadstoffe unschädlich: beim Benziner mit Dreiwegekatalysator und Partikelfilter, beim Diesel mit Partikelfilter und AdBlue, bei Audi heute oft an zwei Stellen eingespritzt (Twin Dosing).",
+    "tr": "Motor kontrol ünitesi her yanma için ne kadar hava ve yakıt gerektiğini ve ateşlemenin veya püskürtmenin ne zaman olacağını hesaplıyor. Egzoz arıtma, oluşan zararlı maddeleri zararsız hale getiriyor: benzinlide üç yollu katalizör ve partikül filtresiyle, dizelde partikül filtresi ve AdBlue ile. Audi'de AdBlue bugün çoğu zaman iki noktadan püskürtülüyor (Twin Dosing)."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Der Fahrer tritt aufs Gaspedal und wünscht sich damit ein Drehmoment. Das Steuergerät rechnet diesen Wunsch in Luftmasse, Kraftstoffmenge, Ladedruck und Zeitpunkte um, mehrere hundert Mal pro Sekunde.",
+        "TFSI steht bei Audi für Benziner mit Direkteinspritzung und Aufladung, TDI für Diesel mit Direkteinspritzung und Turbolader.",
+        "Ziel ist immer ein Kompromiss aus Leistung, Verbrauch, Geräusch und Abgas. Was dem einen hilft, schadet oft dem anderen."
+      ],
+      "tr": [
+        "Sürücü gaza basarak bir tork istemiş oluyor. Kontrol ünitesi bu isteği saniyede yüzlerce kez hava kütlesine, yakıt miktarına, turbo basıncına ve zamanlamaya çeviriyor.",
+        "Audi'de TFSI direkt püskürtmeli ve aşırı beslemeli benzinliyi, TDI direkt püskürtmeli ve turbolu dizeli anlatıyor.",
+        "Amaç her zaman güç, tüketim, ses ve egzoz arasında bir denge. Birine yarayan çoğu zaman diğerine zarar veriyor."
+      ]
+    },
+    {
+      "titel_de": "Benziner: TFSI",
+      "titel_tr": "Benzinli: TFSI",
+      "de": [
+        "Der Benziner fährt meist mit genau so viel Luft, wie der Kraftstoff zum Verbrennen braucht (Lambda = 1). Nur dann arbeitet der Dreiwegekatalysator richtig und baut CO, HC und NOx gleichzeitig ab.",
+        "Lambdasonden vor und nach dem Katalysator messen den Sauerstoff im Abgas. Die vordere regelt das Gemisch, die hintere überwacht den Katalysator.",
+        "Klopfregelung: Entzündet sich das Gemisch unkontrolliert, hört ein Klopfsensor das am Motorblock. Das Steuergerät zündet dann etwas später.",
+        "Audi valvelift system: Die Ventile können zwischen kleinem und großem Hub umschalten. So atmet der Motor bei wenig Last sparsam und bei viel Last frei.",
+        "Ein Ottopartikelfilter hält feinen Ruß aus der Direkteinspritzung zurück."
+      ],
+      "tr": [
+        "Benzinli motor çoğunlukla yakıtın yanması için tam gereken kadar havayla çalışıyor (lambda = 1). Üç yollu katalizör ancak o zaman düzgün çalışıp CO, HC ve NOx'i aynı anda azaltıyor.",
+        "Katalizörün önündeki ve arkasındaki lambda sensörleri egzozdaki oksijeni ölçüyor. Öndeki karışımı ayarlıyor, arkadaki katalizörü denetliyor.",
+        "Vuruntu kontrolü: Karışım kontrolsüz tutuşursa motor bloğundaki vuruntu sensörü bunu duyuyor. Kontrol ünitesi ateşlemeyi biraz geciktiriyor.",
+        "Audi valvelift system: Supaplar küçük ve büyük açılma arasında geçiş yapabiliyor. Motor böylece az yükte tasarruflu, çok yükte rahat nefes alıyor.",
+        "Benzinli partikül filtresi, direkt püskürtmeden gelen ince kurumu tutuyor."
+      ]
+    },
+    {
+      "titel_de": "Diesel: TDI",
+      "titel_tr": "Dizel: TDI",
+      "de": [
+        "Der Diesel zündet von selbst durch hohe Verdichtung. Das Einspritzen bestimmt deshalb fast alles. Beim 3.0 TDI im SQ5 sind es bis zu acht Einspritzungen pro Arbeitsspiel mit bis zu 2.500 bar.",
+        "Voreinspritzungen machen die Verbrennung leiser, Nacheinspritzungen erhöhen die Abgastemperatur für die Filterreinigung.",
+        "Abgasrückführung (AGR): Gekühltes Abgas wird der Frischluft beigemischt. Weniger Sauerstoff bedeutet kühlere Verbrennung und damit weniger Stickoxide (NOx).",
+        "Ein elektrisch angetriebener Verdichter hilft bei manchen V6-Motoren, bevor der Turbolader genug Druck hat. Im Q7 mit MHEV plus erreicht er in 250 Millisekunden bis zu 90.000 Umdrehungen pro Minute."
+      ],
+      "tr": [
+        "Dizel yüksek sıkıştırmayla kendiliğinden tutuşuyor. Bu yüzden neredeyse her şeyi püskürtme belirliyor. SQ5'teki 3.0 TDI'da çevrim başına 2.500 bar'a kadar basınçla sekiz püskürtmeye kadar çıkılıyor.",
+        "Ön püskürtmeler yanmayı sessizleştiriyor, sonradan yapılan püskürtmeler filtre temizliği için egzoz sıcaklığını artırıyor.",
+        "Egzoz gazı geri dönüşümü (EGR): Soğutulmuş egzoz temiz havaya karıştırılıyor. Daha az oksijen daha serin yanma, yani daha az azot oksit (NOx) demek.",
+        "Bazı V6 motorlarda turbo yeterli basınca ulaşmadan önce elektrikli bir kompresör yardım ediyor. MHEV plus'lı Q7'de 250 milisaniyede dakikada 90.000 devire kadar çıkıyor."
+      ]
+    },
+    {
+      "titel_de": "Abgasnachbehandlung beim Diesel",
+      "titel_tr": "Dizelde egzoz arıtma",
+      "de": [
+        "Partikelfilter (DPF): Er fängt mehr als 95 % der Rußpartikel. Ist er voll, wird er bei rund 600 °C freigebrannt (Regeneration).",
+        "SCR-Katalysator: AdBlue, eine Harnstofflösung, wird eingespritzt und zerfällt zu Ammoniak. Es wandelt NOx in Stickstoff und Wasser um.",
+        "Das Problem mit einem Katalysator: Er arbeitet nur in einem bestimmten Temperaturfenster gut. Nah am Motor ist es bei Stadtfahrt gerade warm genug, bei Autobahn und Volllast aber zu heiß.",
+        "Twin Dosing löst das mit zwei Dosierstellen: eine motornah, eine zweite vor einem SCR-Katalysator im Unterboden, wo das Abgas kühler ist. Beim A3 2.0 TDI (2020) sank NOx laut Audi um rund 80 % gegenüber dem Vorgänger.",
+        "Am Ende sitzt ein Sperrkatalysator. Er verhindert, dass überschüssiges Ammoniak ins Freie gelangt."
+      ],
+      "tr": [
+        "Partikül filtresi (DPF): Kurum parçacıklarının %95'inden fazlasını tutuyor. Dolunca yaklaşık 600 °C'de yakılarak temizleniyor (rejenerasyon).",
+        "SCR katalizörü: Üre çözeltisi olan AdBlue püskürtülüyor ve amonyağa dönüşüyor. Amonyak NOx'i azot ve suya çeviriyor.",
+        "Tek katalizörün sorunu: Sadece belli bir sıcaklık aralığında iyi çalışıyor. Motora yakınken şehir içinde ancak yeterince ısınıyor, otoyolda ve tam yükte ise fazla sıcak oluyor.",
+        "Twin Dosing bunu iki dozaj noktasıyla çözüyor: biri motora yakın, ikincisi egzozun daha serin olduğu araç altındaki SCR katalizörünün önünde. Audi'ye göre A3 2.0 TDI'da (2020) NOx öncekine göre yaklaşık %80 azaldı.",
+        "En sonda bir tutucu katalizör var. Fazla amonyağın dışarı çıkmasını engelliyor."
+      ]
+    },
+    {
+      "titel_de": "Was merkt der Fahrer?",
+      "titel_tr": "Sürücü ne fark ediyor?",
+      "de": [
+        "AdBlue muss nachgefüllt werden. Das Auto warnt früh mit einer Restreichweite. Ist der Tank leer, lässt sich der Motor nach dem Abstellen nicht mehr starten. Das ist gesetzlich so vorgesehen.",
+        "Wer nur Kurzstrecken fährt, unterbricht oft die Filterregeneration. Dann bittet die Anzeige um eine längere, zügige Fahrt.",
+        "Die gelbe Motorkontrollleuchte meldet abgasrelevante Fehler. Dahinter steckt die gesetzliche On-Board-Diagnose (OBD)."
+      ],
+      "tr": [
+        "AdBlue doldurulması gerekiyor. Araç kalan menzille erken uyarıyor. Depo boşsa motor kapatıldıktan sonra tekrar çalışmıyor. Bu yasal bir zorunluluk.",
+        "Sadece kısa mesafe kullanan, filtre rejenerasyonunu sık sık yarıda kesiyor. O zaman gösterge daha uzun ve akıcı bir sürüş istiyor.",
+        "Sarı motor arıza lambası egzozla ilgili hataları bildiriyor. Arkasında yasal araç içi teşhis (OBD) var."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Der Motorsteuergeräte-HiL ist der Klassiker. Ein Motormodell läuft in Echtzeit und erzeugt kurbelwellensynchrone Signale, z. B. Drehzahlgeber und Nockenwelle.",
+        "Zündung und Einspritzung werden gemessen: Winkel, Dauer und Anzahl. Das Modell rechnet daraus das Drehmoment zurück.",
+        "Abgas: Rußbeladung im Modell erhöhen und prüfen, ob die Regeneration startet, die Temperatur steigt und bei Motorstopp sicher abgebrochen wird.",
+        "Twin Dosing: Abgastemperatur von Stadt auf Autobahn verändern. Die Dosierung muss sich vom motornahen zum hinteren Katalysator verschieben.",
+        "Diagnose: Lambdasonde, NOx-Sensor oder AdBlue-Pumpe elektrisch stören (Unterbrechung, Kurzschluss) und Fehlererkennung sowie Notlauf prüfen."
+      ],
+      "tr": [
+        "Motor kontrol ünitesi HiL'i işin klasiği. Motor modeli gerçek zamanlı çalışıp krank miliyle senkron sinyaller üretiyor, ör. devir sensörü ve eksantrik mili.",
+        "Ateşleme ve püskürtme ölçülüyor: açı, süre ve sayı. Model bundan torku geri hesaplıyor.",
+        "Egzoz: Modelde kurum doluluğu artırılıyor; rejenerasyon başlıyor mu, sıcaklık yükseliyor mu ve motor durunca güvenle kesiliyor mu kontrol ediliyor.",
+        "Twin Dosing: Egzoz sıcaklığı şehir içinden otoyola değiştiriliyor. Dozaj motora yakın katalizörden arkadakine kaymalı.",
+        "Teşhis: Lambda sensörü, NOx sensörü veya AdBlue pompası elektriksel olarak bozuluyor (kopukluk, kısa devre); hata algılama ve acil çalışma modu kontrol ediliyor."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Lambda",
+      "tr": "Lambda",
+      "erklaerung_tr": "Gerçek hava miktarının tam yanma için gerekene oranı; 1 ideal karışım."
+    },
+    {
+      "de": "Abgasrückführung (AGR)",
+      "tr": "Egzoz gazı geri dönüşümü (EGR)",
+      "erklaerung_tr": "Yanmayı serinletmek için egzozun bir kısmının geri verilmesi."
+    },
+    {
+      "de": "Dieselpartikelfilter (DPF)",
+      "tr": "Dizel partikül filtresi",
+      "erklaerung_tr": "Kurumu tutan ve düzenli aralıklarla yakarak temizlenen filtre."
+    },
+    {
+      "de": "Selektive katalytische Reduktion (SCR)",
+      "tr": "Seçici katalitik indirgeme",
+      "erklaerung_tr": "AdBlue yardımıyla NOx'i azot ve suya çevirme."
+    },
+    {
+      "de": "Twin Dosing",
+      "tr": "Çift dozaj",
+      "erklaerung_tr": "AdBlue'nun iki ayrı noktadan püskürtülmesi."
+    },
+    {
+      "de": "Klopfen",
+      "tr": "Vuruntu",
+      "erklaerung_tr": "Karışımın kontrolsüz kendiliğinden tutuşması; motora zarar veriyor."
+    },
+    {
+      "de": "Ladedruck",
+      "tr": "Turbo basıncı",
+      "erklaerung_tr": "Turbonun silindirlere gönderdiği havanın basıncı."
+    },
+    {
+      "de": "On-Board-Diagnose (OBD)",
+      "tr": "Araç içi teşhis",
+      "erklaerung_tr": "Egzozla ilgili parçaları sürekli denetleyen yasal sistem."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Warum fährt ein Benziner meist mit Lambda 1?",
+      "frage_tr": "Benzinli neden çoğunlukla lambda 1 ile çalışıyor?",
+      "antwort_de": "Nur dann kann der Dreiwegekatalysator CO, HC und NOx gleichzeitig abbauen.",
+      "antwort_tr": "Üç yollu katalizör CO, HC ve NOx'i ancak o zaman aynı anda azaltabiliyor."
+    },
+    {
+      "frage_de": "Wie senkt die Abgasrückführung NOx?",
+      "frage_tr": "EGR NOx'i nasıl düşürüyor?",
+      "antwort_de": "Weniger Sauerstoff und kühlere Verbrennung lassen weniger Stickoxide entstehen.",
+      "antwort_tr": "Daha az oksijen ve daha serin yanma daha az azot oksit oluşturuyor."
+    },
+    {
+      "frage_de": "Warum zwei Dosierstellen für AdBlue?",
+      "frage_tr": "AdBlue için neden iki dozaj noktası?",
+      "antwort_de": "Damit bei niedriger und bei hoher Abgastemperatur immer ein Katalysator im richtigen Temperaturfenster liegt.",
+      "antwort_tr": "Düşük ve yüksek egzoz sıcaklığında her zaman bir katalizör doğru sıcaklık aralığında olsun diye."
+    },
+    {
+      "frage_de": "Was passiert bei der DPF-Regeneration?",
+      "frage_tr": "DPF rejenerasyonunda ne oluyor?",
+      "antwort_de": "Der gesammelte Ruß wird bei rund 600 °C verbrannt.",
+      "antwort_tr": "Biriken kurum yaklaşık 600 °C'de yakılıyor."
+    },
+    {
+      "frage_de": "Wozu dient der Sperrkatalysator?",
+      "frage_tr": "Tutucu katalizör ne işe yarıyor?",
+      "antwort_de": "Er hält überschüssiges Ammoniak zurück.",
+      "antwort_tr": "Fazla amonyağı tutuyor."
+    }
+  ]
+}
