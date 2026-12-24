@@ -20,6 +20,19 @@
     });
   }
 
+  // Geöffnete Funktionen merken (nur in diesem Browser)
+  var AUF = "ff-geoeffnet";
+  function ladeAuf() {
+    try { return JSON.parse(localStorage.getItem(AUF)) || {}; } catch (e) { return {}; }
+  }
+  function setzeAuf(id, an) {
+    var m = ladeAuf();
+    if (an) { m[id] = m[id] || new Date().toISOString().slice(0, 10); } else { delete m[id]; }
+    try { localStorage.setItem(AUF, JSON.stringify(m)); } catch (e) {}
+  }
+  var seite = location.pathname.match(/\/funktionen\/([A-Z]+-\d+)(?:\.html)?$/);
+  if (seite) setzeAuf(seite[1], true);
+
   // Suche und Filter auf der Startseite
   var search = document.getElementById("suche");
   if (!search) return;
@@ -38,8 +51,45 @@
         if (okText && okFilter) visible++;
       }
       groups[g].style.display = visible ? "" : "none";
+      if (groups[g].tagName === "DETAILS") groups[g].open = !!q && visible > 0;
     }
   }
+  function zeigeAuf() {
+    var m = ladeAuf();
+    var lis = document.querySelectorAll("li[data-id]");
+    var auf = 0, gesamt = 0;
+    for (var i = 0; i < lis.length; i++) {
+      var an = !!m[lis[i].getAttribute("data-id")];
+      lis[i].classList.toggle("auf", an);
+      var knopf = lis[i].querySelector(".haken");
+      if (!knopf) continue; // Eintrag in „Zuletzt hinzugefügt“
+      lis[i].setAttribute("data-status", an ? "auf" : "neu");
+      knopf.setAttribute("aria-pressed", an ? "true" : "false");
+      gesamt++;
+      if (an) auf++;
+    }
+    var staende = document.querySelectorAll("[data-stand]");
+    for (var s = 0; s < staende.length; s++) {
+      var gruppe = staende[s].closest("[data-gruppe]");
+      staende[s].textContent = gruppe.querySelectorAll("li.auf").length + "/" + gruppe.querySelectorAll("li").length;
+    }
+    document.getElementById("n-auf").textContent = auf;
+    document.querySelector('[data-zahl="auf"]').textContent = "(" + auf + ")";
+    document.querySelector('[data-zahl="neu"]').textContent = "(" + (gesamt - auf) + ")";
+    var balken = document.getElementById("balken");
+    balken.setAttribute("aria-valuenow", auf);
+    balken.firstElementChild.style.width = (gesamt ? 100 * auf / gesamt : 0) + "%";
+    apply();
+  }
+  document.addEventListener("click", function (ev) {
+    var k = ev.target.closest(".haken");
+    if (!k) return;
+    setzeAuf(k.closest("li").getAttribute("data-id"), k.getAttribute("aria-pressed") !== "true");
+    zeigeAuf();
+  });
+  // pageshow: auch nach „Zurück“ aus dem Browser-Cache aktuell; storage: anderer Tab
+  window.addEventListener("pageshow", zeigeAuf);
+  window.addEventListener("storage", zeigeAuf);
   search.addEventListener("input", apply);
   document.addEventListener("click", function (ev) {
     var c = ev.target.closest("[data-filter]");

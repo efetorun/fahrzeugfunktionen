@@ -71,9 +71,18 @@ ul.liste { border: 1px solid var(--line); border-radius: var(--radius); }
 .nr { color: var(--muted); font-variant-numeric: tabular-nums; min-width: 2.2em; font-size: 0.85rem; }
 .fname { flex: 1; }
 .fname small { display: block; color: var(--muted); }
-.badge { font-size: 0.75rem; padding: 2px 8px; border-radius: 99px; white-space: nowrap; }
-.badge.done { background: var(--done-soft); color: var(--done); }
-.badge.plan { background: var(--line); color: var(--muted); }
+/* geöffnet = grün; :visited deckt Seiten ab, die vor dieser Markierung besucht wurden */
+li[data-id] a:visited, li.auf a { color: var(--done); }
+ul.liste li.auf { background: var(--done-soft); box-shadow: inset 4px 0 0 var(--done); }
+.haken {
+  flex: none; align-self: center; width: 30px; height: 30px; padding: 0; border-radius: 50%;
+  border: 2px solid var(--muted); background: transparent; color: var(--card);
+  font-size: 1rem; line-height: 1; cursor: pointer;
+}
+.haken[aria-pressed=true] { background: var(--done); border-color: var(--done); }
+.haken[aria-pressed=true]::before { content: "✓"; }
+details.geplant { margin-top: 28px; }
+details.geplant summary { cursor: pointer; color: var(--muted); padding: 8px 0; }
 .meta { color: var(--muted); font-size: 0.85rem; }
 /* Funktionsseite */
 .crumb { font-size: 0.9rem; margin-bottom: 10px; display: inline-block; }
