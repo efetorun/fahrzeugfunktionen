@@ -26,11 +26,13 @@ Die Reihenfolge allgemein: Funktionen mit hoher HiL-Relevanz zuerst, dann mittle
 | `tools/katalog.json` | Alle 99 Funktionen: `id`, `name`, `bereich`, `reihenfolge`, `artikel` (Titel + URL der Portal-Artikel) |
 | `content/<ID>.json` | Lerninhalt einer Funktion (Schema unten) |
 | `tools/build.py` | Erzeugt `index.html` und `funktionen/<ID>.html` aus Katalog + Inhalten |
-| `index.html` | Startseite: Fortschritt, „Zuletzt gelernt“, Suche/Filter, Liste nach Bereichen |
+| `index.html` | Startseite: geöffnet/neu-Markierung, „Zuletzt hinzugefügt“, Suche/Filter, Liste nach Bereichen; noch nicht beschriebene Funktionen eingeklappt am Ende |
 | `funktionen/<ID>.html` | Eine Seite pro gelernter Funktion |
 | `assets/style.css`, `assets/app.js` | Design (inkl. Dark Mode, mobil) und Sprachumschalter/Suche |
 
 Keine Abhängigkeiten außer Python 3. `.nojekyll` wird nicht gebraucht.
+
+**Markierung „geöffnet“:** `assets/app.js` merkt sich beim Öffnen einer Funktionsseite die ID in `localStorage` (`ff-geoeffnet`), die Startseite färbt diese Einträge grün. Gilt pro Browser, keine Synchronisierung zwischen Handy und PC. `index.html` immer mit `tools/build.py` erzeugen, nicht von Hand ergänzen (`li[data-id]`, Zähler).
 
 ## Schema `content/<ID>.json`
 
