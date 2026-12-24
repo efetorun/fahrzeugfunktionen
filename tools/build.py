@@ -66,14 +66,13 @@ def build_index(content):
     funcs = KATALOG["funktionen"]
     gelernt = sum(1 for f in funcs if f["id"] in content)
     gesamt = len(funcs)
-    pct = round(100 * gelernt / gesamt)
     learned = sorted((f for f in funcs if f["id"] in content),
                      key=lambda f: (content[f["id"]]["gelernt_am"], f["reihenfolge"]), reverse=True)
     zuletzt = ""
     if learned:
-        zuletzt = ('<div class="card"><h2 style="font-size:1.05rem;margin:0 0 8px">Zuletzt gelernt '
-                   '<span class="meta">· Son öğrenilenler</span></h2><ul style="margin:0;padding-left:1.1em">' +
-                   "".join(f'<li><a href="funktionen/{f["id"]}.html">{e(content[f["id"]]["titel_de"])}</a> '
+        zuletzt = ('<div class="card"><h2 style="font-size:1.05rem;margin:0 0 8px">Zuletzt hinzugefügt '
+                   '<span class="meta">· Son eklenenler</span></h2><ul style="margin:0;padding-left:1.1em">' +
+                   "".join(f'<li data-id="{f["id"]}"><a href="funktionen/{f["id"]}.html">{e(content[f["id"]]["titel_de"])}</a> '
                            f'<span class="meta">· {fmt_datum(content[f["id"]]["gelernt_am"])}</span></li>'
                            for f in learned[:10]) + "</ul></div>")
     parts = [f"""<header class="site">
@@ -82,40 +81,47 @@ def build_index(content):
 <p>{e(SITE_SUB_TR)}</p>
 </header>
 <div class="card">
-<div class="progress"><strong>{gelernt} von {gesamt} Funktionen gelernt</strong>
-<div class="bar" role="progressbar" aria-valuenow="{gelernt}" aria-valuemin="0" aria-valuemax="{gesamt}"><span style="width:{pct}%"></span></div>
-<span class="meta">{gesamt} Funktionen · {sum(len(f['artikel']) for f in funcs)} Portal-Artikel</span></div>
+<div class="progress"><strong><span id="n-auf">0</span> von {gelernt} geöffnet <span class="meta">· {gelernt} fonksiyondan açtıkların</span></strong>
+<div class="bar" id="balken" role="progressbar" aria-label="Geöffnet / Açılan" aria-valuenow="0" aria-valuemin="0" aria-valuemax="{gelernt}"><span style="width:0%"></span></div>
+<span class="meta">{gelernt} von {gesamt} Funktionen sind fertig beschrieben · {gesamt} fonksiyondan {gelernt} tanesi hazır</span></div>
 </div>
 {zuletzt}
 <div class="controls">
 <input type="search" id="suche" placeholder="Funktion suchen … / Fonksiyon ara …" aria-label="Suche">
-<button class="chip" data-filter="alle" aria-pressed="true">Alle</button>
-<button class="chip" data-filter="gelernt" aria-pressed="false">Gelernt</button>
-<button class="chip" data-filter="geplant" aria-pressed="false">Geplant</button>
+<button class="chip" data-filter="alle" aria-pressed="true">Alle · Hepsi</button>
+<button class="chip" data-filter="neu" aria-pressed="false">Neu · Açmadıklarım <span data-zahl="neu"></span></button>
+<button class="chip" data-filter="auf" aria-pressed="false">Geöffnet · Açtıklarım <span data-zahl="auf"></span></button>
 </div>"""]
+    def art_txt(f):
+        return "1 Artikel" if len(f["artikel"]) == 1 else f"{len(f['artikel'])} Artikel"
+
+    geplant = []
     for bereich in KATALOG["bereiche"]:
         items = sorted((f for f in funcs if f["bereich"] == bereich), key=lambda f: f["reihenfolge"])
-        if not items:
+        geplant += [f for f in items if f["id"] not in content]
+        fertig = [f for f in items if f["id"] in content]
+        if not fertig:
             continue
-        parts.append(f'<div data-gruppe><h2 class="bereich">{e(bereich)}</h2><ul class="liste">')
-        for f in items:
-            c = content.get(f["id"])
-            n_art = len(f["artikel"])
-            art_txt = f"{n_art} Artikel" if n_art != 1 else "1 Artikel"
-            if c:
-                parts.append(
-                    f'<li data-status="gelernt"><span class="nr">{f["reihenfolge"]}</span>'
-                    f'<span class="fname"><a href="funktionen/{f["id"]}.html">{e(c["titel_de"])}</a>'
-                    f'<small>{e(c["titel_tr"])} · {art_txt}</small></span>'
-                    f'<span class="badge done">✓ {fmt_datum(c["gelernt_am"])}</span></li>')
-            else:
-                parts.append(
-                    f'<li data-status="geplant"><span class="nr">{f["reihenfolge"]}</span>'
-                    f'<span class="fname">{e(f["name"])}<small>{f["id"]} · {art_txt}</small></span>'
-                    f'<span class="badge plan">geplant</span></li>')
+        parts.append(f'<div data-gruppe><h2 class="bereich">{e(bereich)} <span class="meta" data-stand></span></h2><ul class="liste">')
+        for f in fertig:
+            c = content[f["id"]]
+            parts.append(
+                f'<li data-status="neu" data-id="{f["id"]}"><span class="nr">{f["reihenfolge"]}</span>'
+                f'<span class="fname"><a href="funktionen/{f["id"]}.html">{e(c["titel_de"])}</a>'
+                f'<small>{e(c["titel_tr"])} · {art_txt(f)}</small></span>'
+                f'<button class="haken" type="button" aria-pressed="false" '
+                f'aria-label="Geöffnet / Açıldı: {e(c["titel_de"])}"></button></li>')
         parts.append("</ul></div>")
-    parts.append('<p class="meta">Die Zahl vor jeder Funktion ist die geplante Lernreihenfolge. '
-                 'Soldaki sayı planlanan öğrenme sırasıdır.</p>')
+    if geplant:
+        geplant.sort(key=lambda f: f["reihenfolge"])
+        parts.append(f'<details class="geplant" data-gruppe><summary>Noch nicht beschrieben · Henüz hazırlanmadı ({len(geplant)})</summary><ul class="liste">')
+        for f in geplant:
+            parts.append(f'<li data-status="geplant"><span class="nr">{f["reihenfolge"]}</span>'
+                         f'<span class="fname">{e(f["name"])}<small>{f["id"]} · {art_txt(f)}</small></span></li>')
+        parts.append("</ul></details>")
+    parts.append('<p class="meta">Geöffnete Seiten werden automatisch grün markiert; der Kreis rechts schaltet die Markierung um. '
+                 'Gespeichert wird nur in diesem Browser. · Açtığın sayfalar otomatik yeşil olur; sağdaki daireye dokunarak '
+                 'işareti kendin de değiştirebilirsin. Bu bilgi yalnızca bu tarayıcıda saklanır.</p>')
     return page(SITE_TITEL, "\n".join(parts))
 
 
