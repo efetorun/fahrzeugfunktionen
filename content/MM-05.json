@@ -1,0 +1,165 @@
+{
+  "id": "MM-05",
+  "titel_de": "LTE, Mobilfunk und WLAN-Hotspot",
+  "titel_tr": "LTE, mobil şebeke ve Wi-Fi erişim noktası",
+  "gelernt_am": "2026-12-26",
+  "kurz": {
+    "de": "Ein fest eingebautes Mobilfunkmodul verbindet das Auto mit dem Internet. Audi brachte LTE 2013 ins Auto, mit bis zu 100 Mbit/s beim Empfang. Navigation, Musik, Updates und Notruf nutzen die Verbindung, und per WLAN-Hotspot auch die Geräte der Fahrgäste.",
+    "tr": "Sabit bir mobil şebeke modülü aracı internete bağlıyor. Audi LTE'yi 2013'te araca getirdi; indirme 100 Mbit/s'ye kadar. Bağlantıyı navigasyon, müzik, güncellemeler ve acil çağrı kullanıyor; Wi-Fi erişim noktasıyla yolcuların cihazları da."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Das Auto ist selbst online, auch ohne Handy. Fast alle Audi connect Dienste bauen darauf auf.",
+        "Fahrzeugdienste: Onlineverkehr, Kartenupdates, Sprachbedienung, myAudi App und Software-Updates.",
+        "Hotspot: Tablets und Laptops nutzen das WLAN im Auto. Die Dachantenne empfängt meist besser als ein Handy im Innenraum.",
+        "Notruf: eCall baut nach einem Unfall automatisch eine Sprachverbindung auf und sendet den Standort."
+      ],
+      "tr": [
+        "Araç telefon olmadan da kendisi çevrim içi. Audi connect servislerinin neredeyse hepsi buna dayanıyor.",
+        "Araç servisleri: çevrim içi trafik, harita güncellemeleri, sesle kumanda, myAudi uygulaması ve yazılım güncellemeleri.",
+        "Erişim noktası: Tabletler ve dizüstü bilgisayarlar aracın Wi-Fi'ını kullanıyor. Tavan anteni çoğu zaman araç içindeki telefondan daha iyi çekiyor.",
+        "Acil çağrı: eCall kazadan sonra otomatik olarak sesli bağlantı kuruyor ve konumu gönderiyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Generationen: UMTS (3G) schaffte je nach Ausbau bis zu 21 Mbit/s, das LTE-Modul von 2013 bis zu 100 Mbit/s im Empfang und 50 Mbit/s beim Senden. Neuere Modelle nutzen LTE Advanced oder 5G.",
+        "Rechenbeispiel: Ein Film mit 4 GB sind 32 Gbit. Bei 100 Mbit/s dauert das im Idealfall 320 s, also gut 5 Minuten, bei 21 Mbit/s rund 25 Minuten.",
+        "Latenz: LTE antwortet auch viel schneller. Das ist für Spiele, Sprachassistenten und Car-to-X wichtiger als die reine Datenrate.",
+        "eSIM: Die SIM ist fest verbaut. Fahrzeugdienste laufen über den Vertrag des Herstellers, das Datenvolumen für den Hotspot bucht der Kunde je nach Markt dazu.",
+        "Handover: Beim Fahren wechselt das Modul ständig die Funkzelle. Gute Software merkt sich den Zustand, damit der Nutzer nichts davon spürt."
+      ],
+      "tr": [
+        "Nesiller: UMTS (3G) yapılandırmaya göre 21 Mbit/s'ye kadar çıkıyordu; 2013'teki LTE modülü indirmede 100, yüklemede 50 Mbit/s'ye kadar. Yeni modeller LTE Advanced veya 5G kullanıyor.",
+        "Örnek hesap: 4 GB'lık film 32 Gbit ediyor. 100 Mbit/s'de en iyi durumda 320 s, yani 5 dakikadan biraz fazla; 21 Mbit/s'de yaklaşık 25 dakika sürüyor.",
+        "Gecikme: LTE çok daha hızlı da yanıt veriyor. Bu, oyunlar, sesli asistanlar ve Car-to-X için saf hızdan daha önemli.",
+        "eSIM: SIM sabit takılı. Araç servisleri üreticinin sözleşmesiyle çalışıyor; erişim noktası için veri paketini müşteri, pazara göre ayrıca alıyor.",
+        "Hücre geçişi: Sürüşte modül sürekli baz istasyonu değiştiriyor. İyi yazılım durumu hatırlıyor, kullanıcı bir şey fark etmiyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Im MMI schaltet man den Hotspot ein und vergibt Netzname und Passwort. Datenpakete und Dienste verwaltet man im myAudi Konto.",
+        "Privatmodus: Der Fahrer kann Dienste abschalten, die den Standort übertragen. Der gesetzliche Notruf bleibt aktiv.",
+        "Die genannten Werte sind Maximalwerte. In der Praxis teilen sich viele Nutzer eine Funkzelle.",
+        "Alte Netze werden abgeschaltet, 3G in Deutschland bereits 2021. Autos mit reinen 3G-Modulen verlieren dann ihre Onlinedienste."
+      ],
+      "tr": [
+        "MMI'da erişim noktası açılıyor, ağ adı ve şifre veriliyor. Veri paketleri ve servisler myAudi hesabından yönetiliyor.",
+        "Gizlilik modu: Sürücü, konum gönderen servisleri kapatabiliyor. Yasal acil çağrı aktif kalıyor.",
+        "Verilen değerler en yüksek değerler. Pratikte bir hücreyi birçok kullanıcı paylaşıyor.",
+        "Eski şebekeler kapatılıyor; Almanya'da 3G 2021'de kapandı. Sadece 3G modülü olan araçlar çevrim içi servislerini kaybediyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Telematik-Steuergerät (Mobilfunkmodul) mit eSIM und eigener Notstromversorgung für den Notruf.",
+        "Dachantenne, oft mehrere Antennen zugleich (MIMO) für höhere Datenraten.",
+        "Gateway und Firewall: trennen Internet und Fahrzeugnetz.",
+        "MMI und WLAN-Modul: Bedienung und Hotspot."
+      ],
+      "tr": [
+        "eSIM'li ve acil çağrı için yedek beslemeli telematik kontrol ünitesi (mobil modül).",
+        "Tavan anteni; daha yüksek hız için çoğu zaman aynı anda birkaç anten (MIMO).",
+        "Ağ geçidi ve güvenlik duvarı: interneti araç ağından ayırıyor.",
+        "MMI ve Wi-Fi modülü: kullanım ve erişim noktası."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Netzsimulator: Ein Messgerät spielt die Basisstation. So lassen sich Pegel, Netzart und Zellwechsel genau einstellen, ohne echtes Netz.",
+        "Tunnel: Signal für 60 s abschalten und wieder einschalten. Messen, wie schnell sich das Auto neu verbindet und ob Dienste von selbst weiterlaufen.",
+        "Priorität: Der Hotspot ist voll ausgelastet, dann kommt ein Notruf. Der Notruf muss Vorrang haben.",
+        "Sicherheit: Vom Hotspot aus Geräte im Fahrzeugnetz suchen. Es darf kein Zugriff auf Steuergeräte möglich sein.",
+        "Ruhestrom: Das geparkte Auto muss für die App erreichbar bleiben, aber sehr wenig Strom brauchen. Strom und Aufwachzeit werden gemessen."
+      ],
+      "tr": [
+        "Şebeke simülatörü: Bir ölçüm cihazı baz istasyonu rolünü oynuyor. Böylece gerçek şebeke olmadan seviye, ağ türü ve hücre geçişi tam ayarlanabiliyor.",
+        "Tünel: Sinyal 60 s kesilip açılıyor. Aracın ne kadar hızlı yeniden bağlandığı ve servislerin kendiliğinden devam edip etmediği ölçülüyor.",
+        "Öncelik: Erişim noktası tam yüklüyken acil çağrı geliyor. Acil çağrı öncelikli olmalı.",
+        "Güvenlik: Erişim noktasından araç ağındaki cihazlar aranıyor. Kontrol ünitelerine erişim mümkün olmamalı.",
+        "Bekleme akımı: Park hâlindeki araç uygulamadan ulaşılabilir kalmalı ama çok az akım çekmeli. Akım ve uyanma süresi ölçülüyor."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Mobilfunkmodul",
+      "tr": "Mobil şebeke modülü",
+      "erklaerung_tr": "Aracı mobil internete bağlayan cihaz."
+    },
+    {
+      "de": "Datenrate",
+      "tr": "Veri hızı",
+      "erklaerung_tr": "Saniyede aktarılan veri miktarı."
+    },
+    {
+      "de": "Funkzelle",
+      "tr": "Baz istasyonu hücresi",
+      "erklaerung_tr": "Bir istasyonun kapsadığı alan."
+    },
+    {
+      "de": "Handover",
+      "tr": "Hücre geçişi",
+      "erklaerung_tr": "Bağlantıyı kesmeden istasyon değiştirme."
+    },
+    {
+      "de": "eSIM",
+      "tr": "eSIM",
+      "erklaerung_tr": "Sabit takılı, uzaktan programlanan SIM."
+    },
+    {
+      "de": "MIMO",
+      "tr": "MIMO",
+      "erklaerung_tr": "Aynı anda birden çok anten kullanan teknik."
+    },
+    {
+      "de": "Hotspot",
+      "tr": "Erişim noktası",
+      "erklaerung_tr": "Cihazlara Wi-Fi ile internet veren nokta."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Wie schnell war das LTE-Modul von 2013 höchstens?",
+      "frage_tr": "2013'teki LTE modülü en fazla ne kadar hızlıydı?",
+      "antwort_de": "100 Mbit/s im Empfang, 50 Mbit/s beim Senden.",
+      "antwort_tr": "İndirmede 100, yüklemede 50 Mbit/s."
+    },
+    {
+      "frage_de": "Warum empfängt das Auto oft besser als das Handy?",
+      "frage_tr": "Araç neden çoğu zaman telefondan iyi çekiyor?",
+      "antwort_de": "Es nutzt eine Antenne auf dem Dach.",
+      "antwort_tr": "Tavandaki anteni kullanıyor."
+    },
+    {
+      "frage_de": "Was ist ein Handover?",
+      "frage_tr": "Hücre geçişi nedir?",
+      "antwort_de": "Der Wechsel der Funkzelle ohne Unterbrechung.",
+      "antwort_tr": "Bağlantı kopmadan baz istasyonu değiştirme."
+    },
+    {
+      "frage_de": "Was hat Vorrang, Streaming oder Notruf?",
+      "frage_tr": "Hangisi öncelikli, yayın mı acil çağrı mı?",
+      "antwort_de": "Immer der Notruf.",
+      "antwort_tr": "Her zaman acil çağrı."
+    },
+    {
+      "frage_de": "Wozu dient ein Netzsimulator im Test?",
+      "frage_tr": "Testte şebeke simülatörü ne işe yarıyor?",
+      "antwort_de": "Er stellt Pegel, Netzart und Zellwechsel wiederholbar ein.",
+      "antwort_tr": "Seviyeyi, ağ türünü ve hücre geçişini tekrarlanabilir ayarlıyor."
+    }
+  ]
+}

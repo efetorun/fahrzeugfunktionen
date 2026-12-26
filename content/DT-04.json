@@ -1,0 +1,165 @@
+{
+  "id": "DT-04",
+  "titel_de": "Bidirektionales Laden (V2L, V2H, V2G)",
+  "titel_tr": "Çift yönlü şarj (V2L, V2H, V2G)",
+  "gelernt_am": "2026-12-26",
+  "kurz": {
+    "de": "Beim bidirektionalen Laden fließt Strom in beide Richtungen. Das Auto lädt nicht nur, es versorgt auch Geräte (V2L), das Haus (V2H) oder später das Netz (V2G). Der Audi Q4 e-tron von 2026 ist der erste Audi damit. Fürs Haus nutzt er den Ladestand zwischen 20 und 80 %.",
+    "tr": "Çift yönlü şarjda akım iki yöne gidiyor. Araç sadece şarj olmuyor; cihazlara (V2L), eve (V2H) veya ileride şebekeye (V2G) elektrik de veriyor. 2026 Audi Q4 e-tron bunu sunan ilk Audi. Ev için %20 ile 80 arasındaki şarj seviyesini kullanıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Ein Auto steht die meiste Zeit. Seine Batterie ist aber viel größer als ein üblicher Heimspeicher. Diese Reserve lässt sich nutzen.",
+        "V2L (Vehicle-to-Load): Das Auto ist eine Steckdose. Beim Q4 e-tron liefert die Dose im Kofferraum dauerhaft 2,3 kW bei 230 V, ein Adapter am Ladeanschluss je nach Dose 2,3 oder 3,6 kW.",
+        "V2H (Vehicle-to-Home): Das Auto versorgt das Haus, zum Beispiel abends mit Solarstrom vom Mittag. Beim Q4 e-tron startet das in Deutschland, Österreich und der Schweiz.",
+        "V2G (Vehicle-to-Grid): Viele Autos stützen zusammen das Stromnetz. Technisch ähnlich, aber Zähler, Tarife und Regeln sind aufwendiger."
+      ],
+      "tr": [
+        "Araç zamanın çoğunda park hâlinde. Bataryası ise tipik bir ev bataryasından çok daha büyük. Bu yedek kullanılabiliyor.",
+        "V2L (Vehicle-to-Load): Araç bir priz oluyor. Q4 e-tron'da bagajdaki priz 230 V'ta sürekli 2,3 kW veriyor; şarj girişindeki adaptör priz tipine göre 2,3 veya 3,6 kW.",
+        "V2H (Vehicle-to-Home): Araç eve elektrik veriyor, ör. öğlen üretilen güneş elektriğini akşam. Q4 e-tron'da bu Almanya, Avusturya ve İsviçre'de sunuluyor.",
+        "V2G (Vehicle-to-Grid): Birçok araç birlikte elektrik şebekesini destekliyor. Teknik olarak benzer ama sayaç, tarife ve kurallar daha karmaşık."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Gleichstrom und Wechselstrom: Die Batterie speichert Gleichstrom (DC), das Haus braucht Wechselstrom (AC). Irgendwo muss ein Wechselrichter umwandeln.",
+        "V2H über DC: Der Wechselrichter sitzt in der Wallbox. Deshalb braucht der Q4 e-tron eine passende DC-Wallbox.",
+        "V2L über AC: Hier wandelt das Auto selbst um und stellt 230 V bereit.",
+        "Ladefenster: Zwischen 20 und 80 % Ladestand darf Energie hin und her fließen. Unter 20 % wird beim A2 e-tron nur geladen, über 80 % nur entladen. Das schont die Batterie und hält Reichweite zurück.",
+        "Rechenbeispiel: 60 % von rund 80 kWh sind etwa 48 kWh. Ein Haushalt mit 10 kWh am Tag käme damit ohne Verluste knapp fünf Tage aus."
+      ],
+      "tr": [
+        "Doğru ve alternatif akım: Batarya doğru akım (DC) depoluyor, ev alternatif akım (AC) istiyor. Arada bir inverter dönüştürmek zorunda.",
+        "DC ile V2H: İnverter duvar şarj cihazının içinde. Bu yüzden Q4 e-tron uygun bir DC duvar cihazı istiyor.",
+        "AC ile V2L: Burada dönüşümü araç kendisi yapıyor ve 230 V sağlıyor.",
+        "Şarj penceresi: %20 ile 80 arasında enerji iki yöne akabiliyor. A2 e-tron'da %20'nin altında sadece şarj, %80'in üstünde sadece deşarj oluyor. Bu bataryayı koruyor ve menzil yedeği bırakıyor.",
+        "Örnek hesap: Yaklaşık 80 kWh'nin %60'ı 48 kWh ediyor. Günde 10 kWh kullanan bir ev bununla kayıpsız durumda beş güne yakın idare eder."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Der Nutzer steckt das Auto an und legt Abfahrtszeit und Mindestladung fest. Das Energiemanagement entscheidet nach Sonne, Strompreis und Verbrauch.",
+        "Soll die Batterie auf 100 %, stellt man eine Abfahrtszeit ein oder startet Sofortladen.",
+        "Virtueller Kilometerzähler: Der Q4 e-tron rechnet entladene Energie in Kilometer um. So sieht man die zusätzliche Nutzung der Batterie.",
+        "Jede Umwandlung kostet Energie. Außerdem braucht man Wallbox, passende Hausinstallation und die Anmeldung beim Netzbetreiber."
+      ],
+      "tr": [
+        "Kullanıcı aracı takıyor, çıkış saatini ve en az şarjı belirliyor. Enerji yönetimi güneşe, elektrik fiyatına ve tüketime göre karar veriyor.",
+        "Batarya %100 olacaksa çıkış saati ayarlanıyor veya hemen şarj başlatılıyor.",
+        "Sanal kilometre sayacı: Q4 e-tron verilen enerjiyi kilometreye çeviriyor. Bataryanın ek kullanımı böyle görülüyor.",
+        "Her dönüşüm enerji kaybettiriyor. Ayrıca duvar cihazı, uygun ev tesisatı ve şebeke işletmecisine bildirim gerekiyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Hochvoltbatterie mit Batteriemanagement: gibt erlaubte Lade- und Entladeleistung vor.",
+        "Ladesteuergerät und Ladedose: Kommunikation mit der Wallbox, etwa nach ISO 15118-20.",
+        "DC-Wallbox mit Wechselrichter und Energiemanager im Haus.",
+        "MMI und App: Zeiten, Grenzen und Anzeige."
+      ],
+      "tr": [
+        "Batarya yönetimiyle yüksek voltaj bataryası: izinli şarj ve deşarj gücünü belirliyor.",
+        "Şarj kontrol ünitesi ve şarj soketi: duvar cihazıyla iletişim, ör. ISO 15118-20 ile.",
+        "İnverterli DC duvar cihazı ve evdeki enerji yöneticisi.",
+        "MMI ve uygulama: saatler, sınırlar ve gösterim."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Richtungswechsel: Eine simulierte Wallbox fordert erst +10 kW, dann -10 kW. Strom und Spannung müssen ohne Sprünge folgen.",
+        "Grenzen: Ladestand auf 21, 20 und 19 % setzen. Unterhalb der Grenze muss das Entladen aufhören. Dasselbe um 80 % herum.",
+        "Kommunikationsabbruch: Nachrichten der Wallbox mitten im Entladen stoppen. Das Auto muss den Strom schnell abbauen und die Schütze öffnen.",
+        "Netzausfall: Das Haus darf nicht ungewollt ins öffentliche Netz einspeisen, sonst sind Monteure gefährdet. Inselbetrieb ist nur mit sauberer Trennung erlaubt.",
+        "V2L überlasten: An der Dose simuliert man 5 kW Last oder einen Fehlerstrom. Das Auto muss abschalten und verständlich melden."
+      ],
+      "tr": [
+        "Yön değişimi: Simüle duvar cihazı önce +10 kW, sonra -10 kW istiyor. Akım ve gerilim sıçramadan izlemeli.",
+        "Sınırlar: Şarj seviyesi %21, 20 ve 19 yapılıyor. Sınırın altında deşarj durmalı. Aynısı %80 civarında deneniyor.",
+        "İletişim kopması: Deşarj ortasında duvar cihazının mesajları kesiliyor. Araç akımı hızla düşürmeli ve kontaktörleri açmalı.",
+        "Şebeke kesintisi: Ev istemeden genel şebekeye elektrik vermemeli, yoksa teknisyenler tehlikeye giriyor. Ada modu sadece düzgün ayırmayla serbest.",
+        "V2L aşırı yük: Prizde 5 kW yük veya kaçak akım simüle ediliyor. Araç kapatmalı ve anlaşılır şekilde bildirmeli."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Bidirektionales Laden",
+      "tr": "Çift yönlü şarj",
+      "erklaerung_tr": "Enerjinin araca ve araçtan akabilmesi."
+    },
+    {
+      "de": "V2L / V2H / V2G",
+      "tr": "V2L / V2H / V2G",
+      "erklaerung_tr": "Araçtan cihaza / eve / şebekeye elektrik."
+    },
+    {
+      "de": "Wechselrichter",
+      "tr": "İnverter",
+      "erklaerung_tr": "Doğru akımı alternatif akıma çeviren cihaz."
+    },
+    {
+      "de": "Ladestand (SoC)",
+      "tr": "Şarj seviyesi",
+      "erklaerung_tr": "Bataryadaki enerjinin yüzdesi."
+    },
+    {
+      "de": "Schütz",
+      "tr": "Kontaktör",
+      "erklaerung_tr": "Yüksek voltajı bağlayıp ayıran güçlü anahtar."
+    },
+    {
+      "de": "Inselbetrieb",
+      "tr": "Ada modu",
+      "erklaerung_tr": "Evin genel şebekeden ayrı çalışması."
+    },
+    {
+      "de": "Fehlerstrom",
+      "tr": "Kaçak akım",
+      "erklaerung_tr": "Yanlış yoldan toprağa akan tehlikeli akım."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Was bedeutet V2H?",
+      "frage_tr": "V2H ne demek?",
+      "antwort_de": "Das Auto versorgt das Haus mit Strom.",
+      "antwort_tr": "Aracın eve elektrik vermesi."
+    },
+    {
+      "frage_de": "In welchem Ladestand gibt der Q4 e-tron Energie ab?",
+      "frage_tr": "Q4 e-tron hangi şarj aralığında enerji veriyor?",
+      "antwort_de": "Zwischen 20 und 80 %.",
+      "antwort_tr": "%20 ile 80 arasında."
+    },
+    {
+      "frage_de": "Warum braucht V2H beim Q4 e-tron eine DC-Wallbox?",
+      "frage_tr": "Q4 e-tron'da V2H neden DC duvar cihazı istiyor?",
+      "antwort_de": "Der Wechselrichter für das Haus sitzt in der Wallbox.",
+      "antwort_tr": "Ev için inverter duvar cihazının içinde."
+    },
+    {
+      "frage_de": "Was ist bei einem Netzausfall gefährlich?",
+      "frage_tr": "Şebeke kesintisinde tehlikeli olan ne?",
+      "antwort_de": "Ungewollte Einspeisung ins öffentliche Netz.",
+      "antwort_tr": "Genel şebekeye istemeden elektrik vermek."
+    },
+    {
+      "frage_de": "Was zeigt der virtuelle Kilometerzähler?",
+      "frage_tr": "Sanal kilometre sayacı ne gösteriyor?",
+      "antwort_de": "Die per V2L und V2H entladene Energie als Kilometer.",
+      "antwort_tr": "V2L ve V2H ile verilen enerjiyi kilometre olarak."
+    }
+  ]
+}

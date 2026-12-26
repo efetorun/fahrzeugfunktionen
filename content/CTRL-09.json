@@ -1,0 +1,171 @@
+{
+  "id": "CTRL-09",
+  "titel_de": "Rear Seat Entertainment",
+  "titel_tr": "Arka koltuk eğlence sistemi",
+  "gelernt_am": "2026-12-26",
+  "kurz": {
+    "de": "Rear Seat Entertainment bringt Filme, Musik, Fernsehen und Internet auf die Rücksitze. Der A8 von 2011 hatte zwei fest eingebaute 10,2-Zoll-Bildschirme in den Vordersitzlehnen. Beim A8 von 2021 sind es 10,1-Zoll-Displays in Full HD, bedient über eine Fernbedienung in der Mittelarmlehne.",
+    "tr": "Arka koltuk eğlence sistemi film, müzik, televizyon ve interneti arka koltuklara getiriyor. 2011 A8'de ön koltuk sırtlıklarında sabit iki 10,2 inç ekran vardı. 2021 A8'de Full HD 10,1 inç ekranlar var; orta kol dayamadaki kumandayla yönetiliyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Zwei Fahrgäste können unabhängig voneinander verschiedene Inhalte sehen. Einer schaut einen Film, der andere die Navigationskarte.",
+        "Der Ton kommt über das Soundsystem oder über Kopfhörer, damit niemand gestört wird.",
+        "Der Fond hat Zugriff auf Quellen des Autos wie Radio, Navigation und TV-Tuner.",
+        "Hinten darf während der Fahrt ferngesehen werden. Vorn sind Videos im Sichtfeld des Fahrers gesperrt."
+      ],
+      "tr": [
+        "İki yolcu birbirinden bağımsız farklı içerik izleyebiliyor. Biri film, diğeri navigasyon haritası izliyor.",
+        "Ses, ses sisteminden veya kimse rahatsız olmasın diye kulaklıktan geliyor.",
+        "Arka bölüm aracın radyo, navigasyon ve TV alıcısı gibi kaynaklarına erişiyor.",
+        "Arkada sürüş sırasında TV izlenebiliyor. Önde, sürücünün görüş alanındaki videolar kilitli."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "2011, eigenes Gerät: Das System hatte ein DVD-Laufwerk, 20 GB Festplattenspeicher für Musik, zwei SDHC-Kartenleser und das Audi music interface.",
+        "Heute, eher wie ein Tablet: Die Displays haben eigene Rechner, Apps und Streaming. Das Internet kommt über den WLAN-Hotspot des Autos.",
+        "Netzwerk: Video braucht viel Datenrate. Dafür nutzt man im Auto Ethernet, schnelle Videoleitungen oder früher den MOST-Ring.",
+        "Helligkeit: Ein Sensor passt das Display an das Licht im Innenraum an.",
+        "Bild und Ton gleich: Das Tonsignal läuft über andere Wege als das Bild. Verzögerungen müssen ausgeglichen werden, sonst passen Lippen und Sprache nicht zusammen."
+      ],
+      "tr": [
+        "2011, ayrı cihaz: Sistemde DVD sürücüsü, müzik için 20 GB sabit disk alanı, iki SDHC kart okuyucu ve Audi music interface vardı.",
+        "Bugün daha çok tablet gibi: Ekranların kendi işlemcisi, uygulamaları ve yayın servisleri var. İnternet aracın Wi-Fi erişim noktasından geliyor.",
+        "Ağ: Video yüksek veri hızı istiyor. Araçta bunun için Ethernet, hızlı video hatları veya eskiden MOST halkası kullanılıyor.",
+        "Parlaklık: Bir sensör ekranı iç mekân ışığına uyarlıyor.",
+        "Görüntü ve ses eşliği: Ses sinyali görüntüden farklı yollardan geçiyor. Gecikmeler dengelenmeli, yoksa dudaklar ve ses uyuşmuyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "2011 bediente man mit einem eigenen MMI-Controller in der hinteren Mittelarmlehne. Die Displays ließen sich um 10 Grad neigen.",
+        "2021 steckt die Rear Seat Remote fest in der Armlehne. Sie hat ein OLED-Display etwa in Smartphone-Größe und steuert auch Licht, Sitz und Klima im Fond.",
+        "Kopfhörer: über Bluetooth oder je nach System per Kabel.",
+        "Grenzen: Im Funkloch stockt das Streaming, manchen Mitfahrern wird beim Schauen übel, und Kopierschutz kann einzelne Inhalte sperren."
+      ],
+      "tr": [
+        "2011'de arka orta kol dayamadaki ayrı MMI kumandasıyla kullanılıyordu. Ekranlar 10 derece eğilebiliyordu.",
+        "2021'de Rear Seat Remote kol dayamaya sabit. Yaklaşık akıllı telefon boyunda OLED ekranı var; arkadaki ışığı, koltuğu ve klimayı da yönetiyor.",
+        "Kulaklık: Bluetooth ile veya sisteme göre kabloyla.",
+        "Sınırlar: Şebeke yoksa yayın takılıyor, bazı yolcuların izlerken midesi bulanıyor ve kopya koruması bazı içerikleri engelleyebiliyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Fonddisplays mit Rechner: Bild, Apps und Touch.",
+        "MMI: gemeinsame Quellen und Freigaben, etwa eine Sperre durch die vorderen Plätze.",
+        "Verstärker und Bluetooth: Tonausgabe.",
+        "Mobilfunkmodul mit WLAN-Hotspot: Internetzugang."
+      ],
+      "tr": [
+        "İşlemcili arka ekranlar: görüntü, uygulamalar ve dokunmatik.",
+        "MMI: ortak kaynaklar ve izinler, ör. ön koltuktan kilitleme.",
+        "Amplifikatör ve Bluetooth: ses çıkışı.",
+        "Wi-Fi erişim noktalı mobil şebeke modülü: internet erişimi."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Unabhängigkeit: links Film, rechts Radio, vorn Navigation. Keine Bedienung darf den falschen Platz verändern.",
+        "Lippensynchronität: Ein Testvideo zeigt gleichzeitig Blitz und Ton. Der Abstand wird für Lautsprecher und Bluetooth-Kopfhörer gemessen.",
+        "Netz verschlechtern: Datenrate von 50 auf 1 Mbit/s senken und dann trennen. Das System soll die Qualität senken, puffern und nicht abstürzen.",
+        "Energie: Zündung aus, während ein Film läuft. Prüfen, wie lange das System nachläuft und ob es danach sicher einschläft.",
+        "Dauertest: viele Stunden Video, Quellenwechsel und Neustarts. So findet man Speicherlecks und Überhitzung."
+      ],
+      "tr": [
+        "Bağımsızlık: solda film, sağda radyo, önde navigasyon. Hiçbir komut yanlış koltuğu değiştirmemeli.",
+        "Dudak uyumu: Test videosu aynı anda flaş ve ses veriyor. Aradaki süre hoparlör ve Bluetooth kulaklık için ölçülüyor.",
+        "Ağı kötüleştirmek: Veri hızı 50'den 1 Mbit/s'ye düşürülüp sonra kesiliyor. Sistem kaliteyi düşürmeli, tamponlamalı ve çökmemeli.",
+        "Enerji: Film oynarken kontak kapatılıyor. Sistemin ne kadar daha çalıştığı ve sonra güvenle uykuya geçip geçmediği kontrol ediliyor.",
+        "Uzun süreli test: saatlerce video, kaynak değişimi ve yeniden başlatma. Bellek sızıntısı ve aşırı ısınma böyle bulunuyor."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Fond",
+      "tr": "Arka bölüm",
+      "erklaerung_tr": "Aracın arka koltuk alanı."
+    },
+    {
+      "de": "Rear Seat Remote",
+      "tr": "Arka koltuk kumandası",
+      "erklaerung_tr": "Kol dayamadaki ekranlı kumanda."
+    },
+    {
+      "de": "Streaming",
+      "tr": "Yayın akışı",
+      "erklaerung_tr": "İçeriği indirmeden internetten anında oynatma."
+    },
+    {
+      "de": "Lippensynchronität",
+      "tr": "Dudak uyumu",
+      "erklaerung_tr": "Görüntü ile sesin aynı anda olması."
+    },
+    {
+      "de": "Automotive Ethernet",
+      "tr": "Araç içi Ethernet",
+      "erklaerung_tr": "Araçta hızlı veri aktarımı için ağ."
+    },
+    {
+      "de": "MOST",
+      "tr": "MOST",
+      "erklaerung_tr": "Eski araçlarda ses ve video için optik halka ağ."
+    },
+    {
+      "de": "Speicherleck",
+      "tr": "Bellek sızıntısı",
+      "erklaerung_tr": "Yazılımın kullandığı belleği geri vermemesi."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Welche Displays hat der A8 von 2021 im Fond?",
+      "frage_tr": "2021 A8'in arkasında hangi ekranlar var?",
+      "antwort_de": "10,1 Zoll in Full HD.",
+      "antwort_tr": "Full HD 10,1 inç ekranlar."
+    },
+    {
+      "frage_de": "Wo sitzt die Rear Seat Remote?",
+      "frage_tr": "Rear Seat Remote nerede?",
+      "antwort_de": "Fest in der hinteren Mittelarmlehne.",
+      "antwort_tr": "Arka orta kol dayamada sabit."
+    },
+    {
+      "frage_de": "Warum darf hinten während der Fahrt ferngesehen werden, vorn aber nicht?",
+      "frage_tr": "Sürüşte arkada TV serbestken önde neden yasak?",
+      "antwort_de": "Hinten lenkt es den Fahrer nicht ab.",
+      "antwort_tr": "Arkadaki görüntü sürücünün dikkatini dağıtmıyor."
+    },
+    {
+      "frage_de": "Warum muss man Bild und Ton abgleichen?",
+      "frage_tr": "Görüntü ve ses neden eşlenmeli?",
+      "antwort_de": "Sie laufen über verschiedene Wege und werden unterschiedlich verzögert.",
+      "antwort_tr": "Farklı yollardan geçip farklı gecikiyorlar."
+    },
+    {
+      "frage_de": "Was soll bei schlechtem Netz passieren?",
+      "frage_tr": "Ağ kötüyken ne olmalı?",
+      "antwort_de": "Qualität senken und puffern statt abstürzen.",
+      "antwort_tr": "Çökmek yerine kaliteyi düşürüp tamponlamalı."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "ComputerBase – Neuer A8 (2021)",
+      "url": "https://www.computerbase.de/2021-11/audi-neuer-a8-projiziert-lichtpixel-und-nutzt-oled-heckleuchten/"
+    }
+  ]
+}

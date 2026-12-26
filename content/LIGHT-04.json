@@ -1,0 +1,165 @@
+{
+  "id": "LIGHT-04",
+  "titel_de": "Laserlicht (Zusatzfernlicht)",
+  "titel_tr": "Lazer far (ek uzun far)",
+  "gelernt_am": "2026-12-26",
+  "kurz": {
+    "de": "Das Laserlicht ergänzt das LED-Fernlicht um einen sehr schmalen, weiten Lichtstrahl. Es verdoppelt ungefähr die Reichweite. Eingeführt wurde es 2014 im Audi R8 LMX. Es schaltet sich erst ab etwa 60 bis 70 km/h außerorts zu und nur, wenn die Kamera niemanden erkennt, der geblendet würde.",
+    "tr": "Lazer far, LED uzun farı çok dar ve uzun bir ışık demetiyle tamamlıyor. Menzili yaklaşık iki katına çıkarıyor. İlk kez 2014'te Audi R8 LMX'te geldi. Ancak yaklaşık 60-70 km/s'den sonra, yerleşim dışında ve kamera gözü kamaşacak birini görmüyorsa devreye giriyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Bei Tempo 100 legt man rund 28 m pro Sekunde zurück. Mehr Sichtweite bedeutet mehr Zeit, um auf ein Hindernis zu reagieren.",
+        "Rechenbeispiel: Sieht man 250 m weiter, gewinnt man bei 100 km/h etwa 9 Sekunden.",
+        "Das Laserlicht ersetzt das Fernlicht nicht. Es legt nur einen Spot in die Mitte, die Breite kommt weiter von den LEDs.",
+        "Audi bot es unter anderem im R8, im RS e-tron GT und im Q8 zusammen mit Matrix-LED-Scheinwerfern an."
+      ],
+      "tr": [
+        "100 km/s'de saniyede yaklaşık 28 m gidiliyor. Daha uzun görüş, engele tepki için daha çok zaman demek.",
+        "Örnek hesap: 250 m daha uzağı görmek 100 km/s'de yaklaşık 9 saniye kazandırıyor.",
+        "Lazer, uzun farın yerine geçmiyor. Sadece ortaya bir spot ekliyor; genişlik yine LED'lerden geliyor.",
+        "Audi bunu R8, RS e-tron GT ve Q8 gibi modellerde Matrix LED farlarla birlikte sundu."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Im R8 LMX sitzt in jedem Scheinwerfer ein Lasermodul mit vier Laserdioden. Jede ist nur 300 Mikrometer groß.",
+        "Die Dioden senden blaues Licht mit 450 Nanometern Wellenlänge.",
+        "Ein Leuchtstoff (Phosphorkonverter) macht daraus weißes Licht mit 5.500 Kelvin, ähnlich dem Tageslicht. Aus dem Scheinwerfer kommt also kein Laserstrahl, sondern normales weißes Licht.",
+        "Warum Laser? Die Lichtquelle ist winzig und sehr hell. Je kleiner die Quelle, desto enger kann eine Linse oder ein Reflektor das Licht bündeln.",
+        "Matrix-Laser (Forschung 2015): Ein 3 mm kleiner, schnell schwingender Spiegel lenkt den Strahl über den Leuchtstoff und zeichnet so die Lichtverteilung."
+      ],
+      "tr": [
+        "R8 LMX'te her farda dört lazer diyotlu bir modül var. Her diyot sadece 300 mikrometre büyüklüğünde.",
+        "Diyotlar 450 nanometre dalga boyunda mavi ışık veriyor.",
+        "Bir fosfor dönüştürücü bunu gün ışığına benzer 5.500 Kelvin beyaz ışığa çeviriyor. Yani fardan lazer ışını değil, normal beyaz ışık çıkıyor.",
+        "Neden lazer? Işık kaynağı çok küçük ve çok parlak. Kaynak ne kadar küçükse mercek veya reflektör ışığı o kadar dar toplayabiliyor.",
+        "Matrix lazer (2015 araştırması): 3 mm'lik hızlı titreşen bir ayna ışını fosforun üzerinde gezdiriyor ve ışık dağılımını çiziyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Der Fahrer schaltet nur den Fernlichtassistenten ein. Den Laserspot steuert das Auto selbst, eine Anzeige im Kombiinstrument zeigt den Status.",
+        "Tempo: Beim R8 ist er ab 60 km/h aktiv, beim RS e-tron GT ab 70 km/h.",
+        "Bei Gegenverkehr, Vorausfahrenden oder Ortsbeleuchtung geht der Spot aus.",
+        "In Kurven hilft er wenig, weil er geradeaus strahlt. Bei Nebel und Regen streut das Licht zurück."
+      ],
+      "tr": [
+        "Sürücü sadece uzun far asistanını açıyor. Lazer spotu araç kendisi yönetiyor; gösterge panelindeki simge durumu gösteriyor.",
+        "Hız: R8'de 60 km/s'den, RS e-tron GT'de 70 km/s'den itibaren aktif.",
+        "Karşı trafik, öndeki araç veya yerleşim aydınlatması varsa spot kapanıyor.",
+        "Virajda az işe yarıyor, çünkü düz ileri gidiyor. Siste ve yağmurda ışık geri saçılıyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Scheinwerfer mit Lasermodul, Leuchtstoff und eigener Überwachung.",
+        "Lichtsteuergerät: entscheidet über Ein und Aus.",
+        "Frontkamera: erkennt andere Verkehrsteilnehmer und Ortsbeleuchtung.",
+        "ESC (Tempo), Lichtsensor und Navigation: weitere Bedingungen."
+      ],
+      "tr": [
+        "Lazer modülü, fosfor ve kendi izleme devresiyle far.",
+        "Işık kontrol ünitesi: açma ve kapama kararı.",
+        "Ön kamera: diğer yol kullanıcılarını ve yerleşim aydınlatmasını tanıyor.",
+        "ESC (hız), ışık sensörü ve navigasyon: diğer koşullar."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Schwelle: Tempo langsam von 50 auf 80 km/h und zurück. Ein- und Ausschaltpunkt messen. Der Spot darf an der Grenze nicht flackern.",
+        "Gegenverkehr: Ein simuliertes Auto erscheint in 600 m Entfernung. Gemessen wird die Zeit von der Erkennung bis zum Abschalten.",
+        "Alle Bedingungen einzeln verletzen: Tag, Stadt, Regen, Kamera blind. In jedem Fall muss der Spot aus bleiben.",
+        "Sicherheit: Beschädigter Leuchtstoff oder ein Unfallsignal. Der Laser muss sofort stromlos sein, damit kein gebündeltes blaues Licht austritt.",
+        "Fehlerfall: Fällt das Lasermodul aus, müssen Abblendlicht und LED-Fernlicht normal weiterlaufen, mit Meldung an den Fahrer."
+      ],
+      "tr": [
+        "Eşik: Hız yavaşça 50'den 80 km/s'ye çıkarılıp düşürülüyor. Açılma ve kapanma noktası ölçülüyor. Spot sınırda titrememeli.",
+        "Karşı trafik: 600 m uzakta simüle bir araç beliriyor. Algılamadan kapanmaya kadar geçen süre ölçülüyor.",
+        "Bütün koşullar tek tek bozuluyor: gündüz, şehir, yağmur, kör kamera. Her durumda spot kapalı kalmalı.",
+        "Güvenlik: Hasarlı fosfor veya kaza sinyali. Toplanmış mavi ışık çıkmaması için lazerin akımı hemen kesilmeli.",
+        "Arıza: Lazer modülü bozulursa kısa far ve LED uzun far normal çalışmaya devam etmeli, sürücüye mesaj verilmeli."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Zusatzfernlicht",
+      "tr": "Ek uzun far",
+      "erklaerung_tr": "Uzun farı uzaklarda destekleyen ışık."
+    },
+    {
+      "de": "Laserdiode",
+      "tr": "Lazer diyot",
+      "erklaerung_tr": "Elektrikten çok küçük noktada yoğun ışık üreten yarı iletken."
+    },
+    {
+      "de": "Leuchtstoff (Phosphorkonverter)",
+      "tr": "Fosfor dönüştürücü",
+      "erklaerung_tr": "Mavi ışığı beyaza çeviren malzeme."
+    },
+    {
+      "de": "Wellenlänge",
+      "tr": "Dalga boyu",
+      "erklaerung_tr": "Işığın rengini belirleyen büyüklük; 450 nm mavi."
+    },
+    {
+      "de": "Farbtemperatur",
+      "tr": "Renk sıcaklığı",
+      "erklaerung_tr": "Beyaz ışığın tonunu Kelvin ile anlatan değer."
+    },
+    {
+      "de": "Blendung",
+      "tr": "Göz kamaşması",
+      "erklaerung_tr": "Güçlü ışığın görüşü azaltması."
+    },
+    {
+      "de": "Mikrospiegel",
+      "tr": "Mikro ayna",
+      "erklaerung_tr": "Işını hızla yönlendiren milimetrik ayna."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Kommt aus dem Scheinwerfer ein Laserstrahl?",
+      "frage_tr": "Fardan lazer ışını mı çıkıyor?",
+      "antwort_de": "Nein, ein Leuchtstoff macht aus dem blauen Laser normales weißes Licht.",
+      "antwort_tr": "Hayır, fosfor mavi lazeri normal beyaz ışığa çeviriyor."
+    },
+    {
+      "frage_de": "Wie stark wächst die Reichweite?",
+      "frage_tr": "Menzil ne kadar artıyor?",
+      "antwort_de": "Sie verdoppelt sich ungefähr gegenüber dem LED-Fernlicht.",
+      "antwort_tr": "LED uzun fara göre yaklaşık iki katına çıkıyor."
+    },
+    {
+      "frage_de": "Ab welchem Tempo ist der Spot aktiv?",
+      "frage_tr": "Spot hangi hızdan sonra aktif?",
+      "antwort_de": "Beim R8 ab 60 km/h, beim RS e-tron GT ab 70 km/h.",
+      "antwort_tr": "R8'de 60, RS e-tron GT'de 70 km/s'den sonra."
+    },
+    {
+      "frage_de": "Warum lässt sich Laserlicht so eng bündeln?",
+      "frage_tr": "Lazer ışığı neden bu kadar dar toplanabiliyor?",
+      "antwort_de": "Weil die Lichtquelle winzig und sehr hell ist.",
+      "antwort_tr": "Işık kaynağı çok küçük ve çok parlak olduğu için."
+    },
+    {
+      "frage_de": "Was muss bei einem Unfall mit dem Laser passieren?",
+      "frage_tr": "Kazada lazere ne olmalı?",
+      "antwort_de": "Er muss sofort abgeschaltet werden.",
+      "antwort_tr": "Hemen kapatılmalı."
+    }
+  ]
+}

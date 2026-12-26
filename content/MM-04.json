@@ -1,0 +1,180 @@
+{
+  "id": "MM-04",
+  "titel_de": "Car-to-X und Schwarmdaten",
+  "titel_tr": "Car-to-X ve sürü verileri",
+  "gelernt_am": "2026-12-26",
+  "kurz": {
+    "de": "Mit Car-to-X tauscht das Auto Informationen mit anderen Autos und der Infrastruktur aus. Es warnt vor Glätte, Pannen und Unfällen und zeigt, wann eine Ampel grün wird. Die Daten kommen aus der Fahrzeugflotte, dem Schwarm, und aus Verkehrsrechnern der Städte.",
+    "tr": "Car-to-X ile araç, diğer araçlar ve altyapıyla bilgi alışverişi yapıyor. Kaygan yol, arıza ve kazalara karşı uyarıyor ve ışığın ne zaman yeşil olacağını gösteriyor. Veriler araç filosundan, yani sürüden ve şehirlerin trafik bilgisayarlarından geliyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Sensoren im Auto sehen höchstens einige hundert Meter weit und nicht um die Kurve. Andere Autos waren schon dort. Ihre Erfahrung hilft weiter.",
+        "Gefahreninformation: Warnung vor glatter Straße, Nebel, Unfall oder liegen gebliebenen Fahrzeugen.",
+        "Ampelinformation: Das Kombiinstrument zeigt das Tempo für die nächste Grünphase oder einen Countdown bis Grün. In Ingolstadt startete das 2019, in den USA schon 2016.",
+        "Weitere Dienste: Verkehrszeicheninformation und Hinweise auf freie Parkplätze am Straßenrand."
+      ],
+      "tr": [
+        "Araçtaki sensörler en fazla birkaç yüz metre görüyor, virajın arkasını göremiyor. Diğer araçlar oradan zaten geçti. Onların deneyimi işe yarıyor.",
+        "Tehlike bilgisi: kaygan yol, sis, kaza veya yolda kalmış araç uyarısı.",
+        "Trafik ışığı bilgisi: Gösterge paneli bir sonraki yeşili yakalama hızını veya yeşile geri sayımı gösteriyor. Ingolstadt'ta 2019'da, ABD'de daha 2016'da başladı.",
+        "Diğer servisler: trafik işareti bilgisi ve yol kenarındaki boş park yeri bilgisi."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Glätte erkennen: Das Auto vergleicht Raddrehzahlen und Beschleunigung und berechnet aus kleinem Schlupf den Reibwert. Das geht schon im normalen Fahren, nicht erst beim ESC-Eingriff.",
+        "Weg der Daten: Die anonymisierten Werte gehen an die Cloud von NIRA Dynamics. HERE verbindet sie mit Wetterdaten und schickt Warnungen an Autos, die auf die Stelle zufahren.",
+        "Schwarm: 2021 sollten rund 1,7 Millionen Autos des Volkswagen Konzerns in Europa Daten liefern, 2022 über 3 Millionen. Je mehr Autos, desto genauer die Karte.",
+        "Ampel: Der Verkehrsrechner der Stadt kennt die Ampelprogramme. Ein Dienstleister (TTS) bereitet sie auf, Audi-Server senden sie über Mobilfunk ins Auto.",
+        "Zwei Funkwege: Mobilfunk über die Cloud reicht weit, braucht aber Zeit. Direkter Funk zwischen Autos (WLANp oder C-V2X) ist sehr schnell, reicht aber nur einige hundert Meter."
+      ],
+      "tr": [
+        "Kayganlığı algılama: Araç tekerlek hızlarıyla ivmeyi karşılaştırıyor ve küçük kaymadan sürtünme katsayısını hesaplıyor. Bu normal sürüşte de oluyor, sadece ESC müdahalesinde değil.",
+        "Verinin yolu: Anonim değerler NIRA Dynamics'in bulutuna gidiyor. HERE bunları hava durumu verisiyle birleştirip o noktaya yaklaşan araçlara uyarı gönderiyor.",
+        "Sürü: 2021'de Avrupa'da Volkswagen Grubu'nun yaklaşık 1,7 milyon aracı, 2022'de 3 milyondan fazlası veri vermeliydi. Araç arttıkça harita doğrulaşıyor.",
+        "Trafik ışığı: Şehrin trafik bilgisayarı ışık programlarını biliyor. Bir hizmet şirketi (TTS) bunları hazırlıyor, Audi sunucuları mobil şebekeyle araca gönderiyor.",
+        "İki iletişim yolu: Bulut üzerinden mobil şebeke uzağa ulaşıyor ama zaman alıyor. Araçlar arası doğrudan telsiz (WLANp veya C-V2X) çok hızlı ama sadece birkaç yüz metre gidiyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Die Dienste gehören zu Audi connect. Anzeigen erscheinen im Audi virtual cockpit und auf Wunsch im Head-up-Display. Der Nutzer kann Datendienste im MMI abschalten.",
+        "250 m vor einer Ampel zeigt das System, ob man es bei Grün schafft. Es nennt nie ein Tempo über dem Limit.",
+        "Verkehrsabhängige Ampeln ändern ihre Schaltung kurzfristig. Dann ist die Vorhersage unsicher und wird besser ausgeblendet.",
+        "Es bleibt Information. Keine Warnung heißt nicht, dass die Straße frei ist. Außerdem gibt es die Dienste nur in unterstützten Ländern und Städten."
+      ],
+      "tr": [
+        "Servisler Audi connect'in parçası. Göstergeler Audi virtual cockpit'te, istenirse head-up display'de çıkıyor. Kullanıcı veri servislerini MMI'dan kapatabiliyor.",
+        "Işıktan 250 m önce sistem yeşile yetişilip yetişilmeyeceğini gösteriyor. Hız sınırının üstünde bir hız asla söylemiyor.",
+        "Trafiğe göre çalışan ışıklar programını son anda değiştiriyor. O zaman tahmin belirsiz oluyor ve gizlenmesi daha iyi.",
+        "Bu sadece bilgi. Uyarı olmaması yolun açık olduğu anlamına gelmiyor. Ayrıca servisler sadece desteklenen ülke ve şehirlerde var."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Mobilfunkmodul mit fester SIM: sendet und empfängt.",
+        "ESC, Raddrehzahlsensoren, Kamera, Regen- und Lichtsensor: liefern Ereignisse.",
+        "Navigation und GPS: ordnen Meldungen der eigenen Strecke zu.",
+        "Kombiinstrument, Head-up-Display und Effizienzassistent: zeigen oder nutzen die Information."
+      ],
+      "tr": [
+        "Sabit SIM'li mobil modül: gönderip alıyor.",
+        "ESC, tekerlek hız sensörleri, kamera, yağmur ve ışık sensörü: olayları veriyor.",
+        "Navigasyon ve GPS: mesajları aracın güzergâhıyla eşleştiriyor.",
+        "Gösterge paneli, head-up display ve verimlilik asistanı: bilgiyi gösteriyor veya kullanıyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Backend simulieren: Ein Testserver schickt eine Glättewarnung 2 km voraus. Das simulierte GPS fährt darauf zu, und die Warnung muss rechtzeitig und nur in Fahrtrichtung kommen.",
+        "Ampelrechnung: 300 m bis zur Ampel, grün in 25 s. Das passende Tempo ist 300 m / 25 s = 12 m/s, also rund 43 km/h. Die Anzeige wird damit verglichen.",
+        "Senden prüfen: ESC-Eingriff mit niedrigem Reibwert simulieren und schauen, ob genau eine anonyme Meldung mit richtigem Ort abgeht.",
+        "Alte Daten: eine abgelaufene Meldung senden. Sie darf nicht mehr angezeigt werden.",
+        "Verbindung stören: Funkverzögerung von 100 ms bis 10 s und Abbruch. Ein Countdown darf dann nicht falsch weiterzählen."
+      ],
+      "tr": [
+        "Sunucu simülasyonu: Test sunucusu 2 km ileride kaygan yol uyarısı gönderiyor. Simüle GPS oraya ilerliyor; uyarı zamanında ve sadece gidiş yönünde çıkmalı.",
+        "Işık hesabı: ışığa 300 m, yeşile 25 s. Uygun hız 300 m / 25 s = 12 m/s, yani yaklaşık 43 km/s. Gösterge bununla karşılaştırılıyor.",
+        "Gönderimi kontrol: Düşük sürtünmeyle ESC müdahalesi simüle edilip doğru konumlu, tek ve anonim bir mesajın gidip gitmediğine bakılıyor.",
+        "Eski veri: süresi dolmuş mesaj gönderiliyor. Artık gösterilmemeli.",
+        "Bağlantıyı bozmak: 100 ms'den 10 s'ye gecikme ve kopma. Geri sayım o zaman yanlış saymaya devam etmemeli."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Car-to-X (V2X)",
+      "tr": "Car-to-X",
+      "erklaerung_tr": "Aracın diğer araçlar ve altyapıyla iletişimi."
+    },
+    {
+      "de": "Schwarmdaten",
+      "tr": "Sürü verileri",
+      "erklaerung_tr": "Birçok araçtan toplanan ortak veri."
+    },
+    {
+      "de": "Reibwert",
+      "tr": "Sürtünme katsayısı",
+      "erklaerung_tr": "Lastik ile yol arasındaki tutunmayı gösteren sayı."
+    },
+    {
+      "de": "Schlupf",
+      "tr": "Kayma",
+      "erklaerung_tr": "Tekerlek hızı ile araç hızı arasındaki fark."
+    },
+    {
+      "de": "Grünphase",
+      "tr": "Yeşil süresi",
+      "erklaerung_tr": "Trafik ışığının yeşil kaldığı zaman."
+    },
+    {
+      "de": "GLOSA",
+      "tr": "GLOSA",
+      "erklaerung_tr": "Yeşili yakalamak için önerilen hız."
+    },
+    {
+      "de": "Backend",
+      "tr": "Sunucu tarafı",
+      "erklaerung_tr": "Verileri toplayıp araçlara gönderen bilgisayarlar."
+    },
+    {
+      "de": "Anonymisierung",
+      "tr": "Anonimleştirme",
+      "erklaerung_tr": "Verinin kişiyle bağını kaldırma."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Wie erkennt ein Auto Glätte ohne ESC-Eingriff?",
+      "frage_tr": "Araç ESC müdahalesi olmadan kayganlığı nasıl anlıyor?",
+      "antwort_de": "Aus kleinem Radschlupf berechnet es den Reibwert.",
+      "antwort_tr": "Küçük tekerlek kaymasından sürtünme katsayısını hesaplıyor."
+    },
+    {
+      "frage_de": "Was zeigt die Ampelinformation?",
+      "frage_tr": "Trafik ışığı bilgisi ne gösteriyor?",
+      "antwort_de": "Tempo für die nächste Grünphase oder Countdown bis Grün.",
+      "antwort_tr": "Bir sonraki yeşil için hızı veya yeşile geri sayımı."
+    },
+    {
+      "frage_de": "Vorteil und Nachteil von direktem Funk?",
+      "frage_tr": "Doğrudan telsizin artısı ve eksisi ne?",
+      "antwort_de": "Sehr schnell, aber nur einige hundert Meter Reichweite.",
+      "antwort_tr": "Çok hızlı ama menzili sadece birkaç yüz metre."
+    },
+    {
+      "frage_de": "300 m bis zur Ampel, grün in 25 s: Welches Tempo passt?",
+      "frage_tr": "Işığa 300 m, yeşile 25 s: Hangi hız uygun?",
+      "antwort_de": "12 m/s, rund 43 km/h.",
+      "antwort_tr": "12 m/s, yaklaşık 43 km/s."
+    },
+    {
+      "frage_de": "Warum müssen Meldungen ein Ablaufdatum haben?",
+      "frage_tr": "Mesajların neden son kullanma zamanı olmalı?",
+      "antwort_de": "Eine alte Gefahr besteht vielleicht nicht mehr und die Warnung wäre falsch.",
+      "antwort_tr": "Eski tehlike geçmiş olabilir ve uyarı yanlış olur."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi – Warnung vor rutschigen Straßen (2021)",
+      "url": "https://www.audi-mediacenter.com/en/press-releases/precise-data-for-greater-safetyaudi-warns-its-drivers-about-slippery-roads-13799"
+    },
+    {
+      "title": "Audi – Vernetzung mit Ampeln (2019)",
+      "url": "https://audi-mediacenter.com/en/press-releases/audi-networks-with-traffic-lights-in-europe-11649/download"
+    }
+  ]
+}

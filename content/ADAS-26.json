@@ -1,0 +1,182 @@
+{
+  "id": "ADAS-26",
+  "titel_de": "Pilotiertes Fahren (Konzeptfahrzeuge)",
+  "titel_tr": "Pilotlu sürüş (konsept araçlar)",
+  "gelernt_am": "2026-12-26",
+  "kurz": {
+    "de": "Mit Konzeptautos wie dem Audi prologue piloted driving und dem A7 piloted driving concept zeigte Audi 2015, wie ein Auto zeitweise selbst fährt. Ein A7 fuhr rund 900 km vom Silicon Valley nach Las Vegas und übernahm dabei von 0 bis gut 110 km/h. Herzstück ist das zentrale Steuergerät zFAS.",
+    "tr": "Audi 2015'te prologue piloted driving ve A7 piloted driving concept gibi konsept araçlarla, aracın zaman zaman nasıl kendisi sürdüğünü gösterdi. Bir A7, Silikon Vadisi'nden Las Vegas'a yaklaşık 900 km gitti ve 0 ile 110 km/s'nin biraz üstü arasında sürüşü üstlendi. Merkezinde zFAS kontrol ünitesi var."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Pilotiertes Fahren heißt: Das Auto übernimmt in bestimmten Situationen Lenken, Gasgeben und Bremsen. Der Mensch muss auf Aufforderung wieder übernehmen.",
+        "Der A7 konnte auf der Autobahn selbst beschleunigen, bremsen, die Spur wechseln und überholen.",
+        "Der Audi prologue piloted driving war ein Showcar für die CES 2015. Es zeigte Design, Laserscanner und Bedienkonzept, war aber kein Serienmodell.",
+        "Aus dieser Forschung kam der Laserscanner in die Serie, zuerst im A8 von 2017. Der dort geplante Staupilot auf Level 3 wurde nie für Kunden freigeschaltet."
+      ],
+      "tr": [
+        "Pilotlu sürüş şu demek: Araç belirli durumlarda direksiyonu, gazı ve freni üstleniyor. İnsan, istenince kontrolü geri almak zorunda.",
+        "A7 otoyolda kendisi hızlanabiliyor, fren yapabiliyor, şerit değiştirebiliyor ve sollayabiliyordu.",
+        "Audi prologue piloted driving, CES 2015 için bir gösteri aracıydı. Tasarımı, lazer tarayıcıyı ve kullanım konseptini gösteriyordu; seri üretim modeli değildi.",
+        "Bu araştırmadan lazer tarayıcı seriye geçti, ilk olarak 2017 A8'de. Orada planlanan Seviye 3 trafik sıkışıklığı pilotu müşterilere hiç açılmadı."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Wahrnehmen: Laserscanner, mehrere Kameras, Radar und Ultraschall erfassen die Umgebung. Jeder Sensor hat Schwächen, die ein anderer ausgleicht.",
+        "Verstehen: Das zFAS verbindet alle Signale zu einem Umgebungsmodell. Darin stehen Fahrspuren, andere Fahrzeuge und freie Flächen.",
+        "Planen: Aus dem Modell berechnet das System eine Bahn, die sicher und angenehm ist. Mehrmals pro Sekunde wird neu gerechnet.",
+        "Handeln: Motor, Bremse und elektrische Lenkung setzen die Bahn um. Für höhere Stufen müssen Lenkung und Bremse doppelt abgesichert sein.",
+        "Lernen: Beim A7-Versuch schickte das zFAS Fahrdaten in die Cloud, wo sie ausgewertet und zurückgespielt wurden."
+      ],
+      "tr": [
+        "Algılama: Lazer tarayıcı, birkaç kamera, radar ve ultrason çevreyi algılıyor. Her sensörün zayıf yanını bir diğeri kapatıyor.",
+        "Anlama: zFAS bütün sinyalleri tek bir çevre modelinde birleştiriyor. İçinde şeritler, diğer araçlar ve boş alanlar var.",
+        "Planlama: Sistem bu modelden güvenli ve rahat bir yörünge hesaplıyor. Saniyede birçok kez yeniden hesaplanıyor.",
+        "Uygulama: Motor, fren ve elektrikli direksiyon yörüngeyi uyguluyor. Üst seviyelerde direksiyon ve fren yedekli olmak zorunda.",
+        "Öğrenme: A7 denemesinde zFAS sürüş verilerini buluta gönderdi; veriler orada değerlendirilip araca geri yollandı."
+      ]
+    },
+    {
+      "titel_de": "Stufen und Grenzen",
+      "titel_tr": "Seviyeler ve sınırlar",
+      "de": [
+        "Level 2: Das Auto lenkt und regelt das Tempo, der Fahrer überwacht ständig. Dazu gehören heutige Assistenten wie der adaptive Fahrassistent.",
+        "Level 3: Der Fahrer darf sich zeitweise abwenden, muss aber nach einer Vorwarnung übernehmen.",
+        "Level 4: Das Auto kommt in seinem Einsatzbereich ohne Fahrer zurecht und hält notfalls selbst sicher an.",
+        "Schwierig sind Baustellen, Schnee auf den Linien, seltene Situationen und die Übergabe an einen abgelenkten Menschen.",
+        "Recht: Technik allein reicht nicht. Zulassungsregeln und Haftung müssen für jedes Land geklärt sein."
+      ],
+      "tr": [
+        "Seviye 2: Araç direksiyonu ve hızı yönetiyor, sürücü sürekli denetliyor. Bugünkü adaptif sürüş asistanı gibi sistemler buraya giriyor.",
+        "Seviye 3: Sürücü geçici olarak başka şeyle ilgilenebiliyor, ama ön uyarıdan sonra kontrolü almak zorunda.",
+        "Seviye 4: Araç kendi kullanım alanında sürücüsüz idare ediyor ve gerekirse kendisi güvenli şekilde duruyor.",
+        "Zor olanlar: yol çalışmaları, çizgileri örten kar, nadir durumlar ve kontrolün dikkati dağılmış bir insana devri.",
+        "Hukuk: Teknik tek başına yetmiyor. Onay kuralları ve sorumluluk her ülke için netleşmeli."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "zFAS: zentrales Fahrerassistenzsteuergerät, das Sensoren zusammenführt und Funktionen berechnet.",
+        "Umfeldsensoren: Laserscanner, Kameras, Radar, Ultraschall.",
+        "Aktoren: Antrieb, ESC und elektromechanische Lenkung.",
+        "Anzeige und Fahrerbeobachtung: Übernahmeaufforderung und Prüfung, ob der Fahrer bereit ist."
+      ],
+      "tr": [
+        "zFAS: sensörleri birleştiren ve fonksiyonları hesaplayan merkezi sürücü destek ünitesi.",
+        "Çevre sensörleri: lazer tarayıcı, kameralar, radar, ultrason.",
+        "Aktüatörler: tahrik, ESC ve elektromekanik direksiyon.",
+        "Gösterge ve sürücü izleme: devralma çağrısı ve sürücünün hazır olup olmadığının kontrolü."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Szenarien statt Einzelsignale: Eine Verkehrssimulation liefert für alle Sensoren dieselbe Szene, zeitlich genau aufeinander abgestimmt.",
+        "Einscherer: Ein Auto zieht mit 15 m Abstand vor das eigene. Geprüft werden Bremsbeginn, stärkste Verzögerung und kleinster Abstand.",
+        "Übernahme: Der simulierte Fahrer reagiert sofort, spät oder gar nicht. Ohne Reaktion muss das Auto kontrolliert anhalten.",
+        "Sensorwiderspruch: Der Radar meldet ein Hindernis, die Kamera nicht. Das System soll weder grundlos hart bremsen noch das Hindernis ignorieren.",
+        "Fehler einstreuen: Sensor, Bus oder Spannungsversorgung während der Fahrt ausfallen lassen und die Reaktionszeit messen."
+      ],
+      "tr": [
+        "Tek sinyal yerine senaryo: Trafik simülasyonu bütün sensörlere aynı sahneyi, zamanlaması birbirine tam uyumlu olarak veriyor.",
+        "Önüne kırma: Bir araç 15 m mesafeyle önüne geçiyor. Fren başlangıcı, en büyük yavaşlama ve en küçük mesafe kontrol ediliyor.",
+        "Devralma: Simüle sürücü hemen, geç veya hiç tepki vermiyor. Tepki yoksa araç kontrollü şekilde durmalı.",
+        "Sensör çelişkisi: Radar engel bildiriyor, kamera bildirmiyor. Sistem ne sebepsiz sert fren yapmalı ne de engeli yok saymalı.",
+        "Hata ekleme: Sürüş sırasında sensör, veri yolu veya besleme devre dışı bırakılıyor ve tepki süresi ölçülüyor."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Pilotiertes Fahren",
+      "tr": "Pilotlu sürüş",
+      "erklaerung_tr": "Audi'nin, aracın geçici olarak kendisi sürdüğü sistemlere verdiği ad."
+    },
+    {
+      "de": "zFAS",
+      "tr": "zFAS",
+      "erklaerung_tr": "Merkezi sürücü destek kontrol ünitesi."
+    },
+    {
+      "de": "Sensorfusion",
+      "tr": "Sensör füzyonu",
+      "erklaerung_tr": "Farklı sensör verilerini tek bir resimde birleştirme."
+    },
+    {
+      "de": "Umgebungsmodell",
+      "tr": "Çevre modeli",
+      "erklaerung_tr": "Aracın etrafının hesaplanmış, güncel haritası."
+    },
+    {
+      "de": "Trajektorie",
+      "tr": "Yörünge",
+      "erklaerung_tr": "Aracın izlemesi planlanan yol ve hız."
+    },
+    {
+      "de": "Übernahmeaufforderung",
+      "tr": "Devralma çağrısı",
+      "erklaerung_tr": "Sürücüden kontrolü geri almasını isteyen uyarı."
+    },
+    {
+      "de": "Redundanz",
+      "tr": "Yedeklilik",
+      "erklaerung_tr": "Biri bozulursa diğerinin devam etmesi için sistemi iki kez kurmak."
+    },
+    {
+      "de": "Laserscanner (LiDAR)",
+      "tr": "Lazer tarayıcı",
+      "erklaerung_tr": "Lazer ışınlarıyla mesafe ve şekil ölçen sensör."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Welche Strecke fuhr der A7 2015?",
+      "frage_tr": "A7 2015'te hangi yolu gitti?",
+      "antwort_de": "Rund 900 km vom Silicon Valley nach Las Vegas.",
+      "antwort_tr": "Silikon Vadisi'nden Las Vegas'a yaklaşık 900 km."
+    },
+    {
+      "frage_de": "Welche Aufgabe hat das zFAS?",
+      "frage_tr": "zFAS'ın görevi ne?",
+      "antwort_de": "Es führt alle Sensordaten zu einem Umgebungsmodell zusammen.",
+      "antwort_tr": "Bütün sensör verilerini tek bir çevre modelinde birleştiriyor."
+    },
+    {
+      "frage_de": "Was unterscheidet Level 2 und Level 3?",
+      "frage_tr": "Seviye 2 ile 3'ün farkı ne?",
+      "antwort_de": "Bei Level 2 überwacht der Fahrer ständig, bei Level 3 darf er sich zeitweise abwenden.",
+      "antwort_tr": "Seviye 2'de sürücü sürekli denetliyor, 3'te geçici olarak dikkatini çekebiliyor."
+    },
+    {
+      "frage_de": "Was passiert, wenn der Fahrer nicht übernimmt?",
+      "frage_tr": "Sürücü kontrolü almazsa ne olmalı?",
+      "antwort_de": "Das Auto muss kontrolliert anhalten.",
+      "antwort_tr": "Araç kontrollü şekilde durmalı."
+    },
+    {
+      "frage_de": "Warum müssen simulierte Sensoren zeitlich zusammenpassen?",
+      "frage_tr": "Simüle sensörler zaman olarak neden uyumlu olmalı?",
+      "antwort_de": "Sonst sieht die Fusion widersprüchliche Szenen und reagiert falsch.",
+      "antwort_tr": "Yoksa füzyon çelişkili sahneler görüyor ve yanlış tepki veriyor."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi MediaCenter – Audi prologue piloted driving (2015)",
+      "url": "https://audi-mediacenter.com/en/audi-prologue-piloted-driving-166"
+    },
+    {
+      "title": "900 Kilometer Piloted Drive (CES 2015)",
+      "url": "https://www.eyeofriyadh.com/news/details/audi-at-2015-ces-900-kilometer-piloted-drive"
+    }
+  ]
+}

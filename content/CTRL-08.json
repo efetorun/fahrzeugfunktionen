@@ -1,0 +1,165 @@
+{
+  "id": "CTRL-08",
+  "titel_de": "Audio und 3D-Klang",
+  "titel_tr": "Ses sistemi ve 3D ses",
+  "gelernt_am": "2026-12-26",
+  "kurz": {
+    "de": "Das Soundsystem spielt Musik, Navigation, Telefon und Warntöne über viele Lautsprecher. Beim Audi Q3 (2018) erzeugt das Bang & Olufsen Premium-System mit 15 Lautsprechern und 680 Watt einen virtuellen 3D-Klang. Lautsprecher in der Armaturentafel und ein Algorithmus geben der Musik Höhe und Raum.",
+    "tr": "Ses sistemi müziği, navigasyonu, telefonu ve uyarı seslerini birçok hoparlörden veriyor. Audi Q3'te (2018) Bang & Olufsen premium sistem, 15 hoparlör ve 680 watt ile sanal 3D ses üretiyor. Gösterge tablosundaki hoparlörler ve bir algoritma müziğe yükseklik ve mekân katıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Stereo kennt nur links und rechts. 3D-Klang fügt Tiefe und Höhe hinzu, sodass die Musik wie auf einer Bühne vor und über einem steht.",
+        "Beim Q3 sitzen vier zusätzliche Lautsprecher in der Armaturentafel und je einer in den D-Säulen.",
+        "Virtuell heißt: Der Höheneindruck entsteht durch Reflexion an der Windschutzscheibe und durch Rechnung. Größere Modelle haben teils echte Höhenlautsprecher, etwa in den A-Säulen.",
+        "Hybridradio: Das Radio wechselt je nach Empfang zwischen UKW, DAB und Internet-Stream, möglichst ohne hörbare Lücke."
+      ],
+      "tr": [
+        "Stereo sadece sol ve sağı biliyor. 3D ses derinlik ve yükseklik ekliyor; müzik önünde ve üstünde bir sahnedeymiş gibi duyuluyor.",
+        "Q3'te gösterge tablosunda dört ek hoparlör, D sütunlarının her birinde de birer hoparlör var.",
+        "Sanal şu demek: Yükseklik hissi ön camdaki yansımadan ve hesaplamadan geliyor. Büyük modellerde bazen gerçek yükseklik hoparlörleri var, ör. A sütunlarında.",
+        "Hibrit radyo: Radyo, çekime göre FM, DAB ve internet yayını arasında geçiyor; mümkünse kesinti duyulmadan."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Signalweg: Quelle, Soundprozessor (DSP), Verstärker, Lautsprecher. Der DSP ist das Gehirn.",
+        "3D-Algorithmus: Er wurde mit dem Fraunhofer-Institut entwickelt. Er trennt direkte und räumliche Anteile einer Stereoaufnahme und verteilt sie auf die Lautsprecher.",
+        "Laufzeitkorrektur: Der nächste Lautsprecher ist etwa 1 m entfernt, der weiteste 2 m. Schall braucht für 1 m rund 3 ms. Der DSP verzögert die nahen Lautsprecher, damit alles gleichzeitig ankommt.",
+        "Frequenzweiche: Tiefe Töne gehen an den Subwoofer, mittlere an die Türen, hohe an die Hochtöner.",
+        "Lautstärkeanpassung: Mit steigendem Tempo hebt das System Lautstärke und Bass an, weil Fahrgeräusche vor allem tiefe Töne verdecken."
+      ],
+      "tr": [
+        "Sinyal yolu: kaynak, ses işlemcisi (DSP), amplifikatör, hoparlör. DSP işin beyni.",
+        "3D algoritması: Fraunhofer Enstitüsü ile geliştirildi. Stereo kaydın doğrudan ve mekânsal kısımlarını ayırıp hoparlörlere dağıtıyor.",
+        "Gecikme düzeltmesi: En yakın hoparlör yaklaşık 1 m, en uzağı 2 m mesafede. Ses 1 m'yi yaklaşık 3 ms'de alıyor. DSP yakın hoparlörleri geciktiriyor, böylece her şey aynı anda ulaşıyor.",
+        "Frekans ayırma: Bas sesler subwoofer'a, ortalar kapılara, tizler tweeter'lara gidiyor.",
+        "Ses seviyesi uyarlama: Hız arttıkça sistem sesi ve bası yükseltiyor, çünkü yol gürültüsü en çok bas sesleri örtüyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Im MMI stellt man Bass, Höhen, Balance, Fader und je nach System die Stärke des 3D-Effekts ein.",
+        "Der Klang kann auf einen Platz oder auf alle Plätze optimiert werden. Perfekt für alle zugleich geht nicht, weil jeder anders weit von den Lautsprechern sitzt.",
+        "Stark komprimierte Musik profitiert kaum von einem guten System.",
+        "Wichtige Töne wie Gurtwarnung oder Einparkhilfe müssen immer durchkommen, auch bei lauter Musik."
+      ],
+      "tr": [
+        "MMI'da bas, tiz, balans, fader ve sisteme göre 3D efektinin gücü ayarlanıyor.",
+        "Ses tek koltuk veya bütün koltuklar için optimize edilebiliyor. Herkes için aynı anda mükemmel olamıyor, çünkü herkes hoparlörlere farklı uzaklıkta.",
+        "Çok sıkıştırılmış müzik iyi bir sistemden pek yararlanmıyor.",
+        "Kemer uyarısı veya park yardımı gibi önemli sesler, müzik yüksekken bile her zaman duyulmalı."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "MMI: Quellen, Bedienung und Mischung.",
+        "Externer Verstärker mit DSP: Klangbearbeitung und Leistung.",
+        "Tuner, Antennen, SIM-Karte: UKW, DAB und Streaming.",
+        "Kombiinstrument, Telefon, Sprachassistent und Einparkhilfe: weitere Tonquellen mit eigener Priorität."
+      ],
+      "tr": [
+        "MMI: kaynaklar, kullanım ve karıştırma.",
+        "DSP'li harici amplifikatör: ses işleme ve güç.",
+        "Radyo alıcısı, antenler, SIM kart: FM, DAB ve internet yayını.",
+        "Gösterge paneli, telefon, sesli asistan ve park yardımı: kendi önceliği olan diğer ses kaynakları."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Kanäle prüfen: Testton einzeln auf jeden Ausgang geben und am Verstärker messen. So findet man vertauschte Lautsprecher.",
+        "Frequenzgang: Ein Sinuston läuft von 20 Hz bis 20 kHz durch. Die gemessene Kurve wird mit der Vorgabe verglichen.",
+        "Prioritäten: Musik läuft, dann kommen Navigationsansage, Anruf und Einparkton zugleich. Die richtige Quelle muss leiser werden oder verstummen.",
+        "Hybridradio: DAB-Pegel langsam senken. Der Wechsel zu UKW oder Stream soll ohne langes Loch und ohne ständiges Hin und Her geschehen.",
+        "Knackgeräusche: Zündung aus, Unterspannung und Neustart des Verstärkers dürfen keinen lauten Schlag erzeugen."
+      ],
+      "tr": [
+        "Kanal kontrolü: Test sesi her çıkışa tek tek verilip amplifikatörde ölçülüyor. Yer değiştirmiş hoparlörler böyle bulunuyor.",
+        "Frekans tepkisi: Bir sinüs sesi 20 Hz'den 20 kHz'e taranıyor. Ölçülen eğri hedefle karşılaştırılıyor.",
+        "Öncelikler: Müzik çalarken navigasyon anonsu, arama ve park sesi aynı anda geliyor. Doğru kaynak kısılmalı veya susmalı.",
+        "Hibrit radyo: DAB seviyesi yavaşça düşürülüyor. FM veya internete geçiş uzun boşluk ve sürekli gidip gelme olmadan yapılmalı.",
+        "Patlama sesi: Kontak kapatma, düşük gerilim ve amplifikatörün yeniden başlaması yüksek bir ses yaratmamalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Digitaler Signalprozessor (DSP)",
+      "tr": "Dijital sinyal işlemcisi",
+      "erklaerung_tr": "Ses sinyalini gerçek zamanlı hesaplayan yonga."
+    },
+    {
+      "de": "Verstärker",
+      "tr": "Amplifikatör",
+      "erklaerung_tr": "Zayıf ses sinyalini hoparlör için güçlendiren cihaz."
+    },
+    {
+      "de": "Laufzeitkorrektur",
+      "tr": "Gecikme düzeltmesi",
+      "erklaerung_tr": "Yakın hoparlörleri geciktirerek sesleri eşzamanlı yapma."
+    },
+    {
+      "de": "Frequenzgang",
+      "tr": "Frekans tepkisi",
+      "erklaerung_tr": "Sistemin her frekansı ne kadar yüksek verdiğini gösteren eğri."
+    },
+    {
+      "de": "Hochtöner",
+      "tr": "Tweeter",
+      "erklaerung_tr": "Tiz sesler için küçük hoparlör."
+    },
+    {
+      "de": "Hybridradio",
+      "tr": "Hibrit radyo",
+      "erklaerung_tr": "FM, DAB ve internet arasında geçen radyo."
+    },
+    {
+      "de": "Klangbühne",
+      "tr": "Ses sahnesi",
+      "erklaerung_tr": "Müziğin önünde duruyormuş gibi algılanan alanı."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Wie viele Lautsprecher und wie viel Leistung hat das B&O-System im Q3?",
+      "frage_tr": "Q3'teki B&O sisteminde kaç hoparlör ve ne kadar güç var?",
+      "antwort_de": "15 Lautsprecher und 680 Watt.",
+      "antwort_tr": "15 hoparlör ve 680 watt."
+    },
+    {
+      "frage_de": "Was bedeutet virtueller 3D-Klang?",
+      "frage_tr": "Sanal 3D ses ne demek?",
+      "antwort_de": "Der Höheneindruck entsteht durch Rechnung und Reflexion, nicht durch Lautsprecher im Dach.",
+      "antwort_tr": "Yükseklik hissi tavandaki hoparlörden değil, hesaplama ve yansımadan geliyor."
+    },
+    {
+      "frage_de": "Warum verzögert der DSP nahe Lautsprecher?",
+      "frage_tr": "DSP yakın hoparlörleri neden geciktiriyor?",
+      "antwort_de": "Damit der Schall aller Lautsprecher gleichzeitig am Ohr ankommt.",
+      "antwort_tr": "Bütün hoparlörlerin sesi kulağa aynı anda ulaşsın diye."
+    },
+    {
+      "frage_de": "Wie arbeitet das Hybridradio?",
+      "frage_tr": "Hibrit radyo nasıl çalışıyor?",
+      "antwort_de": "Es wechselt je nach Empfang zwischen UKW, DAB und Stream.",
+      "antwort_tr": "Çekime göre FM, DAB ve internet yayını arasında geçiyor."
+    },
+    {
+      "frage_de": "Was muss auch bei lauter Musik hörbar sein?",
+      "frage_tr": "Müzik yüksekken bile ne duyulmalı?",
+      "antwort_de": "Sicherheitsrelevante Warntöne.",
+      "antwort_tr": "Güvenlikle ilgili uyarı sesleri."
+    }
+  ]
+}

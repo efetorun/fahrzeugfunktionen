@@ -1,0 +1,167 @@
+{
+  "id": "ADAS-25",
+  "titel_de": "Virtuelle Außenspiegel",
+  "titel_tr": "Sanal dış aynalar",
+  "gelernt_am": "2026-12-26",
+  "kurz": {
+    "de": "Statt Spiegelglas trägt das Auto außen kleine Kameras. Ihr Bild erscheint auf zwei OLED-Displays zwischen Armaturentafel und Tür. Der Audi e-tron bot das 2018 als erstes Großserienauto an. Der Ausschnitt passt sich an Autobahn, Abbiegen und Parken an.",
+    "tr": "Araçta ayna camı yerine dışarıda küçük kameralar var. Görüntüleri, gösterge tablosu ile kapı arasındaki iki OLED ekranda çıkıyor. Audi e-tron bunu 2018'de ilk büyük seri araç olarak sundu. Görüntü alanı otoyola, dönüşe ve parka göre değişiyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Sie ersetzt die beiden Außenspiegel vollständig. Der Fahrer schaut also nicht mehr nach draußen, sondern auf ein Display innen an der Tür.",
+        "Vorteil Aerodynamik: Die schmalen Träger bieten dem Wind weniger Fläche als ein großer Spiegel. Das senkt den Luftwiderstand und die Windgeräusche, was beim Elektroauto Reichweite bringt.",
+        "Vorteil Sicht: Das Bild lässt sich elektronisch aufhellen und zuschneiden. Bei direkter Sonne kann es klarer sein als ein normaler Spiegel.",
+        "Zusätzliche Hinweise lassen sich direkt ins Bild legen, etwa Blinker oder Totwinkelwarnung."
+      ],
+      "tr": [
+        "İki dış aynanın tamamen yerine geçiyor. Sürücü artık dışarıya değil, içeride kapıdaki ekrana bakıyor.",
+        "Aerodinamik avantajı: İnce taşıyıcılar rüzgâra büyük bir aynadan daha az yüzey sunuyor. Bu, hava direncini ve rüzgâr sesini azaltıyor; elektrikli araçta menzil kazandırıyor.",
+        "Görüş avantajı: Görüntü elektronik olarak aydınlatılıp kırpılabiliyor. Doğrudan güneşte normal aynadan daha net olabiliyor.",
+        "Sinyal veya kör nokta uyarısı gibi ek bilgiler doğrudan görüntüye yerleştirilebiliyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Kamera: Sie sitzt im sechseckigen Ende des flachen Trägers. Ein Steuergerät entzerrt das Bild und wählt den Ausschnitt.",
+        "Displays: zwei OLED-Bildschirme mit 7 Zoll und 1.280 x 800 Pixeln. Ihre Helligkeit folgt automatisch dem Umgebungslicht.",
+        "Autobahn: Der Ausschnitt wird enger, andere Autos wirken größer und Geschwindigkeiten lassen sich besser einschätzen.",
+        "Abbiegen und Spurwechsel: Beim Blinken erweitert sich das Bild auf dieser Seite, damit der tote Winkel kleiner wird.",
+        "Parken: Das Bild erweitert sich nach unten, sodass Bordstein und Hinterrad sichtbar werden."
+      ],
+      "tr": [
+        "Kamera: Yassı taşıyıcının altıgen ucunda duruyor. Bir kontrol ünitesi görüntünün bozulmasını düzeltiyor ve alanı seçiyor.",
+        "Ekranlar: 7 inç ve 1.280 x 800 piksel iki OLED ekran. Parlaklıkları otomatik olarak ortam ışığına uyuyor.",
+        "Otoyol: Görüntü alanı daralıyor, diğer araçlar daha büyük görünüyor ve hızlar daha iyi tahmin ediliyor.",
+        "Dönüş ve şerit değiştirme: Sinyal verilince o taraftaki görüntü genişliyor, böylece kör nokta küçülüyor.",
+        "Park: Görüntü aşağıya doğru genişliyor; kaldırım ve arka tekerlek görünüyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Näherungssensoren bemerken den Finger und blenden Symbole ein. Damit verschiebt der Fahrer den Bildausschnitt, auch für die Beifahrerseite.",
+        "Ein grüner Rahmen am Displayrand zeigt den Blinker. Auch Audi side assist und die Ausstiegswarnung nutzen das Display.",
+        "Umgewöhnung: Der Blick geht tiefer als beim Spiegel, und Entfernungen wirken auf dem flachen Bild anders.",
+        "Schmutz, Eis oder Tropfen auf der Linse stören das Bild. Viele Systeme beheizen deshalb das Kamerafenster.",
+        "Zulassung: Solche Kamera-Monitor-Systeme sind über die UN-Regelung Nr. 46 geregelt. Nicht jeder Markt erlaubt sie als vollen Spiegelersatz."
+      ],
+      "tr": [
+        "Yakınlık sensörleri parmağı fark edip simgeleri gösteriyor. Sürücü bunlarla görüntü alanını kaydırıyor, yolcu tarafı için de.",
+        "Ekran kenarındaki yeşil çerçeve sinyali gösteriyor. Audi side assist ve iniş uyarısı da bu ekranı kullanıyor.",
+        "Alışma: Bakış aynadakinden daha aşağıya gidiyor ve mesafeler düz görüntüde farklı algılanıyor.",
+        "Mercekteki kir, buz veya damlalar görüntüyü bozuyor. Bu yüzden birçok sistemde kamera penceresi ısıtılıyor.",
+        "Onay: Bu tür kamera-monitör sistemleri 46 numaralı BM düzenlemesine tabi. Her pazar bunların aynanın tamamen yerine geçmesine izin vermiyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Kameras und Bildverarbeitungssteuergerät: Bild, Entzerrung, Ausschnitt.",
+        "OLED-Displays in den Türen: Anzeige und Touch-Bedienung.",
+        "Blinker, Gangwahl, Fahrgeschwindigkeit und Navigation bzw. Fahrsituation: Auswahl der Ansicht.",
+        "Heckradare des Side Assist: Warnungen im Display."
+      ],
+      "tr": [
+        "Kameralar ve görüntü işleme ünitesi: görüntü, düzeltme, alan seçimi.",
+        "Kapılardaki OLED ekranlar: gösterim ve dokunmatik kullanım.",
+        "Sinyal, vites seçimi, araç hızı ve sürüş durumu: görünümün seçimi.",
+        "Side Assist'in arka radarları: ekrandaki uyarılar."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Latenz messen: ein Lichtblitz vor der Kamera und ein Lichtsensor am Display. Die Zeit dazwischen muss klein und gleichmäßig sein.",
+        "Ansichtswechsel: Blinker links, Rückwärtsgang und 120 km/h simulieren. Jedes Mal muss der richtige Ausschnitt auf der richtigen Seite erscheinen.",
+        "Startverhalten: Nach dem Aufschließen muss das Bild da sein, bevor jemand losfahren kann.",
+        "Eingefrorenes Bild: Die Kamera sendet immer dasselbe Bild. Das ist gefährlicher als ein schwarzes Display, weil der Fahrer es nicht merkt. Das System muss es erkennen.",
+        "Ausfall einer Seite: Das andere Display muss weiterlaufen, und der Fahrer braucht eine deutliche Warnung. Dazu Unterspannung beim Motor- bzw. Systemstart prüfen."
+      ],
+      "tr": [
+        "Gecikme ölçümü: kameranın önünde bir ışık çakması, ekranda bir ışık sensörü. Aradaki süre kısa ve sabit olmalı.",
+        "Görünüm değişimi: sol sinyal, geri vites ve 120 km/s simüle ediliyor. Her seferinde doğru tarafta doğru alan çıkmalı.",
+        "Açılış davranışı: Kilit açıldıktan sonra, kimse hareket edemeden görüntü hazır olmalı.",
+        "Donmuş görüntü: Kamera hep aynı görüntüyü gönderiyor. Bu, siyah ekrandan daha tehlikeli, çünkü sürücü fark etmiyor. Sistem bunu algılamalı.",
+        "Bir tarafın arızası: Diğer ekran çalışmaya devam etmeli ve sürücü net bir uyarı almalı. Ayrıca sistem başlarken düşük gerilim deneniyor."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Kamera-Monitor-System (CMS)",
+      "tr": "Kamera-monitör sistemi",
+      "erklaerung_tr": "Aynanın yerine kamera ve ekran kullanan sistem."
+    },
+    {
+      "de": "OLED",
+      "tr": "OLED",
+      "erklaerung_tr": "Her pikseli kendi ışık veren ekran; siyahı çok koyu gösteriyor."
+    },
+    {
+      "de": "Latenz",
+      "tr": "Gecikme",
+      "erklaerung_tr": "Gerçek olay ile ekrandaki görüntü arasındaki süre."
+    },
+    {
+      "de": "Bildausschnitt",
+      "tr": "Görüntü alanı",
+      "erklaerung_tr": "Kamera görüntüsünün ekranda gösterilen kısmı."
+    },
+    {
+      "de": "Toter Winkel",
+      "tr": "Kör nokta",
+      "erklaerung_tr": "Sürücünün aynadan göremediği alan."
+    },
+    {
+      "de": "Näherungssensor",
+      "tr": "Yakınlık sensörü",
+      "erklaerung_tr": "Parmağı dokunmadan önce algılayan sensör."
+    },
+    {
+      "de": "Luftwiderstand",
+      "tr": "Hava direnci",
+      "erklaerung_tr": "Havanın araca karşı uyguladığı kuvvet; hızla birlikte çok artıyor."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Wo sieht der Fahrer das Bild?",
+      "frage_tr": "Sürücü görüntüyü nerede görüyor?",
+      "antwort_de": "Auf 7-Zoll-OLED-Displays zwischen Armaturentafel und Tür.",
+      "antwort_tr": "Gösterge tablosu ile kapı arasındaki 7 inç OLED ekranlarda."
+    },
+    {
+      "frage_de": "Was ändert sich beim Blinken?",
+      "frage_tr": "Sinyal verince ne değişiyor?",
+      "antwort_de": "Das Bild wird auf dieser Seite weiter, der tote Winkel wird kleiner.",
+      "antwort_tr": "O tarafta görüntü genişliyor, kör nokta küçülüyor."
+    },
+    {
+      "frage_de": "Warum ist das für Elektroautos interessant?",
+      "frage_tr": "Bu elektrikli araçlar için neden önemli?",
+      "antwort_de": "Weniger Luftwiderstand bringt mehr Reichweite.",
+      "antwort_tr": "Daha az hava direnci daha çok menzil demek."
+    },
+    {
+      "frage_de": "Warum ist ein eingefrorenes Bild besonders gefährlich?",
+      "frage_tr": "Donmuş görüntü neden özellikle tehlikeli?",
+      "antwort_de": "Es sieht normal aus, zeigt aber nicht die echte Lage.",
+      "antwort_tr": "Normal görünüyor ama gerçek durumu göstermiyor."
+    },
+    {
+      "frage_de": "Wie misst man die Latenz?",
+      "frage_tr": "Gecikme nasıl ölçülür?",
+      "antwort_de": "Lichtblitz vor der Kamera auslösen und die Zeit bis zur Anzeige messen.",
+      "antwort_tr": "Kameranın önünde ışık çaktırıp ekranda görünene kadar geçen süre ölçülüyor."
+    }
+  ]
+}

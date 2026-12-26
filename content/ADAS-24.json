@@ -1,0 +1,173 @@
+{
+  "id": "ADAS-24",
+  "titel_de": "Nachtsichtassistent",
+  "titel_tr": "Gece görüş asistanı",
+  "gelernt_am": "2026-12-26",
+  "kurz": {
+    "de": "Der Nachtsichtassistent zeigt mit einer Wärmebildkamera, was im Dunkeln vor dem Auto liegt. Er sieht bis zu 300 m weit, erkennt Menschen in rund 100 m Entfernung und warnt, wenn jemand in Gefahr geraten könnte. Neuere Modelle erkennen auch große Wildtiere.",
+    "tr": "Gece görüş asistanı, karanlıkta aracın önünde ne olduğunu termal kamerayla gösteriyor. 300 m'ye kadar görüyor, insanları yaklaşık 100 m'den tanıyor ve biri tehlikeye girebilecekse uyarıyor. Yeni modeller büyük yaban hayvanlarını da tanıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Nachts reicht das Abblendlicht oft nur 60 bis 80 m weit. Ein dunkel gekleideter Fußgänger ist damit sehr spät zu sehen. Die Wärmebildkamera braucht kein Licht und sieht ihn früher.",
+        "Das Bild erscheint schwarz-weiß im Kombiinstrument. Warme Körper sind hell, die kühle Umgebung ist dunkel.",
+        "Stufe 1, Markierung: Erkannte Personen werden gelb hervorgehoben. Das ist nur eine Information.",
+        "Stufe 2, Warnung: Wird eine Gefahr vorhergesagt, etwa weil jemand auf die Fahrbahn läuft, wird die Person rot und ein Gong ertönt. Mit Head-up-Display erscheint die Warnung auch dort."
+      ],
+      "tr": [
+        "Gece kısa far çoğu zaman sadece 60-80 m'yi aydınlatıyor. Koyu giyimli bir yaya bu yüzden çok geç görülüyor. Termal kameranın ışığa ihtiyacı yok, yayayı daha erken görüyor.",
+        "Görüntü gösterge panelinde siyah beyaz çıkıyor. Sıcak cisimler açık, soğuk çevre koyu görünüyor.",
+        "1. kademe, işaretleme: Tanınan kişiler sarı ile vurgulanıyor. Bu sadece bilgi amaçlı.",
+        "2. kademe, uyarı: Ör. biri yola doğru yürüdüğü için tehlike öngörülürse kişi kırmızı oluyor ve gong çalıyor. Head-up display varsa uyarı orada da çıkıyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Fern-Infrarot (FIR): Die Kamera misst die Wärmestrahlung, die jeder Körper selbst abgibt. Entgegenkommende Scheinwerfer blenden sie nicht.",
+        "Unterschied zu Nah-Infrarot (NIR): NIR-Systeme strahlen selbst unsichtbares Licht aus und werten die Reflexion aus. FIR ist passiv und reicht weiter, zeigt aber weniger Details, etwa keine Schilder.",
+        "Kamera: Sie sitzt vorn am Fahrzeug und hat einen Öffnungswinkel von 24 Grad. Normales Glas lässt diese Strahlung nicht durch, deshalb kann sie nicht hinter der Windschutzscheibe sitzen.",
+        "Schutz: Das Schutzfenster hat eine eigene Waschdüse und wird bei Kälte beheizt.",
+        "Erkennung: Die Software sucht menschliche Konturen und helle, runde Formen wie Köpfe. Aus Bewegung, Fahrzeugtempo und Lenkwinkel schätzt sie, ob sich die Wege kreuzen."
+      ],
+      "tr": [
+        "Uzak kızılötesi (FIR): Kamera, her cismin kendi yaydığı ısı ışınımını ölçüyor. Karşıdan gelen farlar onu kamaştırmıyor.",
+        "Yakın kızılötesinden (NIR) farkı: NIR sistemleri kendileri görünmez ışık yayıp yansımayı değerlendiriyor. FIR pasif ve daha uzağı görüyor, ama daha az ayrıntı veriyor; ör. tabelalar okunmuyor.",
+        "Kamera: Aracın önünde duruyor ve görüş açısı 24 derece. Normal cam bu ışınımı geçirmediği için ön camın arkasına konamıyor.",
+        "Koruma: Koruyucu pencerenin kendi yıkama memesi var ve soğukta ısıtılıyor.",
+        "Tanıma: Yazılım insan konturları ve kafa gibi açık renkli, yuvarlak şekiller arıyor. Hareketten, araç hızından ve direksiyon açısından yolların kesişip kesişmeyeceğini tahmin ediyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Der Fahrer wählt die Ansicht im Kombiinstrument. Im MMI stellt er Markierung, Gong und Kontrast ein.",
+        "Laut Anleitung des A7 (2023, US-Version) arbeitet die Markierung etwa zwischen 10 und 90 m, bei Dunkelheit und eingeschaltetem Abblendlicht.",
+        "Markierungslicht: Über etwa 60 km/h können die Scheinwerfer einen erkannten Fußgänger außerorts kurz anblinken. Bei Wildtieren geschieht das nicht, weil sie sonst stehen bleiben oder unberechenbar reagieren könnten.",
+        "Hitze: Über 28 °C schaltet die Personenmarkierung ab (Stand 2011). Mensch und Umgebung sind dann fast gleich warm, der Kontrast fehlt.",
+        "Dicke Kleidung, starker Regen, Nebel oder ein verschmutztes Kamerafenster verringern die Reichweite. Das System bremst nicht selbst."
+      ],
+      "tr": [
+        "Sürücü görünümü gösterge panelinde seçiyor. İşaretleme, gong ve kontrastı MMI'dan ayarlıyor.",
+        "A7 kılavuzuna göre (2023, ABD sürümü) işaretleme yaklaşık 10 ile 90 m arasında, karanlıkta ve kısa farlar açıkken çalışıyor.",
+        "İşaret ışığı: Yaklaşık 60 km/s'nin üzerinde farlar, yerleşim dışında tanınan yayaya kısa süre yanıp sönebiliyor. Yaban hayvanlarında bu yapılmıyor; çünkü donup kalabilir veya öngörülemez davranabilirler.",
+        "Sıcak: 28 °C'nin üzerinde kişi işaretleme kapanıyor (2011 bilgisi). İnsan ve çevre neredeyse aynı sıcaklıkta oluyor, kontrast kalmıyor.",
+        "Kalın giysi, şiddetli yağmur, sis veya kirli kamera penceresi menzili düşürüyor. Sistem kendisi fren yapmıyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Wärmebildkamera mit Steuergerät: Bild und Erkennung.",
+        "Kombiinstrument bzw. Audi virtual cockpit und Head-up-Display: Anzeige und Warnung.",
+        "Matrix-LED-Scheinwerfer: Markierungslicht.",
+        "Lichtsensor, Außentemperatursensor, Raddrehzahl- und Lenkwinkelsensor: Bedingungen für Aktivierung und Warnung."
+      ],
+      "tr": [
+        "Termal kamera ve kontrol ünitesi: görüntü ve tanıma.",
+        "Gösterge paneli / Audi virtual cockpit ve head-up display: gösterim ve uyarı.",
+        "Matrix LED farlar: işaret ışığı.",
+        "Işık sensörü, dış sıcaklık sensörü, tekerlek hızı ve direksiyon açısı sensörü: devreye girme ve uyarı koşulları."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Kamerabild einspeisen: Aufgezeichnete oder simulierte Wärmebilder ersetzen die Kamera. Alternativ schickt man fertige Objektlisten.",
+        "Gelb oder rot: Ein Fußgänger steht am Rand, ein anderer läuft auf die Fahrbahn. Nur der zweite darf rot werden und den Gong auslösen.",
+        "Bedingungen: Helligkeit, Abblendlicht und Außentemperatur einzeln ändern, etwa von 27 auf 29 °C. Die Funktion darf an der Grenze nicht ständig an- und ausgehen (Hysterese).",
+        "Markierungslicht: Bei 50 und 70 km/h prüfen, mit und ohne Gegenverkehr und mit einem Reh. Es darf nur bei erfüllten Bedingungen blinken.",
+        "Fehlerfall: Kamera trennen oder ein eingefrorenes Bild senden. Statt eines alten Bildes muss eine klare Meldung erscheinen."
+      ],
+      "tr": [
+        "Kamera görüntüsü beslemek: Kaydedilmiş veya simüle edilmiş termal görüntüler kameranın yerine geçiyor. Alternatif olarak hazır nesne listeleri gönderiliyor.",
+        "Sarı mı kırmızı mı: Bir yaya kenarda duruyor, diğeri yola yürüyor. Sadece ikincisi kırmızı olmalı ve gongu tetiklemeli.",
+        "Koşullar: Aydınlık, kısa far ve dış sıcaklık tek tek değiştiriliyor, ör. 27'den 29 °C'ye. Fonksiyon sınırda sürekli açılıp kapanmamalı (histerezis).",
+        "İşaret ışığı: 50 ve 70 km/s'de, karşı trafik varken ve yokken, bir de geyikle deneniyor. Sadece koşullar sağlanınca yanıp sönmeli.",
+        "Arıza: Kamera ayrılıyor veya donmuş görüntü gönderiliyor. Eski görüntü yerine net bir mesaj çıkmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Wärmebildkamera",
+      "tr": "Termal kamera",
+      "erklaerung_tr": "Cisimlerin yaydığı ısıyı görüntüye çeviren kamera."
+    },
+    {
+      "de": "Fern-Infrarot (FIR)",
+      "tr": "Uzak kızılötesi",
+      "erklaerung_tr": "Cisimlerin kendi yaydığı ısı ışınımı; aydınlatma gerekmiyor."
+    },
+    {
+      "de": "Nah-Infrarot (NIR)",
+      "tr": "Yakın kızılötesi",
+      "erklaerung_tr": "Sistemin kendi yaydığı görünmez ışığın yansımasıyla çalışan yöntem."
+    },
+    {
+      "de": "Öffnungswinkel",
+      "tr": "Görüş açısı",
+      "erklaerung_tr": "Kameranın yatayda gördüğü alanın açısı."
+    },
+    {
+      "de": "Markierungslicht",
+      "tr": "İşaret ışığı",
+      "erklaerung_tr": "Tanınan yayayı kısa ışık atımlarıyla gösteren far fonksiyonu."
+    },
+    {
+      "de": "Kontrast",
+      "tr": "Kontrast",
+      "erklaerung_tr": "Sıcak cisim ile çevre arasındaki parlaklık farkı."
+    },
+    {
+      "de": "Hysterese",
+      "tr": "Histerezis",
+      "erklaerung_tr": "Açma ve kapama eşiklerinin farklı olması; sınırda titremeyi önlüyor."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Warum blenden Scheinwerfer die Kamera nicht?",
+      "frage_tr": "Farlar kamerayı neden kamaştırmıyor?",
+      "antwort_de": "Sie misst Wärmestrahlung und nicht sichtbares Licht.",
+      "antwort_tr": "Görünür ışığı değil, ısı ışınımını ölçüyor."
+    },
+    {
+      "frage_de": "Was bedeuten Gelb und Rot?",
+      "frage_tr": "Sarı ve kırmızı ne anlama geliyor?",
+      "antwort_de": "Gelb: Person erkannt. Rot mit Gong: Gefahr vorhergesagt.",
+      "antwort_tr": "Sarı: kişi tanındı. Kırmızı ve gong: tehlike öngörüldü."
+    },
+    {
+      "frage_de": "Warum arbeitet die Personenmarkierung bei Hitze nicht?",
+      "frage_tr": "Kişi işaretleme sıcakta neden çalışmıyor?",
+      "antwort_de": "Mensch und Umgebung sind fast gleich warm, der Kontrast fehlt.",
+      "antwort_tr": "İnsan ve çevre neredeyse aynı sıcaklıkta, kontrast yok."
+    },
+    {
+      "frage_de": "Warum sitzt die Kamera nicht hinter der Windschutzscheibe?",
+      "frage_tr": "Kamera neden ön camın arkasında değil?",
+      "antwort_de": "Normales Glas lässt Fern-Infrarot nicht durch.",
+      "antwort_tr": "Normal cam uzak kızılötesini geçirmiyor."
+    },
+    {
+      "frage_de": "Was muss bei einem eingefrorenen Kamerabild passieren?",
+      "frage_tr": "Kamera görüntüsü donarsa ne olmalı?",
+      "antwort_de": "Das System muss den Fehler erkennen und melden, statt das alte Bild zu zeigen.",
+      "antwort_tr": "Sistem eski görüntüyü göstermek yerine hatayı algılayıp bildirmeli."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi A7 2023 – Owner's Manual (Night vision assist)",
+      "url": "https://www.manualslib.com/manual/3308123/Audi-A7-2023.html?page=132"
+    }
+  ]
+}

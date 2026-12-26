@@ -1,0 +1,165 @@
+{
+  "id": "CTRL-07",
+  "titel_de": "Innenlicht und Matrix-LED-Leseleuchte",
+  "titel_tr": "İç aydınlatma ve Matrix LED okuma lambası",
+  "gelernt_am": "2026-12-26",
+  "kurz": {
+    "de": "Das Innenlicht begrüßt beim Einsteigen, schafft Stimmung und beleuchtet gezielt den Platz zum Lesen. Beim Audi A8 besteht jede Matrix-LED-Leseleuchte aus sieben LEDs. Der Fahrgast stellt Helligkeit, Größe und Richtung des Lichtkegels per Fernbedienung ein.",
+    "tr": "İç aydınlatma binerken karşılıyor, atmosfer yaratıyor ve okuma yerini hedefli aydınlatıyor. Audi A8'de her Matrix LED okuma lambası yedi LED'den oluşuyor. Yolcu ışık konisinin parlaklığını, büyüklüğünü ve yönünü kumandayla ayarlıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Einstiegslicht: Beim Entriegeln oder Öffnen der Tür geht das Licht weich an und nach dem Schließen langsam aus.",
+        "Leselicht: Es beleuchtet nur das Buch oder den Laptop. Der Nachbar kann weiter schlafen, und der Fahrer wird nicht geblendet.",
+        "Ambientelicht: Farbige Lichtleiter betonen Türen, Konsole und Armaturentafel. Farbe und Helligkeit sind wählbar.",
+        "Neuere Modelle nutzen Licht auch zur Information. Beim Audi Q6 e-tron läuft ein dynamisches Interaktionslicht quer unter der Windschutzscheibe und zeigt zum Beispiel Blinken oder Laden."
+      ],
+      "tr": [
+        "Giriş ışığı: Kilit açılınca veya kapı açılınca ışık yumuşak yanıyor, kapı kapanınca yavaşça sönüyor.",
+        "Okuma ışığı: Sadece kitabı veya dizüstü bilgisayarı aydınlatıyor. Yandaki uyumaya devam edebiliyor, sürücünün gözü kamaşmıyor.",
+        "Ambiyans ışığı: Renkli ışık kılavuzları kapıları, konsolu ve gösterge tablosunu vurguluyor. Renk ve parlaklık seçilebiliyor.",
+        "Yeni modeller ışığı bilgi vermek için de kullanıyor. Audi Q6 e-tron'da ön camın altından geçen dinamik etkileşim ışığı ör. sinyali veya şarjı gösteriyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Matrix-Prinzip: Jede der sieben LEDs leuchtet durch eine Linse in eine andere Richtung. Wer welche LEDs einschaltet, bestimmt Ort und Größe des Lichtflecks, ganz ohne bewegliche Teile.",
+        "Es ist dasselbe Prinzip wie beim Matrix-LED-Scheinwerfer, nur viel kleiner.",
+        "Dimmen: Die LEDs werden sehr schnell ein- und ausgeschaltet (PWM). Das Auge sieht nur die mittlere Helligkeit.",
+        "Farbe: Eine RGB-LED mischt Rot, Grün und Blau. Viele LEDs hängen an einem gemeinsamen Datenbus wie LIN, sodass jede ihren Befehl bekommt.",
+        "Logik: Türkontakte, Verriegelung, Zündung und Helligkeitssensor entscheiden, wann welches Licht an ist."
+      ],
+      "tr": [
+        "Matris ilkesi: Yedi LED'in her biri bir mercekten farklı yöne ışık veriyor. Hangi LED'lerin yandığı, ışık lekesinin yerini ve büyüklüğünü belirliyor; hareketli parça yok.",
+        "Matrix LED farla aynı ilke, sadece çok daha küçük.",
+        "Karartma: LED'ler çok hızlı açılıp kapanıyor (PWM). Göz sadece ortalama parlaklığı görüyor.",
+        "Renk: RGB LED kırmızı, yeşil ve maviyi karıştırıyor. Birçok LED LIN gibi ortak bir veri yoluna bağlı; her biri kendi komutunu alıyor.",
+        "Mantık: Hangi ışığın ne zaman yanacağına kapı kontakları, kilit, kontak ve ışık sensörü karar veriyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Im A8 geschieht die Einstellung über die Fernbedienung im Fond. Allgemein gibt es Tasten im Dachmodul und Menüs im MMI.",
+        "Ambientelicht hängt je nach Modell am gewählten Fahrprofil oder am Nutzerprofil.",
+        "Nachts muss das Licht dunkel genug sein, damit es sich nicht in der Scheibe spiegelt und das Auge an die Dunkelheit angepasst bleibt.",
+        "Ruhestrom: Bleibt eine Tür offen, schaltet das Auto das Licht nach einigen Minuten ab, um die Batterie zu schützen."
+      ],
+      "tr": [
+        "A8'de ayar arka kumandayla yapılıyor. Genel olarak tavan modülünde tuşlar ve MMI'da menüler var.",
+        "Ambiyans ışığı modele göre seçilen sürüş profiline veya kullanıcı profiline bağlı.",
+        "Gece ışık, camda yansımayacak ve göz karanlığa alışık kalacak kadar kısık olmalı.",
+        "Bekleme akımı: Kapı açık kalırsa araç aküyü korumak için ışığı birkaç dakika sonra kapatıyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Bordnetz- bzw. Komfortsteuergerät: zentrale Lichtlogik.",
+        "Dachmodul mit Leseleuchten und Tasten.",
+        "LIN-Bus mit einzelnen Lichtmodulen in Türen und Konsole.",
+        "MMI, Fondbedienung, Licht- und Türsensoren: Eingaben und Bedingungen."
+      ],
+      "tr": [
+        "Gövde / konfor kontrol ünitesi: merkezi ışık mantığı.",
+        "Okuma lambaları ve tuşlarıyla tavan modülü.",
+        "Kapılarda ve konsolda ayrı ışık modülleriyle LIN veri yolu.",
+        "MMI, arka kumanda, ışık ve kapı sensörleri: girişler ve koşullar."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Ablauf prüfen: Entriegeln, Tür auf, Tür zu, Zündung an. Jede Stufe hat ein erwartetes Licht und eine erwartete Dimmzeit.",
+        "PWM messen: Sollwert 10, 50 und 100 % vorgeben und das Tastverhältnis am Ausgang vergleichen. Ein ruckeliger Verlauf fällt dem Auge sofort auf.",
+        "Matrix-Leseleuchte: jede Position und Größe anwählen und prüfen, ob genau die richtigen LEDs leuchten.",
+        "Batterieschutz: Tür dauerhaft offen lassen und die Zeit bis zum Abschalten messen. Danach muss das Steuergerät einschlafen.",
+        "Fehlerfall: LED-Unterbrechung oder LIN-Ausfall. Das übrige Licht muss weiter funktionieren, der Fehler wird gespeichert."
+      ],
+      "tr": [
+        "Akış kontrolü: kilidi aç, kapıyı aç, kapıyı kapat, kontağı aç. Her adımın beklenen ışığı ve karartma süresi var.",
+        "PWM ölçümü: %10, 50 ve 100 hedef verilip çıkıştaki görev oranı karşılaştırılıyor. Kesik kesik geçişi göz hemen fark ediyor.",
+        "Matrix okuma lambası: her konum ve büyüklük seçilip tam doğru LED'lerin yanıp yanmadığı kontrol ediliyor.",
+        "Akü koruması: Kapı sürekli açık bırakılıp kapanma süresi ölçülüyor. Sonra kontrol ünitesi uykuya geçmeli.",
+        "Arıza: LED kopukluğu veya LIN kesintisi. Diğer ışıklar çalışmaya devam etmeli, hata kaydedilmeli."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Leseleuchte",
+      "tr": "Okuma lambası",
+      "erklaerung_tr": "Tek bir koltuğu hedefli aydınlatan lamba."
+    },
+    {
+      "de": "Lichtkegel",
+      "tr": "Işık konisi",
+      "erklaerung_tr": "Lambadan çıkan ışığın koni biçimli alanı."
+    },
+    {
+      "de": "Ambientelicht",
+      "tr": "Ambiyans ışığı",
+      "erklaerung_tr": "Atmosfer yaratan renkli iç aydınlatma."
+    },
+    {
+      "de": "Pulsweitenmodulation (PWM)",
+      "tr": "Darbe genişlik modülasyonu",
+      "erklaerung_tr": "Hızlı açıp kapatarak parlaklığı ayarlama yöntemi."
+    },
+    {
+      "de": "Tastverhältnis",
+      "tr": "Görev oranı",
+      "erklaerung_tr": "Bir periyotta açık kalma süresinin yüzdesi."
+    },
+    {
+      "de": "LIN-Bus",
+      "tr": "LIN veri yolu",
+      "erklaerung_tr": "Basit modüller için ucuz ve yavaş araç ağı."
+    },
+    {
+      "de": "Ruhestrom",
+      "tr": "Bekleme akımı",
+      "erklaerung_tr": "Park hâlinde aracın çektiği akım."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Wie viele LEDs hat die Matrix-Leseleuchte im A8?",
+      "frage_tr": "A8'deki Matrix okuma lambasında kaç LED var?",
+      "antwort_de": "Sieben.",
+      "antwort_tr": "Yedi."
+    },
+    {
+      "frage_de": "Wie bewegt sich der Lichtfleck ohne Motor?",
+      "frage_tr": "Işık lekesi motorsuz nasıl hareket ediyor?",
+      "antwort_de": "Jede LED leuchtet in eine andere Richtung, man schaltet passende LEDs ein.",
+      "antwort_tr": "Her LED farklı yöne bakıyor, uygun olanlar yakılıyor."
+    },
+    {
+      "frage_de": "Was bedeutet PWM?",
+      "frage_tr": "PWM ne demek?",
+      "antwort_de": "Schnelles Ein- und Ausschalten, das wie Dimmen wirkt.",
+      "antwort_tr": "Karartma gibi algılanan hızlı açıp kapatma."
+    },
+    {
+      "frage_de": "Warum geht das Licht bei offener Tür irgendwann aus?",
+      "frage_tr": "Kapı açıkken ışık neden bir süre sonra sönüyor?",
+      "antwort_de": "Um die Batterie zu schützen.",
+      "antwort_tr": "Aküyü korumak için."
+    },
+    {
+      "frage_de": "Was darf bei einem LIN-Ausfall nicht passieren?",
+      "frage_tr": "LIN kesilince ne olmamalı?",
+      "antwort_de": "Dass auch alle anderen Lichter ausfallen.",
+      "antwort_tr": "Diğer bütün ışıkların da sönmesi."
+    }
+  ]
+}

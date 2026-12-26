@@ -1,0 +1,175 @@
+{
+  "id": "MM-07",
+  "titel_de": "holoride: VR-Unterhaltung im Fond",
+  "titel_tr": "holoride: arka koltukta VR eğlencesi",
+  "gelernt_am": "2026-12-26",
+  "kurz": {
+    "de": "holoride verbindet eine VR-Brille auf dem Rücksitz mit den Bewegungen des Autos. Fährt das Auto eine Kurve, fliegt das Raumschiff im Spiel dieselbe Kurve. Das macht Spaß und soll Reisekrankheit verringern. Audi bot das für Modelle mit MIB 3 an, die Firma holoride meldete 2024 Insolvenz an.",
+    "tr": "holoride, arka koltuktaki VR gözlüğünü aracın hareketleriyle birleştiriyor. Araç viraja girince oyundaki uzay gemisi aynı virajı dönüyor. Hem eğlenceli hem de araç tutmasını azaltması amaçlanıyor. Audi bunu MIB 3'lü modeller için sundu; holoride şirketi 2024'te iflas başvurusu yaptı."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Normale VR im Auto macht vielen übel: Die Augen sehen Stillstand, das Gleichgewichtsorgan spürt Kurven und Bremsen. Dieser Widerspruch löst Reisekrankheit aus.",
+        "holoride löst das Problem, indem die virtuelle Welt sich genauso bewegt wie das Auto. Augen und Gleichgewicht melden dann dasselbe.",
+        "Die Fahrt wird Teil des Spiels. Auch die Länge eines Erlebnisses kann sich an der Fahrzeit orientieren.",
+        "Audi stieß die Idee an, das Start-up holoride entwickelte sie. Beim Q8 e-tron (Ende 2022) nennt Audi die Integration über den Infotainmentbaukasten MIB 3."
+      ],
+      "tr": [
+        "Araçta normal VR birçok kişinin midesini bulandırıyor: Gözler hareketsizlik görüyor, denge organı viraj ve fren hissediyor. Bu çelişki araç tutmasına yol açıyor.",
+        "holoride, sanal dünyayı araçla aynı şekilde hareket ettirerek sorunu çözüyor. Gözler ve denge organı aynı şeyi bildiriyor.",
+        "Yolculuk oyunun parçası oluyor. Deneyimin uzunluğu da yolculuk süresine göre ayarlanabiliyor.",
+        "Fikri Audi başlattı, holoride girişimi geliştirdi. Audi, Q8 e-tron'da (2022 sonu) MIB 3 bilgi-eğlence sistemi üzerinden entegrasyondan söz ediyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Fahrzeugdaten: Beschleunigung, Lenkung, Navigationsroute und Fahrzeit gehen in Echtzeit an die Brille.",
+        "Kopfbewegung trennen: Die Brille misst mit eigenen Sensoren Kopf plus Auto zusammen. Erst mit den Fahrzeugdaten kann die Software beides trennen. Sonst würde sich das Bild in jeder Kurve wegdrehen.",
+        "Übertragung: Die Daten kommen drahtlos, etwa über Bluetooth. Entscheidend ist eine kurze und gleichmäßige Verzögerung.",
+        "Vorausschau: Die Route verrät, dass in 200 m eine Kurve kommt. Das Spiel kann seine Szene passend vorbereiten.",
+        "Inhalte: Die Welt wird während der Fahrt erzeugt, denn keine Fahrt ist wie die andere."
+      ],
+      "tr": [
+        "Araç verileri: ivme, direksiyon, navigasyon rotası ve yolculuk süresi gerçek zamanlı olarak gözlüğe gidiyor.",
+        "Baş hareketini ayırmak: Gözlüğün kendi sensörleri baş ve aracın hareketini birlikte ölçüyor. Yazılım ikisini ancak araç verileriyle ayırabiliyor. Yoksa görüntü her virajda kayardı.",
+        "Aktarım: Veriler kablosuz geliyor, ör. Bluetooth ile. Önemli olan kısa ve sabit bir gecikme.",
+        "Öngörü: Rota, 200 m sonra viraj geleceğini söylüyor. Oyun sahnesini buna göre hazırlayabiliyor.",
+        "İçerik: Dünya yolculuk sırasında üretiliyor, çünkü hiçbir yolculuk diğerinin aynısı değil."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Gedacht ist es für Mitfahrer hinten, nie für den Fahrer. Nötig waren ein passendes Auto, eine VR-Brille, ein Controller und ein Abo bzw. Paket. In Deutschland kostete ein Set mit HTC Vive Flow laut Presse rund 700 Euro.",
+        "Reisekrankheit wird weniger, verschwindet aber nicht bei jedem.",
+        "Sicherheit: Gurt bleibt Pflicht. Die Brille trennt vom Geschehen im Auto, und bei einem Aufprall ist sie ein zusätzlicher Gegenstand am Kopf.",
+        "Stand der Firma: Im Mai 2024 meldete holoride Insolvenz an. Laut Presse gab es danach einen Neustart mit Schwerpunkt Asien. Ob der Dienst im eigenen Audi noch läuft, sollte man vorher prüfen."
+      ],
+      "tr": [
+        "Arkadaki yolcular için tasarlandı, asla sürücü için değil. Uygun araç, VR gözlüğü, kumanda ve abonelik/paket gerekiyordu. Basına göre Almanya'da HTC Vive Flow'lu set yaklaşık 700 avroydu.",
+        "Araç tutması azalıyor ama herkeste tamamen geçmiyor.",
+        "Güvenlik: Kemer yine zorunlu. Gözlük yolcuyu araçta olup bitenden ayırıyor ve çarpışmada başta ek bir cisim oluyor.",
+        "Şirketin durumu: holoride Mayıs 2024'te iflas başvurusu yaptı. Basına göre sonra Asya ağırlıklı yeni bir başlangıç yaptı. Servisin kendi Audi'nde hâlâ çalışıp çalışmadığını önceden kontrol etmek gerekiyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "MIB 3: stellt die Fahrzeugdaten bereit und verbindet die Brille.",
+        "ESC-Sensorik und Lenkwinkelsensor: Beschleunigung, Drehrate und Lenkung.",
+        "Navigation: Route und Restfahrzeit.",
+        "VR-Brille und Controller: Bild, Ton und Eingabe."
+      ],
+      "tr": [
+        "MIB 3: araç verilerini sağlıyor ve gözlüğü bağlıyor.",
+        "ESC sensörleri ve direksiyon açısı sensörü: ivme, dönme hızı ve direksiyon.",
+        "Navigasyon: rota ve kalan süre.",
+        "VR gözlüğü ve kumanda: görüntü, ses ve giriş."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Synchronität: Eine simulierte Kurve mit bekannter Drehrate fahren und messen, wann die Daten an der Funkschnittstelle ankommen.",
+        "Vorzeichen: Linkskurve, Rechtskurve, Bremsen, Beschleunigen. Eine vertauschte Achse würde sofort Übelkeit erzeugen.",
+        "Datenrate: Kommen Werte gleichmäßig oder mit Lücken? Künstliche Aussetzer von 100 ms bis 2 s einbauen und die Reaktion ansehen.",
+        "Berechtigung: Nur gekoppelte und freigegebene Geräte dürfen Fahrzeugdaten lesen. Schreiben auf den Fahrzeugbus darf nie möglich sein.",
+        "Verbindungsabbruch: Brille während der Fahrt trennen. Fahrzeugfunktionen müssen unverändert weiterlaufen."
+      ],
+      "tr": [
+        "Eşzamanlılık: Bilinen dönme hızıyla simüle bir viraj yapılıp verinin kablosuz arayüze ne zaman ulaştığı ölçülüyor.",
+        "İşaret kontrolü: sola viraj, sağa viraj, fren, hızlanma. Ters çevrilmiş bir eksen hemen mide bulantısı yaratır.",
+        "Veri hızı: Değerler düzenli mi, boşluklu mu geliyor? 100 ms'den 2 s'ye yapay kesintiler ekleniyor ve tepki izleniyor.",
+        "Yetki: Araç verilerini sadece eşleştirilmiş ve izinli cihazlar okuyabilmeli. Araç veri yoluna yazmak asla mümkün olmamalı.",
+        "Bağlantı kopması: Gözlük sürüş sırasında ayrılıyor. Araç fonksiyonları değişmeden sürmeli."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Virtual Reality (VR)",
+      "tr": "Sanal gerçeklik",
+      "erklaerung_tr": "Gözlükle içine girilen, tamamen yapay dünya."
+    },
+    {
+      "de": "Reisekrankheit",
+      "tr": "Araç tutması",
+      "erklaerung_tr": "Göz ve denge organının çelişkisinden doğan mide bulantısı."
+    },
+    {
+      "de": "Gleichgewichtsorgan",
+      "tr": "Denge organı",
+      "erklaerung_tr": "İç kulakta hareketi hisseden organ."
+    },
+    {
+      "de": "Drehrate (Gierrate)",
+      "tr": "Dönme hızı",
+      "erklaerung_tr": "Aracın dikey eksen etrafında dönme hızı."
+    },
+    {
+      "de": "Echtzeit",
+      "tr": "Gerçek zaman",
+      "erklaerung_tr": "Verinin hissedilir gecikme olmadan işlenmesi."
+    },
+    {
+      "de": "Infotainment",
+      "tr": "Bilgi-eğlence sistemi",
+      "erklaerung_tr": "Bilgi ve eğlenceyi birleştiren araç sistemi."
+    },
+    {
+      "de": "Kopplung",
+      "tr": "Eşleştirme",
+      "erklaerung_tr": "İki cihazı birbirine güvenli bağlama."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Warum wird vielen bei normaler VR im Auto übel?",
+      "frage_tr": "Araçta normal VR neden mide bulandırıyor?",
+      "antwort_de": "Augen und Gleichgewichtsorgan melden Verschiedenes.",
+      "antwort_tr": "Gözler ve denge organı farklı şeyler bildiriyor."
+    },
+    {
+      "frage_de": "Welche Daten bekommt die Brille vom Auto?",
+      "frage_tr": "Gözlük araçtan hangi verileri alıyor?",
+      "antwort_de": "Beschleunigung, Lenkung, Route und Fahrzeit.",
+      "antwort_tr": "İvme, direksiyon, rota ve yolculuk süresi."
+    },
+    {
+      "frage_de": "Warum braucht die Brille Fahrzeugdaten, obwohl sie eigene Sensoren hat?",
+      "frage_tr": "Kendi sensörleri varken gözlük neden araç verisine ihtiyaç duyuyor?",
+      "antwort_de": "Nur so lässt sich die Kopfbewegung von der Autobewegung trennen.",
+      "antwort_tr": "Baş hareketi araç hareketinden ancak böyle ayrılabiliyor."
+    },
+    {
+      "frage_de": "Was geschah 2024 mit holoride?",
+      "frage_tr": "2024'te holoride'a ne oldu?",
+      "antwort_de": "Die Firma meldete Insolvenz an.",
+      "antwort_tr": "Şirket iflas başvurusu yaptı."
+    },
+    {
+      "frage_de": "Welche Berechtigung darf die Brille nie haben?",
+      "frage_tr": "Gözlüğün hangi yetkisi asla olmamalı?",
+      "antwort_de": "Schreiben auf den Fahrzeugbus.",
+      "antwort_tr": "Araç veri yoluna yazma."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "UploadVR – holoride insolvent (2024)",
+      "url": "https://www.uploadvr.com/holoride-insolvent"
+    },
+    {
+      "title": "Automobilwoche – holoride: Neustart in Asien",
+      "url": "https://www.automobilwoche.de/nachrichten/holoride-nach-insolvenz-neustart-asien"
+    }
+  ]
+}

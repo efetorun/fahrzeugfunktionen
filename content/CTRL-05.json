@@ -1,0 +1,165 @@
+{
+  "id": "CTRL-05",
+  "titel_de": "Luftqualitätspaket (Ionisator, Feinstaubfilter, Beduftung)",
+  "titel_tr": "Hava kalitesi paketi (iyonizer, partikül filtresi, koku)",
+  "gelernt_am": "2026-12-26",
+  "kurz": {
+    "de": "Das Luftqualitätspaket hält die Luft im Innenraum sauber und angenehm. Ein Kombifilter fängt Staub und Gase ab, zwei Ionisatoren laden die Luft negativ auf, und auf Wunsch gibt es einen dezenten Duft. In neueren Modellen zeigt ein Feinstaubsensor den Unterschied zwischen innen und außen.",
+    "tr": "Hava kalitesi paketi iç mekân havasını temiz ve hoş tutuyor. Kombi filtre toz ve gazları tutuyor, iki iyonizer havayı negatif yüklüyor, istenirse hafif bir koku da var. Yeni modellerde partikül sensörü içerisi ile dışarısı arasındaki farkı gösteriyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Im Stau saugt die Lüftung Abgase und Feinstaub an. Das Paket soll verhindern, dass sie bei den Insassen ankommen.",
+        "Kombifilter: Er hält Partikel und die meisten Gase zurück und macht Allergene und Mikroorganismen unschädlich.",
+        "Ionisator: Er gibt negativ geladene Ionen (Anionen) in den Luftstrom. Staubteilchen verklumpen, sinken zu Boden und werden nicht eingeatmet.",
+        "Beduftung: Zwei Duftrichtungen stehen zur Wahl, im A8 Meeresbrise oder Bergluft, jeweils in vier Stärken."
+      ],
+      "tr": [
+        "Trafikte havalandırma egzoz gazı ve ince partikül çekiyor. Paket bunların yolculara ulaşmasını önlemeye çalışıyor.",
+        "Kombi filtre: Partikülleri ve gazların çoğunu tutuyor, alerjenleri ve mikroorganizmaları zararsız hâle getiriyor.",
+        "İyonizer: Hava akımına negatif yüklü iyonlar (anyon) veriyor. Toz parçacıkları kümeleniyor, yere iniyor ve solunmuyor.",
+        "Koku: İki koku seçeneği var, A8'de deniz esintisi veya dağ havası; her biri dört kademeli."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Filteraufbau: Ein feines Vlies hält Teilchen mechanisch und elektrostatisch fest. Eine Aktivkohleschicht bindet Gase und Gerüche an ihrer großen Oberfläche.",
+        "PM2,5: So heißen Teilchen, die kleiner als 2,5 Mikrometer sind. Sie dringen tief in die Lunge ein und sind deshalb die wichtigste Messgröße.",
+        "Feinstaubsensor: Ein kleiner Lichtstrahl trifft auf Teilchen, die ihn streuen. Aus dem Streulicht berechnet der Sensor die Konzentration.",
+        "Umluft: Bei schlechter Außenluft schließt die Klimaanlage die Frischluftklappe. Die Innenluft läuft dann mehrmals durch den Filter.",
+        "Duft: Zwei Fläschchen mit Duftöl sitzen verdeckt in der Armaturentafel. Ein Teil des Luftstroms nimmt den Duft mit."
+      ],
+      "tr": [
+        "Filtre yapısı: İnce bir elyaf parçacıkları mekanik ve elektrostatik olarak tutuyor. Aktif karbon tabakası gazları ve kokuları geniş yüzeyine bağlıyor.",
+        "PM2,5: 2,5 mikrometreden küçük parçacıkların adı. Akciğerin derinine girdikleri için en önemli ölçüm değeri.",
+        "Partikül sensörü: Küçük bir ışık huzmesi parçacıklara çarpıp saçılıyor. Sensör saçılan ışıktan yoğunluğu hesaplıyor.",
+        "İç dolaşım: Dış hava kötüyse klima temiz hava klapesini kapatıyor. İç hava böylece filtreden birkaç kez geçiyor.",
+        "Koku: İki koku yağı şişesi gösterge tablosunda gizli duruyor. Hava akımının bir kısmı kokuyu taşıyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Ionisator, Duft und Stärke stellt man im Klimamenü des MMI ein. Dort erscheint je nach Modell auch der Feinstaubwert innen und außen.",
+        "Zu lange Umluft macht die Luft schlecht: CO2 und Feuchtigkeit steigen, die Scheiben beschlagen. Deshalb lässt die Klimaanlage nach einiger Zeit wieder Frischluft herein.",
+        "Ein voller Filter lässt weniger Luft durch. Er wird nach Serviceplan getauscht, ebenso die Duftfläschchen.",
+        "Der Filter ist kein Gasschutz. Kohlenmonoxid etwa hält Aktivkohle kaum zurück."
+      ],
+      "tr": [
+        "İyonizer, koku ve kademe MMI'daki klima menüsünden ayarlanıyor. Modele göre iç ve dış partikül değeri de orada görünüyor.",
+        "Çok uzun iç dolaşım havayı kötüleştiriyor: CO2 ve nem artıyor, camlar buğulanıyor. Bu yüzden klima bir süre sonra tekrar temiz hava alıyor.",
+        "Dolu filtre daha az hava geçiriyor. Servis planına göre değiştiriliyor, koku şişeleri de öyle.",
+        "Filtre bir gaz maskesi değil. Örneğin aktif karbon karbonmonoksiti neredeyse hiç tutmuyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Klimaautomatik mit Gebläse, Klappen und Filter: transportiert und reinigt die Luft.",
+        "Luftgütesensor außen und Feinstaubsensor: Entscheidung über Umluft und Anzeige.",
+        "Ionisator und Duftmodul: Zusatzgeräte im Luftkanal.",
+        "MMI: Bedienung und Werte."
+      ],
+      "tr": [
+        "Fan, klapeler ve filtreyle otomatik klima: havayı taşıyor ve temizliyor.",
+        "Dış hava kalitesi sensörü ve partikül sensörü: iç dolaşım kararı ve gösterim.",
+        "İyonizer ve koku modülü: hava kanalındaki ek cihazlar.",
+        "MMI: kullanım ve değerler."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Außenluft verschlechtern: Der simulierte Sensorwert steigt sprunghaft. Geprüft wird, wann die Klappe auf Umluft geht und wann sie wieder öffnet.",
+        "Zielkonflikt: schlechte Außenluft und gleichzeitig hohe Feuchte. Freie Sicht muss Vorrang vor sauberer Luft haben.",
+        "Duftstufen 1 bis 4 und beide Düfte schalten, dann Zündung aus und ein. Die Einstellung muss passend zum Nutzerprofil zurückkommen.",
+        "Anzeige: Werte wie 5, 50 und 500 µg/m³ vorgeben und mit dem MMI vergleichen, auch die Farb- oder Textstufen.",
+        "Fehlerfall: Sensor abziehen oder unplausiblen Wert senden. Es darf kein falscher ‚sauber‘-Wert erscheinen, und die Klimaanlage muss weiterlaufen."
+      ],
+      "tr": [
+        "Dış havayı kötüleştirmek: Simüle sensör değeri aniden yükseliyor. Klapenin ne zaman iç dolaşıma geçtiği ve ne zaman tekrar açıldığı kontrol ediliyor.",
+        "Hedef çatışması: aynı anda kötü dış hava ve yüksek nem. Net görüş temiz havadan öncelikli olmalı.",
+        "1'den 4'e koku kademeleri ve iki koku denenip kontak kapatılıp açılıyor. Ayar kullanıcı profiline uygun geri gelmeli.",
+        "Gösterge: 5, 50 ve 500 µg/m³ gibi değerler verilip MMI ile karşılaştırılıyor; renk veya metin kademeleri de.",
+        "Arıza: Sensör çıkarılıyor veya mantıksız değer gönderiliyor. Yanlış bir 'temiz' değeri çıkmamalı ve klima çalışmaya devam etmeli."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Feinstaub (PM2,5)",
+      "tr": "İnce partikül",
+      "erklaerung_tr": "2,5 mikrometreden küçük, akciğere giren toz parçacıkları."
+    },
+    {
+      "de": "Ionisator",
+      "tr": "İyonizer",
+      "erklaerung_tr": "Havaya elektrik yüklü iyonlar veren cihaz."
+    },
+    {
+      "de": "Anion",
+      "tr": "Anyon",
+      "erklaerung_tr": "Negatif yüklü iyon."
+    },
+    {
+      "de": "Aktivkohle",
+      "tr": "Aktif karbon",
+      "erklaerung_tr": "Gaz ve kokuları gözenekli yüzeyinde tutan malzeme."
+    },
+    {
+      "de": "Umluft",
+      "tr": "İç dolaşım",
+      "erklaerung_tr": "Dış hava almadan iç havanın döndürülmesi."
+    },
+    {
+      "de": "Frischluftklappe",
+      "tr": "Temiz hava klapesi",
+      "erklaerung_tr": "Dışarıdan gelen hava kanalını açıp kapatan kapak."
+    },
+    {
+      "de": "Beduftung",
+      "tr": "Koku sistemi",
+      "erklaerung_tr": "Hava akımına hafif koku ekleyen donanım."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Was bewirken Anionen in der Luft?",
+      "frage_tr": "Anyonlar havada ne yapıyor?",
+      "antwort_de": "Staub verklumpt und sinkt zu Boden.",
+      "antwort_tr": "Toz kümelenip yere iniyor."
+    },
+    {
+      "frage_de": "Wozu dient die Aktivkohle?",
+      "frage_tr": "Aktif karbon ne işe yarıyor?",
+      "antwort_de": "Sie bindet Gase und Gerüche.",
+      "antwort_tr": "Gazları ve kokuları bağlıyor."
+    },
+    {
+      "frage_de": "Warum bleibt die Umluft nicht dauerhaft an?",
+      "frage_tr": "İç dolaşım neden sürekli açık kalmıyor?",
+      "antwort_de": "CO2 und Feuchtigkeit steigen, die Scheiben beschlagen.",
+      "antwort_tr": "CO2 ve nem artıyor, camlar buğulanıyor."
+    },
+    {
+      "frage_de": "Wie misst der Sensor Feinstaub?",
+      "frage_tr": "Sensör partikülü nasıl ölçüyor?",
+      "antwort_de": "Über Licht, das an den Teilchen gestreut wird.",
+      "antwort_tr": "Parçacıklarda saçılan ışıkla."
+    },
+    {
+      "frage_de": "Was hat Vorrang: saubere Luft oder freie Sicht?",
+      "frage_tr": "Hangisi öncelikli: temiz hava mı, net görüş mü?",
+      "antwort_de": "Freie Sicht, denn beschlagene Scheiben sind gefährlich.",
+      "antwort_tr": "Net görüş, çünkü buğulu cam tehlikeli."
+    }
+  ]
+}

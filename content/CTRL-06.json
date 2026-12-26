@@ -1,0 +1,165 @@
+{
+  "id": "CTRL-06",
+  "titel_de": "Komfortsitze: Relaxationssitz, Massage und Memory",
+  "titel_tr": "Konfor koltukları: dinlenme koltuğu, masaj ve hafıza",
+  "gelernt_am": "2026-12-26",
+  "kurz": {
+    "de": "Elektrische Komfortsitze lassen sich vielfach verstellen, heizen, belüften und massieren. Der Relaxationssitz im Audi A8 L ist die höchste Ausbaustufe: Er hat eine Fußablage am Vordersitz, die die Füße wärmt und massiert, und eine Rückenmassage mit 18 Luftkissen. Die Memory-Funktion merkt sich die Position.",
+    "tr": "Elektrikli konfor koltukları çok yönlü ayarlanıyor, ısıtıyor, havalandırıyor ve masaj yapıyor. Audi A8 L'deki dinlenme koltuğu en üst seviye: Ön koltukta ayakları ısıtan ve masaj yapan bir ayak dayama yeri ve 18 hava yastıklı sırt masajı var. Hafıza fonksiyonu konumu hatırlıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Verstellen: Elektromotoren bewegen Länge, Höhe, Neigung, Lehne und Kopfstütze. Luftkissen formen Lordose und Seitenwangen.",
+        "Massage: Luftkissen in der Lehne füllen und leeren sich nacheinander. So entsteht eine Bewegung wie eine Welle oder ein Kneten.",
+        "Relaxationssitz: Er liegt hinter dem Beifahrersitz. Dieser fährt nach vorn, und an seiner Rückseite klappt die Fußablage aus.",
+        "Memory: Pro Person werden Sitz, Lenkrad und Spiegel gespeichert und beim Einsteigen wieder angefahren."
+      ],
+      "tr": [
+        "Ayar: Elektrik motorları uzunluğu, yüksekliği, eğimi, sırtlığı ve başlığı hareket ettiriyor. Hava yastıkları bel desteğini ve yan destekleri şekillendiriyor.",
+        "Masaj: Sırtlıktaki hava yastıkları sırayla dolup boşalıyor. Böylece dalga veya yoğurma gibi bir hareket oluşuyor.",
+        "Dinlenme koltuğu: Ön yolcu koltuğunun arkasında. Ön koltuk öne gidiyor ve arkasındaki ayak dayama yeri açılıyor.",
+        "Hafıza: Her kişi için koltuk, direksiyon ve aynalar kaydediliyor ve binerken tekrar o konuma geliyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Positionsmessung: Hallsensoren in den Motoren zählen Umdrehungen. Daraus kennt das Sitzsteuergerät die Lage jeder Achse.",
+        "Normierung: Nach einem Spannungsausfall kann die Zählung falsch sein. Dann fährt der Sitz einmal bis zum Anschlag und beginnt neu.",
+        "Pneumatik: Ein kleiner Kompressor erzeugt den Druck, ein Ventilblock verteilt ihn auf die Kissen. Drucksensoren verhindern Überdruck.",
+        "Heizung und Belüftung: Heizmatten werden über Temperaturfühler geregelt. Kleine Lüfter ziehen Luft durch den perforierten Bezug.",
+        "Blockiererkennung: Steigt der Motorstrom plötzlich, klemmt etwas. Der Sitz stoppt und fährt ein kleines Stück zurück."
+      ],
+      "tr": [
+        "Konum ölçümü: Motorlardaki Hall sensörleri dönüşleri sayıyor. Koltuk kontrol ünitesi böylece her eksenin konumunu biliyor.",
+        "Referanslama: Gerilim kesilince sayım yanlış olabiliyor. O zaman koltuk bir kez sona kadar gidip yeniden sayıyor.",
+        "Pnömatik: Küçük bir kompresör basıncı üretiyor, bir valf bloğu onu yastıklara dağıtıyor. Basınç sensörleri aşırı basıncı önlüyor.",
+        "Isıtma ve havalandırma: Isıtma pedleri sıcaklık sensörüyle kontrol ediliyor. Küçük fanlar delikli kılıftan hava çekiyor.",
+        "Sıkışma algılama: Motor akımı aniden yükselirse bir şey sıkışmış demek. Koltuk duruyor ve biraz geri gidiyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Grenzen",
+      "titel_tr": "Kullanım ve sınırlar",
+      "de": [
+        "Verstellt wird mit Schaltern am Sitz, im MMI oder im Fond mit der Bedieneinheit in der Mittelarmlehne. Massageprogramm und Stärke sind wählbar.",
+        "Memory-Fahrten während der Fahrt sind für den Fahrersitz eingeschränkt. Ein Sitz, der plötzlich wegfährt, wäre gefährlich.",
+        "Zu flache Lehne: Bei einem Unfall kann man unter dem Gurt durchrutschen. Der Liegekomfort hat deshalb Grenzen und Warnhinweise.",
+        "Viele Verbraucher gleichzeitig kosten Energie. Bei schwacher Batterie schaltet das Auto Komfortfunktionen wie Massage oder Heizung ab."
+      ],
+      "tr": [
+        "Ayar koltuktaki tuşlarla, MMI'dan veya arkada orta kol dayamadaki kumandayla yapılıyor. Masaj programı ve gücü seçilebiliyor.",
+        "Sürüş sırasında sürücü koltuğunda hafıza hareketi kısıtlı. Aniden hareket eden bir koltuk tehlikeli olurdu.",
+        "Çok yatık sırtlık: Kazada kemerin altından kayılabiliyor. Bu yüzden yatma konforunun sınırları ve uyarıları var.",
+        "Aynı anda çok tüketici enerji harcıyor. Akü zayıfsa araç masaj veya ısıtma gibi konfor fonksiyonlarını kapatıyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Sitzsteuergerät mit Motoren, Kompressor, Ventilen und Heizmatten: Kern der Funktion.",
+        "MMI und Fondbedienung: Auswahl der Programme.",
+        "Zentralverriegelung und Nutzerprofil: Schlüssel oder Profil bestimmt die Memory-Position.",
+        "Sitzbelegung, Gurt und Airbag: Sitzposition und Belegung beeinflussen das Rückhaltesystem."
+      ],
+      "tr": [
+        "Motorlar, kompresör, valfler ve ısıtma pedleriyle koltuk kontrol ünitesi: fonksiyonun kalbi.",
+        "MMI ve arka kumanda: program seçimi.",
+        "Merkezi kilit ve kullanıcı profili: hafıza konumunu anahtar veya profil belirliyor.",
+        "Koltuk doluluk sensörü, kemer ve airbag: koltuk konumu ve doluluğu emniyet sistemini etkiliyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Memory: zwei Profile mit verschiedenen Positionen anlegen und mit dem jeweiligen Schlüssel aufschließen. Jede Achse muss innerhalb der Toleranz ankommen.",
+        "Blockieren: Beim Verfahren den simulierten Motorstrom anheben. Der Sitz muss anhalten und zurücksetzen.",
+        "Tempo: Memory-Abruf bei 0 und bei 50 km/h. Im zweiten Fall darf der Fahrersitz nicht automatisch losfahren.",
+        "Unterspannung: Während der Massage sinkt die Bordspannung. Die Funktion soll geordnet enden und die Position nicht vergessen.",
+        "Heizung: Temperaturfühler mit Kurzschluss oder Unterbrechung simulieren. Die Heizmatte muss sofort aus sein, sonst droht Verbrennung."
+      ],
+      "tr": [
+        "Hafıza: farklı konumlu iki profil kaydedilip ilgili anahtarla kilit açılıyor. Her eksen tolerans içinde hedefe varmalı.",
+        "Sıkışma: Hareket sırasında simüle motor akımı yükseltiliyor. Koltuk durmalı ve geri gitmeli.",
+        "Hız: 0 ve 50 km/s'de hafıza çağrılıyor. İkinci durumda sürücü koltuğu otomatik hareket etmemeli.",
+        "Düşük gerilim: Masaj sırasında araç gerilimi düşüyor. Fonksiyon düzgün bitmeli ve konumu unutmamalı.",
+        "Isıtma: Sıcaklık sensöründe kısa devre veya kopukluk simüle ediliyor. Isıtma pedi hemen kapanmalı, yoksa yanık riski var."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Relaxationssitz",
+      "tr": "Dinlenme koltuğu",
+      "erklaerung_tr": "Ayak dayamalı, yatabilen üst seviye arka koltuk."
+    },
+    {
+      "de": "Lordosenstütze",
+      "tr": "Bel desteği",
+      "erklaerung_tr": "Belin iç kıvrımını destekleyen ayarlı bölüm."
+    },
+    {
+      "de": "Memory-Funktion",
+      "tr": "Hafıza fonksiyonu",
+      "erklaerung_tr": "Kayıtlı konumu tekrar getiren özellik."
+    },
+    {
+      "de": "Hallsensor",
+      "tr": "Hall sensörü",
+      "erklaerung_tr": "Mıknatıs alanından dönüşü ve konumu algılayan sensör."
+    },
+    {
+      "de": "Normierung",
+      "tr": "Referanslama",
+      "erklaerung_tr": "Sona kadar gidip konum sayımını yeniden başlatma."
+    },
+    {
+      "de": "Ventilblock",
+      "tr": "Valf bloğu",
+      "erklaerung_tr": "Havayı yastıklara dağıtan valf grubu."
+    },
+    {
+      "de": "Blockiererkennung",
+      "tr": "Sıkışma algılama",
+      "erklaerung_tr": "Motor akımından engeli fark etme."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Wie viele Luftkissen hat die Rückenmassage im A8 L?",
+      "frage_tr": "A8 L'de sırt masajının kaç hava yastığı var?",
+      "antwort_de": "18 pneumatische Kissen.",
+      "antwort_tr": "18 pnömatik yastık."
+    },
+    {
+      "frage_de": "Woher kennt das Steuergerät die Sitzposition?",
+      "frage_tr": "Kontrol ünitesi koltuk konumunu nereden biliyor?",
+      "antwort_de": "Hallsensoren zählen die Umdrehungen der Motoren.",
+      "antwort_tr": "Hall sensörleri motor dönüşlerini sayıyor."
+    },
+    {
+      "frage_de": "Warum ist eine sehr flache Lehne riskant?",
+      "frage_tr": "Çok yatık sırtlık neden riskli?",
+      "antwort_de": "Beim Unfall kann man unter dem Gurt durchrutschen.",
+      "antwort_tr": "Kazada kemerin altından kayılabiliyor."
+    },
+    {
+      "frage_de": "Was zeigt ein plötzlich hoher Motorstrom?",
+      "frage_tr": "Ani yüksek motor akımı neyi gösteriyor?",
+      "antwort_de": "Der Sitz klemmt an einem Hindernis.",
+      "antwort_tr": "Koltuğun bir engele takıldığını."
+    },
+    {
+      "frage_de": "Was muss bei defektem Temperaturfühler passieren?",
+      "frage_tr": "Sıcaklık sensörü bozulursa ne olmalı?",
+      "antwort_de": "Die Sitzheizung muss sofort abschalten.",
+      "antwort_tr": "Koltuk ısıtması hemen kapanmalı."
+    }
+  ]
+}

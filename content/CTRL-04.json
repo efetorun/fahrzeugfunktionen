@@ -1,0 +1,175 @@
+{
+  "id": "CTRL-04",
+  "titel_de": "Sprachbedienung und Amazon Alexa",
+  "titel_tr": "Sesle kumanda ve Amazon Alexa",
+  "gelernt_am": "2026-12-26",
+  "kurz": {
+    "de": "Mit der Sprachbedienung steuert der Fahrer Navigation, Medien, Telefon und Klima, ohne die Hände vom Lenkrad zu nehmen. Ein Teil der Erkennung läuft im Auto, ein Teil in der Cloud. Dazu kommen Amazon Alexa und seit 2024 ChatGPT für Wissensfragen.",
+    "tr": "Sürücü sesle kumanda ile navigasyonu, medyayı, telefonu ve klimayı ellerini direksiyondan çekmeden yönetiyor. Tanımanın bir kısmı araçta, bir kısmı bulutta çalışıyor. Buna Amazon Alexa ve 2024'ten beri bilgi soruları için ChatGPT ekleniyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Sie versteht freie Sätze. Auf ‚Mir ist kalt‘ erhöht das Auto die Temperatur, ein auswendig gelernter Befehl ist nicht nötig.",
+        "Audi-Assistent: zuständig für Fahrzeugfunktionen, Navigationsziele und Auskünfte wie das Wetter.",
+        "Amazon Alexa: ein Dienst von Amazon für Musik, Hörbücher, Einkaufslisten und Smart Home. Audi nannte 2019 beim Q3 Sportback mehr als 80.000 Alexa Skills.",
+        "ChatGPT: Seit Juli 2024 beantwortet es allgemeine Wissensfragen in Modellen mit MIB 3 ab 2021, das sind rund zwei Millionen Autos."
+      ],
+      "tr": [
+        "Serbest cümleleri anlıyor. 'Üşüyorum' denince araç sıcaklığı artırıyor; ezberlenmiş komut gerekmiyor.",
+        "Audi asistanı: araç fonksiyonlarından, navigasyon hedeflerinden ve hava durumu gibi bilgilerden sorumlu.",
+        "Amazon Alexa: müzik, sesli kitap, alışveriş listesi ve akıllı ev için Amazon servisi. Audi 2019'da Q3 Sportback'te 80.000'den fazla Alexa Skill'den söz etti.",
+        "ChatGPT: Temmuz 2024'ten beri, 2021 sonrası MIB 3'lü modellerde genel bilgi sorularını yanıtlıyor; yaklaşık iki milyon araç."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Aktivierung: mit dem Aktivierungswort ‚Hey Audi‘ oder der Sprachtaste am Lenkrad. Das Wort wird im Auto erkannt, sodass nicht ständig Ton ins Netz geht.",
+        "Aufnahme: Mikrofone im Dachbereich nehmen auf. Die Elektronik zieht Fahrgeräusche und die eigene Musik ab und erkennt, von welchem Platz gesprochen wird.",
+        "Verstehen: Zuerst wird Sprache zu Text, danach wird die Absicht bestimmt, etwa ‚Temperatur ändern, Platz Fahrer, plus 2 Grad‘.",
+        "Hybrid: Das Auto erkennt einfache Befehle selbst. Parallel fragt es die Cloud, die mehr Wörter und aktuelle Daten kennt.",
+        "Verteilung: Der Audi-Assistent entscheidet, wer antwortet. Erst wenn er eine Wissensfrage nicht selbst lösen kann, geht sie an ChatGPT."
+      ],
+      "tr": [
+        "Etkinleştirme: 'Hey Audi' uyandırma sözüyle veya direksiyondaki ses tuşuyla. Söz araçta tanınıyor, yani ses sürekli internete gitmiyor.",
+        "Kayıt: Tavandaki mikrofonlar sesi alıyor. Elektronik, yol gürültüsünü ve aracın kendi müziğini çıkarıyor ve hangi koltuktan konuşulduğunu anlıyor.",
+        "Anlama: Önce ses metne dönüşüyor, sonra niyet belirleniyor; ör. 'sıcaklık değiştir, sürücü koltuğu, artı 2 derece'.",
+        "Hibrit: Araç basit komutları kendisi tanıyor. Aynı anda, daha çok kelime ve güncel veri bilen buluta soruyor.",
+        "Dağıtım: Kimin cevap vereceğine Audi asistanı karar veriyor. Bilgi sorusunu kendisi çözemezse soru ChatGPT'ye gidiyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung, Datenschutz und Grenzen",
+      "titel_tr": "Kullanım, gizlilik ve sınırlar",
+      "de": [
+        "Für Alexa verbindet der Nutzer sein Amazon-Konto mit dem myAudi Konto. Ohne Konto und Internet gibt es kein Alexa.",
+        "Laut Audi hat ChatGPT keinen Zugriff auf Fahrzeugdaten, und Fragen samt Antworten werden nach der Bearbeitung gelöscht.",
+        "Offene Fenster, laute Gespräche, Dialekte und seltene Ortsnamen erschweren die Erkennung.",
+        "Ablenkung: Sprechen lenkt weniger ab als Tippen, aber nicht null. Sicherheitskritische Dinge wie Bremsen steuert man nicht per Sprache."
+      ],
+      "tr": [
+        "Alexa için kullanıcı Amazon hesabını myAudi hesabına bağlıyor. Hesap ve internet olmadan Alexa yok.",
+        "Audi'ye göre ChatGPT'nin araç verilerine erişimi yok; sorular ve cevaplar işlendikten sonra siliniyor.",
+        "Açık pencere, yüksek sesli sohbet, ağızlar ve nadir yer adları tanımayı zorlaştırıyor.",
+        "Dikkat dağılması: Konuşmak yazmaktan daha az dikkat dağıtıyor, ama sıfır değil. Fren gibi güvenlik açısından kritik şeyler sesle yönetilmiyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "MMI (MIB 3 bzw. E³-Rechner): lokale Erkennung, Dialog und Anzeige.",
+        "Mikrofone und Audioverstärker: Aufnahme und Sprachausgabe.",
+        "Fest eingebaute SIM-Karte mit LTE oder 5G: Verbindung zu Audi-, Amazon- und Cerence-Diensten.",
+        "Klima, Sitze, Licht und Navigation: Empfänger der Befehle."
+      ],
+      "tr": [
+        "MMI (MIB 3 veya E³ bilgisayarı): yerel tanıma, diyalog ve gösterim.",
+        "Mikrofonlar ve ses amplifikatörü: kayıt ve sesli yanıt.",
+        "LTE veya 5G'li sabit SIM kart: Audi, Amazon ve Cerence servislerine bağlantı.",
+        "Klima, koltuklar, ışık ve navigasyon: komutların alıcıları."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Sprache einspielen: Aufgenommene Sätze gehen über einen Lautsprecher oder direkt in den Mikrofoneingang. So ist jeder Test wiederholbar.",
+        "Wirkung prüfen: Nach ‚Temperatur auf 22 Grad‘ muss auf dem Bus wirklich der Sollwert 22 °C stehen, nicht nur im Display.",
+        "Störgeräusch: denselben Satz mit Fahrgeräusch bei 50 und 130 km/h testen und die Erkennungsrate vergleichen.",
+        "Funkloch: Verbindung mitten im Satz trennen. Fahrzeugbefehle müssen weiter gehen, für Cloudfragen muss eine verständliche Meldung kommen.",
+        "Vorrang: Während der Ansage kommt eine Warnung oder ein Anruf. Die Warnung muss hörbar bleiben. Auch falsches Aufwachen durch Radiosprache wird geprüft."
+      ],
+      "tr": [
+        "Ses verme: Kaydedilmiş cümleler hoparlörden veya doğrudan mikrofon girişine veriliyor. Böylece her test tekrarlanabilir oluyor.",
+        "Etkiyi kontrol: 'Sıcaklığı 22 derece yap' dedikten sonra veri yolunda gerçekten 22 °C hedef değeri olmalı, sadece ekranda değil.",
+        "Gürültü: aynı cümle 50 ve 130 km/s yol gürültüsüyle deneniyor ve tanıma oranı karşılaştırılıyor.",
+        "Bağlantı kopması: cümlenin ortasında bağlantı kesiliyor. Araç komutları çalışmaya devam etmeli, bulut soruları için anlaşılır bir mesaj çıkmalı.",
+        "Öncelik: Konuşma sırasında bir uyarı veya arama geliyor. Uyarı duyulmaya devam etmeli. Radyodaki konuşmanın sistemi yanlışlıkla uyandırıp uyandırmadığı da kontrol ediliyor."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Aktivierungswort",
+      "tr": "Uyandırma sözü",
+      "erklaerung_tr": "Asistanı başlatan söz, ör. 'Hey Audi'."
+    },
+    {
+      "de": "Spracherkennung",
+      "tr": "Konuşma tanıma",
+      "erklaerung_tr": "Sesi metne çeviren teknik."
+    },
+    {
+      "de": "Absicht (Intent)",
+      "tr": "Niyet",
+      "erklaerung_tr": "Cümlenin arkasındaki istek, ör. sıcaklığı artırmak."
+    },
+    {
+      "de": "Cloud",
+      "tr": "Bulut",
+      "erklaerung_tr": "İnternetteki sunucular; büyük hesapları araç dışında yapıyor."
+    },
+    {
+      "de": "Skill",
+      "tr": "Skill (beceri)",
+      "erklaerung_tr": "Alexa'ya eklenen küçük uygulama."
+    },
+    {
+      "de": "Echounterdrückung",
+      "tr": "Yankı bastırma",
+      "erklaerung_tr": "Aracın kendi sesini mikrofon sinyalinden çıkarma."
+    },
+    {
+      "de": "Erkennungsrate",
+      "tr": "Tanıma oranı",
+      "erklaerung_tr": "Doğru anlaşılan cümlelerin yüzdesi."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Wie startet man den Audi-Assistenten?",
+      "frage_tr": "Audi asistanı nasıl başlatılıyor?",
+      "antwort_de": "Mit ‚Hey Audi‘ oder der Taste am Lenkrad.",
+      "antwort_tr": "'Hey Audi' ile veya direksiyondaki tuşla."
+    },
+    {
+      "frage_de": "Warum arbeitet die Erkennung hybrid?",
+      "frage_tr": "Tanıma neden hibrit çalışıyor?",
+      "antwort_de": "Einfache Befehle gehen auch ohne Netz, die Cloud kennt mehr Wörter und aktuelle Daten.",
+      "antwort_tr": "Basit komutlar internetsiz de çalışıyor; bulut daha çok kelime ve güncel veri biliyor."
+    },
+    {
+      "frage_de": "Wann wird ChatGPT gefragt?",
+      "frage_tr": "ChatGPT'ye ne zaman soruluyor?",
+      "antwort_de": "Wenn der Audi-Assistent eine Wissensfrage nicht selbst beantworten kann.",
+      "antwort_tr": "Audi asistanı bir bilgi sorusunu kendisi yanıtlayamadığında."
+    },
+    {
+      "frage_de": "Was braucht man für Alexa?",
+      "frage_tr": "Alexa için ne gerekiyor?",
+      "antwort_de": "Internet und ein Amazon-Konto, das mit myAudi verbunden ist.",
+      "antwort_tr": "İnternet ve myAudi'ye bağlı bir Amazon hesabı."
+    },
+    {
+      "frage_de": "Warum reicht es nicht, nur die Anzeige zu prüfen?",
+      "frage_tr": "Sadece ekranı kontrol etmek neden yetmiyor?",
+      "antwort_de": "Entscheidend ist, dass der Befehl beim Zielsystem ankommt, etwa bei der Klimaanlage.",
+      "antwort_tr": "Önemli olan komutun hedef sisteme, ör. klimaya ulaşması."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi – ChatGPT in der Sprachbedienung (2024)",
+      "url": "https://www.audi.com/en/media-releases/audi-enhances-voice-control-in-current-and-future-models-with-chatgpt-16068"
+    },
+    {
+      "title": "Audi Q3 Sportback – Infotainment (Portal)",
+      "url": "https://www.audi-technology-portal.de/en/electrics-electronics/controls/audi-q3-sportback-infotainment-and-3d-sound"
+    }
+  ]
+}
