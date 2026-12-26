@@ -9,13 +9,13 @@ Diese Datei ist die Übergabe für jede neue Sitzung mit Claude. Wer hier weiter
 - Ergebnis ist diese GitHub-Pages-Seite: https://efetorun.github.io/fahrzeugfunktionen/
 - Die Unterhaltung mit dem Repo-Inhaber läuft auf **Türkisch**; die Seiteninhalte sind zweisprachig (DE/TR).
 
-## Stand (24.12.2026)
+## Stand (26.12.2026)
 
-- 61 von 99 gelernt: ARCH-01, ARCH-02, ARCH-03, SW-01, ADAS-01, ADAS-06, ADAS-10, ADAS-12, ADAS-13, ADAS-14, CTRL-01, CTRL-02, MM-02, LIGHT-01, LIGHT-07, SAFE-01, SAFE-03, DT-01, DT-02, DT-07, DT-08, DT-10, CH-07, CH-10, ADAS-02, ADAS-03, ADAS-04, ADAS-05, ADAS-07, ADAS-08, ADAS-09, ADAS-15, ADAS-16, ADAS-17, ADAS-18, ADAS-21, CTRL-03, MM-01, MM-03, MM-06, LIGHT-02, LIGHT-03, LIGHT-05, LIGHT-06, SAFE-02, DT-03, DT-06, DT-09, DT-11, DT-13, DT-16, CH-01, CH-06, CH-08, CH-09, FUT-02, ADAS-11, ADAS-19, ADAS-20, ADAS-22, ADAS-23.
+- 76 von 99 gelernt: ARCH-01, ARCH-02, ARCH-03, SW-01, ADAS-01, ADAS-06, ADAS-10, ADAS-12, ADAS-13, ADAS-14, CTRL-01, CTRL-02, MM-02, LIGHT-01, LIGHT-07, SAFE-01, SAFE-03, DT-01, DT-02, DT-07, DT-08, DT-10, CH-07, CH-10, ADAS-02, ADAS-03, ADAS-04, ADAS-05, ADAS-07, ADAS-08, ADAS-09, ADAS-15, ADAS-16, ADAS-17, ADAS-18, ADAS-21, CTRL-03, MM-01, MM-03, MM-06, LIGHT-02, LIGHT-03, LIGHT-05, LIGHT-06, SAFE-02, DT-03, DT-06, DT-09, DT-11, DT-13, DT-16, CH-01, CH-06, CH-08, CH-09, FUT-02, ADAS-11, ADAS-19, ADAS-20, ADAS-22, ADAS-23, ADAS-24, ADAS-25, ADAS-26, CTRL-04, CTRL-05, CTRL-06, CTRL-07, CTRL-08, CTRL-09, MM-04, MM-05, MM-07, LIGHT-04, SAFE-04, DT-04.
 - Welche Funktion „gelernt“ ist, ergibt sich allein daraus, ob `content/<ID>.json` existiert.
 
 **Nächste 15** (nach `reihenfolge` in `tools/katalog.json`):
-ADAS-24, ADAS-25, ADAS-26, CTRL-04, CTRL-05, CTRL-06, CTRL-07, CTRL-08, CTRL-09, MM-04, MM-05, MM-07, LIGHT-04, SAFE-04, DT-04.
+DT-12, DT-14, DT-18, DT-20, DT-21, CH-02, CH-03, CH-04, CH-05, BODY-01, BODY-06, BODY-07, DT-05, DT-15, DT-17.
 
 Die Reihenfolge allgemein: Funktionen mit hoher HiL-Relevanz zuerst, dann mittlere, niedrige, Rest; innerhalb davon in Katalogreihenfolge. `reihenfolge` im Katalog bildet das bereits ab – einfach die nächsten ohne Inhaltsdatei nehmen.
 
