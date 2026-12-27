@@ -1,0 +1,165 @@
+{
+  "id": "CH-11",
+  "titel_de": "Mechanische Fahrwerkskomponenten (Achsen, Bremsen, Räder, Reifen, DRC)",
+  "titel_tr": "Mekanik yürüyen aksam parçaları (akslar, frenler, jantlar, lastikler, DRC)",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "Achsen führen die Räder, Bremsen wandeln Bewegung in Wärme um, und Reifen sind der einzige Kontakt zur Straße. Dazu kommen rein mechanische Lösungen wie Dynamic Ride Control (DRC), die Dämpfer über Ölleitungen verbindet. Diese Teile haben oft keine Elektronik, aber jede Regelung hängt von ihnen ab.",
+    "tr": "Akslar tekerlekleri yönlendiriyor, frenler hareketi ısıya çeviriyor, lastikler ise yolla tek temas. Buna amortisörleri yağ hatlarıyla bağlayan Dynamic Ride Control (DRC) gibi tamamen mekanik çözümler ekleniyor. Bu parçalarda çoğu zaman elektronik yok ama her elektronik sistem onlara bağlı."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Achsen: wie das Rad geführt wird",
+      "titel_tr": "Akslar: tekerlek nasıl yönlendiriliyor",
+      "de": [
+        "McPherson-Federbein vorn (A1, A3, TT): ein Lenker unten, das Federbein führt oben. Einfach, leicht, wenig Platzbedarf.",
+        "Fünflenker vorn (A4 und größer): fünf einzelne Lenker. Lenkung und Antrieb stören sich weniger, das Auto lenkt präziser.",
+        "Doppelquerlenker (R8, früherer Q7): zwei Lenker übereinander. Das Rad bleibt in Kurven gut senkrecht zur Straße.",
+        "Vierlenker hinten (S3): trennt Längs- und Querkräfte. Längs darf das Rad weich nachgeben, quer bleibt es fest.",
+        "Aluminium senkt die ungefederte Masse. Leichte Räder und Lenker folgen der Straße schneller."
+      ],
+      "tr": [
+        "Önde McPherson (A1, A3, TT): altta bir salıncak, üstte amortisör kulesi yönlendiriyor. Basit, hafif, az yer kaplıyor.",
+        "Önde beş kollu (A4 ve üstü): beş ayrı kol. Direksiyon ile tahrik birbirini daha az etkiliyor, araç daha hassas dönüyor.",
+        "Çift salıncak (R8, eski Q7): üst üste iki kol. Tekerlek virajda yola dik kalabiliyor.",
+        "Arkada dört kollu (S3): boyuna ve yanal kuvvetleri ayırıyor. Tekerlek boyuna yumuşak esneyebiliyor, yanal olarak sabit kalıyor.",
+        "Alüminyum yaysız kütleyi azaltıyor. Hafif tekerlek ve kollar yolu daha hızlı izliyor."
+      ]
+    },
+    {
+      "titel_de": "Bremsen",
+      "titel_tr": "Frenler",
+      "de": [
+        "Der Belag drückt auf die Scheibe, Reibung macht aus Bewegung Wärme. Innenbelüftete Scheiben haben Kanäle, durch die Luft strömt.",
+        "Beim RS 7 messen die vorderen Stahlscheiben 420 mm. Die Keramikscheiben haben 440 mm und sparen zusammen 34 kg.",
+        "Keramik verträgt viel Hitze und verschleißt kaum, ist aber teuer.",
+        "Die elektromechanische Parkbremse sitzt im hinteren Bremssattel. Im Notfall verzögert das System über Taste mit bis zu 8 m/s²."
+      ],
+      "tr": [
+        "Balata diske basıyor, sürtünme hareketi ısıya çeviriyor. İçten havalandırmalı disklerde havanın geçtiği kanallar var.",
+        "RS 7'de ön çelik diskler 420 mm. Seramik diskler 440 mm ve toplam 34 kg kazandırıyor.",
+        "Seramik yüksek ısıya dayanıyor ve çok az aşınıyor ama pahalı.",
+        "Elektromekanik park freni arka kaliperde. Acil durumda sistem düğmeyle 8 m/s²'ye kadar yavaşlatıyor."
+      ]
+    },
+    {
+      "titel_de": "Reifen und Räder",
+      "titel_tr": "Lastikler ve jantlar",
+      "de": [
+        "Vier Flächen, jede etwa so groß wie eine Postkarte, übertragen alle Kräfte.",
+        "Zielkonflikt: Nasshaftung, Rollwiderstand, Geräusch und Haltbarkeit lassen sich nicht gleichzeitig maximal verbessern.",
+        "Bei 120 km/h kosten die Reifen etwa 4 kW Leistung, beim Verbrenner rund 1 Liter pro 100 km.",
+        "Audi prüft über 60 Eigenschaften. Freigegebene Reifen tragen die Kennung \"AO\"."
+      ],
+      "tr": [
+        "Her biri yaklaşık bir kartpostal büyüklüğünde dört yüzey bütün kuvvetleri aktarıyor.",
+        "Çelişen hedefler: ıslak tutunma, yuvarlanma direnci, ses ve ömür aynı anda en iyi yapılamıyor.",
+        "120 km/s'de lastikler yaklaşık 4 kW güç harcıyor; içten yanmalıda 100 km'de yaklaşık 1 litre.",
+        "Audi 60'tan fazla özelliği test ediyor. Onaylı lastiklerde \"AO\" işareti var."
+      ]
+    },
+    {
+      "titel_de": "Mechanische Dämpfung: DRC und Gewindefahrwerk",
+      "titel_tr": "Mekanik amortisör: DRC ve ayarlı süspansiyon",
+      "de": [
+        "DRC verbindet jeweils zwei schräg gegenüberliegende Dämpfer über Ölleitungen und ein Zentralventil.",
+        "In der Kurve erzeugt das Öl Gegendruck. Wanken und Nicken nehmen ab, ganz ohne Rechner und Verzögerung.",
+        "Beim Geradeausfahren über Bodenwellen fließt das Öl frei, der Komfort bleibt.",
+        "Gewindefahrwerk des RS 3 competition limited: Der Fahrer stellt die Dämpfer von Hand ein, zum Beispiel 12 Stufen für langsames und 15 für schnelles Einfedern."
+      ],
+      "tr": [
+        "DRC, çapraz duran ikişer amortisörü yağ hatları ve merkezi bir valfle bağlıyor.",
+        "Virajda yağ karşı basınç oluşturuyor. Yalpa ve öne eğilme azalıyor; bilgisayar ve gecikme olmadan.",
+        "Düz giderken tümsekte yağ serbest akıyor, konfor korunuyor.",
+        "RS 3 competition limited'in vidalı süspansiyonu: Sürücü amortisörü elle ayarlıyor; ör. yavaş sıkışma için 12, hızlı sıkışma için 15 kademe."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Diese Teile stehen nicht im Schrank. Sie stecken als Zahlen im Fahrzeugmodell: Massen, Federraten, Reifenkennlinien.",
+        "Reifenmodell: Es beschreibt, wie viel Kraft bei welchem Schlupf entsteht. Ist es falsch, ist auch jeder ABS- und ESC-Test falsch.",
+        "Reibwert ändern: trocken etwa 1,0, nass 0,6, Eis 0,1. So prüft man die gleiche Funktion auf vielen Straßen.",
+        "Heiße Bremse: Der Reibwert sinkt im Modell. Die Bremsregelung muss mehr Druck anfordern.",
+        "Verschleißsensor und Parkbremse sind elektrisch: Kabelbruch und klemmenden Motor einspeisen und die Warnung prüfen."
+      ],
+      "tr": [
+        "Bu parçalar test dolabında yok. Araç modelinde sayılar olarak bulunuyorlar: kütleler, yay sertlikleri, lastik eğrileri.",
+        "Lastik modeli: Hangi kaymada ne kadar kuvvet oluştuğunu tarif ediyor. Yanlışsa her ABS ve ESC testi de yanlış oluyor.",
+        "Sürtünmeyi değiştirme: kuru yaklaşık 1,0, ıslak 0,6, buz 0,1. Aynı fonksiyon birçok yolda böyle deneniyor.",
+        "Sıcak fren: Modelde sürtünme azalıyor. Fren sistemi daha fazla basınç istemeli.",
+        "Aşınma sensörü ve park freni elektrikli: kablo kopması ve takılan motor simüle edilip uyarı kontrol ediliyor."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Lenker",
+      "tr": "Salıncak kolu",
+      "erklaerung_tr": "Tekerleği gövdeye bağlayan kol."
+    },
+    {
+      "de": "Ungefederte Masse",
+      "tr": "Yaysız kütle",
+      "erklaerung_tr": "Yayın altında kalan tekerlek ve fren gibi parçaların ağırlığı."
+    },
+    {
+      "de": "Innenbelüftet",
+      "tr": "İçten havalandırmalı",
+      "erklaerung_tr": "İçinde hava kanalları olan disk."
+    },
+    {
+      "de": "Bremssattel",
+      "tr": "Kaliper",
+      "erklaerung_tr": "Balataları diske bastıran parça."
+    },
+    {
+      "de": "Rollwiderstand",
+      "tr": "Yuvarlanma direnci",
+      "erklaerung_tr": "Lastiğin şekil değiştirirken harcadığı enerji."
+    },
+    {
+      "de": "Schlupf",
+      "tr": "Kayma oranı",
+      "erklaerung_tr": "Tekerlek hızı ile araç hızı arasındaki fark."
+    },
+    {
+      "de": "DRC",
+      "tr": "Dynamic Ride Control",
+      "erklaerung_tr": "Çapraz amortisörleri yağla bağlayan mekanik sistem."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Warum ist geringe ungefederte Masse gut?",
+      "frage_tr": "Düşük yaysız kütle neden iyi?",
+      "antwort_de": "Das Rad folgt der Straße schneller und behält Kontakt.",
+      "antwort_tr": "Tekerlek yolu daha hızlı izliyor ve teması koruyor."
+    },
+    {
+      "frage_de": "Wie arbeitet DRC ohne Elektronik?",
+      "frage_tr": "DRC elektronik olmadan nasıl çalışıyor?",
+      "antwort_de": "Diagonal verbundene Dämpfer erzeugen über Öl Gegendruck.",
+      "antwort_tr": "Çapraz bağlı amortisörler yağla karşı basınç üretiyor."
+    },
+    {
+      "frage_de": "Welchen Vorteil haben Keramikscheiben?",
+      "frage_tr": "Seramik disklerin avantajı ne?",
+      "antwort_de": "Sie sind leichter und halten mehr Hitze aus.",
+      "antwort_tr": "Daha hafifler ve daha fazla ısıya dayanıyorlar."
+    },
+    {
+      "frage_de": "Was bedeutet \"AO\" auf dem Reifen?",
+      "frage_tr": "Lastikteki \"AO\" ne demek?",
+      "antwort_de": "Der Reifen ist von Audi geprüft und freigegeben.",
+      "antwort_tr": "Lastik Audi tarafından test edilip onaylanmış."
+    },
+    {
+      "frage_de": "Warum ist das Reifenmodell am HiL so wichtig?",
+      "frage_tr": "HiL'de lastik modeli neden bu kadar önemli?",
+      "antwort_de": "Alle Fahrdynamiktests hängen von seinen Kräften ab.",
+      "antwort_tr": "Bütün sürüş dinamiği testleri onun kuvvetlerine bağlı."
+    }
+  ]
+}

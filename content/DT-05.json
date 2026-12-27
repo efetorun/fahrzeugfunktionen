@@ -1,0 +1,167 @@
+{
+  "id": "DT-05",
+  "titel_de": "Induktives Laden (Showcar)",
+  "titel_tr": "Kablosuz (indüktif) şarj (konsept araç)",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "Beim induktiven Laden steht das Auto über einer Bodenplatte und lädt ohne Kabel. Eine Spule im Boden erzeugt ein Magnetfeld, eine zweite im Auto macht daraus wieder Strom. Audi zeigte das 2014 im TT offroad concept mit 3,3 kW und über 90 % Wirkungsgrad. In einem Audi-Serienmodell gibt es das bisher nicht.",
+    "tr": "Kablosuz şarjda araç bir zemin plakasının üstünde duruyor ve kablosuz şarj oluyor. Yerdeki bobin manyetik alan oluşturuyor, araçtaki ikinci bobin bunu yeniden elektriğe çeviriyor. Audi bunu 2014'te TT offroad concept'te 3,3 kW ve %90'dan fazla verimle gösterdi. Seri üretim bir Audi'de şimdiye kadar yok."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Sie macht das Laden bequem: parken, aussteigen, fertig. Kein nasses Kabel und kein Vergessen.",
+        "Besonders praktisch ist das für Plug-in-Hybride mit kleiner Batterie, die man oft laden sollte.",
+        "Auch selbst parkende Autos hätten etwas davon, weil niemand ein Kabel stecken müsste.",
+        "Der TT offroad concept war ein Plug-in-Hybrid mit 300 kW, 12-kWh-Batterie und über 50 km elektrischer Reichweite nach alter Norm."
+      ],
+      "tr": [
+        "Şarjı rahatlaştırıyor: park et, in, bitti. Islak kablo yok, unutmak yok.",
+        "Sık şarj edilmesi gereken küçük bataryalı plug-in hibritler için özellikle pratik.",
+        "Kendi kendine park eden araçlar da faydalanır, çünkü kimsenin kablo takması gerekmez.",
+        "TT offroad concept 300 kW'lık, 12 kWh bataryalı ve eski norma göre 50 km'den fazla elektrikli menzilli bir plug-in hibritti."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Prinzip: Es ist ein Transformator mit Luftspalt. Wechselstrom in Spule 1 erzeugt ein wechselndes Magnetfeld, das in Spule 2 Strom erzeugt.",
+        "Man kennt es von der elektrischen Zahnbürste und vom Handy, nur viel stärker.",
+        "Resonanz: Beide Spulen sind mit Kondensatoren auf die gleiche Frequenz abgestimmt, heute meist rund 85 kHz. Das überbrückt den Abstand besser.",
+        "Im Auto wandelt ein Gleichrichter den Wechselstrom in Gleichstrom für die Batterie um.",
+        "Rechenbeispiel: 12 kWh bei 3,3 kW dauern etwas unter vier Stunden, mit Verlusten etwa vier."
+      ],
+      "tr": [
+        "İlke: Hava boşluklu bir transformatör. 1. bobindeki alternatif akım değişen manyetik alan oluşturuyor, bu da 2. bobinde akım üretiyor.",
+        "Elektrikli diş fırçasından ve telefondan biliniyor, sadece çok daha güçlü.",
+        "Rezonans: İki bobin kondansatörlerle aynı frekansa ayarlanıyor, bugün genelde yaklaşık 85 kHz. Bu, mesafeyi daha iyi aşıyor.",
+        "Araçta bir doğrultucu alternatif akımı batarya için doğru akıma çeviriyor.",
+        "Örnek hesap: 3,3 kW ile 12 kWh dört saatten biraz kısa, kayıplarla yaklaşık dört saat sürüyor."
+      ]
+    },
+    {
+      "titel_de": "Positionieren und Grenzen",
+      "titel_tr": "Konumlama ve sınırlar",
+      "de": [
+        "Steht das Auto schief, sinkt der Wirkungsgrad stark. Das Display oder der Parkassistent muss auf wenige Zentimeter genau führen.",
+        "Manche Bodenplatten heben sich an, damit der Luftspalt kleiner wird. Auch das Showcar arbeitete so.",
+        "Fremdkörper: Eine Münze oder Dose im Feld wird heiß. Das System muss sie erkennen und abschalten.",
+        "Lebewesen: Läuft eine Katze unter das Auto, muss die Leistung ebenfalls stoppen.",
+        "Die Technik kostet mehr als ein Kabel, und die Leistung ist kleiner als an einer Schnellladesäule."
+      ],
+      "tr": [
+        "Araç yanlış durursa verim çok düşüyor. Ekran veya park asistanı birkaç santim hassasiyetle yönlendirmeli.",
+        "Bazı zemin plakaları hava boşluğunu küçültmek için yükseliyor. Konsept araçta da böyleydi.",
+        "Yabancı cisim: Alandaki madeni para veya kutu ısınıyor. Sistem bunu algılayıp kapatmalı.",
+        "Canlılar: Aracın altına bir kedi girerse de güç kesilmeli.",
+        "Teknik kablodan pahalı ve gücü hızlı şarj istasyonundan düşük."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Bodenplatte mit Leistungselektronik und Netzanschluss.",
+        "Empfangsspule und Gleichrichter am Fahrzeugboden, Hochvoltbatterie mit Batteriemanagement.",
+        "Funkverbindung zwischen Auto und Platte: Sie ersetzt die Leitung im Ladekabel.",
+        "Parkassistent und Display für das genaue Anfahren."
+      ],
+      "tr": [
+        "Güç elektroniği ve şebeke bağlantısı olan zemin plakası.",
+        "Araç tabanında alıcı bobin ve doğrultucu, batarya yönetimiyle yüksek voltaj bataryası.",
+        "Araç ile plaka arasında telsiz bağlantı: Şarj kablosundaki veri hattının yerine geçiyor.",
+        "Hassas yanaşma için park asistanı ve ekran."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Versatz: Im Modell verschiebt man die Spulen um 0, 5 und 10 cm. Die Leistung muss passend begrenzt oder das Laden abgelehnt werden.",
+        "Fremdkörper simulieren: Der Energieverlust steigt unerwartet. Das System muss schnell abschalten.",
+        "Funk bricht ab: Mitten im Laden kommt keine Antwort. Ohne Kommunikation darf keine Leistung fließen.",
+        "Batterie voll oder zu warm: Das Batteriemanagement fordert weniger Strom, die Bodenplatte muss folgen.",
+        "Losfahren während des Ladens: Beim Einlegen einer Fahrstufe muss das Feld sofort aus sein."
+      ],
+      "tr": [
+        "Kayma: Modelde bobinler 0, 5 ve 10 cm kaydırılıyor. Güç uygun şekilde sınırlanmalı veya şarj reddedilmeli.",
+        "Yabancı cisim simülasyonu: Enerji kaybı beklenmedik şekilde artıyor. Sistem hızla kapatmalı.",
+        "Telsiz kopuyor: Şarjın ortasında cevap gelmiyor. İletişim yoksa güç akmamalı.",
+        "Batarya dolu veya çok sıcak: Batarya yönetimi daha az akım istiyor, zemin plakası uymalı.",
+        "Şarj sırasında hareket: Vites takılınca alan hemen kapanmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Induktion",
+      "tr": "İndüksiyon",
+      "erklaerung_tr": "Değişen manyetik alanın bobinde akım üretmesi."
+    },
+    {
+      "de": "Spule",
+      "tr": "Bobin",
+      "erklaerung_tr": "Manyetik alan oluşturan sarılmış tel."
+    },
+    {
+      "de": "Luftspalt",
+      "tr": "Hava boşluğu",
+      "erklaerung_tr": "İki bobin arasındaki mesafe."
+    },
+    {
+      "de": "Resonanz",
+      "tr": "Rezonans",
+      "erklaerung_tr": "İki devrenin aynı frekansta birlikte salınması."
+    },
+    {
+      "de": "Gleichrichter",
+      "tr": "Doğrultucu",
+      "erklaerung_tr": "Alternatif akımı doğru akıma çeviren devre."
+    },
+    {
+      "de": "Fremdkörpererkennung",
+      "tr": "Yabancı cisim algılama",
+      "erklaerung_tr": "Alandaki metal parçayı fark etme."
+    },
+    {
+      "de": "Wirkungsgrad",
+      "tr": "Verim",
+      "erklaerung_tr": "Verilen enerjinin ne kadarının işe yaradığı."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Welches Prinzip steckt hinter dem induktiven Laden?",
+      "frage_tr": "Kablosuz şarjın arkasındaki ilke ne?",
+      "antwort_de": "Ein Transformator mit Luftspalt: Magnetfeld erzeugt Strom in der zweiten Spule.",
+      "antwort_tr": "Hava boşluklu transformatör: Manyetik alan ikinci bobinde akım üretiyor."
+    },
+    {
+      "frage_de": "Welche Leistung zeigte der TT offroad concept?",
+      "frage_tr": "TT offroad concept hangi gücü gösterdi?",
+      "antwort_de": "3,3 kW.",
+      "antwort_tr": "3,3 kW."
+    },
+    {
+      "frage_de": "Warum muss das Auto genau stehen?",
+      "frage_tr": "Araç neden tam yerinde durmalı?",
+      "antwort_de": "Bei Versatz sinken Leistung und Wirkungsgrad.",
+      "antwort_tr": "Kayma olunca güç ve verim düşüyor."
+    },
+    {
+      "frage_de": "Warum ist eine Münze auf der Platte ein Problem?",
+      "frage_tr": "Plakadaki madeni para neden sorun?",
+      "antwort_de": "Sie erhitzt sich im Magnetfeld.",
+      "antwort_tr": "Manyetik alanda ısınıyor."
+    },
+    {
+      "frage_de": "Was ersetzt die Datenleitung im Kabel?",
+      "frage_tr": "Kablodaki veri hattının yerine ne geçiyor?",
+      "antwort_de": "Eine Funkverbindung zwischen Auto und Bodenplatte.",
+      "antwort_tr": "Araç ile zemin plakası arasında telsiz bağlantı."
+    }
+  ]
+}

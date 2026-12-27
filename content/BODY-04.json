@@ -1,0 +1,163 @@
+{
+  "id": "BODY-04",
+  "titel_de": "Karosseriebau und Werkstoffe (Audi Space Frame, Aluminium, Stahl, CFK)",
+  "titel_tr": "Gövde yapımı ve malzemeler (Audi Space Frame, alüminyum, çelik, karbon fiber)",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "Eine Karosserie soll leicht, steif und crashsicher sein. Audi baute 1994 den A8 mit dem Audi Space Frame, einem Skelett aus Aluminium. Heute mischt man Werkstoffe: Aluminium für wenig Gewicht, warmgeformten Stahl für den Schutz der Insassen und kohlefaserverstärkten Kunststoff (CFK) für besondere Stellen.",
+    "tr": "Bir gövde hafif, sert ve çarpışmaya dayanıklı olmalı. Audi 1994'te A8'i alüminyum iskelet olan Audi Space Frame ile yaptı. Bugün malzemeler karıştırılıyor: az ağırlık için alüminyum, yolcuları korumak için sıcak şekillendirilmiş çelik ve özel yerler için karbon fiber takviyeli plastik (CFK)."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Warum ist der Werkstoff so wichtig?",
+      "titel_tr": "Malzeme neden bu kadar önemli?",
+      "de": [
+        "Weniger Gewicht spart Energie, verkürzt den Bremsweg und macht das Auto agiler.",
+        "Leichtbauspirale: Ein leichter Aufbau erlaubt kleinere Bremsen und Federn, das spart noch einmal Gewicht.",
+        "Aber: Leicht allein reicht nicht. Die Karosserie muss sich im Crash gezielt verformen und die Zelle muss halten.",
+        "Grundregel: der richtige Werkstoff in der richtigen Menge an der richtigen Stelle."
+      ],
+      "tr": [
+        "Daha az ağırlık enerji kazandırıyor, fren mesafesini kısaltıyor ve aracı çevikleştiriyor.",
+        "Hafiflik sarmalı: Hafif gövde daha küçük fren ve yaylara izin veriyor, bu da tekrar ağırlık kazandırıyor.",
+        "Ama sadece hafiflik yetmiyor. Gövde kazada kontrollü şekil değiştirmeli ve kabin dayanmalı.",
+        "Temel kural: doğru malzeme, doğru miktarda, doğru yerde."
+      ]
+    },
+    {
+      "titel_de": "Audi Space Frame (ASF)",
+      "titel_tr": "Audi Space Frame (ASF)",
+      "de": [
+        "Prinzip: ein Rahmen aus Strangpressprofilen und Gussknoten. Bleche werden eingesetzt und tragen mit, wie Wände in einem Fachwerkhaus.",
+        "Gewicht: Laut Audi sind solche Karosserien über 40 % leichter als vergleichbare aus Stahl. Der A8 von 2010 wog als Rohbau 231 kg.",
+        "R8 (2015): Aluminium plus CFK, Rohbau rund 200 kg. Er war etwa 15 % leichter und 40 % steifer als der Vorgänger.",
+        "Drei Arten Aluminiumteile: Guss für komplizierte Knoten, Profile für Träger, Bleche für Flächen."
+      ],
+      "tr": [
+        "İlke: ekstrüzyon profiller ve döküm düğümlerden bir iskelet. Saclar aralara yerleştiriliyor ve yük taşıyor, ahşap karkas evin duvarları gibi.",
+        "Ağırlık: Audi'ye göre bu gövdeler benzer çelik gövdelerden %40'tan fazla hafif. 2010 A8'in çıplak gövdesi 231 kg'dı.",
+        "R8 (2015): alüminyum artı karbon fiber, çıplak gövde yaklaşık 200 kg. Öncekinden yaklaşık %15 hafif ve %40 daha sertti.",
+        "Üç tür alüminyum parça: karmaşık düğümler için döküm, kirişler için profil, yüzeyler için sac."
+      ]
+    },
+    {
+      "titel_de": "Stahl und CFK",
+      "titel_tr": "Çelik ve karbon fiber",
+      "de": [
+        "Warmgeformter Stahl: Eine Platine wird auf über 900 °C erhitzt, gepresst und in der Form sofort abgekühlt.",
+        "Er hält bis zu 1.500 MPa aus. Ein Draht mit einem Quadratmillimeter könnte 150 kg tragen. Ideal für B-Säule und Schweller.",
+        "Tailored Blanks: Bleche mit verschiedener Dicke. Dick, wo die Kraft wirkt, dünn, wo sie nicht wirkt.",
+        "CFK: Kohlefasern in Harz, etwa 60 % leichter als Stahl. Stark nur in Faserrichtung, deshalb werden Lagen verschieden gelegt.",
+        "Nachteil: CFK ist teuer, die Herstellung dauert länger, und Schäden sieht man von außen schlecht."
+      ],
+      "tr": [
+        "Sıcak şekillendirilmiş çelik: Levha 900 °C'nin üstüne ısıtılıyor, preslenip kalıpta hemen soğutuluyor.",
+        "1.500 MPa'ya kadar dayanıyor. Bir milimetrekare kesitli tel 150 kg taşıyabilir. B sütunu ve marşpiyel için ideal.",
+        "Tailored blanks: farklı kalınlıkta saclar. Kuvvet olan yerde kalın, olmayan yerde ince.",
+        "Karbon fiber: reçine içinde karbon lifleri, çelikten yaklaşık %60 hafif. Sadece lif yönünde güçlü, bu yüzden katmanlar farklı yönlerde diziliyor.",
+        "Dezavantajı: Karbon fiber pahalı, üretimi uzun sürüyor ve hasar dışarıdan zor görülüyor."
+      ]
+    },
+    {
+      "titel_de": "Verbinden und Schützen",
+      "titel_tr": "Birleştirme ve koruma",
+      "de": [
+        "Aluminium und Stahl lassen sich schlecht zusammenschweißen. Man klebt, nietet oder schraubt mit Fließlochschrauben.",
+        "Kontaktkorrosion: Berühren sich beide Metalle bei Feuchtigkeit, rostet das unedlere. Kleber und Beschichtung trennen sie.",
+        "Reparatur: Aluminium und CFK brauchen spezielle Werkzeuge und getrennte Arbeitsplätze.",
+        "Recycling: Aus altem Aluminium neues zu machen, braucht nur einen kleinen Teil der ursprünglichen Energie."
+      ],
+      "tr": [
+        "Alüminyum ile çelik birbirine zor kaynaklanıyor. Yapıştırma, perçin veya özel vidalar kullanılıyor.",
+        "Temas korozyonu: İki metal nemde birbirine değerse daha az soy olan aşınıyor. Yapıştırıcı ve kaplama onları ayırıyor.",
+        "Onarım: Alüminyum ve karbon fiber özel alet ve ayrı çalışma alanı istiyor.",
+        "Geri dönüşüm: Eski alüminyumdan yenisini yapmak ilk enerjinin sadece küçük bir kısmını istiyor."
+      ]
+    },
+    {
+      "titel_de": "Was bedeutet das für den HiL-Test?",
+      "titel_tr": "HiL testi için ne anlama geliyor?",
+      "de": [
+        "Direkt testen kann man eine Karosserie am HiL nicht. Sie bestimmt aber Parameter im Fahrzeugmodell: Masse, Schwerpunkt, Trägheit.",
+        "Masse ändern: Man testet Bremsassistent und ESC mit leerem und voll beladenem Auto.",
+        "Crashsensoren: Je nach Steifigkeit sieht das Beschleunigungssignal anders aus. Der Airbagtest braucht Kurven, die zur Karosserie passen.",
+        "Antennen und Radar: Metall und CFK schirmen Funk ab, Kunststoff nicht. Das beeinflusst Empfang und Sensorposition."
+      ],
+      "tr": [
+        "Gövde HiL'de doğrudan test edilemiyor. Ama araç modelindeki değerleri belirliyor: kütle, ağırlık merkezi, atalet.",
+        "Kütle değiştirme: Fren asistanı ve ESC boş ve tam yüklü araçla test ediliyor.",
+        "Kaza sensörleri: Sertliğe göre ivme sinyali farklı görünüyor. Airbag testi gövdeye uyan eğriler istiyor.",
+        "Antenler ve radar: Metal ve karbon fiber telsizi engelliyor, plastik engellemiyor. Bu çekimi ve sensör yerini etkiliyor."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Rohbau",
+      "tr": "Çıplak gövde",
+      "erklaerung_tr": "Kapı ve donanım takılmadan önceki gövde."
+    },
+    {
+      "de": "Strangpressprofil",
+      "tr": "Ekstrüzyon profil",
+      "erklaerung_tr": "Kalıptan itilerek yapılan uzun alüminyum profil."
+    },
+    {
+      "de": "Gussknoten",
+      "tr": "Döküm düğüm",
+      "erklaerung_tr": "Profilleri birleştiren döküm parça."
+    },
+    {
+      "de": "Warmumformung",
+      "tr": "Sıcak şekillendirme",
+      "erklaerung_tr": "Çeliği kızgınken presleyip hızla soğutma."
+    },
+    {
+      "de": "CFK",
+      "tr": "Karbon fiber takviyeli plastik",
+      "erklaerung_tr": "Karbon lifleri ve reçineden çok hafif malzeme."
+    },
+    {
+      "de": "Kontaktkorrosion",
+      "tr": "Temas korozyonu",
+      "erklaerung_tr": "İki farklı metalin temasıyla oluşan aşınma."
+    },
+    {
+      "de": "B-Säule",
+      "tr": "B sütunu",
+      "erklaerung_tr": "Ön ve arka kapı arasındaki direk."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Was ist das Prinzip des Audi Space Frame?",
+      "frage_tr": "Audi Space Frame'in ilkesi ne?",
+      "antwort_de": "Ein Aluminiumskelett aus Profilen und Gussknoten mit tragenden Blechen.",
+      "antwort_tr": "Profil ve döküm düğümlerden, yük taşıyan saclarla alüminyum iskelet."
+    },
+    {
+      "frage_de": "Wo setzt man warmgeformten Stahl ein?",
+      "frage_tr": "Sıcak şekillendirilmiş çelik nerede kullanılıyor?",
+      "antwort_de": "An der Fahrgastzelle, etwa B-Säule und Schweller.",
+      "antwort_tr": "Yolcu kabininde, örneğin B sütunu ve marşpiyelde."
+    },
+    {
+      "frage_de": "Welche Eigenschaft von CFK muss man beachten?",
+      "frage_tr": "Karbon fiberin hangi özelliğine dikkat etmeli?",
+      "antwort_de": "Es ist nur in Faserrichtung sehr stark.",
+      "antwort_tr": "Sadece lif yönünde çok güçlü."
+    },
+    {
+      "frage_de": "Warum klebt und nietet man Aluminium und Stahl?",
+      "frage_tr": "Alüminyum ve çelik neden yapıştırılıp perçinleniyor?",
+      "antwort_de": "Sie lassen sich schlecht schweißen, und der Kleber schützt vor Korrosion.",
+      "antwort_tr": "Zor kaynaklanıyorlar ve yapıştırıcı korozyondan koruyor."
+    },
+    {
+      "frage_de": "Wie wirkt sich die Karosserie auf den HiL aus?",
+      "frage_tr": "Gövde HiL'i nasıl etkiliyor?",
+      "antwort_de": "Über Masse, Schwerpunkt und Crashsignale im Modell.",
+      "antwort_tr": "Modeldeki kütle, ağırlık merkezi ve kaza sinyalleriyle."
+    }
+  ]
+}

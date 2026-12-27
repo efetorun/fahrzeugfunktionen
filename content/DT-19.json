@@ -1,0 +1,165 @@
+{
+  "id": "DT-19",
+  "titel_de": "Mechanische quattro-Komponenten (Torsen, Kronenrad, Visko, Mittendifferenzial)",
+  "titel_tr": "Mekanik quattro parçaları (Torsen, taç dişli, visko, orta diferansiyel)",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "Beim klassischen quattro verteilt ein Mittendifferenzial die Kraft ständig auf beide Achsen. Selbstsperrende Bauarten geben automatisch mehr Kraft an die Achse mit besserem Grip, rein mechanisch und ohne Elektronik. Torsen, Kronenrad und Planetenradsatz sind drei Wege dorthin, die Viskokupplung ist ein vierter.",
+    "tr": "Klasik quattro'da orta diferansiyel gücü sürekli iki aksa dağıtıyor. Kendiliğinden kilitlenen tipler, daha iyi tutunan aksa otomatik olarak daha fazla güç veriyor; tamamen mekanik, elektronik olmadan. Torsen, taç dişli ve planet dişli bunun üç yolu, visko kavrama dördüncüsü."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "In Kurven legen Vorder- und Hinterräder verschieden lange Wege zurück. Ein Differenzial erlaubt unterschiedliche Drehzahlen.",
+        "Der Nachteil: Steht eine Achse auf Eis, dreht sie durch und die andere bekommt fast nichts.",
+        "Eine Sperre löst das. Der erste quattro von 1980 hatte eine Sperre, die der Fahrer von Hand einlegte.",
+        "Selbstsperrende Differenziale machen das seit 1986 von allein, dauernd und ohne Verzögerung."
+      ],
+      "tr": [
+        "Virajda ön ve arka tekerlekler farklı uzunlukta yol alıyor. Diferansiyel farklı devirlere izin veriyor.",
+        "Dezavantajı: Bir aks buzdaysa boşa dönüyor ve diğeri neredeyse hiçbir şey almıyor.",
+        "Bunu kilit çözüyor. 1980'deki ilk quattro'da sürücünün elle devreye aldığı bir kilit vardı.",
+        "Kendiliğinden kilitlenen diferansiyeller bunu 1986'dan beri kendisi, sürekli ve gecikmesiz yapıyor."
+      ]
+    },
+    {
+      "titel_de": "Die Bauarten",
+      "titel_tr": "Tipler",
+      "de": [
+        "Kegelraddifferenzial (1980): einfache Kegelräder, 50 zu 50, Sperre per Hand.",
+        "Torsen (1986, Audi 80 quattro): Schräg verzahnte Schneckenräder verklemmen sich unter Last. Normal 50 zu 50, bis zu 75 % gehen an die Achse mit mehr Grip.",
+        "Selbstsperrendes Mittendifferenzial mit Planetenrädern (2005, RS 4): normal 40 vorn zu 60 hinten. Bis zu 60 % vorn oder 80 % hinten sind möglich.",
+        "Kronenrad (2010, RS 5): Vier Ausgleichsräder greifen in zwei flache Kronenräder. Nur 4,8 kg schwer, bis zu 70 % vorn oder 85 % hinten.",
+        "Viskokupplung (früherer R8): Platten in zähem Silikonöl. Drehen sie verschieden schnell, wird das Öl zäh und nimmt die andere Seite mit. Normal gehen etwa 15 % nach vorn."
+      ],
+      "tr": [
+        "Konik dişli diferansiyel (1980): basit konik dişliler, 50'ye 50, elle kilit.",
+        "Torsen (1986, Audi 80 quattro): Eğik dişli sonsuz vidalar yük altında sıkışıyor. Normalde 50'ye 50, daha iyi tutunan aksa %75'e kadar gidiyor.",
+        "Planet dişlili kendiliğinden kilitlenen orta diferansiyel (2005, RS 4): normalde 40 ön, 60 arka. %60'a kadar öne veya %80'e kadar arkaya mümkün.",
+        "Taç dişli (2010, RS 5): Dört denge dişlisi iki yassı taç dişliye geçiyor. Sadece 4,8 kg; %70'e kadar öne veya %85'e kadar arkaya.",
+        "Visko kavrama (eski R8): Koyu silikon yağında plakalar. Farklı hızda dönerlerse yağ koyulaşıyor ve diğer tarafı sürüklüyor. Normalde yaklaşık %15 öne gidiyor."
+      ]
+    },
+    {
+      "titel_de": "Mechanisch oder elektronisch?",
+      "titel_tr": "Mekanik mi elektronik mi?",
+      "de": [
+        "Mechanisch: sofortige Reaktion, robust, feinfühlig. Aber immer etwas Schleppverlust und Gewicht.",
+        "Elektronisch (ultra, Lamellenkupplung): abschaltbar und sparsam, braucht aber Sensoren und Software.",
+        "Starke Modelle wie der RS 7 nutzen weiter ein mechanisches Mittendifferenzial.",
+        "Beim Elektroauto fällt das Thema weg: Ein Motor je Achse verteilt die Kraft elektrisch."
+      ],
+      "tr": [
+        "Mekanik: anında tepki, sağlam, hassas. Ama her zaman biraz sürüklenme kaybı ve ağırlık var.",
+        "Elektronik (ultra, lamelli kavrama): kapatılabiliyor ve tasarruflu, ama sensör ve yazılım istiyor.",
+        "RS 7 gibi güçlü modeller hâlâ mekanik orta diferansiyel kullanıyor.",
+        "Elektrikli araçta bu konu ortadan kalkıyor: Her akstaki motor gücü elektrikle dağıtıyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "ESC und elektronische Differenzialsperre (EDS): Dreht ein einzelnes Rad durch, bremst das System es ab. Die Kraft geht dann zum anderen Rad.",
+        "Radselektive Momentensteuerung: Sie bremst in schnellen Kurven leicht die inneren Räder und hilft beim Einlenken.",
+        "ABS: Beim Bremsen muss jedes Rad frei regelbar sein. Das Torsen öffnet ohne Last von selbst, deshalb passt es gut zum ABS.",
+        "Sportdifferenzial: ergänzt die Verteilung zwischen links und rechts hinten."
+      ],
+      "tr": [
+        "ESC ve elektronik diferansiyel kilidi (EDS): Tek bir tekerlek boşa dönerse sistem onu frenliyor. Güç diğer tekerleğe geçiyor.",
+        "Tekerleğe özel tork kontrolü: Hızlı virajda iç tekerlekleri hafifçe frenliyor ve dönüşe yardım ediyor.",
+        "ABS: Frenlemede her tekerlek serbestçe ayarlanabilmeli. Torsen yüksüz kendiliğinden açılıyor, bu yüzden ABS'ye iyi uyuyor.",
+        "Spor diferansiyel: arkada sol-sağ dağılımını tamamlıyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Das Differenzial selbst hat kein Steuergerät. Am HiL steckt es im Fahrzeugmodell, und dieses Modell muss stimmen.",
+        "Modell prüfen: Vorderachse auf Eis, Hinterachse trocken. Die Kraftverteilung muss zu den bekannten Grenzen passen, etwa 85 % hinten.",
+        "Zusammenspiel mit EDS: ein einzelnes Rad auf Eis. Der Bremseingriff muss kommen, das Auto muss anfahren.",
+        "Rollenprüfstand: Eine Achse dreht, die andere steht. Das ESC darf das nicht als normale Fahrt deuten.",
+        "Unterschiedliche Reifengrößen: ein Rad im Modell 3 % kleiner. Man sieht, wie die Regelung auf den ständigen Drehzahlunterschied reagiert."
+      ],
+      "tr": [
+        "Diferansiyelin kendisinin kontrol ünitesi yok. HiL'de araç modelinin içinde ve bu model doğru olmalı.",
+        "Modeli kontrol etme: Ön aks buzda, arka aks kuruda. Güç dağılımı bilinen sınırlara uymalı, ör. arkada %85.",
+        "EDS ile uyum: tek tekerlek buzda. Fren müdahalesi gelmeli, araç kalkabilmeli.",
+        "Silindirli test standı: Bir aks dönüyor, diğeri duruyor. ESC bunu normal sürüş sanmamalı.",
+        "Farklı lastik boyları: modelde bir tekerlek %3 küçük. Sistemin sürekli devir farkına tepkisi görülüyor."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Mittendifferenzial",
+      "tr": "Orta diferansiyel",
+      "erklaerung_tr": "Gücü ön ve arka aks arasında dağıtan dişli grubu."
+    },
+    {
+      "de": "Selbstsperrend",
+      "tr": "Kendiliğinden kilitlenen",
+      "erklaerung_tr": "Kayma olunca gücü otomatik diğer tarafa aktaran."
+    },
+    {
+      "de": "Torsen",
+      "tr": "Torsen",
+      "erklaerung_tr": "\"Torque\" ve \"sensing\" kelimelerinden; torka duyarlı diferansiyel."
+    },
+    {
+      "de": "Kronenrad",
+      "tr": "Taç dişli",
+      "erklaerung_tr": "Dişleri taç gibi yan yüzeyde olan yassı dişli."
+    },
+    {
+      "de": "Viskokupplung",
+      "tr": "Visko kavrama",
+      "erklaerung_tr": "Koyu silikon yağıyla kuvvet aktaran kavrama."
+    },
+    {
+      "de": "Differenzialsperre",
+      "tr": "Diferansiyel kilidi",
+      "erklaerung_tr": "İki tarafı birlikte dönmeye zorlayan kilit."
+    },
+    {
+      "de": "EDS",
+      "tr": "Elektronik diferansiyel kilidi",
+      "erklaerung_tr": "Boşa dönen tekerleği frenleyen işlev."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Warum braucht man ein Mittendifferenzial?",
+      "frage_tr": "Orta diferansiyele neden gerek var?",
+      "antwort_de": "Vorder- und Hinterachse drehen in Kurven verschieden schnell.",
+      "antwort_tr": "Virajda ön ve arka aks farklı hızda dönüyor."
+    },
+    {
+      "frage_de": "Wie verteilt das Kronenraddifferenzial normal?",
+      "frage_tr": "Taç dişli diferansiyel normalde nasıl dağıtıyor?",
+      "antwort_de": "40 % vorn und 60 % hinten.",
+      "antwort_tr": "%40 öne, %60 arkaya."
+    },
+    {
+      "frage_de": "Warum passt das Torsen gut zum ABS?",
+      "frage_tr": "Torsen neden ABS'ye iyi uyuyor?",
+      "antwort_de": "Es sperrt nur unter Last und öffnet beim Gaswegnehmen.",
+      "antwort_tr": "Sadece yük altında kilitleniyor, gaz bırakılınca açılıyor."
+    },
+    {
+      "frage_de": "Was passiert in der Viskokupplung bei Drehzahlunterschied?",
+      "frage_tr": "Devir farkında visko kavramada ne oluyor?",
+      "antwort_de": "Das Silikonöl überträgt mehr Kraft auf die andere Seite.",
+      "antwort_tr": "Silikon yağı diğer tarafa daha fazla kuvvet aktarıyor."
+    },
+    {
+      "frage_de": "Wo steckt das Differenzial am HiL?",
+      "frage_tr": "HiL'de diferansiyel nerede?",
+      "antwort_de": "Im Fahrzeugmodell, es hat kein eigenes Steuergerät.",
+      "antwort_tr": "Araç modelinin içinde, kendi kontrol ünitesi yok."
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "DT-14",
+  "titel_de": "Zylinderabschaltung (Cylinder on Demand)",
+  "titel_tr": "Silindir kapatma (Cylinder on Demand)",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "Bei wenig Last braucht ein V8 nicht alle Zylinder. Cylinder on Demand schaltet vier davon ab, indem ihre Ventile geschlossen bleiben. Die anderen vier arbeiten dafür effizienter. Das spart im Schnitt rund 5 % Kraftstoff. Tritt der Fahrer aufs Gas, sind in etwa 300 Millisekunden alle acht wieder da.",
+    "tr": "Düşük yükte bir V8 bütün silindirlere ihtiyaç duymuyor. Cylinder on Demand dördünü, supaplarını kapalı tutarak devreden çıkarıyor. Diğer dördü daha verimli çalışıyor. Bu ortalama yaklaşık %5 yakıt kazandırıyor. Sürücü gaza basınca yaklaşık 300 milisaniyede sekizi de geri geliyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Auf der Landstraße braucht ein starkes Auto nur einen kleinen Teil seiner Leistung. Der Motor läuft dann in einem schlechten Wirkungsgradbereich.",
+        "Die Lösung: weniger Zylinder, aber jeder mit mehr Last. Das ist wie vier Personen, die zügig arbeiten, statt acht, die halb herumstehen.",
+        "Beim 4.0 TFSI schaltet das System die Zylinder 2, 3, 5 und 8 ab. Aus dem V8 wird ein V4.",
+        "Es gab die Technik auch im kleinen 1.4 TFSI. Dort ruhen zwei von vier Zylindern."
+      ],
+      "tr": [
+        "Şehirlerarası yolda güçlü bir araç gücünün sadece küçük bir kısmını kullanıyor. Motor o zaman düşük verimli bir bölgede çalışıyor.",
+        "Çözüm: daha az silindir, ama her birinde daha fazla yük. Yarısı boş duran sekiz kişi yerine hızlı çalışan dört kişi gibi.",
+        "4.0 TFSI'da sistem 2, 3, 5 ve 8 numaralı silindirleri kapatıyor. V8, V4'e dönüşüyor.",
+        "Teknik küçük 1.4 TFSI'da da vardı. Orada dört silindirden ikisi dinleniyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Audi valvelift system (AVS): Auf der Nockenwelle sitzen verschiebbare Hülsen mit zwei Profilen. Eines öffnet das Ventil normal, das andere ist rund und öffnet gar nicht (Nullnocken).",
+        "Verschieben: Ein elektrischer Stift greift in eine Spiralnut der Hülse. Die Drehung der Welle schiebt sie dann von selbst zur Seite.",
+        "Das eingeschlossene Gas: Einlass- und Auslassventile sind zu. Das Gas im Zylinder wirkt wie eine Feder, es wird zusammengedrückt und schiebt wieder zurück. Dabei geht wenig Energie verloren.",
+        "Einspritzung und Zündung sind in diesen Zylindern aus. In den aktiven steigt der Mitteldruck, sie laufen näher am besten Punkt.",
+        "Zurückschalten dauert im Schnitt etwa 300 Millisekunden. Das Motorsteuergerät passt Gas und Zündung so an, dass man keinen Ruck spürt."
+      ],
+      "tr": [
+        "Audi valvelift system (AVS): Eksantrik milinde kayan, iki profilli kovanlar var. Biri supabı normal açıyor, diğeri yuvarlak ve hiç açmıyor (sıfır kam).",
+        "Kaydırma: Elektrikli bir pim kovanın spiral oluğuna giriyor. Milin dönüşü kovanı kendiliğinden yana itiyor.",
+        "Hapsolan gaz: Emme ve egzoz supapları kapalı. Silindirdeki gaz yay gibi davranıyor, sıkışıyor ve geri itiyor. Bu sırada az enerji kayboluyor.",
+        "Bu silindirlerde püskürtme ve ateşleme kapalı. Aktif silindirlerde ortalama basınç artıyor, en iyi noktaya daha yakın çalışıyorlar.",
+        "Geri dönüş ortalama yaklaşık 300 milisaniye sürüyor. Motor kontrol ünitesi gaz ve ateşlemeyi, sarsıntı hissedilmeyecek şekilde ayarlıyor."
+      ]
+    },
+    {
+      "titel_de": "Wann ist es aktiv?",
+      "titel_tr": "Ne zaman aktif?",
+      "de": [
+        "Beim 4.0 TFSI von 2011 gelten vier Bedingungen: Kühlmittel mindestens 30 °C, mindestens dritter Gang, 960 bis 3.500 Umdrehungen und etwa 120 bis 250 Nm.",
+        "Der Vorteil beginnt erst nach rund drei Sekunden. Ständiges Hin- und Herschalten würde nichts sparen.",
+        "Lenkt, bremst und beschleunigt der Fahrer sehr sportlich, bleibt der Motor besser im Achtzylinderbetrieb.",
+        "Der Fahrer muss nichts tun. Je nach Modell zeigt eine kleine Anzeige im Kombiinstrument den Sparbetrieb."
+      ],
+      "tr": [
+        "2011'deki 4.0 TFSI'da dört koşul var: soğutma suyu en az 30 °C, en az üçüncü vites, 960 ile 3.500 devir arası ve yaklaşık 120 ile 250 Nm.",
+        "Kazanç ancak yaklaşık üç saniye sonra başlıyor. Sürekli geçiş yapmak hiçbir şey kazandırmaz.",
+        "Sürücü çok sportif sürüyorsa motorun sekiz silindirde kalması daha iyi.",
+        "Sürücünün bir şey yapması gerekmiyor. Modele göre gösterge tablosunda küçük bir işaret tasarruf modunu gösteriyor."
+      ]
+    },
+    {
+      "titel_de": "Geräusch und Vibration",
+      "titel_tr": "Ses ve titreşim",
+      "de": [
+        "Ein V4-Betrieb klingt brummig und schüttelt stärker, weil weniger Zündungen pro Umdrehung stattfinden.",
+        "Active Noise Cancellation: Vier Mikrofone im Dachhimmel hören mit. Die Lautsprecher spielen einen Gegenschall, der genau um 180 Grad versetzt ist. Beide Töne löschen sich weitgehend aus.",
+        "Aktive Motorlager: Elektromagnete im Lager schwingen gegen die Motorvibration. Beschleunigungssensoren liefern dafür das Signal.",
+        "Beide Systeme arbeiten auch im Leerlauf mit acht Zylindern."
+      ],
+      "tr": [
+        "V4 modu uğultulu bir ses çıkarıyor ve daha çok titretiyor, çünkü her devirde daha az ateşleme oluyor.",
+        "Active Noise Cancellation: Tavandaki dört mikrofon dinliyor. Hoparlörler tam 180 derece kaydırılmış bir karşı ses çalıyor. İki ses büyük ölçüde birbirini yok ediyor.",
+        "Aktif motor takozları: Takozdaki elektromıknatıslar motor titreşimine karşı salınıyor. İvme sensörleri bunun için sinyal veriyor.",
+        "İki sistem de sekiz silindirli rölantide de çalışıyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Bedingungen einzeln verletzen: Kühlmittel auf 25 °C, zweiter Gang, 3.600 Umdrehungen. Jedes Mal muss der Motor bei acht Zylindern bleiben.",
+        "Drehmoment beim Umschalten: Das Motormodell zeigt das Moment an der Kurbelwelle. Es darf beim Wechsel keinen Sprung geben.",
+        "Pendeln verhindern: Die Last genau um die Grenze schwanken lassen. Das System braucht eine Hysterese, sonst schaltet es dauernd.",
+        "Ein Steller klemmt: Ein Ventil bleibt aktiv, obwohl es ruhen soll. Das Steuergerät muss den Fehler finden und in den Achtzylinderbetrieb zurückgehen.",
+        "Signal an andere: Das Audiosystem und die Motorlager müssen den Wechsel rechtzeitig erfahren, sonst passt der Gegenschall nicht."
+      ],
+      "tr": [
+        "Koşulları tek tek bozma: soğutma suyu 25 °C, ikinci vites, 3.600 devir. Her seferinde motor sekiz silindirde kalmalı.",
+        "Geçişte tork: Motor modeli krank milindeki torku gösteriyor. Geçişte sıçrama olmamalı.",
+        "Gidip gelmeyi önleme: Yük tam sınırda oynatılıyor. Sistemin histereze ihtiyacı var, yoksa sürekli geçiş yapar.",
+        "Bir aktüatör takılıyor: Dinlenmesi gereken supap aktif kalıyor. Kontrol ünitesi hatayı bulmalı ve sekiz silindire dönmeli.",
+        "Diğerlerine sinyal: Ses sistemi ve motor takozları geçişi zamanında öğrenmeli, yoksa karşı ses uymuyor."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Zylinderabschaltung",
+      "tr": "Silindir kapatma",
+      "erklaerung_tr": "Düşük yükte bazı silindirlerin dinlenmesi."
+    },
+    {
+      "de": "Nockenwelle",
+      "tr": "Eksantrik mili",
+      "erklaerung_tr": "Supapları açan, üzerinde kamlar olan mil."
+    },
+    {
+      "de": "Nullnocken",
+      "tr": "Sıfır kam",
+      "erklaerung_tr": "Yuvarlak olduğu için supabı açmayan kam profili."
+    },
+    {
+      "de": "Teillast",
+      "tr": "Kısmi yük",
+      "erklaerung_tr": "Motorun gücünün sadece bir bölümünü verdiği durum."
+    },
+    {
+      "de": "Mitteldruck",
+      "tr": "Ortalama basınç",
+      "erklaerung_tr": "Silindirin ne kadar yüklü çalıştığını gösteren değer."
+    },
+    {
+      "de": "Gegenschall",
+      "tr": "Karşı ses",
+      "erklaerung_tr": "Gürültüyü yok etmek için ters fazda çalınan ses."
+    },
+    {
+      "de": "Hysterese",
+      "tr": "Histerez",
+      "erklaerung_tr": "Açma ve kapama sınırlarının farklı olması; sürekli geçişi önlüyor."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Wie werden die Zylinder abgeschaltet?",
+      "frage_tr": "Silindirler nasıl kapatılıyor?",
+      "antwort_de": "Verschiebbare Nockenhülsen mit Nullnocken lassen die Ventile geschlossen.",
+      "antwort_tr": "Sıfır kamlı, kayan kovanlar supapları kapalı tutuyor."
+    },
+    {
+      "frage_de": "Warum sparen vier Zylinder Kraftstoff?",
+      "frage_tr": "Dört silindir neden yakıt kazandırıyor?",
+      "antwort_de": "Jeder aktive Zylinder läuft mit höherer Last und damit effizienter.",
+      "antwort_tr": "Her aktif silindir daha yüksek yükte, yani daha verimli çalışıyor."
+    },
+    {
+      "frage_de": "Wie schnell sind alle acht Zylinder zurück?",
+      "frage_tr": "Sekiz silindir ne kadar hızlı geri geliyor?",
+      "antwort_de": "Im Schnitt in etwa 300 Millisekunden.",
+      "antwort_tr": "Ortalama yaklaşık 300 milisaniyede."
+    },
+    {
+      "frage_de": "Wozu dient Active Noise Cancellation?",
+      "frage_tr": "Active Noise Cancellation ne işe yarıyor?",
+      "antwort_de": "Sie löscht das Brummen des V4-Betriebs mit Gegenschall.",
+      "antwort_tr": "V4 modunun uğultusunu karşı sesle yok ediyor."
+    },
+    {
+      "frage_de": "Warum braucht die Umschaltung eine Hysterese?",
+      "frage_tr": "Geçiş neden histereze ihtiyaç duyuyor?",
+      "antwort_de": "Damit der Motor an der Lastgrenze nicht ständig wechselt.",
+      "antwort_tr": "Motor yük sınırında sürekli geçiş yapmasın diye."
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "DT-18",
+  "titel_de": "quattro mit ultra-Technologie und elektronische Lamellenkupplung",
+  "titel_tr": "ultra teknolojili quattro ve elektronik lamelli kavrama",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "quattro mit ultra-Technologie fährt meistens nur mit Vorderradantrieb und spart so Kraftstoff. Der Hinterradantrieb schaltet sich in Sekundenbruchteilen dazu, möglichst schon bevor ein Rad rutscht. Dafür berechnet das System etwa eine halbe Sekunde voraus, wann der Grip an der Vorderachse endet.",
+    "tr": "ultra teknolojili quattro çoğu zaman sadece ön tekerleklerden çekiyor ve yakıt kazandırıyor. Arka çekiş saniyenin küçük bir bölümünde, mümkünse tekerlek kaymadan önce devreye giriyor. Bunun için sistem ön aksta tutunmanın ne zaman biteceğini yaklaşık yarım saniye önceden hesaplıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Allradantrieb hilft bei Regen, Schnee und starkem Beschleunigen. Auf trockener Autobahn dreht er aber viele Teile umsonst mit, und das kostet Kraftstoff.",
+        "ultra trennt den hinteren Teil des Antriebs ab, wenn er nicht gebraucht wird. In Audis Alltagsmessungen sparte das rund 0,3 Liter auf 100 km gegenüber dem dauerhaften Allradantrieb.",
+        "Es sitzt in Modellen mit längs eingebautem Motor, zum Beispiel A4 allroad und Q5.",
+        "Kompakte Modelle mit quer eingebautem Motor, etwa Q2, Q3 und TT, nutzen eine Lamellenkupplung direkt vor der Hinterachse. Die Idee ist ähnlich."
+      ],
+      "tr": [
+        "Dört çeker yağmurda, karda ve güçlü hızlanmada yardımcı oluyor. Kuru otoyolda ise birçok parçayı boşuna döndürüyor ve bu yakıt harcıyor.",
+        "ultra, gerek olmadığında aktarmanın arka kısmını ayırıyor. Audi'nin günlük trafikteki ölçümlerinde bu, sürekli dört çekere göre 100 km'de yaklaşık 0,3 litre kazandırdı.",
+        "Motoru boylamasına yerleştirilmiş modellerde var, ör. A4 allroad ve Q5.",
+        "Motoru enine yerleştirilmiş kompakt modeller, ör. Q2, Q3 ve TT, arka aksın hemen önünde lamelli kavrama kullanıyor. Fikir benzer."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Kupplung 1 sitzt am Getriebeausgang: ein Paket aus fünf oder sieben Lamellenpaaren im Ölbad. Ein Elektromotor drückt es über eine Spindel zusammen.",
+        "Kupplung 2 sitzt im Hinterachsgetriebe: eine Klauenkupplung, die einfach trennt oder verbindet.",
+        "Sind beide offen, steht die Kardanwelle still. Nur so verschwinden die Schleppverluste wirklich.",
+        "Zuschalten: Zuerst bringt Kupplung 1 die Kardanwelle auf Drehzahl. Dann schließt die Klaue ohne Ruck, und Kupplung 1 dosiert das Drehmoment.",
+        "Lamellenkupplung: Je stärker die Platten gepresst werden, desto mehr Moment geht nach hinten. Bei den kompakten Modellen baut eine elektrische Pumpe dafür bis zu etwa 38 bar Öldruck auf."
+      ],
+      "tr": [
+        "Kavrama 1 şanzıman çıkışında: yağ içinde beş veya yedi çift lamelden oluşan bir paket. Bir elektrik motoru onu bir vidalı mil ile sıkıştırıyor.",
+        "Kavrama 2 arka diferansiyelde: sadece ayıran veya bağlayan bir dişli (tırnaklı) kavrama.",
+        "İkisi de açıkken kardan mili duruyor. Sürtünme kayıpları ancak böyle gerçekten yok oluyor.",
+        "Devreye alma: Önce kavrama 1 kardan milini devrine getiriyor. Sonra tırnaklı kavrama sarsıntısız kapanıyor ve kavrama 1 torku ayarlıyor.",
+        "Lamelli kavrama: Plakalar ne kadar çok sıkışırsa arkaya o kadar çok tork gidiyor. Kompakt modellerde elektrikli bir pompa bunun için yaklaşık 38 bara kadar yağ basıncı üretiyor."
+      ]
+    },
+    {
+      "titel_de": "Wie entscheidet das System?",
+      "titel_tr": "Sistem nasıl karar veriyor?",
+      "de": [
+        "Alle 10 Millisekunden liest es Lenkwinkel, Längs- und Querbeschleunigung, Motormoment und mehr.",
+        "Prädiktiv: Es rechnet rund 0,5 Sekunden voraus, wann das kurveninnere Vorderrad seine Haftgrenze erreicht, und schaltet vorher zu.",
+        "Vorausschauend: Es lernt aus Fahrstil, ESC-Zustand, Fahrmodus und Außentemperatur und stellt sich auf rutschige Bedingungen ein.",
+        "Reaktiv: Rutscht ein Rad überraschend, etwa auf einer Eisplatte, reagiert es sofort. Das kommt selten vor.",
+        "Im Modus dynamic in Audi drive select kommt das Moment früher und stärker nach hinten."
+      ],
+      "tr": [
+        "Her 10 milisaniyede direksiyon açısını, boyuna ve yanal ivmeyi, motor torkunu ve daha fazlasını okuyor.",
+        "Öngörülü: Virajın içindeki ön tekerleğin tutunma sınırına ne zaman ulaşacağını yaklaşık 0,5 saniye önceden hesaplıyor ve daha önce devreye giriyor.",
+        "Önceden hazırlanan: Sürüş tarzı, ESC durumu, sürüş modu ve dış sıcaklıktan yola çıkıp kaygan koşullara hazırlanıyor.",
+        "Tepkisel: Tekerlek beklenmedik şekilde kayarsa, ör. buz parçasında, hemen tepki veriyor. Bu nadir oluyor.",
+        "Audi drive select'in dynamic modunda tork arkaya daha erken ve daha güçlü gidiyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Allradsteuergerät mit den Stellern für beide Kupplungen.",
+        "ESC: liefert Raddrehzahlen, Querbeschleunigung und Gierrate. Es darf das Öffnen der Kupplung verlangen, etwa bei einem Eingriff.",
+        "Motor- und Getriebesteuergerät: aktuelles und gewünschtes Drehmoment, Gang.",
+        "Lenkung, Außentemperatur, Audi drive select: weitere Hinweise für die Vorhersage."
+      ],
+      "tr": [
+        "İki kavramanın aktüatörlerini yöneten dört çeker kontrol ünitesi.",
+        "ESC: tekerlek hızlarını, yanal ivmeyi ve sapma hızını veriyor. Ör. müdahale sırasında kavramanın açılmasını isteyebiliyor.",
+        "Motor ve şanzıman kontrol üniteleri: mevcut ve istenen tork, vites.",
+        "Direksiyon, dış sıcaklık, Audi drive select: tahmin için ek bilgiler."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Zuschaltzeit: Konstante Fahrt mit Vorderradantrieb, dann Vollgas. Man misst die Zeit bis zum Moment an der Hinterachse.",
+        "Vorhersage prüfen: In der Simulation eine Kurve schneller fahren, bis der Reifen seine Grenze erreicht. Der Allradantrieb muss vor dem Rutschen aktiv sein.",
+        "Reibwertsprung: Das Straßenmodell wechselt plötzlich von trocken auf Eis. Hier zählt die reaktive Stufe.",
+        "Drehzahlen passen nicht: Die Kardanwelle dreht im Modell zu langsam. Die Klauenkupplung darf dann nicht schließen, sonst gibt es Schäden.",
+        "Kupplung zu heiß: langes Anfahren am Berg. Das System muss das Moment begrenzen und den Fahrer warnen."
+      ],
+      "tr": [
+        "Devreye girme süresi: Önden çekişle sabit sürüş, sonra tam gaz. Arka aksta tork oluşana kadar geçen süre ölçülüyor.",
+        "Tahmini kontrol etme: Simülasyonda viraj, lastik sınıra gelene kadar daha hızlı alınıyor. Dört çeker kaymadan önce aktif olmalı.",
+        "Sürtünme değişimi: Yol modeli aniden kurudan buza geçiyor. Burada tepkisel kademe önemli.",
+        "Devirler uymuyor: Modelde kardan mili çok yavaş dönüyor. Tırnaklı kavrama o zaman kapanmamalı, yoksa hasar oluşur.",
+        "Kavrama çok sıcak: yokuşta uzun süreli kalkış. Sistem torku sınırlamalı ve sürücüyü uyarmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Lamellenkupplung",
+      "tr": "Lamelli kavrama",
+      "erklaerung_tr": "Üst üste duran plakaları sıkıştırarak torku ayarlayan kavrama."
+    },
+    {
+      "de": "Klauenkupplung",
+      "tr": "Tırnaklı kavrama",
+      "erklaerung_tr": "Dişleriyle ya tamamen bağlayan ya da tamamen ayıran kavrama."
+    },
+    {
+      "de": "Kardanwelle",
+      "tr": "Kardan mili",
+      "erklaerung_tr": "Gücü önden arka aksa taşıyan uzun mil."
+    },
+    {
+      "de": "Schleppverlust",
+      "tr": "Sürüklenme kaybı",
+      "erklaerung_tr": "Boşuna dönen parçaların harcadığı enerji."
+    },
+    {
+      "de": "Reibwert",
+      "tr": "Sürtünme katsayısı",
+      "erklaerung_tr": "Lastiğin yola ne kadar iyi tutunduğunu gösteren sayı."
+    },
+    {
+      "de": "Gierrate",
+      "tr": "Sapma hızı",
+      "erklaerung_tr": "Aracın kendi dikey ekseni etrafında dönme hızı."
+    },
+    {
+      "de": "Kurveninneres Rad",
+      "tr": "Virajın içindeki tekerlek",
+      "erklaerung_tr": "Daha az yük taşıyan ve daha erken kayan tekerlek."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Warum steht die Kardanwelle bei ultra still?",
+      "frage_tr": "ultra'da kardan mili neden duruyor?",
+      "antwort_de": "Zwei Kupplungen trennen sie vorne und hinten, das vermeidet Schleppverluste.",
+      "antwort_tr": "İki kavrama onu önde ve arkada ayırıyor, bu sürüklenme kaybını önlüyor."
+    },
+    {
+      "frage_de": "Wie weit rechnet das System voraus?",
+      "frage_tr": "Sistem ne kadar önceden hesaplıyor?",
+      "antwort_de": "Etwa eine halbe Sekunde.",
+      "antwort_tr": "Yaklaşık yarım saniye."
+    },
+    {
+      "frage_de": "In welcher Reihenfolge schließen die Kupplungen?",
+      "frage_tr": "Kavramalar hangi sırayla kapanıyor?",
+      "antwort_de": "Zuerst beschleunigt die Lamellenkupplung die Welle, dann schließt die Klaue.",
+      "antwort_tr": "Önce lamelli kavrama mili hızlandırıyor, sonra tırnaklı kavrama kapanıyor."
+    },
+    {
+      "frage_de": "Wie regelt eine Lamellenkupplung das Drehmoment?",
+      "frage_tr": "Lamelli kavrama torku nasıl ayarlıyor?",
+      "antwort_de": "Über die Anpresskraft der Lamellen.",
+      "antwort_tr": "Lamellerin sıkıştırma kuvvetiyle."
+    },
+    {
+      "frage_de": "Wann braucht man die reaktive Stufe?",
+      "frage_tr": "Tepkisel kademe ne zaman gerekiyor?",
+      "antwort_de": "Bei plötzlichem Gripverlust, zum Beispiel auf einer Eisplatte.",
+      "antwort_tr": "Ani tutunma kaybında, örneğin buz parçasında."
+    }
+  ]
+}

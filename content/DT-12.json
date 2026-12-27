@@ -1,0 +1,165 @@
+{
+  "id": "DT-12",
+  "titel_de": "Elektrischer Verdichter (EAV) und elektrischer Biturbo",
+  "titel_tr": "Elektrikli kompresör (EAV) ve elektrikli biturbo",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "Ein Abgasturbolader braucht Abgas, um Druck aufzubauen. Beim Anfahren fehlt es. Der elektrische Verdichter schließt diese Lücke: Ein Elektromotor dreht ihn in unter 250 Millisekunden hoch. Er hängt am 48-Volt-Netz und arbeitet nur kurz, dann übernimmt der Turbolader.",
+    "tr": "Egzoz turbosu basınç üretmek için egzoz gazına ihtiyaç duyuyor. Kalkışta bu gaz yetersiz. Elektrikli kompresör bu boşluğu kapatıyor: Bir elektrik motoru onu 250 milisaniyeden kısa sürede hızlandırıyor. 48 volt ağına bağlı ve sadece kısa süre çalışıyor, sonra işi turbo devralıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Das Problem heißt Turboloch: Man tritt aufs Gas, aber der Motor zieht erst einen Moment später kräftig an. Bei niedriger Drehzahl kommt zu wenig Abgas an der Turbine an.",
+        "Der elektrische Verdichter braucht kein Abgas. Er drückt sofort Luft in den Motor, deshalb kann sofort mehr Kraftstoff verbrannt werden.",
+        "Audi setzte ihn 2016 im SQ7 TDI mit V8 ein, später im SQ8 sowie in S6 und S7 mit V6 TDI. Dort liefert der Motor 700 Nm schon ab 2.500 Umdrehungen.",
+        "Seit 2025 gibt es ihn auch im V6 TDI von Q5 und A6 mit 220 kW und 580 Nm. Dort arbeitet er mit dem Mildhybrid MHEV plus zusammen."
+      ],
+      "tr": [
+        "Sorunun adı turbo gecikmesi: Gaza basılıyor ama motor ancak bir an sonra güçlü çekiyor. Düşük devirde türbine yeterli egzoz gazı gelmiyor.",
+        "Elektrikli kompresörün egzoz gazına ihtiyacı yok. Motora hemen hava basıyor, böylece hemen daha fazla yakıt yakılabiliyor.",
+        "Audi bunu 2016'da V8 motorlu SQ7 TDI'da kullandı, sonra SQ8'de ve V6 TDI'lı S6 ile S7'de. Bu V6 motor 700 Nm'yi 2.500 devirden itibaren veriyor.",
+        "2025'ten beri Q5 ve A6'nın 220 kW ve 580 Nm'lik V6 TDI motorunda da var. Orada hafif hibrit MHEV plus ile birlikte çalışıyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Aufbau: Ein kleiner Elektromotor sitzt direkt auf der Welle eines Verdichterrads. Er leistet bis zu 7 kW und dreht bis etwa 70.000 Umdrehungen pro Minute.",
+        "Lage: Er sitzt in Strömungsrichtung hinter dem Turbolader und dem Ladeluftkühler, also nah am Motor. Der Weg der Luft ist kurz.",
+        "Bypassklappe: Braucht man ihn nicht, strömt die Luft an ihm vorbei. Fordert der Fahrer viel Drehmoment, schließt die Klappe und die Luft geht durch den Verdichter.",
+        "Übergabe: Beim S6 und S7 hilft er bis etwa 1.650 Umdrehungen. Danach hat der Abgasturbolader genug Energie und übernimmt.",
+        "Registeraufladung beim V8 TDI: Zuerst arbeitet ein Turbolader, bei hoher Last kommt ein zweiter dazu. Mit dem elektrischen Verdichter sind es also drei Stufen."
+      ],
+      "tr": [
+        "Yapısı: Küçük bir elektrik motoru doğrudan kompresör çarkının miline bağlı. 7 kW'a kadar güç veriyor ve dakikada yaklaşık 70.000 devire çıkıyor.",
+        "Konumu: Hava akış yönünde turbodan ve ara soğutucudan sonra, yani motora yakın duruyor. Havanın yolu kısa kalıyor.",
+        "Baypas klapesi: İhtiyaç yoksa hava yanından geçiyor. Sürücü yüksek tork isteyince klape kapanıyor ve hava kompresörden geçiyor.",
+        "Devir: S6 ve S7'de yaklaşık 1.650 devire kadar yardım ediyor. Sonra egzoz turbosunun enerjisi yetiyor ve işi o alıyor.",
+        "V8 TDI'da kademeli besleme: Önce bir turbo çalışıyor, yüksek yükte ikincisi katılıyor. Elektrikli kompresörle toplam üç kademe oluyor."
+      ]
+    },
+    {
+      "titel_de": "Warum 48 Volt?",
+      "titel_tr": "Neden 48 volt?",
+      "de": [
+        "Leistung ist Spannung mal Strom. 7 kW wären bei 12 Volt fast 600 Ampere, bei 48 Volt nur rund 150 Ampere. Die Kabel bleiben dadurch dünn genug.",
+        "Im SQ7 speichert eine Lithium-Ionen-Batterie im Heck 470 Wh und gibt kurz bis zu 13 kW ab. Ein Gleichspannungswandler verbindet das 48- mit dem 12-Volt-Netz.",
+        "Die gleiche Batterie versorgt dort auch die elektromechanische Wankstabilisierung. Beide Verbraucher teilen sich die Energie.",
+        "Beim Q5 und A6 kommt zusätzlich der Triebstranggenerator: bis zu 18 kW und 230 Nm direkt an den Rädern, dazu bis zu 25 kW Rückgewinnung beim Bremsen."
+      ],
+      "tr": [
+        "Güç, gerilim çarpı akımdır. 7 kW 12 voltta neredeyse 600 amper, 48 voltta sadece yaklaşık 150 amper eder. Böylece kablolar yeterince ince kalıyor.",
+        "SQ7'de arkadaki lityum iyon batarya 470 Wh depoluyor ve kısa süre 13 kW'a kadar güç veriyor. Bir DC/DC dönüştürücü 48 volt ağını 12 volt ağına bağlıyor.",
+        "Aynı batarya orada elektromekanik yalpa önleyiciyi de besliyor. İki tüketici enerjiyi paylaşıyor.",
+        "Q5 ve A6'da buna aktarma organı jeneratörü ekleniyor: 18 kW'a ve 230 Nm'ye kadar doğrudan çekiş, frenlemede de 25 kW'a kadar geri kazanım."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Motorsteuergerät: berechnet den gewünschten Ladedruck und schickt dem Verdichter eine Solldrehzahl.",
+        "Elektrischer Verdichter mit eigener Leistungselektronik: regelt Drehzahl und Temperatur und meldet beides zurück.",
+        "48-Volt-Batterie, Generator und Energiemanagement: entscheiden, wie viel Leistung gerade erlaubt ist.",
+        "Sensoren für Ladedruck, Lufttemperatur und Luftmasse: zeigen, ob die Luft wirklich ankommt."
+      ],
+      "tr": [
+        "Motor kontrol ünitesi: istenen turbo basıncını hesaplıyor ve kompresöre hedef devir gönderiyor.",
+        "Kendi güç elektroniği olan elektrikli kompresör: devri ve sıcaklığı ayarlıyor, ikisini de geri bildiriyor.",
+        "48 volt batarya, jeneratör ve enerji yönetimi: o an ne kadar güce izin verildiğine karar veriyor.",
+        "Turbo basıncı, hava sıcaklığı ve hava kütlesi sensörleri: havanın gerçekten gelip gelmediğini gösteriyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Sprungantwort: Bei 1.200 Umdrehungen simuliert man Vollgas. Gemessen wird die Zeit, bis Solldrehzahl und Ladedruck erreicht sind.",
+        "Übergabe an den Turbolader: Die Drehzahl langsam über 1.650 erhöhen. Der Ladedruck darf dabei nicht einbrechen oder springen.",
+        "Wenig Energie: Den Ladestand der 48-Volt-Batterie im Modell senken. Die Unterstützung muss sanft kleiner werden, der Motor muss normal weiterlaufen.",
+        "Klappe klemmt: Die Rückmeldung bleibt auf \"offen\". Der Verdichter würde dann nur Luft im Kreis pumpen. Das Steuergerät muss es am fehlenden Druck erkennen.",
+        "Überhitzung: Viele Beschleunigungen hintereinander simulieren. Bei zu hoher Temperatur muss der Verdichter seine Leistung selbst begrenzen."
+      ],
+      "tr": [
+        "Basamak cevabı: 1.200 devirde tam gaz simüle ediliyor. Hedef devre ve turbo basıncına ulaşma süresi ölçülüyor.",
+        "Turboya devir: Motor devri yavaşça 1.650'nin üstüne çıkarılıyor. Turbo basıncı bu sırada çökmemeli veya sıçramamalı.",
+        "Az enerji: Modelde 48 volt bataryanın şarj seviyesi düşürülüyor. Destek yumuşakça azalmalı, motor normal çalışmaya devam etmeli.",
+        "Klape takılması: Geri bildirim \"açık\"ta kalıyor. Kompresör o zaman havayı sadece döndürüp durur. Kontrol ünitesi bunu eksik basınçtan anlamalı.",
+        "Aşırı ısınma: Arka arkaya birçok hızlanma simüle ediliyor. Sıcaklık çok yükselince kompresör gücünü kendisi sınırlamalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Elektrischer Verdichter (EAV)",
+      "tr": "Elektrikli kompresör",
+      "erklaerung_tr": "Elektrik motoruyla dönen, motora hava basan küçük kompresör. İngilizcesi EPC."
+    },
+    {
+      "de": "Turboloch",
+      "tr": "Turbo gecikmesi",
+      "erklaerung_tr": "Gaza basma ile turbonun basınç üretmesi arasındaki gecikme."
+    },
+    {
+      "de": "Ladedruck",
+      "tr": "Turbo basıncı",
+      "erklaerung_tr": "Motora basılan havanın basıncı."
+    },
+    {
+      "de": "Bypassklappe",
+      "tr": "Baypas klapesi",
+      "erklaerung_tr": "Havayı kompresörün yanından geçiren kapak."
+    },
+    {
+      "de": "Registeraufladung",
+      "tr": "Kademeli besleme",
+      "erklaerung_tr": "Birden fazla turbonun sırayla devreye girmesi."
+    },
+    {
+      "de": "Ladeluftkühler",
+      "tr": "Ara soğutucu",
+      "erklaerung_tr": "Sıkıştırılan havayı soğutan parça; soğuk hava daha yoğun oluyor."
+    },
+    {
+      "de": "Gleichspannungswandler",
+      "tr": "DC/DC dönüştürücü",
+      "erklaerung_tr": "48 voltu 12 volta (ve tersine) çeviren cihaz."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Warum entsteht das Turboloch?",
+      "frage_tr": "Turbo gecikmesi neden oluşuyor?",
+      "antwort_de": "Bei niedriger Drehzahl kommt zu wenig Abgas an der Turbine an.",
+      "antwort_tr": "Düşük devirde türbine yeterli egzoz gazı gelmiyor."
+    },
+    {
+      "frage_de": "Wie schnell baut der elektrische Verdichter Druck auf?",
+      "frage_tr": "Elektrikli kompresör ne kadar hızlı basınç üretiyor?",
+      "antwort_de": "In unter 250 Millisekunden.",
+      "antwort_tr": "250 milisaniyeden kısa sürede."
+    },
+    {
+      "frage_de": "Warum reicht das 12-Volt-Netz nicht?",
+      "frage_tr": "12 volt ağı neden yetmiyor?",
+      "antwort_de": "Für 7 kW wären fast 600 Ampere nötig.",
+      "antwort_tr": "7 kW için neredeyse 600 amper gerekirdi."
+    },
+    {
+      "frage_de": "Was macht die Bypassklappe?",
+      "frage_tr": "Baypas klapesi ne yapıyor?",
+      "antwort_de": "Sie leitet die Luft am Verdichter vorbei, wenn er nicht gebraucht wird.",
+      "antwort_tr": "Kompresöre ihtiyaç yokken havayı yanından geçiriyor."
+    },
+    {
+      "frage_de": "Was muss bei fast leerer 48-Volt-Batterie passieren?",
+      "frage_tr": "48 volt batarya neredeyse boşken ne olmalı?",
+      "antwort_de": "Die Unterstützung wird sanft reduziert, der Motor läuft normal weiter.",
+      "antwort_tr": "Destek yumuşakça azaltılıyor, motor normal çalışmaya devam ediyor."
+    }
+  ]
+}

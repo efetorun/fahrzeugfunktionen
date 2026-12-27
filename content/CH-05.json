@@ -1,0 +1,168 @@
+{
+  "id": "CH-05",
+  "titel_de": "Dynamik-Allradlenkung",
+  "titel_tr": "Dinamik dört tekerlekten yönlendirme",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "Bei der Allradlenkung lenken auch die Hinterräder. Langsam drehen sie bis zu 5 Grad gegen die Vorderräder: Das Auto wird wendiger. Schnell drehen sie bis zu 2 Grad in die gleiche Richtung: Es wird stabiler. Die Dynamik-Allradlenkung ändert zusätzlich die Übersetzung der Vorderlenkung.",
+    "tr": "Dört tekerlekten yönlendirmede arka tekerlekler de dönüyor. Yavaşken ön tekerleklerin tersine 5 dereceye kadar dönüyorlar: Araç daha çevik oluyor. Hızlıyken 2 dereceye kadar aynı yöne dönüyorlar: Daha dengeli oluyor. Dinamik sürüm ayrıca ön direksiyonun oranını değiştiriyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Lange Autos liegen ruhig, brauchen aber viel Platz zum Wenden. Kurze sind wendig, aber nervöser. Mitlenkende Hinterräder verbinden beide Vorteile.",
+        "Gegensinnig bei wenig Tempo: Es wirkt, als wäre der Radstand kürzer. Der Wendekreis wird rund einen Meter kleiner. Beim A8 sind es 11,4 Meter.",
+        "Gleichsinnig bei hohem Tempo: Es wirkt, als wäre der Radstand länger. Beim Spurwechsel schiebt sich das Auto ruhig zur Seite.",
+        "Es gibt sie in vielen großen Audi, zum Beispiel A6, A7, A8, Q7 und SQ8."
+      ],
+      "tr": [
+        "Uzun araçlar yolda sakin ama dönmek için çok yer istiyor. Kısa olanlar çevik ama daha huzursuz. Dönen arka tekerlekler iki avantajı birleştiriyor.",
+        "Düşük hızda ters yönde: Dingil mesafesi kısalmış gibi oluyor. Dönüş çapı yaklaşık bir metre küçülüyor. A8'de 11,4 metre.",
+        "Yüksek hızda aynı yönde: Dingil mesafesi uzamış gibi oluyor. Şerit değiştirirken araç sakince yana kayıyor.",
+        "Birçok büyük Audi'de var, ör. A6, A7, A8, Q7 ve SQ8."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es hinten?",
+      "titel_tr": "Arkada nasıl çalışır?",
+      "de": [
+        "Ein Elektromotor treibt eine Gewindespindel an. Sie schiebt zwei Spurstangen nach links oder rechts und dreht so die Hinterräder.",
+        "Es gibt keine mechanische Verbindung zum Lenkrad. Hinten wird rein elektrisch gelenkt, also \"by wire\".",
+        "Die Spindel ist selbsthemmend: Fällt der Strom aus, bleiben die Räder stehen, wo sie sind. Kräfte von der Straße können sie nicht verdrehen.",
+        "Der Wechsel von gegensinnig zu gleichsinnig geschieht bei etwa 60 km/h, und zwar fließend."
+      ],
+      "tr": [
+        "Bir elektrik motoru vidalı mili döndürüyor. Mil iki rot kolunu sola veya sağa itiyor ve arka tekerlekleri çeviriyor.",
+        "Direksiyonla mekanik bağlantı yok. Arkada tamamen elektrikle yön veriliyor, yani \"by wire\".",
+        "Vidalı mil kendiliğinden kilitli: Elektrik kesilirse tekerlekler oldukları yerde kalıyor. Yoldan gelen kuvvetler onları döndüremiyor.",
+        "Ters yönden aynı yöne geçiş yaklaşık 60 km/s'de ve yumuşak oluyor."
+      ]
+    },
+    {
+      "titel_de": "Und die Dynamiklenkung vorn?",
+      "titel_tr": "Öndeki dinamik direksiyon?",
+      "de": [
+        "In der Lenksäule sitzt ein Wellgetriebe mit Elektromotor. Es kann zum Lenkwinkel des Fahrers etwas addieren oder abziehen.",
+        "Die Übersetzung ändert sich dadurch zwischen etwa 9,5 und 17. Klein bedeutet direkt, groß bedeutet ruhig.",
+        "Beim Parken genügen zwei Umdrehungen von Anschlag zu Anschlag. Auf der Autobahn reagiert das Auto dagegen gelassen.",
+        "Bei Gefahr kann das System selbst leicht gegenlenken, zum Beispiel beim Bremsen auf einseitig glatter Straße."
+      ],
+      "tr": [
+        "Direksiyon kolonunda elektrik motorlu bir harmonik dişli var. Sürücünün verdiği açıya ekleme veya çıkarma yapabiliyor.",
+        "Böylece oran yaklaşık 9,5 ile 17 arasında değişiyor. Küçük sayı doğrudan, büyük sayı sakin demek.",
+        "Park ederken bir uçtan diğerine iki tur yetiyor. Otoyolda ise araç sakin tepki veriyor.",
+        "Tehlikede sistem kendisi hafifçe karşı direksiyon verebiliyor, ör. bir tarafı kaygan yolda frenlerken."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Hinterachslenkung mit Steuergerät und Positionssensor.",
+        "Elektronische Fahrwerkplattform: berechnet die Winkel für vorn und hinten gemeinsam.",
+        "ESC, Raddrehzahlen, Lenkwinkel- und Gierratensensor.",
+        "Einparkassistent und Rückfahrkamera: Ihre Hilfslinien müssen die gelenkten Hinterräder berücksichtigen."
+      ],
+      "tr": [
+        "Kontrol ünitesi ve konum sensörüyle arka aks yönlendirmesi.",
+        "Elektronik yürüyen aksam platformu: ön ve arka açıları birlikte hesaplıyor.",
+        "ESC, tekerlek hızları, direksiyon açısı ve sapma hızı sensörleri.",
+        "Park asistanı ve geri görüş kamerası: Yardım çizgileri dönen arka tekerlekleri hesaba katmalı."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Kennlinie abfahren: Lenkrad halten und das Tempo von 0 auf 130 km/h erhöhen. Der Hinterradwinkel muss von gegensinnig zu gleichsinnig wechseln, ohne Sprung.",
+        "Falsches Tempo: Das Geschwindigkeitssignal springt bei 120 plötzlich auf 10 km/h. Die Hinterräder dürfen auf keinen Fall gegensinnig einschlagen.",
+        "Stromausfall in der Kurve: Die Räder bleiben stehen, der Fahrer bekommt eine Warnung und das Auto bleibt lenkbar.",
+        "Position unplausibel: Zwei Sensoren zeigen verschiedene Winkel. Das System darf dann nicht weiterregeln.",
+        "Bordstein beim Parken: Eine große Gegenkraft simulieren. Der Motor muss seinen Strom begrenzen."
+      ],
+      "tr": [
+        "Karakteristik eğrisi: Direksiyon sabit, hız 0'dan 130 km/s'ye çıkıyor. Arka açı ters yönden aynı yöne sıçramasız geçmeli.",
+        "Yanlış hız: Hız sinyali 120'de aniden 10 km/s'ye düşüyor. Arka tekerlekler kesinlikle ters yöne dönmemeli.",
+        "Virajda elektrik kesintisi: Tekerlekler oldukları yerde kalıyor, sürücü uyarı alıyor ve araç yönlendirilebilir kalıyor.",
+        "Tutarsız konum: İki sensör farklı açı gösteriyor. Sistem o zaman ayara devam etmemeli.",
+        "Park ederken kaldırım: Büyük karşı kuvvet simüle ediliyor. Motor akımını sınırlamalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Allradlenkung",
+      "tr": "Dört tekerlekten yönlendirme",
+      "erklaerung_tr": "Arka tekerleklerin de döndüğü direksiyon sistemi."
+    },
+    {
+      "de": "Gegensinnig",
+      "tr": "Ters yönde",
+      "erklaerung_tr": "Arka tekerleklerin öndekilerin tersine dönmesi."
+    },
+    {
+      "de": "Gleichsinnig",
+      "tr": "Aynı yönde",
+      "erklaerung_tr": "Arka tekerleklerin öndekilerle aynı yöne dönmesi."
+    },
+    {
+      "de": "Radstand",
+      "tr": "Dingil mesafesi",
+      "erklaerung_tr": "Ön ve arka aks arasındaki mesafe."
+    },
+    {
+      "de": "Wendekreis",
+      "tr": "Dönüş çapı",
+      "erklaerung_tr": "Aracın tam dönüş için ihtiyaç duyduğu dairenin çapı."
+    },
+    {
+      "de": "Spurstange",
+      "tr": "Rot kolu",
+      "erklaerung_tr": "Tekerleği çeviren çubuk."
+    },
+    {
+      "de": "Selbsthemmend",
+      "tr": "Kendiliğinden kilitli",
+      "erklaerung_tr": "Dış kuvvetle geri dönmeyen mekanizma."
+    },
+    {
+      "de": "Lenkübersetzung",
+      "tr": "Direksiyon oranı",
+      "erklaerung_tr": "Direksiyon açısının tekerlek açısına oranı."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "In welche Richtung lenken die Hinterräder beim Parken?",
+      "frage_tr": "Park ederken arka tekerlekler hangi yöne dönüyor?",
+      "antwort_de": "Gegen die Vorderräder, bis zu 5 Grad.",
+      "antwort_tr": "Ön tekerleklerin tersine, 5 dereceye kadar."
+    },
+    {
+      "frage_de": "Was bringt gleichsinniges Lenken bei hohem Tempo?",
+      "frage_tr": "Yüksek hızda aynı yöne dönmek ne sağlıyor?",
+      "antwort_de": "Mehr Stabilität, als wäre der Radstand länger.",
+      "antwort_tr": "Dingil mesafesi uzunmuş gibi daha fazla denge."
+    },
+    {
+      "frage_de": "Was passiert hinten bei Stromausfall?",
+      "frage_tr": "Elektrik kesilince arkada ne oluyor?",
+      "antwort_de": "Die selbsthemmende Spindel hält die Räder in ihrer Stellung.",
+      "antwort_tr": "Kendiliğinden kilitli mil tekerlekleri konumunda tutuyor."
+    },
+    {
+      "frage_de": "Was macht die Dynamiklenkung?",
+      "frage_tr": "Dinamik direksiyon ne yapıyor?",
+      "antwort_de": "Sie ändert die Lenkübersetzung je nach Tempo.",
+      "antwort_tr": "Direksiyon oranını hıza göre değiştiriyor."
+    },
+    {
+      "frage_de": "Warum ist ein falsches Geschwindigkeitssignal gefährlich?",
+      "frage_tr": "Yanlış hız sinyali neden tehlikeli?",
+      "antwort_de": "Die Hinterräder könnten bei hohem Tempo gegensinnig lenken.",
+      "antwort_tr": "Arka tekerlekler yüksek hızda ters yöne dönebilir."
+    }
+  ]
+}

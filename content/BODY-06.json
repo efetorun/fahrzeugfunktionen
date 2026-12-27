@@ -1,0 +1,165 @@
+{
+  "id": "BODY-06",
+  "titel_de": "Fußgängerschutz und aktive Motorhaube",
+  "titel_tr": "Yaya koruması ve aktif motor kaputu",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "Der Fußgängerschutz soll Verletzungen mildern, wenn das Auto einen Menschen trifft. Schaum im Stoßfänger schützt die Beine, eine nachgiebige Haube mit Luft darunter den Kopf. Manche Autos heben die Haube beim Aufprall zusätzlich an. Am besten ist es, wenn der Notbremsassistent den Unfall ganz verhindert.",
+    "tr": "Yaya koruması, araç bir insana çarptığında yaralanmaları hafifletmek için var. Tampondaki köpük bacakları, altında boşluk olan esnek kaput başı koruyor. Bazı araçlar çarpma anında kaputu ayrıca kaldırıyor. En iyisi, acil fren asistanının kazayı tamamen önlemesi."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Bei einem Frontalaufprall trifft zuerst der Stoßfänger das Bein. Danach kippt der Körper auf die Haube, und der Kopf schlägt auf Haube oder Scheibe.",
+        "Gefährlich ist nicht das dünne Blech, sondern das Harte darunter: Motor, Batterie, Federbeine.",
+        "Der Schutz hat drei Ebenen: Unfall vermeiden (Assistent), Aufprall mildern (Karosserie) und Raum schaffen (aktive Haube).",
+        "Gesetze und der Verbrauchertest Euro NCAP prüfen das mit Prüfkörpern für Kopf und Bein."
+      ],
+      "tr": [
+        "Önden çarpmada önce tampon bacağa çarpıyor. Sonra vücut kaputa devriliyor ve baş kaputa veya cama vuruyor.",
+        "Tehlikeli olan ince sac değil, altındaki sert parçalar: motor, akü, amortisör kuleleri.",
+        "Korumanın üç katmanı var: kazayı önlemek (asistan), çarpmayı hafifletmek (gövde) ve boşluk açmak (aktif kaput).",
+        "Yasalar ve tüketici testi Euro NCAP bunu baş ve bacak test parçalarıyla kontrol ediyor."
+      ]
+    },
+    {
+      "titel_de": "Passiver Schutz in der Karosserie",
+      "titel_tr": "Gövdedeki pasif koruma",
+      "de": [
+        "Zwischen Stoßfänger und Querträger liegt Schaum. Er senkt die Kraft auf das Knie. Audi nutzte das zum Beispiel im A8 und Q5.",
+        "Die Haube kann sich großflächig verformen. Zwischen ihr und harten Teilen bleibt ein deutlicher Luftspalt.",
+        "Scharfe Kanten werden vermieden. Scharniere, Schloss und Wischer sind so gebaut, dass sie nachgeben.",
+        "Konflikt: Flache Autos haben wenig Platz unter der Haube. Genau dort hilft eine aktive Lösung."
+      ],
+      "tr": [
+        "Tampon ile travers arasında köpük var. Dize gelen kuvveti azaltıyor. Audi bunu ör. A8 ve Q5'te kullandı.",
+        "Kaput geniş alanda şekil değiştirebiliyor. Onunla sert parçalar arasında belirgin bir hava boşluğu kalıyor.",
+        "Keskin kenarlardan kaçınılıyor. Menteşeler, kilit ve silecekler esneyecek şekilde yapılıyor.",
+        "Çelişki: Alçak araçlarda kaputun altında az yer var. Tam burada aktif çözüm yardımcı oluyor."
+      ]
+    },
+    {
+      "titel_de": "Aktive Motorhaube",
+      "titel_tr": "Aktif motor kaputu",
+      "de": [
+        "Sensoren im Stoßfänger, etwa ein Druckschlauch im Schaum oder Beschleunigungssensoren, erkennen den Aufprall.",
+        "Das Steuergerät unterscheidet Bein, Ball, Pfosten und Wild. Dafür bleiben nur wenige Millisekunden.",
+        "Dann heben kleine pyrotechnische oder federbelastete Steller die hintere Haubenkante um einige Zentimeter.",
+        "Sie arbeitet nur in einem bestimmten Tempobereich, typisch grob zwischen 25 und 55 km/h. Darunter ist sie unnötig, darüber hilft sie kaum.",
+        "Ob ein Modell sie hat, steht in der Betriebsanleitung. Nach dem Auslösen muss sie in die Werkstatt."
+      ],
+      "tr": [
+        "Tampondaki sensörler, ör. köpük içinde bir basınç hortumu veya ivme sensörleri, çarpmayı algılıyor.",
+        "Kontrol ünitesi bacağı, topu, direği ve hayvanı ayırt ediyor. Bunun için sadece birkaç milisaniye var.",
+        "Sonra küçük piroteknik veya yaylı aktüatörler kaputun arka kenarını birkaç santim kaldırıyor.",
+        "Sadece belli bir hız aralığında çalışıyor, tipik olarak kabaca 25 ile 55 km/s arası. Altında gereksiz, üstünde pek faydası yok.",
+        "Bir modelde olup olmadığı kullanım kılavuzunda yazıyor. Tetiklendikten sonra servise gitmesi gerekiyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Notbremsassistent mit Kamera und Radar, bei Audi unter dem Namen pre sense front: Er warnt und bremst vor dem Aufprall.",
+        "Airbagsteuergerät: wertet die Sensoren im Stoßfänger aus und zündet die Steller.",
+        "Geschwindigkeit aus dem ESC und Außentemperatur, weil Schaum bei Kälte härter ist.",
+        "Kombiinstrument und Notruf: Anzeige und je nach Auslegung eCall."
+      ],
+      "tr": [
+        "Kamera ve radarlı acil fren asistanı, Audi'de pre sense front adıyla: Çarpmadan önce uyarıyor ve frenliyor.",
+        "Airbag kontrol ünitesi: tampondaki sensörleri değerlendiriyor ve aktüatörleri ateşliyor.",
+        "ESC'den hız ve dış sıcaklık, çünkü köpük soğukta daha sert.",
+        "Gösterge tablosu ve acil çağrı: gösterim ve tasarıma göre eCall."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Signale einspielen: Man spielt aufgezeichnete Sensorkurven für Beinaufprall, Ball und Steinschlag ein. Nur beim Bein darf ausgelöst werden.",
+        "Tempogrenzen: denselben Aufprall bei 15, 30 und 80 km/h simulieren. Nur im erlaubten Bereich wird gezündet.",
+        "Zeit messen: vom Sensorsignal bis zum Zündstrom. Statt echter Zünder nutzt man Ersatzwiderstände.",
+        "Schlechte Straße: starke Schläge ohne Unfall. Eine Fehlauslösung wäre teuer und würde dem Fahrer die Sicht nehmen.",
+        "Sensor defekt: Leitung unterbrechen. Die Warnleuchte muss kommen, und das System darf nicht zufällig auslösen."
+      ],
+      "tr": [
+        "Sinyal oynatma: Bacak çarpması, top ve taş için kayıtlı sensör eğrileri veriliyor. Sadece bacakta tetiklenmeli.",
+        "Hız sınırları: aynı çarpma 15, 30 ve 80 km/s'de simüle ediliyor. Sadece izinli aralıkta ateşlenmeli.",
+        "Süre ölçümü: sensör sinyalinden ateşleme akımına kadar. Gerçek ateşleyici yerine eşdeğer direnç kullanılıyor.",
+        "Kötü yol: kazasız güçlü darbeler. Yanlış tetikleme pahalı olur ve sürücünün görüşünü kapatabilir.",
+        "Arızalı sensör: Hat kesiliyor. Uyarı lambası yanmalı ve sistem rastgele tetiklenmemeli."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Fußgängerschutz",
+      "tr": "Yaya koruması",
+      "erklaerung_tr": "Yayaya çarpmanın sonuçlarını hafifleten önlemler."
+    },
+    {
+      "de": "Aktive Motorhaube",
+      "tr": "Aktif motor kaputu",
+      "erklaerung_tr": "Çarpma anında birkaç santim yükselen kaput."
+    },
+    {
+      "de": "Stoßfänger",
+      "tr": "Tampon",
+      "erklaerung_tr": "Aracın önündeki ve arkasındaki darbe parçası."
+    },
+    {
+      "de": "Querträger",
+      "tr": "Travers",
+      "erklaerung_tr": "Tamponun arkasındaki sert enine kiriş."
+    },
+    {
+      "de": "Pyrotechnisch",
+      "tr": "Piroteknik",
+      "erklaerung_tr": "Küçük bir patlayıcıyla çok hızlı çalışan."
+    },
+    {
+      "de": "Fehlauslösung",
+      "tr": "Yanlış tetikleme",
+      "erklaerung_tr": "Gerek yokken sistemin çalışması."
+    },
+    {
+      "de": "Prüfkörper",
+      "tr": "Test parçası",
+      "erklaerung_tr": "Testte baş veya bacağı temsil eden parça."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Was ist beim Kopfaufprall wirklich gefährlich?",
+      "frage_tr": "Baş çarpmasında asıl tehlikeli olan ne?",
+      "antwort_de": "Die harten Teile dicht unter der Haube.",
+      "antwort_tr": "Kaputun hemen altındaki sert parçalar."
+    },
+    {
+      "frage_de": "Wozu hebt sich die aktive Motorhaube?",
+      "frage_tr": "Aktif kaput neden kalkıyor?",
+      "antwort_de": "Sie schafft mehr Platz zum Verformen über dem Motor.",
+      "antwort_tr": "Motorun üstünde şekil değiştirme için daha fazla boşluk açıyor."
+    },
+    {
+      "frage_de": "Wie erkennt das Auto den Aufprall?",
+      "frage_tr": "Araç çarpmayı nasıl algılıyor?",
+      "antwort_de": "Mit Druck- oder Beschleunigungssensoren im Stoßfänger.",
+      "antwort_tr": "Tampondaki basınç veya ivme sensörleriyle."
+    },
+    {
+      "frage_de": "Warum gibt es einen Tempobereich?",
+      "frage_tr": "Neden bir hız aralığı var?",
+      "antwort_de": "Darunter ist die Haube unnötig, darüber hilft sie kaum.",
+      "antwort_tr": "Altında kaput gereksiz, üstünde pek faydası yok."
+    },
+    {
+      "frage_de": "Was simuliert man für eine Fehlauslösung?",
+      "frage_tr": "Yanlış tetikleme için ne simüle ediliyor?",
+      "antwort_de": "Zum Beispiel Ball, Steinschlag oder schlechte Straße.",
+      "antwort_tr": "Örneğin top, taş veya kötü yol."
+    }
+  ]
+}

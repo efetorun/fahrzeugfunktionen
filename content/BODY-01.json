@@ -1,0 +1,165 @@
+{
+  "id": "BODY-01",
+  "titel_de": "Aktive Aerodynamik: Kühlluftklappen und Heckspoiler",
+  "titel_tr": "Aktif aerodinamik: hava klapeleri ve arka spoyler",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "Aktive Aerodynamik verändert die Form des Autos während der Fahrt. Klappen hinter dem Kühlergrill schließen, wenn keine Kühlung nötig ist, und senken so den Luftwiderstand. Ein Heckspoiler fährt bei höherem Tempo aus und drückt das Heck auf die Straße. Beim Elektroauto bringt das direkt Reichweite.",
+    "tr": "Aktif aerodinamik aracın şeklini sürüş sırasında değiştiriyor. Izgaranın arkasındaki klapeler soğutma gerekmediğinde kapanıyor ve hava direncini azaltıyor. Arka spoyler yüksek hızda açılıp arkayı yola bastırıyor. Elektrikli araçta bu doğrudan menzil kazandırıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Der Luftwiderstand wächst mit dem Quadrat der Geschwindigkeit: doppeltes Tempo, vierfache Kraft. Beim Audi e-tron ist er ab etwa 70 km/h der größte Fahrwiderstand.",
+        "Luft durch den Motorraum kostet besonders viel, weil sie dort verwirbelt. Deshalb lässt man nur so viel hinein wie nötig.",
+        "Ein Spoiler hat ein anderes Ziel. Er verringert den Auftrieb am Heck. Das Auto liegt bei hohem Tempo sicherer.",
+        "Beispiele: Der A6 Sportback e-tron erreicht einen cw-Wert von 0,21, der RS e-tron GT 0,24."
+      ],
+      "tr": [
+        "Hava direnci hızın karesiyle artıyor: iki kat hız, dört kat kuvvet. Audi e-tron'da yaklaşık 70 km/s'den itibaren en büyük direnç o.",
+        "Motor bölmesinden geçen hava özellikle pahalı, çünkü orada girdap oluşturuyor. Bu yüzden sadece gerektiği kadar hava alınıyor.",
+        "Spoylerin amacı farklı. Arkadaki kaldırma kuvvetini azaltıyor. Araç yüksek hızda daha güvenli duruyor.",
+        "Örnekler: A6 Sportback e-tron 0,21 cw değerine, RS e-tron GT 0,24'e ulaşıyor."
+      ]
+    },
+    {
+      "titel_de": "Kühlluftklappen",
+      "titel_tr": "Hava klapeleri",
+      "de": [
+        "Hinter dem Grill sitzt ein Rahmen mit Lamellen, die kleine Elektromotoren drehen. Beim e-tron sind es zwei getrennte Klappen.",
+        "Zu: Die Luft strömt glatt über die Motorhaube. Das ist der Normalfall auf der Autobahn.",
+        "Auf: Wenn Antrieb, Batterie oder Klimaanlage Kühlung brauchen. Erst öffnet eine Klappe, dann kommt der Lüfter dazu.",
+        "Bremsen: Beim e-tron leiten zwei Kanäle Luft zu den vorderen Bremsen, wenn diese heiß werden.",
+        "Nebeneffekt: Ein kalter Motor wird mit geschlossenen Klappen schneller warm."
+      ],
+      "tr": [
+        "Izgaranın arkasında küçük elektrik motorlarının döndürdüğü lamelli bir çerçeve var. e-tron'da iki ayrı klape bulunuyor.",
+        "Kapalı: Hava motor kaputunun üstünden düzgün akıyor. Otoyolda normal durum bu.",
+        "Açık: Tahrik, batarya veya klima soğutma istediğinde. Önce bir klape açılıyor, sonra fan ekleniyor.",
+        "Frenler: e-tron'da iki kanal, ön frenler ısınınca onlara hava yönlendiriyor.",
+        "Yan etki: Soğuk motor kapalı klapelerle daha çabuk ısınıyor."
+      ]
+    },
+    {
+      "titel_de": "Adaptiver Heckspoiler",
+      "titel_tr": "Adaptif arka spoyler",
+      "de": [
+        "A7 Sportback: Der Spoiler fährt bei 120 km/h elektrisch aus. Bei Höchstgeschwindigkeit drücken etwa 50 kg zusätzlich auf die Hinterachse.",
+        "RS e-tron GT: Er kennt je nach Tempo zwei Stellungen. Eine ist sparsam, die andere bringt mehr Stabilität.",
+        "Eingefahren stört er weder Design noch Sicht. Der Fahrer kann ihn meist auch per Taste oder Menü ausfahren.",
+        "Auch das Absenken der Luftfederung hilft: weniger Luft unter dem Auto, weniger Widerstand."
+      ],
+      "tr": [
+        "A7 Sportback: Spoyler 120 km/s'de elektrikle açılıyor. Azami hızda arka aksa yaklaşık 50 kg ek basınç geliyor.",
+        "RS e-tron GT: Hıza göre iki konumu var. Biri tasarruflu, diğeri daha fazla denge sağlıyor.",
+        "Kapalıyken ne tasarımı ne görüşü bozuyor. Sürücü çoğu modelde düğme veya menüyle de açabiliyor.",
+        "Havalı süspansiyonu alçaltmak da yardımcı oluyor: aracın altında daha az hava, daha az direnç."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Thermomanagement: meldet, wie viel Kühlung gebraucht wird.",
+        "Klappenmotoren mit Positionsrückmeldung, oft über den LIN-Bus angeschlossen.",
+        "Spoilersteuergerät, Tempo aus dem ESC und Audi drive select.",
+        "Luftfederung und Kombiinstrument für Höhe und Warnungen."
+      ],
+      "tr": [
+        "Termal yönetim: ne kadar soğutma gerektiğini bildiriyor.",
+        "Konum bildiren klape motorları, genelde LIN hattıyla bağlı.",
+        "Spoyler kontrol ünitesi, ESC'den hız ve Audi drive select.",
+        "Yükseklik ve uyarılar için havalı süspansiyon ve gösterge tablosu."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Kühlbedarf: Batterietemperatur im Modell langsam erhöhen. Die Klappe muss vor der kritischen Temperatur öffnen.",
+        "Klappe eingefroren: Der Motor dreht, aber die Position bleibt gleich. Das System soll es mehrmals versuchen, dann die Leistung begrenzen und warnen.",
+        "Sicherer Zustand: Bei Kabelbruch sollten die Klappen eher offen sein. Mehr Verbrauch ist besser als Überhitzung.",
+        "Spoiler: Tempo um 120 km/h pendeln lassen. Dank Hysterese darf er nicht dauernd ein- und ausfahren.",
+        "Einklemmschutz: Beim Einfahren im Stand ein Hindernis simulieren. Der Motorstrom steigt, der Spoiler muss anhalten."
+      ],
+      "tr": [
+        "Soğutma ihtiyacı: Modelde batarya sıcaklığı yavaşça artırılıyor. Klape kritik sıcaklıktan önce açılmalı.",
+        "Donmuş klape: Motor çalışıyor ama konum değişmiyor. Sistem birkaç kez denemeli, sonra gücü sınırlayıp uyarmalı.",
+        "Güvenli durum: Kablo kopunca klapeler tercihen açık olmalı. Fazla tüketim, aşırı ısınmadan iyidir.",
+        "Spoyler: Hız 120 km/s civarında oynatılıyor. Histerez sayesinde sürekli açılıp kapanmamalı.",
+        "Sıkışma koruması: Dururken kapanışta engel simüle ediliyor. Motor akımı artıyor, spoyler durmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Luftwiderstand",
+      "tr": "Hava direnci",
+      "erklaerung_tr": "Havanın harekete karşı uyguladığı kuvvet."
+    },
+    {
+      "de": "cw-Wert",
+      "tr": "cw değeri",
+      "erklaerung_tr": "Şeklin aerodinamik kalitesi; küçükse daha iyi."
+    },
+    {
+      "de": "Kühlluftklappe",
+      "tr": "Hava klapesi",
+      "erklaerung_tr": "Izgaranın arkasındaki açılıp kapanan lamel."
+    },
+    {
+      "de": "Auftrieb",
+      "tr": "Kaldırma kuvveti",
+      "erklaerung_tr": "Aracı yoldan kaldırmaya çalışan hava kuvveti."
+    },
+    {
+      "de": "Abtrieb",
+      "tr": "Bastırma kuvveti",
+      "erklaerung_tr": "Aracı yola bastıran hava kuvveti."
+    },
+    {
+      "de": "Einklemmschutz",
+      "tr": "Sıkışma koruması",
+      "erklaerung_tr": "Engel algılayınca hareketi durduran işlev."
+    },
+    {
+      "de": "LIN-Bus",
+      "tr": "LIN hattı",
+      "erklaerung_tr": "Küçük motor ve sensörler için basit ve ucuz veri hattı."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Warum schließt man die Kühlluftklappen?",
+      "frage_tr": "Hava klapeleri neden kapatılıyor?",
+      "antwort_de": "Weniger verwirbelte Luft im Motorraum senkt den Widerstand.",
+      "antwort_tr": "Motor bölmesinde daha az girdap hava direncini azaltıyor."
+    },
+    {
+      "frage_de": "Wann fährt der Spoiler des A7 aus?",
+      "frage_tr": "A7'nin spoyleri ne zaman açılıyor?",
+      "antwort_de": "Bei 120 km/h.",
+      "antwort_tr": "120 km/s'de."
+    },
+    {
+      "frage_de": "Wie ändert sich der Luftwiderstand bei doppeltem Tempo?",
+      "frage_tr": "Hız iki katına çıkınca hava direnci nasıl değişiyor?",
+      "antwort_de": "Er wird viermal so groß.",
+      "antwort_tr": "Dört katına çıkıyor."
+    },
+    {
+      "frage_de": "Welcher Zustand ist bei defekter Klappe sicher?",
+      "frage_tr": "Klape arızasında hangi durum güvenli?",
+      "antwort_de": "Offen, damit nichts überhitzt.",
+      "antwort_tr": "Açık, böylece hiçbir şey aşırı ısınmıyor."
+    },
+    {
+      "frage_de": "Was ist der Unterschied zwischen Klappe und Spoiler?",
+      "frage_tr": "Klape ile spoylerin farkı ne?",
+      "antwort_de": "Die Klappe senkt den Widerstand, der Spoiler verringert den Auftrieb.",
+      "antwort_tr": "Klape direnci azaltıyor, spoyler kaldırma kuvvetini."
+    }
+  ]
+}

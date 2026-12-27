@@ -1,0 +1,163 @@
+{
+  "id": "FUT-01",
+  "titel_de": "Konzept- und Showcars: Design, Mixed Reality und frühere Studien",
+  "titel_tr": "Konsept araçlar: tasarım, karma gerçeklik ve eski çalışmalar",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "Showcars zeigen Ideen, bevor es sie zu kaufen gibt. Die sphere-Studien von Audi denken das Auto vom Innenraum her, weil es selbst fahren soll. Der activesphere blendet Bedienung über eine Brille in den Raum ein. Ältere Studien wie duo, h-tron und e-tron quattro concept zeigten Hybrid, Wasserstoff und Elektroantrieb.",
+    "tr": "Konsept araçlar fikirleri satışa çıkmadan gösteriyor. Audi'nin sphere çalışmaları aracı iç mekândan başlayarak düşünüyor, çünkü araç kendisi gidecek. activesphere kullanımı bir gözlükle mekâna yansıtıyor. duo, h-tron ve e-tron quattro concept gibi eski çalışmalar hibrit, hidrojen ve elektrikli tahriki gösterdi."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Wozu dienen Showcars?",
+      "titel_tr": "Konsept araçlar ne işe yarar?",
+      "de": [
+        "Sie testen Reaktionen: Was gefällt, was ist verständlich, was geht zu weit?",
+        "Sie sind keine Kaufzusage. Manche Ideen kommen in Serie, andere verschwinden.",
+        "Beispiel Serie: Aus dem e-tron quattro concept von 2015 wurde 2018 der Audi e-tron, der erste vollelektrische Serien-Audi in dieser Klasse.",
+        "Beispiel Design: Der A6 Avant e-tron concept nahm das spätere Serienmodell deutlich vorweg."
+      ],
+      "tr": [
+        "Tepkileri ölçüyorlar: Ne beğeniliyor, ne anlaşılıyor, ne fazla ileri gidiyor?",
+        "Satış sözü değiller. Bazı fikirler seriye geçiyor, bazıları kayboluyor.",
+        "Seri örneği: 2015'teki e-tron quattro concept'ten 2018'de Audi e-tron çıktı; bu sınıftaki ilk tam elektrikli seri Audi.",
+        "Tasarım örneği: A6 Avant e-tron concept sonraki seri modeli açıkça önceden gösterdi."
+      ]
+    },
+    {
+      "titel_de": "Die sphere-Familie",
+      "titel_tr": "sphere ailesi",
+      "de": [
+        "grandsphere (2021): große Limousine. Beim autonomen Fahren (Level 4) verschwinden Lenkrad und Pedale, die Sitze lassen sich bis 60 Grad zurücklehnen.",
+        "urbansphere (2022): Raum für Megastädte mit 3,40 Metern Radstand, großer durchsichtiger OLED-Leinwand und Gestensteuerung.",
+        "activesphere (2023): Coupé, das hinten zur offenen Ladefläche für zwei E-Bikes wird. Über 600 km Reichweite, 800-Volt-Technik.",
+        "Gemeinsam: gegenläufig öffnende Türen ohne B-Säule. Der Innenraum ist wichtiger als die Fahrerposition."
+      ],
+      "tr": [
+        "grandsphere (2021): büyük sedan. Otonom sürüşte (seviye 4) direksiyon ve pedallar kayboluyor, koltuklar 60 dereceye kadar yatıyor.",
+        "urbansphere (2022): 3,40 metre dingil mesafesi, büyük şeffaf OLED perde ve hareketle kontrol ile mega kentler için bir mekân.",
+        "activesphere (2023): arkası iki e-bisiklet için açık kasaya dönüşen coupé. 600 km'den fazla menzil, 800 volt teknik.",
+        "Ortak nokta: B sütunu olmadan ters açılan kapılar. İç mekân sürücü konumundan daha önemli."
+      ]
+    },
+    {
+      "titel_de": "Mixed Reality im activesphere",
+      "titel_tr": "activesphere'de karma gerçeklik",
+      "de": [
+        "Vier Brillen liegen in einer Dachkonsole, eine pro Platz. Man sieht die echte Welt und darin digitale Objekte.",
+        "Die Brille vermisst den Innenraum auf Millimeter genau. So schwebt zum Beispiel ein Klimaregler scheinbar direkt über der Luftdüse.",
+        "Greift man danach, reagiert das Auto. Bildschirme können dadurch entfallen, der Innenraum wirkt leer und ruhig.",
+        "Jede Person sieht eigene Inhalte. Der Fahrer bekommt nur, was er zum Fahren braucht."
+      ],
+      "tr": [
+        "Tavandaki konsolda her koltuk için bir tane, dört gözlük var. Gerçek dünya ve içinde dijital nesneler görülüyor.",
+        "Gözlük iç mekânı milimetre hassasiyetinde ölçüyor. Böylece ör. klima ayarı havalandırmanın hemen üstünde duruyor gibi görünüyor.",
+        "Uzanınca araç tepki veriyor. Ekranlara gerek kalmayabiliyor, iç mekân boş ve sakin görünüyor.",
+        "Her kişi kendi içeriğini görüyor. Sürücüye sadece sürüş için gerekenler gösteriliyor."
+      ]
+    },
+    {
+      "titel_de": "Frühere Antriebsstudien",
+      "titel_tr": "Eski tahrik çalışmaları",
+      "de": [
+        "Audi duo (1989): Audi 100 Avant mit Benzinmotor vorn und 9-kW-Elektromotor hinten. 1997 folgte eine Kleinserie auf Basis des A4 Avant mit TDI und Stecker.",
+        "Damit war Audi beim Plug-in-Hybrid sehr früh, die Batterien waren aber schwer und schwach.",
+        "h-tron quattro concept (2016): Brennstoffzelle mit bis zu 110 kW, drei Wasserstofftanks mit 700 bar, bis zu 600 km Reichweite und rund vier Minuten Tanken.",
+        "R8 e-tron: Er erprobte den starken Elektroantrieb im Sportwagen."
+      ],
+      "tr": [
+        "Audi duo (1989): önde benzinli motor, arkada 9 kW'lık elektrik motoru olan Audi 100 Avant. 1997'de A4 Avant temelli, TDI'lı ve fişli küçük bir seri geldi.",
+        "Audi böylece plug-in hibritte çok erkendi, ama bataryalar ağır ve zayıftı.",
+        "h-tron quattro concept (2016): 110 kW'a kadar yakıt hücresi, 700 barda üç hidrojen tankı, 600 km'ye kadar menzil ve yaklaşık dört dakikada dolum.",
+        "R8 e-tron: Güçlü elektrikli tahriki spor otomobilde denedi."
+      ]
+    },
+    {
+      "titel_de": "Was wäre am HiL spannend?",
+      "titel_tr": "HiL'de ne ilginç olurdu?",
+      "de": [
+        "Übergabe: Das System fährt, dann klappt das Lenkrad aus. Der Mensch darf erst übernehmen, wenn es eingerastet ist und er aufmerksam ist.",
+        "Latenz der Brille: Das Auto fährt eine Kurve. Digitale Objekte müssen an ihrem Platz bleiben, sonst wird einem übel.",
+        "Gesten: Ein Winken zum Nachbarn darf nicht das Fenster öffnen.",
+        "Brennstoffzelle: Lastsprung simulieren. Die kleine Batterie muss überbrücken, bis die Zelle nachkommt.",
+        "Brille fällt aus: Alle wichtigen Funktionen brauchen einen zweiten Weg, etwa Sprache oder Tasten."
+      ],
+      "tr": [
+        "Devir: Sistem sürüyor, sonra direksiyon çıkıyor. İnsan ancak direksiyon yerine kilitlenince ve kendisi dikkatliyse devralmalı.",
+        "Gözlüğün gecikmesi: Araç viraj alıyor. Dijital nesneler yerinde kalmalı, yoksa mide bulanıyor.",
+        "Hareketler: Komşuya el sallamak camı açmamalı.",
+        "Yakıt hücresi: Yük sıçraması simüle ediliyor. Yakıt hücresi yetişene kadar küçük batarya köprü olmalı.",
+        "Gözlük bozuluyor: Bütün önemli fonksiyonların ikinci bir yolu olmalı, ör. ses veya düğme."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Showcar",
+      "tr": "Konsept araç",
+      "erklaerung_tr": "Fikirleri göstermek için yapılan, satılmayan araç."
+    },
+    {
+      "de": "Mixed Reality",
+      "tr": "Karma gerçeklik",
+      "erklaerung_tr": "Gerçek dünya ile dijital nesnelerin birlikte görülmesi."
+    },
+    {
+      "de": "Level 4",
+      "tr": "Seviye 4",
+      "erklaerung_tr": "Aracın belirli alanlarda tamamen kendisinin gitmesi."
+    },
+    {
+      "de": "Gestensteuerung",
+      "tr": "Hareketle kontrol",
+      "erklaerung_tr": "El hareketleriyle kullanma."
+    },
+    {
+      "de": "Brennstoffzelle",
+      "tr": "Yakıt hücresi",
+      "erklaerung_tr": "Hidrojen ve oksijenden elektrik üreten cihaz."
+    },
+    {
+      "de": "Kleinserie",
+      "tr": "Küçük seri",
+      "erklaerung_tr": "Az sayıda üretilen model."
+    },
+    {
+      "de": "Übergabe",
+      "tr": "Devir",
+      "erklaerung_tr": "Sürüşün sistemden insana (veya tersine) geçmesi."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Warum bauen Hersteller Showcars?",
+      "frage_tr": "Üreticiler neden konsept araç yapıyor?",
+      "antwort_de": "Um Ideen zu zeigen und Reaktionen zu testen.",
+      "antwort_tr": "Fikirleri göstermek ve tepkileri ölçmek için."
+    },
+    {
+      "frage_de": "Was ist Mixed Reality?",
+      "frage_tr": "Karma gerçeklik nedir?",
+      "antwort_de": "Digitale Objekte erscheinen in der echten Umgebung.",
+      "antwort_tr": "Dijital nesnelerin gerçek ortamda görünmesi."
+    },
+    {
+      "frage_de": "Was kann der activesphere am Heck?",
+      "frage_tr": "activesphere'in arkası ne yapabiliyor?",
+      "antwort_de": "Er verwandelt sich in eine offene Ladefläche für E-Bikes.",
+      "antwort_tr": "E-bisikletler için açık kasaya dönüşüyor."
+    },
+    {
+      "frage_de": "Was war am Audi duo besonders?",
+      "frage_tr": "Audi duo'nun özelliği neydi?",
+      "antwort_de": "Er war ein sehr früher Hybrid, 1997 sogar mit Stecker.",
+      "antwort_tr": "Çok erken bir hibritti, 1997'de fişliydi bile."
+    },
+    {
+      "frage_de": "Was ist bei der Übergabe vom autonomen Fahren wichtig?",
+      "frage_tr": "Otonom sürüşten devirde önemli olan ne?",
+      "antwort_de": "Lenkrad eingerastet und Mensch aufmerksam.",
+      "antwort_tr": "Direksiyonun kilitlenmiş ve insanın dikkatli olması."
+    }
+  ]
+}

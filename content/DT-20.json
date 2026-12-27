@@ -1,0 +1,163 @@
+{
+  "id": "DT-20",
+  "titel_de": "Sportdifferenzial, Torque Splitter und Dynamic Torque Control",
+  "titel_tr": "Spor diferansiyel, Torque Splitter ve Dynamic Torque Control",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "Diese drei Systeme verteilen die Antriebskraft aktiv zwischen linkem und rechtem Hinterrad. Mehr Kraft am kurvenäußeren Rad drückt das Auto in die Kurve. Das heißt Torque Vectoring. Sportdifferenzial, RS Torque Splitter und das elektrische Dynamic Torque Control im RS 5 lösen das technisch verschieden.",
+    "tr": "Bu üç sistem çekiş gücünü sol ve sağ arka tekerlek arasında aktif dağıtıyor. Virajın dışındaki tekerleğe daha fazla güç, aracı viraja itiyor. Buna torque vectoring deniyor. Spor diferansiyel, RS Torque Splitter ve RS 5'teki elektrikli Dynamic Torque Control bunu farklı tekniklerle yapıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Ein normales Differenzial gibt beiden Rädern gleich viel Kraft. In schnellen Kurven schiebt das Auto dann gern über die Vorderräder nach außen. Das nennt man Untersteuern.",
+        "Torque Vectoring gibt dem äußeren Hinterrad mehr Kraft. Das erzeugt ein Drehmoment um die Hochachse, wie beim Rudern mit nur einer Seite.",
+        "Droht das Heck auszubrechen, geht es auch andersherum: Mehr Kraft innen stabilisiert das Auto.",
+        "Vorteil gegenüber Bremseingriffen: Das Auto wird nicht langsamer, die Kraft wird nur anders verteilt."
+      ],
+      "tr": [
+        "Normal bir diferansiyel iki tekerleğe eşit güç veriyor. Hızlı virajda araç o zaman ön tekerlekler üzerinden dışarı kayma eğiliminde oluyor. Buna önden kayma deniyor.",
+        "Torque vectoring dıştaki arka tekerleğe daha fazla güç veriyor. Bu, aracı kendi ekseni etrafında döndürüyor; tek taraftan kürek çekmek gibi.",
+        "Arka kaymaya başlarsa tersi de mümkün: İçeriye daha fazla güç aracı dengeliyor.",
+        "Fren müdahalesine göre avantajı: Araç yavaşlamıyor, güç sadece farklı dağıtılıyor."
+      ]
+    },
+    {
+      "titel_de": "Sportdifferenzial",
+      "titel_tr": "Spor diferansiyel",
+      "de": [
+        "Eingeführt Ende 2008 im S4. Heute kennt man es aus größeren Sportmodellen, zum Beispiel dem SQ8.",
+        "Links und rechts vom normalen Differenzial sitzt je eine Überlagerungsstufe. Sie dreht 10 % schneller als die Antriebswelle.",
+        "Eine Lamellenkupplung im Ölbad verbindet diese schnellere Stufe mit dem Rad. Dadurch bekommt es zusätzliches Moment.",
+        "Der Unterschied zwischen den Rädern kann bis zu 1.800 Nm betragen. Die Reaktion dauert nur wenige Hundertstelsekunden."
+      ],
+      "tr": [
+        "2008 sonunda S4'te tanıtıldı. Bugün daha büyük spor modellerden biliniyor, ör. SQ8.",
+        "Normal diferansiyelin sağında ve solunda birer hızlandırma kademesi var. Tahrik milinden %10 daha hızlı dönüyor.",
+        "Yağ içindeki lamelli kavrama bu daha hızlı kademeyi tekerleğe bağlıyor. Tekerlek böylece ek tork alıyor.",
+        "Tekerlekler arasındaki fark 1.800 Nm'ye kadar çıkabiliyor. Tepki sadece saniyenin yüzde birkaçı kadar sürüyor."
+      ]
+    },
+    {
+      "titel_de": "RS Torque Splitter",
+      "titel_tr": "RS Torque Splitter",
+      "de": [
+        "Im RS 3 und seit 2024 auch im S3. Er ersetzt das Hinterachsdifferenzial komplett.",
+        "Jede hintere Antriebswelle hat eine eigene elektronisch geregelte Lamellenkupplung mit eigenem Steuergerät.",
+        "Schließt nur eine Kupplung, geht die ganze Kraft der Hinterachse auf dieses Rad, beim RS 3 bis zu 1.750 Nm.",
+        "So sind auf abgesperrter Strecke kontrollierte Drifts möglich."
+      ],
+      "tr": [
+        "RS 3'te ve 2024'ten beri S3'te de var. Arka aks diferansiyelinin tamamen yerine geçiyor.",
+        "Her arka tahrik milinin kendi kontrol ünitesiyle elektronik ayarlı kendi lamelli kavraması var.",
+        "Sadece bir kavrama kapanırsa arka aksın bütün gücü o tekerleğe gidiyor, RS 3'te 1.750 Nm'ye kadar.",
+        "Böylece kapalı pistte kontrollü drift mümkün."
+      ]
+    },
+    {
+      "titel_de": "Dynamic Torque Control im RS 5",
+      "titel_tr": "RS 5'te Dynamic Torque Control",
+      "de": [
+        "Der RS 5 von 2026 nutzt einen Hochvolt-Elektromotor im Hinterachsgetriebe. Audi nennt das eine Weltpremiere in der Serie.",
+        "Der wassergekühlte Motor hat nur 8 kW und 40 Nm. Ein Überlagerungsgetriebe macht daraus bis zu 2.000 Nm Unterschied zwischen den Rädern.",
+        "Er reagiert in etwa 15 Millisekunden, in beide Richtungen, auch ohne Gas und beim Bremsen.",
+        "Kurveneingang: Stabilität. Kurvenausgang: mehr Kraft außen, das Auto dreht sich in die Kurve."
+      ],
+      "tr": [
+        "2026 RS 5 arka aks şanzımanında yüksek voltajlı bir elektrik motoru kullanıyor. Audi bunu seri üretimde dünyada bir ilk olarak tanıtıyor.",
+        "Su soğutmalı motor sadece 8 kW ve 40 Nm. Bir bindirme dişlisi bundan tekerlekler arasında 2.000 Nm'ye kadar fark üretiyor.",
+        "Yaklaşık 15 milisaniyede tepki veriyor; iki yöne de, gazsız ve fren sırasında bile.",
+        "Viraj girişi: denge. Viraj çıkışı: dışarıya daha fazla güç, araç viraja dönüyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Stationäre Kreisfahrt: Kurve mit konstantem Radius, langsam schneller werden. Mit Torque Vectoring muss der nötige Lenkwinkel kleiner bleiben.",
+        "Reaktionszeit: Ein Sprung im Sollmoment, dann die Zeit bis zum Istmoment messen.",
+        "Zusammenspiel mit ESC: Während eines Eingriffs simuliert man starkes Übersteuern. Das Torque Vectoring darf nicht gegen das ESC arbeiten.",
+        "Falsche Seite: Eine vertauschte oder klemmende Kupplung wäre gefährlich. Der Fehler wird eingespeist, und das System muss auf neutral gehen.",
+        "Fahrmodi: comfort, dynamic und RS-Modi nacheinander einstellen. Die Verteilung muss sich sichtbar unterscheiden."
+      ],
+      "tr": [
+        "Sabit daire sürüşü: Sabit yarıçaplı viraj, hız yavaşça artıyor. Torque vectoring ile gereken direksiyon açısı daha küçük kalmalı.",
+        "Tepki süresi: Hedef torkta basamak veriliyor, gerçek torka kadar geçen süre ölçülüyor.",
+        "ESC ile uyum: Müdahale sırasında güçlü arkadan kayma simüle ediliyor. Torque vectoring ESC'ye karşı çalışmamalı.",
+        "Yanlış taraf: Karışmış veya takılmış bir kavrama tehlikeli olur. Hata veriliyor ve sistem nötr duruma geçmeli.",
+        "Sürüş modları: comfort, dynamic ve RS modları sırayla ayarlanıyor. Dağılım belirgin şekilde farklı olmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Torque Vectoring",
+      "tr": "Tork yönlendirme",
+      "erklaerung_tr": "Gücü tekerleklere farklı dağıtarak aracı döndürme."
+    },
+    {
+      "de": "Differenzial",
+      "tr": "Diferansiyel",
+      "erklaerung_tr": "Virajda iki tekerleğin farklı hızda dönmesini sağlayan dişli grubu."
+    },
+    {
+      "de": "Untersteuern",
+      "tr": "Önden kayma",
+      "erklaerung_tr": "Aracın direksiyona rağmen virajın dışına gitmesi."
+    },
+    {
+      "de": "Übersteuern",
+      "tr": "Arkadan kayma",
+      "erklaerung_tr": "Aracın arkasının virajdan dışarı savrulması."
+    },
+    {
+      "de": "Überlagerungsstufe",
+      "tr": "Hızlandırma kademesi",
+      "erklaerung_tr": "Tekerleğe ek hız ve tork verebilen dişli kademesi."
+    },
+    {
+      "de": "Hochachse",
+      "tr": "Dikey eksen",
+      "erklaerung_tr": "Aracın içinden yukarı doğru geçen hayali çizgi."
+    },
+    {
+      "de": "Kurvenäußeres Rad",
+      "tr": "Virajın dışındaki tekerlek",
+      "erklaerung_tr": "Virajda daha fazla yük ve tutunma olan tekerlek."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Was ist Torque Vectoring?",
+      "frage_tr": "Torque vectoring nedir?",
+      "antwort_de": "Die aktive, ungleiche Verteilung der Antriebskraft auf die Räder.",
+      "antwort_tr": "Çekiş gücünün tekerleklere aktif ve eşit olmayan dağıtımı."
+    },
+    {
+      "frage_de": "Was ist beim RS Torque Splitter anders als beim Sportdifferenzial?",
+      "frage_tr": "RS Torque Splitter spor diferansiyelden nasıl farklı?",
+      "antwort_de": "Er hat pro Hinterrad eine Kupplung und kein klassisches Differenzial.",
+      "antwort_tr": "Her arka tekerlek için bir kavraması var, klasik diferansiyeli yok."
+    },
+    {
+      "frage_de": "Wie macht ein Motor mit 40 Nm bis zu 2.000 Nm Unterschied?",
+      "frage_tr": "40 Nm'lik motor nasıl 2.000 Nm fark yaratıyor?",
+      "antwort_de": "Ein Überlagerungsgetriebe verstärkt sein Moment.",
+      "antwort_tr": "Bir bindirme dişlisi torkunu büyütüyor."
+    },
+    {
+      "frage_de": "Welches Rad bekommt gegen Untersteuern mehr Kraft?",
+      "frage_tr": "Önden kaymaya karşı hangi tekerlek daha çok güç alıyor?",
+      "antwort_de": "Das kurvenäußere Hinterrad.",
+      "antwort_tr": "Virajın dışındaki arka tekerlek."
+    },
+    {
+      "frage_de": "Was muss bei einer klemmenden Kupplung passieren?",
+      "frage_tr": "Kavrama takılırsa ne olmalı?",
+      "antwort_de": "Das System erkennt es, geht auf neutral und warnt.",
+      "antwort_tr": "Sistem bunu algılamalı, nötre geçmeli ve uyarmalı."
+    }
+  ]
+}

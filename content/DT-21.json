@@ -1,0 +1,165 @@
+{
+  "id": "DT-21",
+  "titel_de": "Erdgasantrieb g-tron (bivalent)",
+  "titel_tr": "Doğal gazlı tahrik g-tron (iki yakıtlı)",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "g-tron-Modelle fahren mit Erdgas (CNG) und haben zusätzlich einen Benzintank. Das Gas liegt mit 200 bar in leichten Verbundtanks. Ein elektronischer Regler senkt den Druck auf etwa 5 bis 9 bar. Ist das Gas fast leer, wechselt der Motor von selbst auf Benzin.",
+    "tr": "g-tron modelleri doğal gazla (CNG) gidiyor ve ek olarak benzin deposu var. Gaz 200 barda hafif kompozit tüplerde duruyor. Elektronik bir regülatör basıncı yaklaşık 5 ile 9 bara indiriyor. Gaz neredeyse bitince motor kendiliğinden benzine geçiyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Bivalent heißt: Der Motor kann zwei Kraftstoffe verbrennen. Erdgas ist die erste Wahl, Benzin ist die Reserve.",
+        "Erdgas besteht vor allem aus Methan. Es enthält pro Energie weniger Kohlenstoff als Benzin, deshalb entsteht beim Fahren weniger CO2.",
+        "Mit synthetischem Audi e-gas aus Ökostrom sah die Gesamtbilanz noch besser aus.",
+        "Der A3 Sportback g-tron kam 2013, der A4 Avant g-tron danach. Heute ist die Technik bei Neuwagen kaum noch zu finden, Audi setzt auf Elektroautos."
+      ],
+      "tr": [
+        "Bivalent, motorun iki yakıt yakabilmesi demek. Doğal gaz ilk tercih, benzin yedek.",
+        "Doğal gaz çoğunlukla metandan oluşuyor. Enerji başına benzinden daha az karbon içeriyor, bu yüzden sürüşte daha az CO2 çıkıyor.",
+        "Yeşil elektrikten üretilen sentetik Audi e-gas ile toplam bilanço daha da iyi görünüyordu.",
+        "A3 Sportback g-tron 2013'te, A4 Avant g-tron daha sonra geldi. Bugün bu teknik yeni araçlarda neredeyse hiç yok, Audi elektrikliye yöneliyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Tanks: innen gasdichtes Polyamid, in der Mitte Kohlefaser-Kunststoff, außen Glasfaser-Kunststoff. Beim A3 sind sie rund 70 % leichter als Stahlflaschen.",
+        "Mengen: Der A3 speichert rund 14 kg, der A4 Avant 19 kg Gas, jeweils bei 200 bar.",
+        "Druckregler: Er senkt den Druck in zwei Stufen. Bei wenig Last genügt niedriger Druck, bei viel Leistung wird er höher eingestellt.",
+        "Gasinjektoren blasen das Gas ins Saugrohr. Zündkerzen und Ventile sind an die trockene, heiße Verbrennung angepasst.",
+        "Methan ist sehr klopffest. Das erlaubt eine hohe Verdichtung und damit einen guten Wirkungsgrad."
+      ],
+      "tr": [
+        "Tüpler: içte gaz sızdırmaz poliamid, ortada karbon fiber takviyeli plastik, dışta cam elyaf takviyeli plastik. A3'te çelik tüplerden yaklaşık %70 daha hafif.",
+        "Miktarlar: A3 yaklaşık 14 kg, A4 Avant 19 kg gaz depoluyor; ikisinde de 200 barda.",
+        "Basınç regülatörü: Basıncı iki kademede düşürüyor. Az yükte düşük basınç yetiyor, yüksek güçte daha yükseğe ayarlanıyor.",
+        "Gaz enjektörleri gazı emme manifolduna üflüyor. Bujiler ve supaplar kuru ve sıcak yanmaya uyarlanmış.",
+        "Metan vuruntuya çok dayanıklı. Bu yüksek sıkıştırmaya, dolayısıyla iyi verime izin veriyor."
+      ]
+    },
+    {
+      "titel_de": "Bedienung und Reichweite",
+      "titel_tr": "Kullanım ve menzil",
+      "de": [
+        "Getankt wird an CNG-Zapfsäulen, der Anschluss liegt neben dem Benzinstutzen. Das dauert ähnlich lange wie Benzintanken.",
+        "Der Fahrer muss nicht umschalten. Unter etwa 10 bar Restdruck, also rund 0,6 kg, wechselt der Motor auf Benzin.",
+        "Reichweite des A3 nach altem Messzyklus: über 400 km mit Gas, dazu etwa 900 km mit Benzin. Beim A4 waren es über 500 plus 450 km.",
+        "Zwei Anzeigen im Kombiinstrument zeigen Gas- und Benzinstand getrennt."
+      ],
+      "tr": [
+        "Yakıt CNG pompalarında alınıyor, bağlantı benzin girişinin yanında. Benzin almak kadar sürüyor.",
+        "Sürücünün geçiş yapması gerekmiyor. Yaklaşık 10 barın, yani 0,6 kg'ın altında motor benzine geçiyor.",
+        "A3'ün eski ölçüm döngüsüne göre menzili: gazla 400 km'den fazla, ayrıca benzinle yaklaşık 900 km. A4'te 500'den fazla artı 450 km.",
+        "Gösterge tablosundaki iki gösterge gaz ve benzin seviyesini ayrı gösteriyor."
+      ]
+    },
+    {
+      "titel_de": "Sicherheit und beteiligte Systeme",
+      "titel_tr": "Güvenlik ve dahil olan sistemler",
+      "de": [
+        "Jeder Tank hat ein elektrisches Absperrventil. Motor aus oder Unfall heißt: Ventil zu.",
+        "Eine Thermosicherung lässt das Gas bei Feuer kontrolliert ab, damit der Tank nicht platzt.",
+        "Das Motorsteuergerät regelt Gasdruck, Einblasmenge, Zündung und den Wechsel der Kraftstoffe.",
+        "Das Airbagsteuergerät meldet einen Crash, daraufhin schließen die Ventile."
+      ],
+      "tr": [
+        "Her tüpte elektrikli bir kapatma valfi var. Motor kapalı veya kaza varsa valf kapanıyor.",
+        "Bir ısı sigortası yangında gazı kontrollü boşaltıyor, böylece tüp patlamıyor.",
+        "Motor kontrol ünitesi gaz basıncını, üflenen miktarı, ateşlemeyi ve yakıt geçişini ayarlıyor.",
+        "Airbag kontrol ünitesi kazayı bildiriyor, bunun üzerine valfler kapanıyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Kraftstoffwechsel: Tankdruck im Modell langsam von 20 auf 5 bar senken. Der Wechsel muss bei der Grenze kommen, ohne Aussetzer im Drehmoment.",
+        "Druckregelung: Lastsprung von Leerlauf auf Vollgas. Der Gasdruck hinter dem Regler muss schnell folgen und darf nicht überschwingen.",
+        "Undichtigkeit: Der Druck fällt, obwohl der Motor steht. Das Steuergerät muss das erkennen und die Ventile geschlossen halten.",
+        "Kaltstart bei minus 20 °C: Je nach Auslegung startet der Motor zuerst mit Benzin und wechselt später auf Gas.",
+        "Crashsignal senden: Die Absperrventile müssen sofort stromlos und damit zu sein."
+      ],
+      "tr": [
+        "Yakıt geçişi: Modelde tüp basıncı yavaşça 20'den 5 bara düşürülüyor. Geçiş sınırda olmalı, torkta kesinti olmamalı.",
+        "Basınç ayarı: Rölantiden tam gaza yük sıçraması. Regülatör sonrası gaz basıncı hızla izlemeli ve aşmamalı.",
+        "Sızıntı: Motor dururken basınç düşüyor. Kontrol ünitesi bunu algılamalı ve valfleri kapalı tutmalı.",
+        "Eksi 20 °C'de soğuk çalıştırma: Tasarıma göre motor önce benzinle çalışıyor, sonra gaza geçiyor.",
+        "Kaza sinyali gönderme: Kapatma valfleri hemen akımsız, yani kapalı olmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Bivalent",
+      "tr": "İki yakıtlı",
+      "erklaerung_tr": "Motorun iki farklı yakıtla çalışabilmesi."
+    },
+    {
+      "de": "CNG",
+      "tr": "Sıkıştırılmış doğal gaz",
+      "erklaerung_tr": "Yüksek basınçta depolanan doğal gaz (LPG'den farklı)."
+    },
+    {
+      "de": "Druckregler",
+      "tr": "Basınç regülatörü",
+      "erklaerung_tr": "Yüksek tüp basıncını motora uygun değere düşüren parça."
+    },
+    {
+      "de": "Klopffestigkeit",
+      "tr": "Vuruntu dayanımı",
+      "erklaerung_tr": "Yakıtın kendiliğinden erken yanmaya karşı direnci."
+    },
+    {
+      "de": "Absperrventil",
+      "tr": "Kapatma valfi",
+      "erklaerung_tr": "Tüpten gaz çıkışını kesen elektrikli valf."
+    },
+    {
+      "de": "Thermosicherung",
+      "tr": "Isı sigortası",
+      "erklaerung_tr": "Yangında tüpteki gazı kontrollü boşaltan güvenlik parçası."
+    },
+    {
+      "de": "Einblasen",
+      "tr": "Üfleme",
+      "erklaerung_tr": "Gazın enjektörle motora verilmesi."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Was bedeutet bivalent?",
+      "frage_tr": "Bivalent ne demek?",
+      "antwort_de": "Der Motor kann mit zwei Kraftstoffen laufen, hier Erdgas und Benzin.",
+      "antwort_tr": "Motor iki yakıtla çalışabiliyor, burada doğal gaz ve benzin."
+    },
+    {
+      "frage_de": "Mit welchem Druck liegt das Gas im Tank?",
+      "frage_tr": "Gaz tüpte hangi basınçta?",
+      "antwort_de": "Mit 200 bar.",
+      "antwort_tr": "200 barda."
+    },
+    {
+      "frage_de": "Wann wechselt der Motor auf Benzin?",
+      "frage_tr": "Motor ne zaman benzine geçiyor?",
+      "antwort_de": "Unter etwa 10 bar, das sind rund 0,6 kg Restgas.",
+      "antwort_tr": "Yaklaşık 10 barın altında, yani 0,6 kg gaz kalınca."
+    },
+    {
+      "frage_de": "Warum ist Methan gut für einen hohen Wirkungsgrad?",
+      "frage_tr": "Metan neden yüksek verim için iyi?",
+      "antwort_de": "Es ist klopffest und erlaubt eine hohe Verdichtung.",
+      "antwort_tr": "Vuruntuya dayanıklı ve yüksek sıkıştırmaya izin veriyor."
+    },
+    {
+      "frage_de": "Was passiert bei einem Unfall?",
+      "frage_tr": "Kazada ne oluyor?",
+      "antwort_de": "Die Absperrventile an den Tanks schließen sofort.",
+      "antwort_tr": "Tüplerdeki kapatma valfleri hemen kapanıyor."
+    }
+  ]
+}

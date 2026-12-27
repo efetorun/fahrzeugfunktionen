@@ -1,0 +1,165 @@
+{
+  "id": "DT-17",
+  "titel_de": "Schaltgetriebe und Getriebewirkungsgrad",
+  "titel_tr": "Düz şanzıman ve şanzıman verimi",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "Beim Schaltgetriebe wählt der Fahrer den Gang selbst und trennt den Motor mit dem Kupplungspedal. Das ist einfach, leicht und effizient. Jedes Getriebe verliert Energie durch Reibung und kaltes Öl. Audi senkt das mit großer Spreizung, vorgewärmtem Öl und leichteren Teilen.",
+    "tr": "Düz şanzımanda sürücü vitesi kendisi seçiyor ve motoru debriyaj pedalıyla ayırıyor. Bu basit, hafif ve verimli. Her şanzıman sürtünme ve soğuk yağ yüzünden enerji kaybediyor. Audi bunu geniş oran aralığı, önceden ısıtılan yağ ve daha hafif parçalarla azaltıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Warum braucht man Gänge?",
+      "titel_tr": "Vitese neden gerek var?",
+      "de": [
+        "Ein Verbrennungsmotor arbeitet nur zwischen etwa 800 und 6.500 Umdrehungen. Die Räder drehen aber von null bis sehr schnell.",
+        "Kleiner Gang: viel Kraft, wenig Tempo. Hoher Gang: wenig Kraft, viel Tempo bei niedriger Drehzahl.",
+        "Das ist wie beim Fahrrad: am Berg der leichte Gang, in der Ebene der schwere.",
+        "Handschaltgetriebe hatten bei Audi meist sechs, in kleinen Modellen auch fünf Gänge. In neuen Modellen sind sie selten geworden."
+      ],
+      "tr": [
+        "İçten yanmalı motor sadece yaklaşık 800 ile 6.500 devir arasında çalışıyor. Tekerlekler ise sıfırdan çok hızlıya kadar dönüyor.",
+        "Düşük vites: çok kuvvet, az hız. Yüksek vites: az kuvvet, düşük devirde yüksek hız.",
+        "Bisiklet gibi: yokuşta hafif vites, düzde ağır vites.",
+        "Audi'de düz şanzımanlar genelde altı, küçük modellerde beş vitesliydi. Yeni modellerde artık nadir."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Kupplung: Eine Scheibe wird zwischen Schwungrad und Druckplatte geklemmt. Tritt man das Pedal, ist der Motor vom Getriebe getrennt.",
+        "Alle Zahnradpaare greifen ständig ineinander. Geschaltet wird, indem eine Hülse eines davon fest mit der Welle verbindet.",
+        "Synchronring: Er wirkt wie eine kleine Reibbremse und gleicht die Drehzahlen an. Ohne ihn würde es krachen.",
+        "Drehmomentgrenze: Eine Variante für längs eingebaute Motoren verträgt bis zu 350 Nm. Für stärkere Diesel gibt es eine kräftigere."
+      ],
+      "tr": [
+        "Debriyaj: Bir disk volan ile baskı plakası arasında sıkışıyor. Pedala basınca motor şanzımandan ayrılıyor.",
+        "Bütün dişli çiftleri sürekli birbirine geçmiş durumda. Vites, bir kovanın bunlardan birini mile sabitlemesiyle değişiyor.",
+        "Senkromeç halkası: Küçük bir sürtünme freni gibi çalışıp devirleri eşitliyor. O olmasa dişliler gıcırdar.",
+        "Tork sınırı: Boylamasına motorlar için bir sürüm 350 Nm'ye kadar dayanıyor. Daha güçlü dizeller için daha sağlamı var."
+      ]
+    },
+    {
+      "titel_de": "Wo geht Energie verloren und was hilft?",
+      "titel_tr": "Enerji nerede kayboluyor, ne yardımcı oluyor?",
+      "de": [
+        "Verluste: Zahnräder und Lager reiben, das Öl wird umgerührt, Dichtungen bremsen.",
+        "Spreizung ist das Verhältnis zwischen kleinstem und größtem Gang. Eine große Spreizung erlaubt gutes Anfahren und zugleich niedrige Drehzahl auf der Autobahn.",
+        "Downspeeding: lange Gänge und starke Motoren bei niedriger Drehzahl. Das spart Kraftstoff.",
+        "Kaltes Öl ist zäh. Ist der Motor warm, wärmt sein Kühlwasser das Getriebeöl mit auf.",
+        "Vorausschau: Automatikgetriebe können Navigationsdaten nutzen und vor einer Kurve unnötige Schaltungen vermeiden."
+      ],
+      "tr": [
+        "Kayıplar: Dişliler ve yataklar sürtünüyor, yağ çalkalanıyor, contalar frenliyor.",
+        "Oran aralığı, en küçük ve en büyük vites arasındaki oran. Geniş aralık hem iyi kalkışa hem otoyolda düşük devre izin veriyor.",
+        "Downspeeding: uzun vitesler ve düşük devirde güçlü motorlar. Bu yakıt kazandırıyor.",
+        "Soğuk yağ koyu. Motor ısınınca soğutma suyu şanzıman yağını da ısıtıyor.",
+        "Öngörü: Otomatik şanzımanlar navigasyon verisini kullanıp virajdan önce gereksiz vites değişimini önleyebiliyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Kupplungspedalschalter und Gangsensor: Sie sagen dem Motor, ob gerade geschaltet wird.",
+        "Motorsteuergerät: hält die Drehzahl beim Anfahren und kann beim Schalten kurz Gas geben oder wegnehmen.",
+        "Start-Stopp: Der Motor geht nur aus, wenn der Leerlauf eingelegt und die Kupplung losgelassen ist.",
+        "Schaltempfehlung im Kombiinstrument: zeigt den sparsamen Gang."
+      ],
+      "tr": [
+        "Debriyaj pedal anahtarı ve vites sensörü: Motora vites değiştirilip değiştirilmediğini söylüyorlar.",
+        "Motor kontrol ünitesi: kalkışta devri koruyor ve vites değişiminde kısa süre gaz verip kesebiliyor.",
+        "Start-stop: Motor sadece vites boşta ve debriyaj bırakılmışken duruyor.",
+        "Gösterge tablosunda vites önerisi: tasarruflu vitesi gösteriyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Schaltvorgang simulieren: Pedal treten, Leerlauf, nächster Gang, Pedal loslassen. Der Motor darf nicht hochdrehen oder absterben.",
+        "Start-Stopp-Logik: Bei eingelegtem Gang ohne getretene Kupplung darf der Motor nicht starten.",
+        "Schaltempfehlung: konstante Fahrt bei 70 km/h im dritten Gang. Es muss die Empfehlung für einen höheren Gang kommen.",
+        "Pedalschalter defekt: Er meldet dauernd \"getreten\". Tempomat und Start-Stopp müssen sicher reagieren.",
+        "Unplausibler Gang: Drehzahl und Tempo passen nicht zum gemeldeten Gang. Das Steuergerät soll es bemerken."
+      ],
+      "tr": [
+        "Vites değişimini simüle etme: Pedala bas, boş, sonraki vites, pedalı bırak. Motor aşırı devirlenmemeli veya stop etmemeli.",
+        "Start-stop mantığı: Vites takılı ve debriyaja basılmamışken motor çalışmamalı.",
+        "Vites önerisi: üçüncü viteste sabit 70 km/s. Daha yüksek vites önerisi gelmeli.",
+        "Arızalı pedal anahtarı: Sürekli \"basılı\" bildiriyor. Hız sabitleyici ve start-stop güvenli tepki vermeli.",
+        "Tutarsız vites: Devir ve hız bildirilen vitese uymuyor. Kontrol ünitesi bunu fark etmeli."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Schaltgetriebe",
+      "tr": "Düz (manuel) şanzıman",
+      "erklaerung_tr": "Vitesi sürücünün elle değiştirdiği şanzıman."
+    },
+    {
+      "de": "Kupplung",
+      "tr": "Debriyaj",
+      "erklaerung_tr": "Motoru şanzımana bağlayan ve ayıran parça."
+    },
+    {
+      "de": "Synchronring",
+      "tr": "Senkromeç halkası",
+      "erklaerung_tr": "Vites geçişinde devirleri eşitleyen halka."
+    },
+    {
+      "de": "Spreizung",
+      "tr": "Oran aralığı",
+      "erklaerung_tr": "En küçük ve en büyük vites arasındaki oran."
+    },
+    {
+      "de": "Übersetzung",
+      "tr": "Çevrim oranı",
+      "erklaerung_tr": "Motor devrinin tekerlek devrine oranı."
+    },
+    {
+      "de": "Downspeeding",
+      "tr": "Devir düşürme",
+      "erklaerung_tr": "Aynı hızı daha düşük motor devriyle gitme."
+    },
+    {
+      "de": "Schwungrad",
+      "tr": "Volan",
+      "erklaerung_tr": "Motorun dönüşünü düzgünleştiren ağır disk."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Warum braucht ein Verbrennungsmotor ein Getriebe?",
+      "frage_tr": "İçten yanmalı motor neden şanzımana ihtiyaç duyuyor?",
+      "antwort_de": "Er arbeitet nur in einem begrenzten Drehzahlbereich.",
+      "antwort_tr": "Sadece sınırlı bir devir aralığında çalışıyor."
+    },
+    {
+      "frage_de": "Was macht der Synchronring?",
+      "frage_tr": "Senkromeç halkası ne yapıyor?",
+      "antwort_de": "Er gleicht die Drehzahlen vor dem Einrasten an.",
+      "antwort_tr": "Dişli kavramadan önce devirleri eşitliyor."
+    },
+    {
+      "frage_de": "Was ist die Spreizung?",
+      "frage_tr": "Oran aralığı nedir?",
+      "antwort_de": "Das Verhältnis zwischen kleinstem und größtem Gang.",
+      "antwort_tr": "En küçük ile en büyük vites arasındaki oran."
+    },
+    {
+      "frage_de": "Warum wärmt man das Getriebeöl vor?",
+      "frage_tr": "Şanzıman yağı neden ısıtılıyor?",
+      "antwort_de": "Warmes Öl ist dünner und reibt weniger.",
+      "antwort_tr": "Sıcak yağ daha ince ve daha az sürtünüyor."
+    },
+    {
+      "frage_de": "Wann darf Start-Stopp den Motor ausschalten?",
+      "frage_tr": "Start-stop motoru ne zaman kapatabilir?",
+      "antwort_de": "Im Leerlauf bei losgelassener Kupplung.",
+      "antwort_tr": "Vites boşta ve debriyaj bırakılmışken."
+    }
+  ]
+}

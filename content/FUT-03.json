@@ -1,0 +1,165 @@
+{
+  "id": "FUT-03",
+  "titel_de": "Kraftstoffe, Rennsport, Ökobilanz und Mobilitätsprojekte",
+  "titel_tr": "Yakıtlar, yarış, ekolojik bilanço ve mobilite projeleri",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "Hier geht es um Themen rund ums Auto: synthetische Kraftstoffe aus Ökostrom (e-gas, e-diesel), den Rennwagen R18 als Labor für Hybridtechnik, die Ökobilanz über das ganze Autoleben und Ideen für die Stadt. Vieles davon ist Geschichte, erklärt aber, wie Audi zum Elektroantrieb kam.",
+    "tr": "Burada aracın çevresindeki konular var: yeşil elektrikten sentetik yakıtlar (e-gas, e-diesel), hibrit teknik için laboratuvar olan R18 yarış aracı, aracın bütün ömrünü kapsayan ekolojik bilanço ve şehir için fikirler. Çoğu artık tarih, ama Audi'nin elektrikli tahrike nasıl geldiğini anlatıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Synthetische Kraftstoffe",
+      "titel_tr": "Sentetik yakıtlar",
+      "de": [
+        "Idee: Beim Herstellen wird so viel CO2 gebunden, wie später beim Fahren frei wird.",
+        "e-gas (Werlte, ab 2013): Ökostrom spaltet Wasser in Wasserstoff und Sauerstoff. Wasserstoff und CO2 werden zu Methan, also künstlichem Erdgas.",
+        "Geplant waren rund 1.000 Tonnen im Jahr, genug für 1.500 A3 g-tron mit je 15.000 km. Dabei werden etwa 2.800 Tonnen CO2 gebunden.",
+        "e-diesel und e-ethanol: Mikroorganismen sollten mit Sonnenlicht, Wasser und CO2 direkt Kraftstoff erzeugen. Das blieb ein Forschungsprojekt.",
+        "Grenze: Bei jeder Umwandlung geht Energie verloren. Im Elektroauto fährt derselbe Strom deutlich weiter."
+      ],
+      "tr": [
+        "Fikir: Üretimde, sonra sürüşte çıkacak kadar CO2 bağlanıyor.",
+        "e-gas (Werlte, 2013'ten itibaren): Yeşil elektrik suyu hidrojen ve oksijene ayırıyor. Hidrojen ve CO2 metana, yani yapay doğal gaza dönüşüyor.",
+        "Yılda yaklaşık 1.000 ton planlandı; her biri 15.000 km giden 1.500 A3 g-tron'a yetiyor. Yaklaşık 2.800 ton CO2 bağlanıyor.",
+        "e-diesel ve e-ethanol: Mikroorganizmalar güneş ışığı, su ve CO2 ile doğrudan yakıt üretecekti. Bu bir araştırma projesi olarak kaldı.",
+        "Sınır: Her dönüşümde enerji kayboluyor. Aynı elektrikle elektrikli araç belirgin şekilde daha uzağa gidiyor."
+      ]
+    },
+    {
+      "titel_de": "Rennsport als Labor: Audi R18",
+      "titel_tr": "Laboratuvar olarak yarış: Audi R18",
+      "de": [
+        "Der R18 e-tron quattro fuhr in Le Mans und in der Langstrecken-WM: ein V6 TDI hinten, ein Elektromotor vorn.",
+        "2012 gewann er als erster Hybrid die 24 Stunden von Le Mans.",
+        "Bremsenergie wurde in einem Schwungrad gespeichert, 2015 bis zu 700 kJ. 2016 kam stattdessen eine Batterie.",
+        "Von 2006 bis 2014 sank der Verbrauch der Audi-Rennwagen um 38 %, trotz besserer Rundenzeiten.",
+        "Ende 2016 stieg Audi aus dem Langstreckensport aus."
+      ],
+      "tr": [
+        "R18 e-tron quattro Le Mans'ta ve dayanıklılık şampiyonasında yarıştı: arkada V6 TDI, önde elektrik motoru.",
+        "2012'de Le Mans 24 Saat'i kazanan ilk hibrit oldu.",
+        "Fren enerjisi bir volanda depolanıyordu, 2015'te 700 kJ'ye kadar. 2016'da onun yerine batarya geldi.",
+        "2006'dan 2014'e Audi yarış araçlarının tüketimi %38 düştü, üstelik tur süreleri iyileşti.",
+        "Audi 2016 sonunda dayanıklılık yarışlarından çekildi."
+      ]
+    },
+    {
+      "titel_de": "Ökobilanz",
+      "titel_tr": "Ekolojik bilanço",
+      "de": [
+        "Sie zählt alles: Rohstoffe, Produktion, Nutzung und Recycling. Die Regeln stehen in der ISO 14040.",
+        "Beim Verbrenner entstehen rund 80 % der Emissionen beim Fahren.",
+        "Beim Elektroauto verschiebt sich das: mehr in der Produktion, vor allem bei der Batterie, weniger beim Fahren mit Ökostrom.",
+        "Hebel: leichter bauen, Aluminium wiederverwenden, Ökostrom im Werk und an der Ladesäule."
+      ],
+      "tr": [
+        "Her şeyi sayıyor: ham madde, üretim, kullanım ve geri dönüşüm. Kuralları ISO 14040'ta.",
+        "İçten yanmalıda emisyonların yaklaşık %80'i sürüşte oluşuyor.",
+        "Elektriklide bu değişiyor: üretimde, özellikle bataryada daha fazla; yeşil elektrikle sürüşte daha az.",
+        "Çözümler: daha hafif yapmak, alüminyumu yeniden kullanmak, fabrikada ve şarjda yeşil elektrik."
+      ]
+    },
+    {
+      "titel_de": "Mobilität in der Stadt",
+      "titel_tr": "Şehirde mobilite",
+      "de": [
+        "Audi Urban Future Award (ab 2010): Architekten entwarfen Ideen für den Verkehr in Großstädten, dotiert mit 100.000 Euro.",
+        "Audi e-bike Wörthersee (2012): Studie aus Kohlefaser mit 2,3-kW-Motor und bis zu 70 km Reichweite.",
+        "Der Gedanke dahinter: Das Auto ist nur ein Teil der Reise. Parken, Bahn und Fahrrad gehören dazu.",
+        "Einige Themen leben weiter, etwa Ampelinformation und automatisches Parken."
+      ],
+      "tr": [
+        "Audi Urban Future Award (2010'dan itibaren): Mimarlar büyük şehirlerin trafiği için fikir geliştirdi, ödül 100.000 avroydu.",
+        "Audi e-bike Wörthersee (2012): 2,3 kW motorlu ve 70 km'ye kadar menzilli, karbon fiber bir çalışma.",
+        "Arkasındaki düşünce: Araç yolculuğun sadece bir parçası. Park, tren ve bisiklet de dahil.",
+        "Bazı konular devam ediyor, ör. trafik ışığı bilgisi ve otomatik park."
+      ]
+    },
+    {
+      "titel_de": "Was bedeutet das für den HiL-Test?",
+      "titel_tr": "HiL testi için ne anlama geliyor?",
+      "de": [
+        "Kraftstoffqualität: Das Motorsteuergerät muss sich an unterschiedliche Kraftstoffe anpassen. Man ändert im Modell Heizwert und Klopffestigkeit.",
+        "Hybrid wie im R18: Bremsen, speichern, boosten. Im Modell prüft man, ob die Energiebilanz stimmt.",
+        "Energiegrenze: Im Rennen war die Energie pro Runde begrenzt. Ähnlich begrenzt ein Serienauto die Leistung bei leerer Batterie.",
+        "HiL spart selbst Emissionen: Viele Testkilometer finden im Rechner statt auf der Straße statt."
+      ],
+      "tr": [
+        "Yakıt kalitesi: Motor kontrol ünitesi farklı yakıtlara uyum sağlamalı. Modelde ısıl değer ve vuruntu dayanımı değiştiriliyor.",
+        "R18'deki gibi hibrit: frenle, depola, güç ver. Modelde enerji hesabının doğruluğu kontrol ediliyor.",
+        "Enerji sınırı: Yarışta tur başına enerji sınırlıydı. Seri araç da batarya boşken gücü benzer şekilde sınırlıyor.",
+        "HiL'in kendisi de emisyon azaltıyor: Birçok test kilometresi yolda değil bilgisayarda yapılıyor."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Synthetischer Kraftstoff",
+      "tr": "Sentetik yakıt",
+      "erklaerung_tr": "Elektrik, su ve CO2'den üretilen yakıt."
+    },
+    {
+      "de": "Elektrolyse",
+      "tr": "Elektroliz",
+      "erklaerung_tr": "Suyu elektrikle hidrojen ve oksijene ayırma."
+    },
+    {
+      "de": "Methanisierung",
+      "tr": "Metanlaştırma",
+      "erklaerung_tr": "Hidrojen ve CO2'den metan üretme."
+    },
+    {
+      "de": "Schwungradspeicher",
+      "tr": "Volan depolama",
+      "erklaerung_tr": "Enerjiyi hızlı dönen bir kütlede saklama."
+    },
+    {
+      "de": "Ökobilanz",
+      "tr": "Ekolojik bilanço (LCA)",
+      "erklaerung_tr": "Ürünün bütün ömründeki çevre etkisinin hesabı."
+    },
+    {
+      "de": "Nutzungsphase",
+      "tr": "Kullanım aşaması",
+      "erklaerung_tr": "Aracın sürüldüğü dönem."
+    },
+    {
+      "de": "Sekundäraluminium",
+      "tr": "İkincil alüminyum",
+      "erklaerung_tr": "Geri dönüştürülmüş alüminyum."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Wie entsteht e-gas?",
+      "frage_tr": "e-gas nasıl oluşuyor?",
+      "antwort_de": "Ökostrom macht Wasserstoff, daraus wird mit CO2 Methan.",
+      "antwort_tr": "Yeşil elektrik hidrojen üretiyor, bu CO2 ile metana dönüşüyor."
+    },
+    {
+      "frage_de": "Was gelang dem R18 im Jahr 2012?",
+      "frage_tr": "R18 2012'de ne başardı?",
+      "antwort_de": "Er gewann als erster Hybrid in Le Mans.",
+      "antwort_tr": "Le Mans'ı kazanan ilk hibrit oldu."
+    },
+    {
+      "frage_de": "Wo speicherte der R18 die Bremsenergie zuerst?",
+      "frage_tr": "R18 fren enerjisini önce nerede depoladı?",
+      "antwort_de": "In einem Schwungrad, ab 2016 in einer Batterie.",
+      "antwort_tr": "Bir volanda, 2016'dan itibaren bataryada."
+    },
+    {
+      "frage_de": "Was umfasst eine Ökobilanz?",
+      "frage_tr": "Ekolojik bilanço neleri kapsıyor?",
+      "antwort_de": "Rohstoffe, Produktion, Nutzung und Recycling.",
+      "antwort_tr": "Ham madde, üretim, kullanım ve geri dönüşüm."
+    },
+    {
+      "frage_de": "Was ist der Nachteil synthetischer Kraftstoffe?",
+      "frage_tr": "Sentetik yakıtların dezavantajı ne?",
+      "antwort_de": "Durch viele Umwandlungen geht viel Energie verloren.",
+      "antwort_tr": "Birçok dönüşümde çok enerji kayboluyor."
+    }
+  ]
+}

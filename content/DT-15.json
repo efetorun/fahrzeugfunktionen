@@ -1,0 +1,174 @@
+{
+  "id": "DT-15",
+  "titel_de": "Motormechanik und Grundprinzipien (Turbo, Einspritzung, Ausgleichswellen, Reibung)",
+  "titel_tr": "Motor mekaniği ve temel ilkeler (turbo, püskürtme, denge milleri, sürtünme)",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "Diese Seite erklärt die Grundlagen von Benzin- und Dieselmotor. TFSI heißt Benzin-Direkteinspritzung mit Aufladung, TDI Diesel-Direkteinspritzung mit Turbolader. Turbolader pressen mehr Luft in den Zylinder, Hochdruck verteilt den Kraftstoff fein, Ausgleichswellen beruhigen den Lauf, und weniger Reibung spart Kraftstoff.",
+    "tr": "Bu sayfa benzinli ve dizel motorun temellerini anlatıyor. TFSI, aşırı beslemeli benzin direkt püskürtme; TDI, turbolu dizel direkt püskürtme demek. Turbolar silindire daha fazla hava basıyor, yüksek basınç yakıtı ince dağıtıyor, denge milleri çalışmayı sakinleştiriyor ve az sürtünme yakıt kazandırıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Otto- und Dieselprinzip",
+      "titel_tr": "Benzinli ve dizel ilkesi",
+      "de": [
+        "Vier Takte: ansaugen, verdichten, arbeiten, ausstoßen. Nur im dritten Takt entsteht Kraft.",
+        "Benziner (TFSI): Eine Zündkerze zündet das Gemisch. Für 1 kg Benzin braucht man etwa 14,7 kg Luft.",
+        "Diesel (TDI): Die Luft wird so stark verdichtet, dass der eingespritzte Diesel von selbst zündet. Er läuft mit Luftüberschuss.",
+        "Direkteinspritzung kühlt den Brennraum. Der Benziner neigt weniger zum Klopfen und darf höher verdichten.",
+        "Audi kombinierte Aufladung und Benzin-Direkteinspritzung 2004 als erster Hersteller in Serie."
+      ],
+      "tr": [
+        "Dört zaman: emme, sıkıştırma, iş, egzoz. Güç sadece üçüncü zamanda oluşuyor.",
+        "Benzinli (TFSI): Karışımı buji ateşliyor. 1 kg benzin için yaklaşık 14,7 kg hava gerekiyor.",
+        "Dizel (TDI): Hava o kadar çok sıkıştırılıyor ki püskürtülen dizel kendiliğinden tutuşuyor. Fazla hava ile çalışıyor.",
+        "Direkt püskürtme yanma odasını soğutuyor. Benzinli motor vuruntuya daha az eğilimli oluyor ve daha çok sıkıştırabiliyor.",
+        "Audi 2004'te aşırı besleme ile benzin direkt püskürtmeyi seri üretimde birleştiren ilk üretici oldu."
+      ]
+    },
+    {
+      "titel_de": "Mehr Luft: Aufladung",
+      "titel_tr": "Daha fazla hava: aşırı besleme",
+      "de": [
+        "Abgasturbolader: Das Abgas treibt eine Turbine an, mit bis zu 200.000 Umdrehungen pro Minute. Auf der gleichen Welle verdichtet ein Rad die frische Luft.",
+        "Wastegate: Eine Klappe lässt überschüssiges Abgas an der Turbine vorbei, damit der Druck nicht zu hoch wird.",
+        "VTG beim TDI: Verstellbare Schaufeln verengen bei wenig Abgas den Weg. Das Gas trifft schneller auf, der Druck kommt früher.",
+        "Kompressor: Ihn treibt der Motor direkt über einen Riemen an. Er reagiert sofort, kostet aber selbst Leistung.",
+        "Ladeluftkühler: Verdichtete Luft ist heiß. Gekühlt passt mehr Sauerstoff in den Zylinder."
+      ],
+      "tr": [
+        "Egzoz turbosu: Egzoz gazı türbini dakikada 200.000 devire kadar döndürüyor. Aynı mildeki çark temiz havayı sıkıştırıyor.",
+        "Wastegate: Bir kapak fazla egzoz gazını türbinin yanından geçiriyor, basınç çok yükselmiyor.",
+        "TDI'da VTG: Ayarlı kanatlar az egzozda geçişi daraltıyor. Gaz daha hızlı çarpıyor, basınç daha erken geliyor.",
+        "Mekanik kompresör: Onu motor doğrudan kayışla çeviriyor. Hemen tepki veriyor ama kendisi de güç harcıyor.",
+        "Ara soğutucu: Sıkışan hava sıcak. Soğuyunca silindire daha fazla oksijen sığıyor."
+      ]
+    },
+    {
+      "titel_de": "Kraftstoff fein verteilen",
+      "titel_tr": "Yakıtı ince dağıtmak",
+      "de": [
+        "Common Rail: Eine Pumpe füllt ein gemeinsames Rohr mit konstant hohem Druck, beim Diesel bis etwa 2.000 bar, beim Benziner in dieser Generation rund 150 bar.",
+        "Druck und Einspritzzeitpunkt sind getrennt. Deshalb sind mehrere kleine Einspritzungen pro Takt möglich.",
+        "Voreinspritzung macht den Diesel leiser. Nacheinspritzung hilft, den Partikelfilter freizubrennen.",
+        "Piezo-Injektoren: Kristalle dehnen sich bei Spannung aus und öffnen die Nadel. Mengen ab 0,8 Milligramm sind möglich.",
+        "Tumble-Klappen im Saugrohr bringen die Luft ins Drehen. So mischt sie sich besser mit dem Benzin."
+      ],
+      "tr": [
+        "Common rail: Bir pompa ortak boruyu sabit yüksek basınçla dolduruyor; dizelde yaklaşık 2.000 bara kadar, bu nesil benzinlide yaklaşık 150 bar.",
+        "Basınç ile püskürtme zamanı ayrılmış. Bu yüzden her zamanda birkaç küçük püskürtme mümkün.",
+        "Ön püskürtme dizeli sessizleştiriyor. Son püskürtme partikül filtresinin temizlenmesine yardım ediyor.",
+        "Piezo enjektörler: Kristaller gerilimle genişliyor ve iğneyi açıyor. 0,8 miligramdan itibaren miktarlar mümkün.",
+        "Emme manifoldundaki tumble klapeleri havayı döndürüyor. Hava benzinle daha iyi karışıyor."
+      ]
+    },
+    {
+      "titel_de": "Ruhe und wenig Reibung",
+      "titel_tr": "Sakin çalışma ve az sürtünme",
+      "de": [
+        "Ein Reihenvierzylinder erzeugt Kräfte, die zweimal pro Umdrehung schwingen. Zwei Ausgleichswellen drehen gegenläufig mit doppelter Drehzahl und heben sie auf.",
+        "Der Audi-V6 mit 90 Grad braucht eine Ausgleichswelle. Ein V12 läuft von Natur aus ruhig.",
+        "Reibung entsteht vor allem an Kolbenringen und Lagern. Zylinder werden darum unter Spannung gehont, damit sie im Betrieb wirklich rund sind.",
+        "Rightsizing: nicht möglichst klein bauen, sondern so groß, dass der Motor im Alltag sparsam läuft."
+      ],
+      "tr": [
+        "Sıralı dört silindir her devirde iki kez salınan kuvvetler üretiyor. İki denge mili çift hızda ters yönde dönüp bunları yok ediyor.",
+        "90 derecelik Audi V6'ya bir denge mili yetiyor. V12 doğası gereği sakin çalışıyor.",
+        "Sürtünme en çok segmanlarda ve yataklarda oluşuyor. Silindirler bu yüzden gerilim altında honlanıyor, çalışırken gerçekten yuvarlak olsunlar diye.",
+        "Rightsizing: olabildiğince küçük değil, motorun günlük kullanımda tutumlu çalışacağı büyüklükte yapmak."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Motormodell: Der Prüfstand hat keinen echten Motor. Ein Modell berechnet Drehzahl, Druck und Temperatur und liefert dem Steuergerät die Sensorsignale.",
+        "Einspritzung messen: Man zeichnet den Strom an den Injektoren auf. Zahl, Dauer und Winkel der Einspritzungen müssen zur Kurbelwelle passen.",
+        "Raildruck: Ein Leck im Modell lässt den Druck sinken. Das Steuergerät muss Leistung wegnehmen oder abstellen.",
+        "Ladedruck zu hoch: Das Wastegate klemmt geschlossen. Der Motor muss sich durch weniger Kraftstoff und Luft schützen.",
+        "Kurbelwellensignal gestört: Einzelne Zähne fehlen. Der Motor soll möglichst weiterlaufen oder sicher stoppen."
+      ],
+      "tr": [
+        "Motor modeli: Test düzeneğinde gerçek motor yok. Bir model devri, basıncı ve sıcaklığı hesaplıyor ve kontrol ünitesine sensör sinyallerini veriyor.",
+        "Püskürtme ölçümü: Enjektörlerdeki akım kaydediliyor. Püskürtme sayısı, süresi ve açısı krank miline uymalı.",
+        "Ray basıncı: Modeldeki sızıntı basıncı düşürüyor. Kontrol ünitesi gücü azaltmalı veya motoru durdurmalı.",
+        "Turbo basıncı çok yüksek: Wastegate kapalı takılıyor. Motor daha az yakıt ve havayla kendini korumalı.",
+        "Krank sinyali bozuk: Bazı dişler eksik. Motor mümkünse çalışmaya devam etmeli veya güvenle durmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "TFSI",
+      "tr": "TFSI",
+      "erklaerung_tr": "Aşırı beslemeli, direkt püskürtmeli benzinli motor."
+    },
+    {
+      "de": "TDI",
+      "tr": "TDI",
+      "erklaerung_tr": "Turbolu, direkt püskürtmeli dizel motor."
+    },
+    {
+      "de": "Klopfen",
+      "tr": "Vuruntu",
+      "erklaerung_tr": "Benzinin kontrolsüz erken yanması; motora zarar veriyor."
+    },
+    {
+      "de": "Common Rail",
+      "tr": "Common rail",
+      "erklaerung_tr": "Bütün enjektörleri besleyen ortak yüksek basınç borusu."
+    },
+    {
+      "de": "VTG",
+      "tr": "Değişken türbin geometrisi",
+      "erklaerung_tr": "Egzoz akışına göre açısını değiştiren türbin kanatları."
+    },
+    {
+      "de": "Ausgleichswelle",
+      "tr": "Denge mili",
+      "erklaerung_tr": "Motor titreşimini karşı kuvvetle yok eden mil."
+    },
+    {
+      "de": "Honen",
+      "tr": "Honlama",
+      "erklaerung_tr": "Silindir yüzeyini çok ince taşlama."
+    },
+    {
+      "de": "Injektor",
+      "tr": "Enjektör",
+      "erklaerung_tr": "Yakıtı silindire püskürten parça."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Was ist der Hauptunterschied zwischen TFSI und TDI?",
+      "frage_tr": "TFSI ile TDI arasındaki temel fark ne?",
+      "antwort_de": "Beim TFSI zündet eine Zündkerze, beim TDI zündet der Diesel von selbst.",
+      "antwort_tr": "TFSI'da buji ateşliyor, TDI'da dizel kendiliğinden tutuşuyor."
+    },
+    {
+      "frage_de": "Warum kühlt man die Ladeluft?",
+      "frage_tr": "Basılan hava neden soğutuluyor?",
+      "antwort_de": "Kühle Luft ist dichter und enthält mehr Sauerstoff.",
+      "antwort_tr": "Soğuk hava daha yoğun ve daha fazla oksijen içeriyor."
+    },
+    {
+      "frage_de": "Welchen Vorteil hat Common Rail?",
+      "frage_tr": "Common rail'in avantajı ne?",
+      "antwort_de": "Druck und Einspritzzeitpunkt sind unabhängig, mehrere Einspritzungen sind möglich.",
+      "antwort_tr": "Basınç ile püskürtme zamanı bağımsız, birden çok püskürtme mümkün."
+    },
+    {
+      "frage_de": "Wie schnell drehen Ausgleichswellen beim Vierzylinder?",
+      "frage_tr": "Dört silindirde denge milleri ne kadar hızlı dönüyor?",
+      "antwort_de": "Doppelt so schnell wie die Kurbelwelle.",
+      "antwort_tr": "Krank milinin iki katı hızda."
+    },
+    {
+      "frage_de": "Wozu dient ein Motormodell am HiL?",
+      "frage_tr": "HiL'de motor modeli ne işe yarıyor?",
+      "antwort_de": "Es ersetzt den echten Motor und erzeugt die Sensorsignale.",
+      "antwort_tr": "Gerçek motorun yerine geçiyor ve sensör sinyallerini üretiyor."
+    }
+  ]
+}

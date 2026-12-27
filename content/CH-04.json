@@ -1,0 +1,165 @@
+{
+  "id": "CH-04",
+  "titel_de": "Elektromechanische Wankstabilisierung (eAWS)",
+  "titel_tr": "Elektromekanik yalpa önleyici (eAWS)",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "In Kurven neigt sich ein hohes SUV nach außen. Ein Stabilisator, also eine Drehstange zwischen linkem und rechtem Rad, wirkt dagegen. Bei der eAWS sitzt in seiner Mitte ein Elektromotor am 48-Volt-Netz. Er verdreht die Hälften aktiv oder trennt sie, wenn Komfort wichtiger ist.",
+    "tr": "Yüksek bir SUV virajda dışa yatıyor. Sol ve sağ tekerlek arasındaki burulma çubuğu, yani viraj demiri buna karşı koyuyor. eAWS'de ortasında 48 volt ağına bağlı bir elektrik motoru var. İki yarıyı aktif olarak burkuyor ya da konfor önemliyse ayırıyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Wanken heißt: Die Karosserie neigt sich zur Seite. Das fühlt sich unsicher an und verlagert das Gewicht auf die äußeren Räder.",
+        "Ein normaler Stabilisator hat einen Nachteil: Fährt nur ein Rad durch ein Schlagloch, überträgt er den Stoß auf die andere Seite. Das Auto wackelt.",
+        "Die eAWS kann beides: in der Kurve steif, geradeaus weich.",
+        "Audi führte sie 2016 im SQ7 TDI ein. Später kam sie auch in Q7, Q8 und SQ8."
+      ],
+      "tr": [
+        "Yalpa, gövdenin yana yatması demek. Bu güvensiz hissettiriyor ve ağırlığı dış tekerleklere kaydırıyor.",
+        "Normal viraj demirinin bir dezavantajı var: Sadece bir tekerlek çukura girerse darbeyi diğer tarafa taşıyor. Araç sallanıyor.",
+        "eAWS ikisini de yapabiliyor: virajda sert, düz yolda yumuşak.",
+        "Audi bunu 2016'da SQ7 TDI'da tanıttı. Sonra Q7, Q8 ve SQ8'e de geldi."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es?",
+      "titel_tr": "Nasıl çalışır?",
+      "de": [
+        "Aufbau: Der Stabilisator ist in der Mitte geteilt. Dort sitzen ein Elektromotor und ein dreistufiges Planetengetriebe.",
+        "Kurve: Der Motor verdreht die Hälften gegeneinander und drückt die äußere Seite nach oben. Motor und Getriebe schaffen bis zu 1.200 Nm.",
+        "Geradeaus: Die Hälften sind weitgehend entkoppelt. Jedes Rad federt für sich.",
+        "Vorder- und Hinterachse werden getrennt geregelt. Damit lässt sich auch einstellen, ob das Auto eher unter- oder übersteuert.",
+        "Es gibt kein Hydrauliköl. Das System ist deshalb wartungsfrei und reagiert auch bei niedrigem Tempo schnell."
+      ],
+      "tr": [
+        "Yapısı: Viraj demiri ortadan ikiye bölünmüş. Orada bir elektrik motoru ve üç kademeli planet dişli var.",
+        "Viraj: Motor iki yarıyı ters yönde burkuyor ve dış tarafı yukarı itiyor. Motor ve dişli 1.200 Nm'ye kadar üretiyor.",
+        "Düz yol: Yarılar büyük ölçüde ayrılmış durumda. Her tekerlek kendi başına yaylanıyor.",
+        "Ön ve arka aks ayrı ayarlanıyor. Böylece aracın önden mi arkadan mı kaymaya eğilimli olacağı da ayarlanabiliyor.",
+        "Hidrolik yağ yok. Bu yüzden sistem bakım istemiyor ve düşük hızda da hızlı tepki veriyor."
+      ]
+    },
+    {
+      "titel_de": "Fahrgefühl und Bedienung",
+      "titel_tr": "Sürüş hissi ve kullanım",
+      "de": [
+        "Der Fahrer schaltet nichts ein. Der Modus in Audi drive select bestimmt, wie stark das Wanken unterdrückt wird.",
+        "dynamic: wenig Neigung, direktes Einlenken. comfort: mehr Ruhe auf schlechter Straße.",
+        "Gelände: Entkoppelte Hälften lassen die Räder weiter ein- und ausfedern. Sie behalten länger Bodenkontakt.",
+        "Beim SQ7 und SQ8 ist sie oft mit Sportdifferenzial und Allradlenkung im Paket erhältlich."
+      ],
+      "tr": [
+        "Sürücü bir şey açmıyor. Yalpanın ne kadar bastırılacağını Audi drive select modu belirliyor.",
+        "dynamic: az yatma, doğrudan dönüş. comfort: kötü yolda daha fazla sakinlik.",
+        "Arazi: Ayrılmış yarılar tekerleklerin daha çok yaylanmasına izin veriyor. Yerle daha uzun temas ediyorlar.",
+        "SQ7 ve SQ8'de genelde spor diferansiyel ve dört tekerlekten yönlendirmeyle paket hâlinde sunuluyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Zwei Stabilisatormotoren mit eigener Elektronik, einer je Achse.",
+        "48-Volt-Batterie: Kurze Kurven brauchen hohe Leistung. Dreht sich der Stabilisator zurück, arbeitet der Motor als Generator und speichert Energie.",
+        "Elektronische Fahrwerkplattform: stimmt Stabilisator, Luftfeder und Dämpfer aufeinander ab.",
+        "Sensoren für Querbeschleunigung, Lenkwinkel, Tempo und Höhe."
+      ],
+      "tr": [
+        "Kendi elektroniğiyle iki viraj demiri motoru, her aksta bir tane.",
+        "48 volt batarya: Kısa virajlar yüksek güç istiyor. Viraj demiri geri dönerken motor jeneratör gibi çalışıp enerji depoluyor.",
+        "Elektronik yürüyen aksam platformu: viraj demirini, havalı yayı ve amortisörü birbirine uyduruyor.",
+        "Yanal ivme, direksiyon açısı, hız ve yükseklik sensörleri."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Lenksprung bei 80 km/h: Man misst den Wankwinkel im Fahrzeugmodell mit und ohne eAWS.",
+        "Einseitiges Schlagloch: Nur das linke Rad bekommt einen Stoß. Rechts darf kaum etwas ankommen.",
+        "Slalom: Rechts-links-Wechsel fordern Motor und Batterie. Reicht die Leistung über viele Wechsel?",
+        "Ausfall einer Achse: Ist nur vorn aktiv und hinten nicht, ändert sich das Fahrverhalten. Das System muss beide in einen sicheren Zustand bringen.",
+        "48-Volt-Einbruch: Spannung kurz senken. Die Hälften müssen sicher verriegeln oder weich zurückgehen, ohne Schlag."
+      ],
+      "tr": [
+        "80 km/s'de ani direksiyon: Araç modelindeki yalpa açısı eAWS ile ve eAWS'siz ölçülüyor.",
+        "Tek taraflı çukur: Sadece sol tekerlek darbe alıyor. Sağa neredeyse hiçbir şey ulaşmamalı.",
+        "Slalom: Sağ-sol geçişleri motoru ve bataryayı zorluyor. Güç birçok geçişe yetiyor mu?",
+        "Bir aksın arızası: Sadece ön aktifse sürüş davranışı değişiyor. Sistem ikisini de güvenli duruma getirmeli.",
+        "48 volt düşüşü: Gerilim kısa süre azaltılıyor. Yarılar darbesiz şekilde güvenle kilitlenmeli veya yumuşakça geri dönmeli."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Stabilisator",
+      "tr": "Viraj demiri",
+      "erklaerung_tr": "Sol ve sağ tekerleği bağlayan, yalpayı azaltan burulma çubuğu."
+    },
+    {
+      "de": "Wanken",
+      "tr": "Yalpa",
+      "erklaerung_tr": "Gövdenin virajda yana yatması."
+    },
+    {
+      "de": "Planetengetriebe",
+      "tr": "Planet dişli",
+      "erklaerung_tr": "Küçük yerde yüksek tork veren dişli grubu."
+    },
+    {
+      "de": "Entkoppeln",
+      "tr": "Ayırma",
+      "erklaerung_tr": "İki parçanın birbirini etkilememesi için bağlantıyı gevşetme."
+    },
+    {
+      "de": "Querbeschleunigung",
+      "tr": "Yanal ivme",
+      "erklaerung_tr": "Virajda yana doğru hissedilen ivme."
+    },
+    {
+      "de": "Wartungsfrei",
+      "tr": "Bakım gerektirmeyen",
+      "erklaerung_tr": "Yağ değişimi gibi düzenli bakım istemeyen."
+    },
+    {
+      "de": "Drehmoment",
+      "tr": "Tork",
+      "erklaerung_tr": "Döndürme kuvvetinin ölçüsü, birimi Nm."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Welchen Nachteil hat ein normaler Stabilisator?",
+      "frage_tr": "Normal viraj demirinin dezavantajı ne?",
+      "antwort_de": "Er überträgt einseitige Stöße auf die andere Seite.",
+      "antwort_tr": "Tek taraflı darbeleri diğer tarafa taşıyor."
+    },
+    {
+      "frage_de": "Wo sitzt der Elektromotor?",
+      "frage_tr": "Elektrik motoru nerede?",
+      "antwort_de": "In der Mitte zwischen den beiden Stabilisatorhälften.",
+      "antwort_tr": "İki viraj demiri yarısının ortasında."
+    },
+    {
+      "frage_de": "Wie viel Drehmoment ist möglich?",
+      "frage_tr": "Ne kadar tork mümkün?",
+      "antwort_de": "Bis zu 1.200 Nm.",
+      "antwort_tr": "1.200 Nm'ye kadar."
+    },
+    {
+      "frage_de": "Was passiert beim Geradeausfahren?",
+      "frage_tr": "Düz giderken ne oluyor?",
+      "antwort_de": "Die Hälften sind entkoppelt, jedes Rad federt für sich.",
+      "antwort_tr": "Yarılar ayrılıyor, her tekerlek kendi başına yaylanıyor."
+    },
+    {
+      "frage_de": "Warum ist ein Ausfall nur einer Achse kritisch?",
+      "frage_tr": "Sadece bir aksın arızası neden kritik?",
+      "antwort_de": "Das Verhältnis zwischen vorn und hinten und damit das Fahrverhalten ändert sich.",
+      "antwort_tr": "Ön-arka dengesi ve böylece sürüş davranışı değişiyor."
+    }
+  ]
+}

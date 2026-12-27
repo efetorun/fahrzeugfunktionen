@@ -1,0 +1,177 @@
+{
+  "id": "CH-03",
+  "titel_de": "Prädiktive aktive Federung",
+  "titel_tr": "Öngörülü aktif süspansiyon",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "Eine aktive Federung kann jedes Rad mit eigener Kraft anheben oder absenken. Beim Audi A8 machen das vier Elektromotoren am 48-Volt-Netz. Eine Kamera sieht Bodenwellen vorher. Das Auto gleicht sie aus, neigt sich in Kurven kaum oder lehnt sich sogar hinein und hebt sich bei einem Seitenaufprall an.",
+    "tr": "Aktif süspansiyon her tekerleği kendi gücüyle kaldırıp indirebiliyor. Audi A8'de bunu 48 volt ağındaki dört elektrik motoru yapıyor. Bir kamera tümsekleri önceden görüyor. Araç bunları dengeliyor, virajda neredeyse yatmıyor veya içeri bile yatıyor ve yandan çarpmada yükseliyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Der Unterschied zur Dämpferregelung: Ein Dämpfer kann eine Bewegung nur bremsen. Eine aktive Federung kann sie selbst erzeugen.",
+        "Komfort: Vor einer Welle hebt das Auto das Rad an und lässt es danach wieder herunter. Die Insassen spüren wenig.",
+        "Sport: In schnellen Kurven neigt sich der A8 nur etwa 2 statt mehr als 5 Grad.",
+        "Kurvenneigung: Im Modus comfort plus lehnt sich das Auto wie ein Motorrad bis zu 3 Grad in die Kurve. Die Insassen spüren weniger Seitenkraft.",
+        "Einstieg: Beim Griff an die Tür hebt sich der A8 um bis zu 50 mm."
+      ],
+      "tr": [
+        "Amortisör ayarından farkı: Amortisör bir hareketi sadece frenleyebiliyor. Aktif süspansiyon hareketi kendisi üretebiliyor.",
+        "Konfor: Araç tümsekten önce tekerleği kaldırıyor, sonra tekrar indiriyor. Yolcular az hissediyor.",
+        "Spor: A8 hızlı virajlarda 5 dereceden fazla yerine sadece yaklaşık 2 derece yatıyor.",
+        "Viraja yatma: comfort plus modunda araç motosiklet gibi viraja 3 dereceye kadar yatıyor. Yolcular daha az yan kuvvet hissediyor.",
+        "Biniş: Kapı koluna dokununca A8 50 mm'ye kadar yükseliyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert es im A8?",
+      "titel_tr": "A8'de nasıl çalışır?",
+      "de": [
+        "An jedem Rad sitzt ein Elektromotor. Riementrieb und Wellgetriebe verstärken sein Moment etwa 200-fach auf 1.100 Nm.",
+        "Ein Drehrohr mit einem Titanstab darin gibt die Kraft über einen Hebel an die Radaufhängung weiter.",
+        "Jede Ecke des Autos kann sich in einer halben Sekunde um bis zu 85 mm nach oben oder unten bewegen.",
+        "Vorschau: Die Frontkamera misst 18-mal pro Sekunde die Straße. Der Rechner plant damit die Bewegung, bevor das Rad die Welle erreicht.",
+        "Energie: im Schnitt nur 10 bis 200 Watt, kurz bis 6 kW. Beim Ausfedern kann der Motor als Generator bis zu 3 kW zurückgeben."
+      ],
+      "tr": [
+        "Her tekerlekte bir elektrik motoru var. Kayış ve harmonik dişli torkunu yaklaşık 200 kat büyütüp 1.100 Nm'ye çıkarıyor.",
+        "İçinde titanyum çubuk olan bir döner boru, kuvveti bir kolla süspansiyona aktarıyor.",
+        "Aracın her köşesi yarım saniyede 85 mm'ye kadar yukarı veya aşağı hareket edebiliyor.",
+        "Ön görüş: Ön kamera yolu saniyede 18 kez ölçüyor. Bilgisayar hareketi tekerlek tümseğe varmadan planlıyor.",
+        "Enerji: ortalama sadece 10 ile 200 watt, kısa süre 6 kW'a kadar. Yay açılırken motor jeneratör gibi 3 kW'a kadar geri verebiliyor."
+      ]
+    },
+    {
+      "titel_de": "Die Variante im e-tron GT",
+      "titel_tr": "e-tron GT'deki sürüm",
+      "de": [
+        "Seit 2024 gibt es für e-tron GT und RS e-tron GT eine radselektive aktive Federung zusammen mit der Luftfederung.",
+        "Hier entsteht die Kraft hydraulisch: Elektrisch angetriebene Pumpen drücken Öl in den Dämpfer und bewegen so das Rad.",
+        "Beim Bremsen, Lenken und Beschleunigen bleibt die Karosserie fast waagerecht.",
+        "Der Gegensatz zeigt: Aktiv ist ein Prinzip. Ob Hebel oder Hydraulik, das entscheiden Bauraum und Bordnetz."
+      ],
+      "tr": [
+        "2024'ten beri e-tron GT ve RS e-tron GT için, havalı süspansiyonla birlikte her tekerleği ayrı yöneten aktif süspansiyon var.",
+        "Burada kuvvet hidrolik oluşuyor: Elektrikli pompalar amortisöre yağ basıyor ve tekerleği hareket ettiriyor.",
+        "Fren, direksiyon ve hızlanmada gövde neredeyse yatay kalıyor.",
+        "Bu karşılaştırma şunu gösteriyor: Aktif olmak bir ilke. Kol mu hidrolik mi, buna yer ve elektrik ağı karar veriyor."
+      ]
+    },
+    {
+      "titel_de": "Sicherheit und beteiligte Systeme",
+      "titel_tr": "Güvenlik ve dahil olan sistemler",
+      "de": [
+        "Seitenaufprall: Erkennt Audi pre sense 360° ab 25 km/h eine drohende Kollision von der Seite, hebt sich diese Seite um bis zu 80 mm.",
+        "Der Grund: So trifft das andere Auto eher den stabilen Schweller als die weichere Tür. Audi nennt bis zu 50 % weniger Belastung für die Insassen.",
+        "Elektronische Fahrwerkplattform: der zentrale Rechner für Federung, Dämpfer und Lenkung.",
+        "48-Volt-Netz, Frontkamera, Radar, Beschleunigungs- und Höhensensoren."
+      ],
+      "tr": [
+        "Yandan çarpma: Audi pre sense 360° 25 km/s üstünde yandan çarpma tehlikesi algılarsa o taraf 80 mm'ye kadar yükseliyor.",
+        "Nedeni: Böylece diğer araç yumuşak kapı yerine sağlam marşpiyele çarpıyor. Audi yolcular için %50'ye kadar daha az yük belirtiyor.",
+        "Elektronik yürüyen aksam platformu: süspansiyon, amortisör ve direksiyon için merkezi bilgisayar.",
+        "48 volt ağı, ön kamera, radar, ivme ve yükseklik sensörleri."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Vorschau: Eine simulierte Kamera meldet eine Welle in 10 Metern. Der Steller muss genau dann arbeiten, wenn das Rad sie erreicht, abhängig von der Geschwindigkeit.",
+        "Falsche Vorschau: Die Kamera meldet eine Welle, die es nicht gibt, etwa einen Schatten. Das Auto darf nicht spürbar springen.",
+        "Seitenaufprall: Ein simuliertes Fahrzeug nähert sich von links. Die Zeit bis zur angehobenen linken Seite messen.",
+        "48-Volt-Netz schwach: Die Leistung wird begrenzt. Das Fahrwerk muss dann wie ein normales, passives arbeiten.",
+        "Ein Steller fällt aus: Die anderen drei dürfen das Auto nicht verdrehen. Sicher ist ein gemeinsames, langsames Zurückgehen."
+      ],
+      "tr": [
+        "Ön görüş: Simüle kamera 10 metre ileride tümsek bildiriyor. Aktüatör, hıza bağlı olarak tam tekerlek ona varınca çalışmalı.",
+        "Yanlış ön görüş: Kamera olmayan bir tümsek bildiriyor, ör. gölge. Araç hissedilir şekilde zıplamamalı.",
+        "Yandan çarpma: Simüle bir araç soldan yaklaşıyor. Sol tarafın yükselmesine kadar geçen süre ölçülüyor.",
+        "48 volt ağı zayıf: Güç sınırlanıyor. Yürüyen aksam o zaman normal, pasif gibi çalışmalı.",
+        "Bir aktüatör arızalanıyor: Diğer üçü aracı burmamalı. Güvenli olan, birlikte yavaşça geri dönmek."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Aktive Federung",
+      "tr": "Aktif süspansiyon",
+      "erklaerung_tr": "Tekerleği kendi gücüyle hareket ettirebilen süspansiyon."
+    },
+    {
+      "de": "Wellgetriebe",
+      "tr": "Harmonik dişli",
+      "erklaerung_tr": "Çok küçük yerde büyük çevrim oranı veren dişli."
+    },
+    {
+      "de": "Kurvenneigung",
+      "tr": "Viraja yatma",
+      "erklaerung_tr": "Gövdenin motosiklet gibi virajın içine eğilmesi."
+    },
+    {
+      "de": "Schweller",
+      "tr": "Marşpiyel",
+      "erklaerung_tr": "Kapının altındaki sağlam gövde parçası."
+    },
+    {
+      "de": "Rückspeisung",
+      "tr": "Geri besleme",
+      "erklaerung_tr": "Hareket enerjisini elektriğe çevirip bataryaya verme."
+    },
+    {
+      "de": "Wankwinkel",
+      "tr": "Yalpa açısı",
+      "erklaerung_tr": "Gövdenin yana yattığı açı."
+    },
+    {
+      "de": "Rückfallebene",
+      "tr": "Yedek çalışma modu",
+      "erklaerung_tr": "Arızada güvenli, basit çalışma durumu."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Was kann eine aktive Federung, was ein Dämpfer nicht kann?",
+      "frage_tr": "Aktif süspansiyon amortisörün yapamadığı neyi yapıyor?",
+      "antwort_de": "Sie kann das Rad selbst bewegen, nicht nur Bewegung bremsen.",
+      "antwort_tr": "Hareketi sadece frenlemiyor, tekerleği kendisi hareket ettiriyor."
+    },
+    {
+      "frage_de": "Wofür braucht der A8 die Frontkamera?",
+      "frage_tr": "A8 ön kamerayı ne için kullanıyor?",
+      "antwort_de": "Um Bodenwellen vor dem Rad zu erkennen.",
+      "antwort_tr": "Tümsekleri tekerlekten önce görmek için."
+    },
+    {
+      "frage_de": "Warum hebt sich das Auto beim Seitenaufprall?",
+      "frage_tr": "Araç yandan çarpmada neden yükseliyor?",
+      "antwort_de": "Damit der stabile Schweller getroffen wird und nicht die Tür.",
+      "antwort_tr": "Çarpmanın kapıya değil sağlam marşpiyele gelmesi için."
+    },
+    {
+      "frage_de": "Wie stark neigt sich der A8 in schnellen Kurven?",
+      "frage_tr": "A8 hızlı virajda ne kadar yatıyor?",
+      "antwort_de": "Nur etwa 2 statt mehr als 5 Grad.",
+      "antwort_tr": "5 dereceden fazla yerine sadece yaklaşık 2 derece."
+    },
+    {
+      "frage_de": "Wie erzeugt der e-tron GT die Kraft?",
+      "frage_tr": "e-tron GT kuvveti nasıl üretiyor?",
+      "antwort_de": "Hydraulisch, mit elektrisch angetriebenen Pumpen.",
+      "antwort_tr": "Hidrolik olarak, elektrikli pompalarla."
+    }
+  ],
+  "weitere_quellen": [
+    {
+      "title": "Audi MediaCenter: Predictive active suspension in the A8",
+      "url": "https://audi-mediacenter.com/en/press-releases/multifaceted-personality-predictive-active-suspension-in-the-a8-flagship-model-11905"
+    },
+    {
+      "title": "Audi: RS e-tron GT performance, active suspension animation",
+      "url": "https://www.audi.com/en/videos/video/audi-rs-e-tron-gt-performance-active-suspension-animation-7197"
+    }
+  ]
+}

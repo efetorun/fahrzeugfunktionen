@@ -1,0 +1,163 @@
+{
+  "id": "BODY-03",
+  "titel_de": "Design, Package und Variabilität",
+  "titel_tr": "Tasarım, yerleşim ve çok yönlülük",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "Design bestimmt, wie ein Auto aussieht. Package bestimmt, wie Menschen, Gepäck und Technik darin Platz finden. Variabilität heißt, dass man diesen Platz umbauen kann, etwa mit verschiebbarer Rückbank. Elektroautos geben neue Freiheit: kurze Überhänge, langer Radstand, ebener Boden und ein kleiner Kofferraum vorn.",
+    "tr": "Tasarım aracın nasıl göründüğünü belirliyor. Yerleşim (package) insanların, bagajın ve tekniğin nasıl sığacağını belirliyor. Çok yönlülük, bu alanın değiştirilebilmesi demek, ör. kayan arka koltukla. Elektrikli araçlar yeni özgürlük veriyor: kısa çıkıntılar, uzun dingil mesafesi, düz zemin ve önde küçük bir bagaj."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was gehört dazu?",
+      "titel_tr": "Neler dahil?",
+      "de": [
+        "Exterieur: Proportionen, Linien, Grill und Lichter. Daran erkennt man die Marke.",
+        "Interieur: Sitze, Displays, Materialien und Bedienung.",
+        "Package: Wo sitzen die Menschen, wo liegen Batterie, Achsen und Kabel? Jeder Zentimeter wird verhandelt.",
+        "Variabilität: Sitze klappen, verschieben, neigen. So wird aus dem Familienauto ein Transporter."
+      ],
+      "tr": [
+        "Dış tasarım: oranlar, çizgiler, ızgara ve farlar. Marka bunlardan tanınıyor.",
+        "İç tasarım: koltuklar, ekranlar, malzemeler ve kullanım.",
+        "Yerleşim: İnsanlar nerede oturuyor, batarya, akslar ve kablolar nerede? Her santim pazarlık konusu.",
+        "Çok yönlülük: koltukları katlama, kaydırma, eğme. Aile aracı böylece yük aracına dönüşüyor."
+      ]
+    },
+    {
+      "titel_de": "Außen: Design trifft Technik",
+      "titel_tr": "Dışarıda: tasarım tekniğe rastlıyor",
+      "de": [
+        "Singleframe: Der große Grill ist das Gesicht von Audi. Beim Elektroauto ist er weitgehend geschlossen, weil weniger Kühlluft nötig ist.",
+        "Sensoren verstecken: Beim Q3 sitzt ein Teil der Assistenzsensorik hinter den vier Ringen. Radar kann durch Kunststoff sehen, durch Metall nicht.",
+        "\"Blister\": betonte Radhäuser über den Rädern. Sie erinnern an den ersten quattro.",
+        "Ein Leuchtenband hinten lässt das Auto breiter wirken und ist nachts ein Erkennungszeichen."
+      ],
+      "tr": [
+        "Singleframe: Büyük ızgara Audi'nin yüzü. Elektriklide büyük ölçüde kapalı, çünkü daha az soğutma havası gerekiyor.",
+        "Sensörleri gizleme: Q3'te asistan sensörlerinin bir kısmı dört halkanın arkasında. Radar plastikten görebiliyor, metalden göremiyor.",
+        "\"Blister\": tekerlek üstündeki belirgin çamurluklar. İlk quattro'yu hatırlatıyor.",
+        "Arkadaki ışık bandı aracı daha geniş gösteriyor ve gece tanınmasını sağlıyor."
+      ]
+    },
+    {
+      "titel_de": "Innen: Platz und Nutzen",
+      "titel_tr": "İçeride: yer ve fayda",
+      "de": [
+        "Q4 e-tron: 4,59 Meter lang, aber 1,83 Meter Innenraumlänge. Möglich macht das der Radstand von 2,76 Metern ohne Motorblock vorn.",
+        "A6 Avant e-tron: 502 Liter Kofferraum, 1.422 Liter mit umgeklappter Bank und 27 Liter vorn unter der Haube (Frunk).",
+        "Q5: Die Rückbank lässt sich verschieben und neigen. So wählt man zwischen Beinfreiheit und Kofferraum, bis zu 1.473 Liter.",
+        "Digitale Bühne: ein gebogenes OLED-Display mit 11,9 und 14,5 Zoll, dazu 10,9 Zoll für den Beifahrer."
+      ],
+      "tr": [
+        "Q4 e-tron: 4,59 metre uzun ama iç uzunluğu 1,83 metre. Bunu önde motor bloğu olmadan 2,76 metrelik dingil mesafesi sağlıyor.",
+        "A6 Avant e-tron: 502 litre bagaj, koltuk yatınca 1.422 litre, önde kaput altında 27 litre (frunk).",
+        "Q5: Arka koltuk kaydırılıp eğilebiliyor. Diz mesafesi ile bagaj arasında seçim yapılıyor, 1.473 litreye kadar.",
+        "Dijital sahne: 11,9 ve 14,5 inçlik kavisli OLED ekran, ayrıca yolcu için 10,9 inç."
+      ]
+    },
+    {
+      "titel_de": "Welche elektrischen Systeme stecken darin?",
+      "titel_tr": "İçinde hangi elektrikli sistemler var?",
+      "de": [
+        "Sitzsteuergerät: Motoren, Memory, Heizung und Belüftung, Lendenstütze.",
+        "Elektrische Heckklappe, Rücksitz-Fernentriegelung und Ladekantenabsenkung über die Luftfederung.",
+        "Ladeschale mit 15 Watt und Kühlung, USB-C mit bis zu 100 Watt.",
+        "Sitzbelegungserkennung: Sie steuert Gurtwarnung und Beifahrerairbag."
+      ],
+      "tr": [
+        "Koltuk kontrol ünitesi: motorlar, hafıza, ısıtma ve havalandırma, bel desteği.",
+        "Elektrikli bagaj kapağı, arka koltuk açma düğmesi ve havalı süspansiyonla yükleme kenarını alçaltma.",
+        "15 watt ve soğutmalı kablosuz şarj yuvası, 100 watt'a kadar USB-C.",
+        "Koltuk doluluk algılama: Kemer uyarısını ve yolcu hava yastığını yönetiyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Memory: Sitz und Spiegel speichern, Schlüssel wechseln, wieder aufsperren. Die richtige Person muss ihre Einstellung bekommen.",
+        "Einklemmschutz an Heckklappe und Sitz: Im Motormodell steigt der Strom. Die Bewegung muss stoppen und umkehren.",
+        "Fahrzustand: Bei 50 km/h darf die Heckklappe nicht öffnen.",
+        "Sitzbelegung: leer, Kind, Erwachsener simulieren. Warnung und Airbagstatus müssen passen.",
+        "USB-Last: alle Buchsen gleichzeitig belasten. Bei schwacher Batterie muss das Auto die Leistung reduzieren."
+      ],
+      "tr": [
+        "Hafıza: Koltuk ve ayna kaydediliyor, anahtar değiştiriliyor, tekrar açılıyor. Doğru kişi kendi ayarını almalı.",
+        "Bagaj kapağı ve koltukta sıkışma koruması: Motor modelinde akım artıyor. Hareket durmalı ve geri dönmeli.",
+        "Sürüş durumu: 50 km/s'de bagaj kapağı açılmamalı.",
+        "Koltuk doluluğu: boş, çocuk, yetişkin simüle ediliyor. Uyarı ve airbag durumu uymalı.",
+        "USB yükü: bütün girişler aynı anda yükleniyor. Akü zayıfsa araç gücü azaltmalı."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Package",
+      "tr": "Yerleşim",
+      "erklaerung_tr": "İnsan, bagaj ve tekniğin araçtaki yer düzeni."
+    },
+    {
+      "de": "Variabilität",
+      "tr": "Çok yönlülük",
+      "erklaerung_tr": "İç mekânın ihtiyaca göre değiştirilebilmesi."
+    },
+    {
+      "de": "Überhang",
+      "tr": "Çıkıntı",
+      "erklaerung_tr": "Akstan aracın ucuna kadar olan bölüm."
+    },
+    {
+      "de": "Singleframe",
+      "tr": "Singleframe",
+      "erklaerung_tr": "Audi'nin tek parça büyük ızgarası."
+    },
+    {
+      "de": "Frunk",
+      "tr": "Ön bagaj",
+      "erklaerung_tr": "Kaputun altındaki bagaj (\"front\" ve \"trunk\")."
+    },
+    {
+      "de": "Ladekante",
+      "tr": "Yükleme kenarı",
+      "erklaerung_tr": "Bagajın alt giriş kenarı."
+    },
+    {
+      "de": "Sitzbelegungserkennung",
+      "tr": "Koltuk doluluk algılama",
+      "erklaerung_tr": "Koltukta kim olup olmadığını anlayan sensör."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Was ist der Unterschied zwischen Design und Package?",
+      "frage_tr": "Tasarım ile yerleşimin farkı ne?",
+      "antwort_de": "Design ist das Aussehen, Package die Verteilung des Platzes.",
+      "antwort_tr": "Tasarım görünüş, yerleşim ise alanın dağılımı."
+    },
+    {
+      "frage_de": "Warum haben Elektroautos oft viel Innenraum?",
+      "frage_tr": "Elektrikli araçlarda neden genelde iç mekân geniş?",
+      "antwort_de": "Der Radstand ist lang, und vorn fehlt der große Motor.",
+      "antwort_tr": "Dingil mesafesi uzun ve önde büyük motor yok."
+    },
+    {
+      "frage_de": "Warum sitzt Radar hinter Kunststoff?",
+      "frage_tr": "Radar neden plastiğin arkasında?",
+      "antwort_de": "Radarwellen gehen durch Kunststoff, aber nicht durch Metall.",
+      "antwort_tr": "Radar dalgaları plastikten geçiyor, metalden geçmiyor."
+    },
+    {
+      "frage_de": "Was bringt eine verschiebbare Rückbank?",
+      "frage_tr": "Kayan arka koltuk ne sağlıyor?",
+      "antwort_de": "Die Wahl zwischen Beinfreiheit und Kofferraum.",
+      "antwort_tr": "Diz mesafesi ile bagaj arasında seçim."
+    },
+    {
+      "frage_de": "Was prüft man bei der elektrischen Heckklappe?",
+      "frage_tr": "Elektrikli bagaj kapağında ne kontrol ediliyor?",
+      "antwort_de": "Einklemmschutz und dass sie während der Fahrt zubleibt.",
+      "antwort_tr": "Sıkışma koruması ve sürüşte kapalı kalması."
+    }
+  ]
+}

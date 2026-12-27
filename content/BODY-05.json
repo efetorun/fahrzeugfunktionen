@@ -1,0 +1,165 @@
+{
+  "id": "BODY-05",
+  "titel_de": "Crashsicherheit, Torsionssteifigkeit und Schwingungsverhalten",
+  "titel_tr": "Çarpışma güvenliği, burulma sertliği ve titreşim davranışı",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "Eine gute Karosserie hat drei Aufgaben: Vorn und hinten baut sie Aufprallenergie ab, die Zelle in der Mitte bleibt stabil. Sie verdreht sich beim Fahren kaum, damit das Fahrwerk genau arbeitet. Und sie leitet Vibrationen so, dass Insassen wenig davon spüren.",
+    "tr": "İyi bir gövdenin üç görevi var: Ön ve arka çarpma enerjisini emiyor, ortadaki kabin sağlam kalıyor. Sürüşte neredeyse burulmuyor, böylece yürüyen aksam hassas çalışıyor. Ve titreşimleri, yolcular az hissedecek şekilde yönlendiriyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Crashsicherheit",
+      "titel_tr": "Çarpışma güvenliği",
+      "de": [
+        "Knautschzone: Die Front faltet sich gezielt zusammen. Je länger der Weg, desto sanfter wird der Mensch gebremst.",
+        "Lastpfade: Beim A8 der dritten Generation verteilen vier Wege pro Seite die Kraft über Längsträger und oberen Kotflügelbereich.",
+        "Fahrgastzelle: Ein starker Querträger im Fußraum und eine B-Säule aus höchstfestem Stahl halten den Raum frei.",
+        "Seitenaufprall: Hier gibt es kaum Knautschweg. Schweller und Bodenquerträger nehmen den größten Teil der Energie auf.",
+        "Beim Elektroauto schützt der Batterierahmen die Zellen und versteift zugleich den Boden."
+      ],
+      "tr": [
+        "Ezilme bölgesi: Ön taraf kontrollü şekilde katlanıyor. Yol ne kadar uzunsa insan o kadar yumuşak yavaşlıyor.",
+        "Yük yolları: Üçüncü nesil A8'de her tarafta dört yol kuvveti ana kirişler ve üst çamurluk bölgesi üzerinden dağıtıyor.",
+        "Yolcu kabini: Ayak bölgesindeki güçlü travers ve çok dayanıklı çelikten B sütunu yaşam alanını koruyor.",
+        "Yandan çarpma: Burada ezilecek yol neredeyse yok. Enerjinin çoğunu marşpiyel ve taban traversleri alıyor.",
+        "Elektrikli araçta batarya çerçevesi hücreleri koruyor ve aynı zamanda tabanı sertleştiriyor."
+      ]
+    },
+    {
+      "titel_de": "Torsionssteifigkeit",
+      "titel_tr": "Burulma sertliği",
+      "de": [
+        "Stell dir einen Schuhkarton vor: ohne Deckel verdreht er sich leicht, mit Deckel kaum. Die Karosserie funktioniert ähnlich.",
+        "Einheit: Newtonmeter pro Grad. Sie sagt, wie viel Drehmoment das Auto um ein Grad verdreht.",
+        "Torsionsringe: geschlossene Rahmen, zum Beispiel um die Kofferraumöffnung, machen die Karosserie steif.",
+        "Cabrios fehlt das Dach. Sie brauchen Verstärkungen im Boden und in den Schwellern.",
+        "Nutzen: präzise Lenkung, kein Knarzen, und Türen und Scheiben schließen sauber."
+      ],
+      "tr": [
+        "Bir ayakkabı kutusu düşün: kapaksız kolayca burulur, kapaklı neredeyse hiç. Gövde de benzer çalışıyor.",
+        "Birim: derece başına Newtonmetre. Aracı bir derece burmak için gereken torku söylüyor.",
+        "Burulma halkaları: kapalı çerçeveler, ör. bagaj açıklığının çevresinde, gövdeyi sertleştiriyor.",
+        "Üstü açık araçlarda tavan yok. Tabanda ve marşpiyellerde takviye gerekiyor.",
+        "Faydası: hassas direksiyon, gıcırtı yok, kapı ve camlar düzgün kapanıyor."
+      ]
+    },
+    {
+      "titel_de": "Schwingungsverhalten",
+      "titel_tr": "Titreşim davranışı",
+      "de": [
+        "Jedes Bauteil hat eine Eigenfrequenz. Trifft der Motor oder die Straße genau diese, schwingt es stark (Resonanz).",
+        "Man legt die Eigenfrequenzen von Karosserie, Lenkrad und Sitz so, dass sie sich nicht treffen.",
+        "Dämpfen: hydraulische Lager am Motor und Fahrschemel, Beschichtung auf Blechen.",
+        "Hohlräume werden mit Schaumteilen getrennt, damit sie Schall nicht wie ein Rohr weiterleiten."
+      ],
+      "tr": [
+        "Her parçanın bir doğal frekansı var. Motor veya yol tam bunu yakalarsa güçlü titreşiyor (rezonans).",
+        "Gövde, direksiyon ve koltuğun doğal frekansları birbirine denk gelmeyecek şekilde seçiliyor.",
+        "Sönümleme: motorda ve alt şaside hidrolik takozlar, saclarda kaplama.",
+        "Boşluklar köpük parçalarla bölünüyor, sesi boru gibi taşımasınlar diye."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Airbagsteuergerät mit Beschleunigungs- und Drucksensoren: Es erkennt aus dem Signal der Karosserie die Schwere des Unfalls.",
+        "Hochvoltabschaltung: Bei einem Crash trennt sie die Batterie vom Rest.",
+        "Türverriegelung, Warnblinker und Notruf reagieren nach dem Unfall automatisch.",
+        "Aktive Motorlager und Gegenschall ergänzen die passiven Maßnahmen gegen Vibration."
+      ],
+      "tr": [
+        "İvme ve basınç sensörlü airbag kontrol ünitesi: Gövdeden gelen sinyalle kazanın şiddetini anlıyor.",
+        "Yüksek voltaj kesme: Kazada bataryayı diğer her şeyden ayırıyor.",
+        "Kapı kilidi, dörtlü flaşör ve acil çağrı kazadan sonra otomatik tepki veriyor.",
+        "Aktif motor takozları ve karşı ses, titreşime karşı pasif önlemleri tamamlıyor."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Crashsignale abspielen: Beschleunigungskurven aus Simulation oder Versuch gehen an das Airbagsteuergerät. Man prüft Zündzeit und Auswahl der Airbags.",
+        "Kein Crash: Bordstein, Schlagloch, Türzuschlagen. Hier darf nichts zünden.",
+        "Kette nach dem Crash: Hochvolt aus, Türen auf, Warnblinker an, Notruf abgesetzt. Reihenfolge und Zeit messen.",
+        "Batterie weg: Beim Crash reißt die 12-Volt-Leitung. Das Airbagsteuergerät muss aus seinem Kondensator weiterarbeiten."
+      ],
+      "tr": [
+        "Kaza sinyali oynatma: Simülasyon veya deneyden ivme eğrileri airbag ünitesine gidiyor. Ateşleme zamanı ve airbag seçimi kontrol ediliyor.",
+        "Kaza değil: kaldırım, çukur, kapı çarpması. Burada hiçbir şey ateşlenmemeli.",
+        "Kaza sonrası zincir: yüksek voltaj kapalı, kapılar açık, dörtlü yanıyor, acil çağrı gönderildi. Sıra ve süre ölçülüyor.",
+        "Akü yok: Kazada 12 volt hattı kopuyor. Airbag ünitesi kendi kondansatöründen çalışmaya devam etmeli."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Knautschzone",
+      "tr": "Ezilme bölgesi",
+      "erklaerung_tr": "Kazada kontrollü ezilip enerji emen bölüm."
+    },
+    {
+      "de": "Fahrgastzelle",
+      "tr": "Yolcu kabini",
+      "erklaerung_tr": "Kazada sağlam kalması gereken orta bölüm."
+    },
+    {
+      "de": "Lastpfad",
+      "tr": "Yük yolu",
+      "erklaerung_tr": "Kuvvetin gövde içinde ilerlediği yol."
+    },
+    {
+      "de": "Torsionssteifigkeit",
+      "tr": "Burulma sertliği",
+      "erklaerung_tr": "Gövdenin burulmaya karşı direnci (Nm/derece)."
+    },
+    {
+      "de": "Eigenfrequenz",
+      "tr": "Doğal frekans",
+      "erklaerung_tr": "Bir parçanın en kolay titreştiği frekans."
+    },
+    {
+      "de": "Fahrschemel",
+      "tr": "Alt şasi",
+      "erklaerung_tr": "Aksı ve motoru taşıyan çerçeve."
+    },
+    {
+      "de": "Längsträger",
+      "tr": "Ana kiriş",
+      "erklaerung_tr": "Önden arkaya uzanan taşıyıcı kiriş."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Warum ist ein langer Knautschweg gut?",
+      "frage_tr": "Uzun ezilme yolu neden iyi?",
+      "antwort_de": "Der Mensch wird über mehr Weg und damit sanfter gebremst.",
+      "antwort_tr": "İnsan daha uzun yolda, yani daha yumuşak yavaşlıyor."
+    },
+    {
+      "frage_de": "Warum ist der Seitenaufprall schwieriger?",
+      "frage_tr": "Yandan çarpma neden daha zor?",
+      "antwort_de": "Zwischen Tür und Mensch ist kaum Platz zum Verformen.",
+      "antwort_tr": "Kapı ile insan arasında ezilecek yer neredeyse yok."
+    },
+    {
+      "frage_de": "Was bringt hohe Torsionssteifigkeit beim Fahren?",
+      "frage_tr": "Yüksek burulma sertliği sürüşte ne sağlıyor?",
+      "antwort_de": "Das Fahrwerk arbeitet genauer, und nichts knarzt.",
+      "antwort_tr": "Yürüyen aksam daha hassas çalışıyor ve gıcırtı olmuyor."
+    },
+    {
+      "frage_de": "Was ist Resonanz?",
+      "frage_tr": "Rezonans nedir?",
+      "antwort_de": "Starkes Schwingen, wenn die Anregung die Eigenfrequenz trifft.",
+      "antwort_tr": "Uyarının doğal frekansa denk gelmesiyle oluşan güçlü titreşim."
+    },
+    {
+      "frage_de": "Warum hat das Airbagsteuergerät einen Kondensator?",
+      "frage_tr": "Airbag ünitesinde neden kondansatör var?",
+      "antwort_de": "Damit es auch ohne 12-Volt-Batterie noch zünden kann.",
+      "antwort_tr": "12 volt akü olmadan da ateşleyebilsin diye."
+    }
+  ]
+}

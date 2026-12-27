@@ -1,0 +1,165 @@
+{
+  "id": "BODY-07",
+  "titel_de": "Beleuchtetes Panoramaglasdach und Ambientebeleuchtung",
+  "titel_tr": "Aydınlatmalı panoramik cam tavan ve ambiyans aydınlatması",
+  "gelernt_am": "2026-12-27",
+  "kurz": {
+    "de": "Das Glasdach neuer Audi kann auf Knopfdruck von klar auf matt wechseln, in einzelnen Segmenten. Im Q7 von 2026 leuchten dazu 78 LEDs als Muster im Glas, im SQ9 sind es 84. Ein Lichtband über das ganze Armaturenbrett zeigt neben Stimmung auch Informationen wie den Blinker.",
+    "tr": "Yeni Audi'lerin cam tavanı düğmeyle şeffaftan mata, tek tek bölümler hâlinde geçebiliyor. 2026 Q7'de camda ayrıca desen oluşturan 78 LED, SQ9'da 84 LED parlıyor. Bütün ön konsol boyunca uzanan ışık bandı atmosferin yanında sinyal gibi bilgileri de gösteriyor."
+  },
+  "abschnitte": [
+    {
+      "titel_de": "Was macht die Funktion?",
+      "titel_tr": "Fonksiyon ne yapar?",
+      "de": [
+        "Ein großes Glasdach macht den Innenraum hell, bringt aber Hitze und Blendung. Früher brauchte man deshalb ein Rollo.",
+        "Schaltbares Glas ersetzt das Rollo. Beim Q7 lassen sich neun Segmente einzeln klar oder matt stellen.",
+        "Ohne Rollo wird das Dach flacher. Das gibt mehr Kopffreiheit vorn und hinten.",
+        "Die Beleuchtung schafft Stimmung und dient zugleich als Anzeige."
+      ],
+      "tr": [
+        "Büyük cam tavan içeriyi aydınlatıyor ama sıcaklık ve göz kamaşması getiriyor. Eskiden bu yüzden perde gerekiyordu.",
+        "Ayarlanabilir cam perdenin yerine geçiyor. Q7'de dokuz bölüm ayrı ayrı şeffaf veya mat yapılabiliyor.",
+        "Perde olmayınca tavan inceliyor. Bu önde ve arkada daha fazla baş mesafesi veriyor.",
+        "Aydınlatma atmosfer oluşturuyor ve aynı zamanda gösterge görevi görüyor."
+      ]
+    },
+    {
+      "titel_de": "Wie funktioniert das Glas?",
+      "titel_tr": "Cam nasıl çalışır?",
+      "de": [
+        "PDLC-Folie: Zwischen zwei Glasscheiben liegt eine Folie mit winzigen Flüssigkristallen. Das kennt man vom A6 e-tron.",
+        "Mit Spannung richten sich die Kristalle aus, das Glas wird klar. Ohne Spannung liegen sie durcheinander und streuen das Licht, es wird matt.",
+        "Matt heißt nicht dunkel: Licht kommt weiter durch, aber weich und ohne direkte Sonne.",
+        "Eine Beschichtung hält über 99,5 % der UV-Strahlung ab und reflektiert Infrarot, also Wärme.",
+        "Beim Parken wird das Dach des Q7 von selbst matt. Beim Start kommt die letzte Einstellung zurück."
+      ],
+      "tr": [
+        "PDLC film: İki cam arasında minik sıvı kristaller içeren bir film var. Bu A6 e-tron'dan biliniyor.",
+        "Gerilim verilince kristaller diziliyor, cam şeffaflaşıyor. Gerilimsizken karışık duruyor ve ışığı dağıtıyor, cam matlaşıyor.",
+        "Mat, karanlık demek değil: Işık yine geçiyor ama yumuşak ve doğrudan güneş olmadan.",
+        "Bir kaplama UV ışınlarının %99,5'inden fazlasını tutuyor ve kızılötesini, yani ısıyı yansıtıyor.",
+        "Q7'nin tavanı park edince kendiliğinden matlaşıyor. Çalıştırınca son ayar geri geliyor."
+      ]
+    },
+    {
+      "titel_de": "Licht im Innenraum",
+      "titel_tr": "İç mekân ışığı",
+      "de": [
+        "LEDs am Rand leiten Licht ins Glas. Gedruckte oder geätzte Muster lenken es nach unten und werden so sichtbar.",
+        "Der SQ9 hat ein Dach von rund 1,5 Quadratmetern. In der höchsten Ausstattung leuchtet es in einer von 30 Farben.",
+        "Interaction Light: ein durchgehendes LED-Band unter der Scheibe. Es kann Blinker, Begrüßung oder Ladezustand zeigen, je nach Modell.",
+        "Farbe und Helligkeit stellt man im MMI ein. Nachts wird automatisch gedimmt."
+      ],
+      "tr": [
+        "Kenardaki LED'ler ışığı cama veriyor. Basılı veya işlenmiş desenler ışığı aşağı yönlendiriyor ve böylece görünür oluyor.",
+        "SQ9'un tavanı yaklaşık 1,5 metrekare. En üst donanımda 30 renkten birinde parlıyor.",
+        "Interaction Light: camın altında kesintisiz bir LED bandı. Modele göre sinyali, karşılamayı veya şarj durumunu gösterebiliyor.",
+        "Renk ve parlaklık MMI'dan ayarlanıyor. Gece otomatik olarak kısılıyor."
+      ]
+    },
+    {
+      "titel_de": "Welche Systeme sind beteiligt?",
+      "titel_tr": "Hangi sistemler dahil?",
+      "de": [
+        "Dachsteuergerät: Glas, Schiebemotor und Einklemmschutz.",
+        "LED-Module und Lichtsteuergerät, meist über LIN verbunden.",
+        "MMI und Sprachbedienung für die Auswahl.",
+        "Regen- und Lichtsensor, Klimaanlage, Blinker und Schließsystem als Auslöser."
+      ],
+      "tr": [
+        "Tavan kontrol ünitesi: cam, kaydırma motoru ve sıkışma koruması.",
+        "LED modülleri ve ışık kontrol ünitesi, genelde LIN ile bağlı.",
+        "Seçim için MMI ve sesli komut.",
+        "Tetikleyici olarak yağmur ve ışık sensörü, klima, sinyal ve kilit sistemi."
+      ]
+    },
+    {
+      "titel_de": "So testet man es am HiL",
+      "titel_tr": "HiL'de nasıl test edilir",
+      "de": [
+        "Segmente: jedes einzeln schalten und die Spannung messen. Ein Befehl für Segment 3 darf Segment 4 nicht ändern.",
+        "Zündung aus und ein: Das Dach muss matt werden und danach die alte Einstellung laden.",
+        "Einklemmschutz beim Schiebedach: Motorstrom im Modell plötzlich erhöhen. Das Dach muss stoppen und zurückfahren.",
+        "Vorrang: Blinker und Türwarnung gleichzeitig mit der Stimmungsfarbe. Die Warnung muss gewinnen.",
+        "Ruhestrom: Nach dem Abschließen müssen alle LEDs und Steuergeräte schlafen, sonst ist die 12-Volt-Batterie bald leer."
+      ],
+      "tr": [
+        "Bölümler: her biri ayrı ayrı değiştiriliyor ve gerilim ölçülüyor. 3. bölüm komutu 4. bölümü değiştirmemeli.",
+        "Kontak kapatıp açma: Tavan matlaşmalı ve sonra eski ayarı yüklemeli.",
+        "Sürgülü tavanda sıkışma koruması: Modelde motor akımı aniden artırılıyor. Tavan durmalı ve geri gitmeli.",
+        "Öncelik: Sinyal ve kapı uyarısı ambiyans rengiyle aynı anda. Uyarı öne geçmeli.",
+        "Bekleme akımı: Kilitledikten sonra bütün LED'ler ve üniteler uyumalı, yoksa 12 volt akü çabuk boşalır."
+      ]
+    }
+  ],
+  "begriffe": [
+    {
+      "de": "Schaltbares Glas",
+      "tr": "Ayarlanabilir cam",
+      "erklaerung_tr": "Elektrikle şeffaf veya mat olan cam."
+    },
+    {
+      "de": "PDLC-Folie",
+      "tr": "PDLC film",
+      "erklaerung_tr": "Gerilimle dizilen sıvı kristaller içeren film."
+    },
+    {
+      "de": "Verbundglas",
+      "tr": "Lamine cam",
+      "erklaerung_tr": "Arasında film olan iki katlı cam; kırılınca dağılmıyor."
+    },
+    {
+      "de": "Infrarot",
+      "tr": "Kızılötesi",
+      "erklaerung_tr": "Güneşin ısı taşıyan, görünmeyen ışığı."
+    },
+    {
+      "de": "Ambientebeleuchtung",
+      "tr": "Ambiyans aydınlatması",
+      "erklaerung_tr": "İç mekânda atmosfer oluşturan renkli ışık."
+    },
+    {
+      "de": "Kopffreiheit",
+      "tr": "Baş mesafesi",
+      "erklaerung_tr": "Baş ile tavan arasındaki boşluk."
+    },
+    {
+      "de": "Ruhestrom",
+      "tr": "Bekleme akımı",
+      "erklaerung_tr": "Araç kilitliyken çekilen küçük akım."
+    }
+  ],
+  "quiz": [
+    {
+      "frage_de": "Wann ist PDLC-Glas klar?",
+      "frage_tr": "PDLC cam ne zaman şeffaf?",
+      "antwort_de": "Wenn Spannung anliegt und sich die Kristalle ausrichten.",
+      "antwort_tr": "Gerilim verilip kristaller dizilince."
+    },
+    {
+      "frage_de": "Warum bringt schaltbares Glas mehr Kopffreiheit?",
+      "frage_tr": "Ayarlanabilir cam neden daha fazla baş mesafesi veriyor?",
+      "antwort_de": "Das Rollo und seine Mechanik fallen weg.",
+      "antwort_tr": "Perde ve mekanizması ortadan kalkıyor."
+    },
+    {
+      "frage_de": "Wie viele Segmente hat das Dach des Q7?",
+      "frage_tr": "Q7'nin tavanında kaç bölüm var?",
+      "antwort_de": "Neun.",
+      "antwort_tr": "Dokuz."
+    },
+    {
+      "frage_de": "Was macht das Dach beim Parken?",
+      "frage_tr": "Tavan park edince ne yapıyor?",
+      "antwort_de": "Es wird von selbst matt.",
+      "antwort_tr": "Kendiliğinden matlaşıyor."
+    },
+    {
+      "frage_de": "Warum prüft man den Ruhestrom?",
+      "frage_tr": "Bekleme akımı neden kontrol ediliyor?",
+      "antwort_de": "Damit die 12-Volt-Batterie im Stand nicht leer wird.",
+      "antwort_tr": "12 volt akü dururken boşalmasın diye."
+    }
+  ]
+}
